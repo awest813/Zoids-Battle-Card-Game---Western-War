@@ -10168,7 +10168,7 @@ ptr_addrs = ["0x800ca764"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "Twin Rapid-Fire Cannon"
+en = "Twin Rapid-Fire Gun"
 note = "story inplace max=7"
 
 [[entry]]
@@ -10194,7 +10194,7 @@ ptr_addrs = ["0x800ca714"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "A Twin Rapid-Fire Cannon? We'll take it."
+en = "A Twin Rapid-Fire Gun? We'll take it."
 note = "story inplace max=13"
 
 [[entry]]
@@ -16733,7 +16733,7 @@ ptr_addrs = ["0x800cd9bc"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "Twin Rapid-Fire Cannon"
+en = "Twin Rapid-Fire Gun"
 note = "story inplace max=7"
 
 [[entry]]
@@ -23805,7 +23805,7 @@ ptr_addrs = ["0x800d27e0"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "you can get it."
+en = "and cards."
 note = "ui inplace max=9"
 
 [[entry]]
@@ -23818,7 +23818,7 @@ ptr_addrs = ["0x800d27dc"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "new Zoids and cards"
+en = "new Zoids"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23831,7 +23831,7 @@ ptr_addrs = ["0x800d27d8"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Buy packs here"
+en = "Buy packs for"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23844,7 +23844,7 @@ ptr_addrs = ["0x800d2800"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "choose with the D-pad."
+en = "with the D-pad"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23857,7 +23857,7 @@ ptr_addrs = ["0x800d27fc"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "the pack to buy"
+en = "Pick a pack"
 note = "ui inplace max=9"
 
 [[entry]]
@@ -23870,7 +23870,7 @@ ptr_addrs = ["0x800d2854", "0x800d2890", "0x800d28cc"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "Is this okay?"
+en = "Buy this pack?"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -23909,7 +23909,7 @@ ptr_addrs = ["0x800d2838"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "contains extra."
+en = "staple cards."
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23922,7 +23922,7 @@ ptr_addrs = ["0x800d2834"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "commonly used cards"
+en = "Zoids and"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23935,7 +23935,7 @@ ptr_addrs = ["0x800d2830"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "basic Zoids and"
+en = "Mostly basic"
 note = "ui inplace max=15"
 
 [[entry]]
@@ -23948,7 +23948,7 @@ ptr_addrs = ["0x800d2874"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "are included."
+en = "Pilot cards."
 note = "ui inplace max=9"
 
 [[entry]]
@@ -23961,7 +23961,7 @@ ptr_addrs = ["0x800d2870"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "New Pilot cards"
+en = "cards, plus"
 note = "ui inplace max=15"
 
 [[entry]]
@@ -23974,7 +23974,7 @@ ptr_addrs = ["0x800d286c"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "in addition to the usual cards,"
+en = "The usual"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23987,7 +23987,7 @@ ptr_addrs = ["0x800d28b0"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "are included."
+en = "take practice."
 note = "ui inplace max=9"
 
 [[entry]]
@@ -24000,7 +24000,7 @@ ptr_addrs = ["0x800d28ac"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "cards that are hard to use"
+en = "and cards that"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -24013,7 +24013,7 @@ ptr_addrs = ["0x800d28a8"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Zoids with special abilities and"
+en = "Special Zoids"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -24026,7 +24026,7 @@ ptr_addrs = ["0x800d28ec"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Pack purchased."
+en = "Thanks!"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -24039,7 +24039,7 @@ ptr_addrs = ["0x800d28e4"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "Thanks!"
+en = "You bought"
 note = "ui inplace max=5"
 
 [[entry]]
@@ -24052,7 +24052,7 @@ ptr_addrs = ["0x800d2908"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "From α:"
+en = "α card"
 note = "ui inplace max=5"
 
 [[entry]]
@@ -24065,7 +24065,7 @@ ptr_addrs = ["0x800d2924"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Done restocking cards?"
+en = "Done shopping?"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -24078,7 +24078,7 @@ ptr_addrs = ["0x800d2940"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Welcome!"
+en = "next time!"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -24091,7 +24091,7 @@ ptr_addrs = ["0x800d293c"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "Please come again"
+en = "See you"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -24104,7 +24104,7 @@ ptr_addrs = ["0x800d2960"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "You don't have enough points!"
+en = "on points!"
 note = "ui inplace max=15"
 
 [[entry]]
@@ -24117,7 +24117,7 @@ ptr_addrs = ["0x800d295c"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "Hey!"
+en = "You're short"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -24130,7 +24130,7 @@ ptr_addrs = ["0x800d2a10", "0x800d2ac0"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "I'll be waiting."
+en = "back anytime!"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -24143,7 +24143,7 @@ ptr_addrs = ["0x800d2a0c", "0x800d2abc"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Come back to my shop!"
+en = "cards? Come"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -24156,7 +24156,7 @@ ptr_addrs = ["0x800d2a08", "0x800d2ab8"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "When you want to buy cards,"
+en = "Need more"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -24169,7 +24169,7 @@ ptr_addrs = ["0x800d29f4", "0x800d2aa4"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "be truly grateful."
+en = "would be nice!"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -24182,7 +24182,7 @@ ptr_addrs = ["0x800d29f0", "0x800d2aa0"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "since you say that,"
+en = "so a thank-you"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -24195,7 +24195,7 @@ ptr_addrs = ["0x800d29ec", "0x800d2a9c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "I'll give it to you free"
+en = "It's on me,"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -24208,7 +24208,7 @@ ptr_addrs = ["0x800d29d4", "0x800d2a84"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "One free card!"
+en = "on the house!"
 note = "ui inplace max=9"
 
 [[entry]]
@@ -24221,7 +24221,7 @@ ptr_addrs = ["0x800d29d0", "0x800d2a80"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "Double Rapid Cannon"
+en = "Rapid-Fire Gun"
 note = "ui inplace max=9"
 
 [[entry]]
@@ -24234,7 +24234,7 @@ ptr_addrs = ["0x800d29cc", "0x800d2a7c"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "just this once,"
+en = "Here's a Twin"
 note = "ui inplace max=9"
 
 [[entry]]
@@ -24247,7 +24247,7 @@ ptr_addrs = ["0x800d299c", "0x800d2a4c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "a super big giveaway!"
+en = "for you today!"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -24260,7 +24260,7 @@ ptr_addrs = ["0x800d2998", "0x800d2a48"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "with gratitude,"
+en = "a special gift"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -24273,7 +24273,7 @@ ptr_addrs = ["0x800d2994", "0x800d2a44"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "to you today,"
+en = "I've got"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -24286,7 +24286,7 @@ ptr_addrs = ["0x800d2980", "0x800d2a30"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "Thank you."
+en = "stopping by!"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -24299,7 +24299,7 @@ ptr_addrs = ["0x800d297c", "0x800d2a2c"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "for always coming"
+en = "Thanks for"
 note = "ui inplace max=111"
 
 [[entry]]
@@ -24312,7 +24312,7 @@ ptr_addrs = ["0x8001cdd4"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Booster Pack Vol.1"
+en = "Booster Pack 1"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -24325,7 +24325,7 @@ ptr_addrs = ["0x8001cdd8"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Booster Pack Vol.2"
+en = "Booster Pack 2"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -24338,7 +24338,7 @@ ptr_addrs = ["0x8001cddc"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Booster Pack Vol.3"
+en = "Booster Pack 3"
 note = "ui inplace max=29"
 
 [[entry]]
@@ -31747,6 +31747,16 @@ term = "nul"
 pad = "none"
 en = "ABC"
 note = "English launcher Latin-first page caption"
+
+[[entry]]
+src_hex = "8358835e815b835e815b83708362834e"
+src_jp = "スターターパック"
+src_addr = 0x8001cd68
+ptr_addrs = ["0x8001cdd0"]
+term = "nul"
+pad = "none"
+en = "Starter Pack"
+note = "Supply pack name outside static tracker"
 
 [[entry]]
 src_hex = "8bb097b38c5e"

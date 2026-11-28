@@ -216,7 +216,7 @@ Scroll through the Card Album to check `Zoids`, `Pilots`, `Custom`, and `Events`
 - [ ] Card album: 10+ cards across Zoid/Pilot/Custom/Event.
 - [ ] Card detail: effect text reads in order.
 - [ ] Deck editor: main prompts English.
-- [ ] Shop: welcome/buy/insufficient-points prompts English.
+- [x] Supply greeting, pack selection, price, purchase receipt, insufficient-points warning, and exit prompt displayed in English.
 
 ### Runtime
 
@@ -279,13 +279,21 @@ The capture comparison aligned each portrait and checked the nameplate. It also 
 | Album | Opened the English album selector. Card detail, Zoid Album and Movie Album have in-game captures. All 153 Movie Album clips returned to their selected tiles. | Unlock progression through normal campaigns |
 | Options | Opened Options and changed the button mapping. | Persistence of every setting after restart |
 | Deployment, deck and gameplay | Existing captures cover roster and deck selection, card targeting, turn banners and all four battle phases. | Every deck-editor operation and every scripted choice |
-| Operations Base, Supply, Save | Existing English captures cover Sortie, Info, Hand, Supply and Save, the shop buttons and save prompts. A legacy checkpoint without a matching HD resource sidecar can restore Japanese button art. | Every shop transaction and save error path |
+| Operations Base, Supply, Save | Existing English captures cover Sortie, Info, Hand, Supply and Save, the shop buttons and save prompts. A legacy checkpoint without a matching HD resource sidecar can restore Japanese button art. | Late-pack unlock progression and save error paths |
 | Battle Results | Both factions displayed English headings and points using deployment fixtures. A regular Republic training victory awarded 2,000 points and advanced to the next briefing. | Empire campaign completion |
 
 To reproduce the trade check, put a copy of the same campaign save in each slot. Each copy in this test held two Iguan and two Shield Liger cards. Select an empty offer space in each row and press Circle to choose a card. Offer Iguan from slot 1 and Shield Liger from slot 2. Press Start, confirm the exchange, and save to each card. At each overwrite prompt, move up from No to Yes and confirm. The resulting memory-card files held one Iguan and three Shield Ligers in slot 1, and three Iguan and one Shield Liger in slot 2. The other 272 inventory counters on each card matched the starting save.
 
 The text audit checks 59 menu, 228 UI and 67 system records alongside 1,231 story records. Its pointer and coverage checks complement the screen checks above. A translated record alone cannot verify its order or fit in a scene.
-The revised Supply greeting was verified in-game. The settled panel displays both lines in order beside the English Buy and Cancel commands.
+### Supply purchases and rewards
+
+At Republic Stage 2, a Starter Pack cost the full 2,000-point balance. The English picker and receipt both displayed `Starter Pack`. A second purchase at zero points displayed Moonbay's insufficient-points message. Cross leaves the reward grid. At Operations Base, choose Save, move the overwrite selection from No to Yes, and confirm.
+
+One saved Starter Pack contained Shield Liger, Jump Booster, Long Cannon, Spy, and two Zoid Core Boosters. The five affected inventory counters increased by six cards in total. The other 269 counts matched the starting save. A cold boot from the resulting native memory card restored all 274 counts and a zero-point balance.
+
+With later campaign flags and points set in disposable RAM, the Republic shop offered Booster Pack 1 for 4,000 points and Booster Pack 2 for 6,000. Each purchase added six cards and deducted the displayed price. The selector returned to Starter Pack after Booster Pack 2. The disc also contains a fourth pack-name pointer for Booster Pack 3. The translation audit checks all four retail pointers.
+
+A separate checkpoint set the shop visit counter to 19. On the next visit, Moonbay offered a Twin Rapid-Fire Gun. The game keeps separate copies of this card for the two factions. The gift dialogue and related campaign messages use the name printed on the card.
 
 ### Shared campaign dialogue
 

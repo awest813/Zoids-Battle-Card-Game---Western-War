@@ -141,6 +141,17 @@ for kind in ("type", "ability"):
         print(f"  slot {address:#010x}, source {source:#010x}")
     errors |= bool(missing_labels)
 
+print("\n== supply packs ==")
+missing_packs = []
+for index in range(4):
+    slot = 0x8001CDD0 + 4 * index
+    offset = slot - RAM_BASE
+    source = int.from_bytes(executable[offset:offset + 4], "little")
+    if (slot, source) not in covered:
+        missing_packs.append(f"{slot:#010x}")
+print("pack name slots", 4, "uncovered", len(missing_packs), missing_packs)
+errors |= bool(missing_packs)
+
 print("\n== short dialogue outside the tracker ==")
 short_sources = {}
 checked_short = 0

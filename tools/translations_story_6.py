@@ -60,7 +60,7 @@ STORY_6 = {
     "TXT-1257": "Aim for the base.",
     "TXT-1258": "We've arrived at Gaigalus.",
     "TXT-1259": "Obtained x1.",
-    "TXT-1260": "Twin Rapid-Fire Cannon",
+    "TXT-1260": "Twin Rapid-Fire Gun",
     "TXT-1261": "pursue the retreating troops!",
     "TXT-1262": "Once they've recovered it,",
     "TXT-1263": "Our engineers are recovering it.",

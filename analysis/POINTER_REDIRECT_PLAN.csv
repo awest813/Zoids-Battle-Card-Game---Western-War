@@ -782,9 +782,9 @@ TXT-0764,story,まずいな。,0x8001660c,3,800ca600;800cf2bc;800cf618,12,5,that
 TXT-0765,story,通信妨害をかけます。,0x80016618,1,800ca5d4,24,11,We'll jam their communications.
 TXT-0766,story,敵の部隊に発見されました。,0x80016630,1,800ca5d0,28,13,We've been spotted by enemy units.
 TXT-0767,story,何事だ！,0x8001664c,1,800ca598,12,5,What is it!
-TXT-0768,story,『二連速射砲』,0x80016658,1,800ca764,16,7,Twin Rapid-Fire Cannon
+TXT-0768,story,『二連速射砲』,0x80016658,1,800ca764,16,7,Twin Rapid-Fire Gun
 TXT-0769,story,ないな。,0x80016668,1,800ca718,12,5,there isn't.
-TXT-0770,story,二連速射砲か、使わない手は,0x80016674,1,800ca714,28,13,A Twin Rapid-Fire Cannon? We'll take it.
+TXT-0770,story,二連速射砲か、使わない手は,0x80016674,1,800ca714,28,13,A Twin Rapid-Fire Gun? We'll take it.
 TXT-0771,story,奪いとってあります。,0x80016690,1,800ca6e8,24,11,We've seized it.
 TXT-0772,story,敵ゾイドから、新しい兵器を,0x800166a8,1,800ca6e4,28,13,"From the enemy Zoid, a new weapon"
 TXT-0773,story,気づかれなかったようだな。,0x800166c4,1,800ca6b8,28,13,It seems we weren't noticed.
@@ -1287,7 +1287,7 @@ TXT-1256,story,およばないように、,0x80019500,1,800cd87c,20,9,Keep the c
 TXT-1257,story,よし、一般市民に被害が,0x80019514,1,800cd878,24,11,Aim for the base.
 TXT-1258,story,ガイガロスに到着しました。,0x8001952c,1,800cd84c,28,13,We've arrived at Gaigalus.
 TXT-1259,story,×１を手にいれました。,0x80019548,1,800cd9c0,24,11,Obtained x1.
-TXT-1260,story,『ニ連速射砲』,0x80019560,1,800cd9bc,16,7,Twin Rapid-Fire Cannon
+TXT-1260,story,『ニ連速射砲』,0x80019560,1,800cd9bc,16,7,Twin Rapid-Fire Gun
 TXT-1261,story,逃走した部隊を追うぞ。,0x80019570,1,800cd970,24,11,pursue the retreating troops!
 TXT-1262,story,よし、回収したらすぐに,0x80019588,1,800cd96c,24,11,"Once they've recovered it,"
 TXT-1263,story,工作班が回収しています。,0x800195a0,1,800cd940,28,13,Our engineers are recovering it.
@@ -1831,48 +1831,48 @@ TXT-1799,ui,装備中のカスタムカードを,0x8001c8d8,1,800d25a8,28,13,equ
 TXT-1800,ui,ダメージを与える代わりに,0x8001c8f4,1,800d25a4,28,13,"instead of dealing damage,"
 TXT-1801,ui,カード補給エリアへようこそ！,0x8001c910,1,800d27bc,32,15,Moonbay's shop
 TXT-1802,ui,ムンベイの,0x8001c930,1,800d27b8,12,5,Welcome to
-TXT-1803,ui,入手できるのよ。,0x8001c93c,1,800d27e0,20,9,you can get it.
-TXT-1804,ui,新しいゾイドやカードを,0x8001c950,1,800d27dc,24,11,new Zoids and cards
-TXT-1805,ui,ここではパックを購入して、,0x8001c968,1,800d27d8,28,13,Buy packs here
-TXT-1806,ui,方向キーで選んでね。,0x8001c984,1,800d2800,24,11,choose with the D-pad.
-TXT-1807,ui,購入するパックを,0x8001c99c,1,800d27fc,20,9,the pack to buy
-TXT-1808,ui,これでいいの？,0x8001c9b0,3,800d2854;800d2890;800d28cc,16,7,Is this okay?
+TXT-1803,ui,入手できるのよ。,0x8001c93c,1,800d27e0,20,9,and cards.
+TXT-1804,ui,新しいゾイドやカードを,0x8001c950,1,800d27dc,24,11,new Zoids
+TXT-1805,ui,ここではパックを購入して、,0x8001c968,1,800d27d8,28,13,Buy packs for
+TXT-1806,ui,方向キーで選んでね。,0x8001c984,1,800d2800,24,11,with the D-pad
+TXT-1807,ui,購入するパックを,0x8001c99c,1,800d27fc,20,9,Pick a pack
+TXT-1808,ui,これでいいの？,0x8001c9b0,3,800d2854;800d2890;800d28cc,16,7,Buy this pack?
 TXT-1809,ui,γポイントになるけど、,0x8001c9c0,3,800d2850;800d288c;800d28c8,24,11,γ points.
 TXT-1810,ui,１パック分の価格が,0x8001c9d8,3,800d284c;800d2888;800d28c4,20,9,One pack costs
-TXT-1811,ui,多く含まれてるわよ。,0x8001c9ec,1,800d2838,24,11,contains extra.
-TXT-1812,ui,使用頻度の高いカードが,0x8001ca04,1,800d2834,24,11,commonly used cards
-TXT-1813,ui,基本的な能力を持つゾイドや、,0x8001ca1c,1,800d2830,32,15,basic Zoids and
-TXT-1814,ui,追加されてるわよ。,0x8001ca3c,1,800d2874,20,9,are included.
-TXT-1815,ui,新たに『パイロットカード』が,0x8001ca50,1,800d2870,32,15,New Pilot cards
-TXT-1816,ui,従来までのカードの他、,0x8001ca70,1,800d286c,24,11,"in addition to the usual cards,"
-TXT-1817,ui,含まれてるわよ。,0x8001ca88,1,800d28b0,20,9,are included.
-TXT-1818,ui,使用場所の難しいカードが,0x8001ca9c,1,800d28ac,28,13,cards that are hard to use
-TXT-1819,ui,特殊な能力を持つゾイドや、,0x8001cab8,1,800d28a8,28,13,Zoids with special abilities and
-TXT-1820,ui,１パックお買い上げ。,0x8001cad4,1,800d28ec,24,11,Pack purchased.
-TXT-1821,ui,まいど〜！,0x8001caec,1,800d28e4,12,5,Thanks!
-TXT-1822,ui,これはαの,0x8001caf8,1,800d2908,12,5,From α:
-TXT-1823,ui,カードの補給はもういいの？,0x8001cb04,1,800d2924,28,13,Done restocking cards?
-TXT-1824,ui,お待ちしておりま〜す！,0x8001cb20,1,800d2940,24,11,Welcome!
-TXT-1825,ui,またのご利用を,0x8001cb38,1,800d293c,16,7,Please come again
-TXT-1826,ui,ポイント足りないじゃないの！,0x8001cb48,1,800d2960,32,15,You don't have enough points!
-TXT-1827,ui,ちょっとぉー！,0x8001cb68,1,800d295c,16,7,Hey!
-TXT-1828,ui,待ってるから。,0x8001cb78,2,800d2a10;800d2ac0,16,7,I'll be waiting.
-TXT-1829,ui,またウチの店へ来るんだよ！,0x8001cb88,2,800d2a0c;800d2abc,28,13,Come back to my shop!
-TXT-1830,ui,カードを購入したい時は、,0x8001cba4,2,800d2a08;800d2ab8,28,13,"When you want to buy cards,"
-TXT-1831,ui,心から感謝しなさいね。,0x8001cbc0,2,800d29f4;800d2aa4,24,11,be truly grateful.
-TXT-1832,ui,言うんだから、,0x8001cbd8,2,800d29f0;800d2aa0,16,7,"since you say that,"
-TXT-1833,ui,この私がタダであげるって,0x8001cbe8,2,800d29ec;800d2a9c,28,13,I'll give it to you free
-TXT-1834,ui,１枚プレゼント！,0x8001cc04,2,800d29d4;800d2a84,20,9,One free card!
-TXT-1835,ui,『二連速射砲』を,0x8001cc18,2,800d29d0;800d2a80,20,9,Double Rapid Cannon
-TXT-1836,ui,なんと今回に限って,0x8001cc2c,2,800d29cc;800d2a7c,20,9,"just this once,"
-TXT-1837,ui,超ビックな出血大サービス！,0x8001cc40,2,800d299c;800d2a4c,28,13,a super big giveaway!
-TXT-1838,ui,感謝の気持ちを込めて,0x8001cc5c,2,800d2998;800d2a48,24,11,"with gratitude,"
-TXT-1839,ui,そんなアナタへ今日は,0x8001cc74,2,800d2994;800d2a44,24,11,"to you today,"
-TXT-1840,ui,ありがとう。,0x8001cc8c,2,800d2980;800d2a30,16,7,Thank you.
-TXT-1841,ui,いつも来てくれて,0x8001cc9c,2,800d297c;800d2a2c,224,111,for always coming
-TXT-1842,ui,ブースターパックＶＯＬ１,0x8001cd7c,1,8001cdd4,28,13,Booster Pack Vol.1
-TXT-1843,ui,ブースターパックＶＯＬ２,0x8001cd98,1,8001cdd8,28,13,Booster Pack Vol.2
-TXT-1844,ui,ブースターパックＶＯＬ３,0x8001cdb4,1,8001cddc,60,29,Booster Pack Vol.3
+TXT-1811,ui,多く含まれてるわよ。,0x8001c9ec,1,800d2838,24,11,staple cards.
+TXT-1812,ui,使用頻度の高いカードが,0x8001ca04,1,800d2834,24,11,Zoids and
+TXT-1813,ui,基本的な能力を持つゾイドや、,0x8001ca1c,1,800d2830,32,15,Mostly basic
+TXT-1814,ui,追加されてるわよ。,0x8001ca3c,1,800d2874,20,9,Pilot cards.
+TXT-1815,ui,新たに『パイロットカード』が,0x8001ca50,1,800d2870,32,15,"cards, plus"
+TXT-1816,ui,従来までのカードの他、,0x8001ca70,1,800d286c,24,11,The usual
+TXT-1817,ui,含まれてるわよ。,0x8001ca88,1,800d28b0,20,9,take practice.
+TXT-1818,ui,使用場所の難しいカードが,0x8001ca9c,1,800d28ac,28,13,and cards that
+TXT-1819,ui,特殊な能力を持つゾイドや、,0x8001cab8,1,800d28a8,28,13,Special Zoids
+TXT-1820,ui,１パックお買い上げ。,0x8001cad4,1,800d28ec,24,11,Thanks!
+TXT-1821,ui,まいど〜！,0x8001caec,1,800d28e4,12,5,You bought
+TXT-1822,ui,これはαの,0x8001caf8,1,800d2908,12,5,α card
+TXT-1823,ui,カードの補給はもういいの？,0x8001cb04,1,800d2924,28,13,Done shopping?
+TXT-1824,ui,お待ちしておりま〜す！,0x8001cb20,1,800d2940,24,11,next time!
+TXT-1825,ui,またのご利用を,0x8001cb38,1,800d293c,16,7,See you
+TXT-1826,ui,ポイント足りないじゃないの！,0x8001cb48,1,800d2960,32,15,on points!
+TXT-1827,ui,ちょっとぉー！,0x8001cb68,1,800d295c,16,7,You're short
+TXT-1828,ui,待ってるから。,0x8001cb78,2,800d2a10;800d2ac0,16,7,back anytime!
+TXT-1829,ui,またウチの店へ来るんだよ！,0x8001cb88,2,800d2a0c;800d2abc,28,13,cards? Come
+TXT-1830,ui,カードを購入したい時は、,0x8001cba4,2,800d2a08;800d2ab8,28,13,Need more
+TXT-1831,ui,心から感謝しなさいね。,0x8001cbc0,2,800d29f4;800d2aa4,24,11,would be nice!
+TXT-1832,ui,言うんだから、,0x8001cbd8,2,800d29f0;800d2aa0,16,7,so a thank-you
+TXT-1833,ui,この私がタダであげるって,0x8001cbe8,2,800d29ec;800d2a9c,28,13,"It's on me,"
+TXT-1834,ui,１枚プレゼント！,0x8001cc04,2,800d29d4;800d2a84,20,9,on the house!
+TXT-1835,ui,『二連速射砲』を,0x8001cc18,2,800d29d0;800d2a80,20,9,Rapid-Fire Gun
+TXT-1836,ui,なんと今回に限って,0x8001cc2c,2,800d29cc;800d2a7c,20,9,Here's a Twin
+TXT-1837,ui,超ビックな出血大サービス！,0x8001cc40,2,800d299c;800d2a4c,28,13,for you today!
+TXT-1838,ui,感謝の気持ちを込めて,0x8001cc5c,2,800d2998;800d2a48,24,11,a special gift
+TXT-1839,ui,そんなアナタへ今日は,0x8001cc74,2,800d2994;800d2a44,24,11,I've got
+TXT-1840,ui,ありがとう。,0x8001cc8c,2,800d2980;800d2a30,16,7,stopping by!
+TXT-1841,ui,いつも来てくれて,0x8001cc9c,2,800d297c;800d2a2c,224,111,Thanks for
+TXT-1842,ui,ブースターパックＶＯＬ１,0x8001cd7c,1,8001cdd4,28,13,Booster Pack 1
+TXT-1843,ui,ブースターパックＶＯＬ２,0x8001cd98,1,8001cdd8,28,13,Booster Pack 2
+TXT-1844,ui,ブースターパックＶＯＬ３,0x8001cdb4,1,8001cddc,60,29,Booster Pack 3
 TXT-1845,ui,イベントカード,0x8001cdf0,1,8001ce18,16,7,Event Card
 TXT-1846,ui,パイロットカード,0x8001ce00,1,8001ce1c,17,8,Pilot Card
 TXT-1862,menu,オーシャンワールド,0x8001e6d0,1,8001e770,20,9,Ocean World

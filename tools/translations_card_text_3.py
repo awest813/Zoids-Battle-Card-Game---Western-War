@@ -154,7 +154,7 @@ CARD_TEXT_3 = {
     "TXT-2101": "If used as a shooting weapon, this card",
     "TXT-2100": "is trashed.",
 
-    # Card 86 — Twin Rapid-Fire Cannon
+    # Card 86 — Twin Rapid-Fire Gun
     "TXT-2099": "Declare the use of the large-bore impact cannon.",
     "TXT-2098": "Attack 700.",
     "TXT-2097": "*After attacking, recoil moves your Zoid",

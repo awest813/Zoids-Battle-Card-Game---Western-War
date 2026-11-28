@@ -766,9 +766,9 @@ TXT-0764,story,P1,inplace,006e0c,0x8001660c,800ca600,12,5,まずいな。,that's
 TXT-0765,story,P1,inplace,006e18,0x80016618,800ca5d4,24,11,通信妨害をかけます。,We'll jam their communications.,31,no,draft,table-driven; use pointer redirection
 TXT-0766,story,P1,inplace,006e30,0x80016630,800ca5d0,28,13,敵の部隊に発見されました。,We've been spotted by enemy units.,34,no,draft,table-driven; use pointer redirection
 TXT-0767,story,P1,inplace,006e4c,0x8001664c,800ca598,12,5,何事だ！,What is it!,11,no,draft,table-driven; use pointer redirection
-TXT-0768,story,P1,inplace,006e58,0x80016658,800ca764,16,7,『二連速射砲』,Twin Rapid-Fire Cannon,22,no,draft,table-driven; use pointer redirection
+TXT-0768,story,P1,inplace,006e58,0x80016658,800ca764,16,7,『二連速射砲』,Twin Rapid-Fire Gun,19,no,draft,table-driven; use pointer redirection
 TXT-0769,story,P1,inplace,006e68,0x80016668,800ca718,12,5,ないな。,there isn't.,12,no,draft,table-driven; use pointer redirection
-TXT-0770,story,P1,inplace,006e74,0x80016674,800ca714,28,13,二連速射砲か、使わない手は,A Twin Rapid-Fire Cannon? We'll take it.,40,no,draft,table-driven; use pointer redirection
+TXT-0770,story,P1,inplace,006e74,0x80016674,800ca714,28,13,二連速射砲か、使わない手は,A Twin Rapid-Fire Gun? We'll take it.,37,no,draft,table-driven; use pointer redirection
 TXT-0771,story,P1,inplace,006e90,0x80016690,800ca6e8,24,11,奪いとってあります。,We've seized it.,16,no,draft,table-driven; use pointer redirection
 TXT-0772,story,P1,inplace,006ea8,0x800166a8,800ca6e4,28,13,敵ゾイドから、新しい兵器を,"From the enemy Zoid, a new weapon",33,no,draft,table-driven; use pointer redirection
 TXT-0773,story,P1,inplace,006ec4,0x800166c4,800ca6b8,28,13,気づかれなかったようだな。,It seems we weren't noticed.,28,no,draft,table-driven; use pointer redirection
@@ -1258,7 +1258,7 @@ TXT-1256,story,P1,inplace,009d00,0x80019500,800cd87c,20,9,およばないよう�
 TXT-1257,story,P1,inplace,009d14,0x80019514,800cd878,24,11,よし、一般市民に被害が,Aim for the base.,17,no,draft,table-driven; use pointer redirection
 TXT-1258,story,P1,inplace,009d2c,0x8001952c,800cd84c,28,13,ガイガロスに到着しました。,We've arrived at Gaigalus.,26,no,draft,table-driven; use pointer redirection
 TXT-1259,story,P1,inplace,009d48,0x80019548,800cd9c0,24,11,×１を手にいれました。,Obtained x1.,12,no,draft,table-driven; use pointer redirection
-TXT-1260,story,P1,inplace,009d60,0x80019560,800cd9bc,16,7,『ニ連速射砲』,Twin Rapid-Fire Cannon,22,no,draft,table-driven; use pointer redirection
+TXT-1260,story,P1,inplace,009d60,0x80019560,800cd9bc,16,7,『ニ連速射砲』,Twin Rapid-Fire Gun,19,no,draft,table-driven; use pointer redirection
 TXT-1261,story,P1,inplace,009d70,0x80019570,800cd970,24,11,逃走した部隊を追うぞ。,pursue the retreating troops!,29,no,draft,table-driven; use pointer redirection
 TXT-1262,story,P1,inplace,009d88,0x80019588,800cd96c,24,11,よし、回収したらすぐに,"Once they've recovered it,",26,no,draft,table-driven; use pointer redirection
 TXT-1263,story,P1,inplace,009da0,0x800195a0,800cd940,28,13,工作班が回収しています。,Our engineers are recovering it.,32,no,draft,table-driven; use pointer redirection
@@ -1801,48 +1801,48 @@ TXT-1799,ui,P0,inplace,00d0d8,0x8001c8d8,800d25a8,28,13,装備中のカスタム
 TXT-1800,ui,P0,inplace,00d0f4,0x8001c8f4,800d25a4,28,13,ダメージを与える代わりに,"instead of dealing damage,",26,no,draft,table-driven; use pointer redirection
 TXT-1801,ui,P0,inplace,00d110,0x8001c910,800d27bc,32,15,カード補給エリアへようこそ！,Moonbay's shop,14,yes,draft,table-driven; use pointer redirection
 TXT-1802,ui,P0,inplace,00d130,0x8001c930,800d27b8,12,5,ムンベイの,Welcome to,10,no,draft,table-driven; use pointer redirection
-TXT-1803,ui,P0,inplace,00d13c,0x8001c93c,800d27e0,20,9,入手できるのよ。,you can get it.,15,no,draft,table-driven; use pointer redirection
-TXT-1804,ui,P0,inplace,00d150,0x8001c950,800d27dc,24,11,新しいゾイドやカードを,new Zoids and cards,19,no,draft,table-driven; use pointer redirection
-TXT-1805,ui,P0,inplace,00d168,0x8001c968,800d27d8,28,13,ここではパックを購入して、,Buy packs here,14,no,draft,table-driven; use pointer redirection
-TXT-1806,ui,P0,inplace,00d184,0x8001c984,800d2800,24,11,方向キーで選んでね。,choose with the D-pad.,22,no,draft,table-driven; use pointer redirection
-TXT-1807,ui,P0,inplace,00d19c,0x8001c99c,800d27fc,20,9,購入するパックを,the pack to buy,15,no,draft,table-driven; use pointer redirection
-TXT-1808,ui,P0,inplace,00d1b0,0x8001c9b0,800d2854,16,7,これでいいの？,Is this okay?,13,no,draft,table-driven; use pointer redirection
+TXT-1803,ui,P0,inplace,00d13c,0x8001c93c,800d27e0,20,9,入手できるのよ。,and cards.,10,no,draft,table-driven; use pointer redirection
+TXT-1804,ui,P0,inplace,00d150,0x8001c950,800d27dc,24,11,新しいゾイドやカードを,new Zoids,9,yes,draft,table-driven; use pointer redirection
+TXT-1805,ui,P0,inplace,00d168,0x8001c968,800d27d8,28,13,ここではパックを購入して、,Buy packs for,13,yes,draft,table-driven; use pointer redirection
+TXT-1806,ui,P0,inplace,00d184,0x8001c984,800d2800,24,11,方向キーで選んでね。,with the D-pad,14,no,draft,table-driven; use pointer redirection
+TXT-1807,ui,P0,inplace,00d19c,0x8001c99c,800d27fc,20,9,購入するパックを,Pick a pack,11,no,draft,table-driven; use pointer redirection
+TXT-1808,ui,P0,inplace,00d1b0,0x8001c9b0,800d2854,16,7,これでいいの？,Buy this pack?,14,no,draft,table-driven; use pointer redirection
 TXT-1809,ui,P0,inplace,00d1c0,0x8001c9c0,800d2850,24,11,γポイントになるけど、,γ points.,9,yes,draft,table-driven; use pointer redirection
 TXT-1810,ui,P0,inplace,00d1d8,0x8001c9d8,800d284c,20,9,１パック分の価格が,One pack costs,14,no,draft,table-driven; use pointer redirection
-TXT-1811,ui,P0,inplace,00d1ec,0x8001c9ec,800d2838,24,11,多く含まれてるわよ。,contains extra.,15,no,draft,table-driven; use pointer redirection
-TXT-1812,ui,P0,inplace,00d204,0x8001ca04,800d2834,24,11,使用頻度の高いカードが,commonly used cards,19,no,draft,table-driven; use pointer redirection
-TXT-1813,ui,P0,inplace,00d21c,0x8001ca1c,800d2830,32,15,基本的な能力を持つゾイドや、,basic Zoids and,15,yes,draft,table-driven; use pointer redirection
-TXT-1814,ui,P0,inplace,00d23c,0x8001ca3c,800d2874,20,9,追加されてるわよ。,are included.,13,no,draft,table-driven; use pointer redirection
-TXT-1815,ui,P0,inplace,00d250,0x8001ca50,800d2870,32,15,新たに『パイロットカード』が,New Pilot cards,15,yes,draft,table-driven; use pointer redirection
-TXT-1816,ui,P0,inplace,00d270,0x8001ca70,800d286c,24,11,従来までのカードの他、,"in addition to the usual cards,",31,no,draft,table-driven; use pointer redirection
-TXT-1817,ui,P0,inplace,00d288,0x8001ca88,800d28b0,20,9,含まれてるわよ。,are included.,13,no,draft,table-driven; use pointer redirection
-TXT-1818,ui,P0,inplace,00d29c,0x8001ca9c,800d28ac,28,13,使用場所の難しいカードが,cards that are hard to use,26,no,draft,table-driven; use pointer redirection
-TXT-1819,ui,P0,inplace,00d2b8,0x8001cab8,800d28a8,28,13,特殊な能力を持つゾイドや、,Zoids with special abilities and,32,no,draft,table-driven; use pointer redirection
-TXT-1820,ui,P0,inplace,00d2d4,0x8001cad4,800d28ec,24,11,１パックお買い上げ。,Pack purchased.,15,no,draft,table-driven; use pointer redirection
-TXT-1821,ui,P0,inplace,00d2ec,0x8001caec,800d28e4,12,5,まいど〜！,Thanks!,7,no,draft,table-driven; use pointer redirection
-TXT-1822,ui,P0,inplace,00d2f8,0x8001caf8,800d2908,12,5,これはαの,From α:,7,no,draft,table-driven; use pointer redirection
-TXT-1823,ui,P0,inplace,00d304,0x8001cb04,800d2924,28,13,カードの補給はもういいの？,Done restocking cards?,22,no,draft,table-driven; use pointer redirection
-TXT-1824,ui,P0,inplace,00d320,0x8001cb20,800d2940,24,11,お待ちしておりま〜す！,Welcome!,8,yes,draft,table-driven; use pointer redirection
-TXT-1825,ui,P0,inplace,00d338,0x8001cb38,800d293c,16,7,またのご利用を,Please come again,17,no,draft,table-driven; use pointer redirection
-TXT-1826,ui,P0,inplace,00d348,0x8001cb48,800d2960,32,15,ポイント足りないじゃないの！,You don't have enough points!,29,no,draft,table-driven; use pointer redirection
-TXT-1827,ui,P0,inplace,00d368,0x8001cb68,800d295c,16,7,ちょっとぉー！,Hey!,4,yes,draft,table-driven; use pointer redirection
-TXT-1828,ui,P0,inplace,00d378,0x8001cb78,800d2a10,16,7,待ってるから。,I'll be waiting.,16,no,draft,table-driven; use pointer redirection
-TXT-1829,ui,P0,inplace,00d388,0x8001cb88,800d2a0c,28,13,またウチの店へ来るんだよ！,Come back to my shop!,21,no,draft,table-driven; use pointer redirection
-TXT-1830,ui,P0,inplace,00d3a4,0x8001cba4,800d2a08,28,13,カードを購入したい時は、,"When you want to buy cards,",27,no,draft,table-driven; use pointer redirection
-TXT-1831,ui,P0,inplace,00d3c0,0x8001cbc0,800d29f4,24,11,心から感謝しなさいね。,be truly grateful.,18,no,draft,table-driven; use pointer redirection
-TXT-1832,ui,P0,inplace,00d3d8,0x8001cbd8,800d29f0,16,7,言うんだから、,"since you say that,",19,no,draft,table-driven; use pointer redirection
-TXT-1833,ui,P0,inplace,00d3e8,0x8001cbe8,800d29ec,28,13,この私がタダであげるって,I'll give it to you free,24,no,draft,table-driven; use pointer redirection
-TXT-1834,ui,P0,inplace,00d404,0x8001cc04,800d29d4,20,9,１枚プレゼント！,One free card!,14,no,draft,table-driven; use pointer redirection
-TXT-1835,ui,P0,inplace,00d418,0x8001cc18,800d29d0,20,9,『二連速射砲』を,Double Rapid Cannon,19,no,draft,table-driven; use pointer redirection
-TXT-1836,ui,P0,inplace,00d42c,0x8001cc2c,800d29cc,20,9,なんと今回に限って,"just this once,",15,no,draft,table-driven; use pointer redirection
-TXT-1837,ui,P0,inplace,00d440,0x8001cc40,800d299c,28,13,超ビックな出血大サービス！,a super big giveaway!,21,no,draft,table-driven; use pointer redirection
-TXT-1838,ui,P0,inplace,00d45c,0x8001cc5c,800d2998,24,11,感謝の気持ちを込めて,"with gratitude,",15,no,draft,table-driven; use pointer redirection
-TXT-1839,ui,P0,inplace,00d474,0x8001cc74,800d2994,24,11,そんなアナタへ今日は,"to you today,",13,no,draft,table-driven; use pointer redirection
-TXT-1840,ui,P0,inplace,00d48c,0x8001cc8c,800d2980,16,7,ありがとう。,Thank you.,10,no,draft,table-driven; use pointer redirection
-TXT-1841,ui,P0,inplace,00d49c,0x8001cc9c,800d297c,224,111,いつも来てくれて,for always coming,17,yes,draft,table-driven; use pointer redirection
-TXT-1842,ui,P0,inplace,00d57c,0x8001cd7c,8001cdd4,28,13,ブースターパックＶＯＬ１,Booster Pack Vol.1,18,no,draft,table-driven; use pointer redirection
-TXT-1843,ui,P0,inplace,00d598,0x8001cd98,8001cdd8,28,13,ブースターパックＶＯＬ２,Booster Pack Vol.2,18,no,draft,table-driven; use pointer redirection
-TXT-1844,ui,P0,inplace,00d5b4,0x8001cdb4,8001cddc,60,29,ブースターパックＶＯＬ３,Booster Pack Vol.3,18,yes,draft,table-driven; use pointer redirection
+TXT-1811,ui,P0,inplace,00d1ec,0x8001c9ec,800d2838,24,11,多く含まれてるわよ。,staple cards.,13,no,draft,table-driven; use pointer redirection
+TXT-1812,ui,P0,inplace,00d204,0x8001ca04,800d2834,24,11,使用頻度の高いカードが,Zoids and,9,yes,draft,table-driven; use pointer redirection
+TXT-1813,ui,P0,inplace,00d21c,0x8001ca1c,800d2830,32,15,基本的な能力を持つゾイドや、,Mostly basic,12,yes,draft,table-driven; use pointer redirection
+TXT-1814,ui,P0,inplace,00d23c,0x8001ca3c,800d2874,20,9,追加されてるわよ。,Pilot cards.,12,no,draft,table-driven; use pointer redirection
+TXT-1815,ui,P0,inplace,00d250,0x8001ca50,800d2870,32,15,新たに『パイロットカード』が,"cards, plus",11,yes,draft,table-driven; use pointer redirection
+TXT-1816,ui,P0,inplace,00d270,0x8001ca70,800d286c,24,11,従来までのカードの他、,The usual,9,yes,draft,table-driven; use pointer redirection
+TXT-1817,ui,P0,inplace,00d288,0x8001ca88,800d28b0,20,9,含まれてるわよ。,take practice.,14,no,draft,table-driven; use pointer redirection
+TXT-1818,ui,P0,inplace,00d29c,0x8001ca9c,800d28ac,28,13,使用場所の難しいカードが,and cards that,14,no,draft,table-driven; use pointer redirection
+TXT-1819,ui,P0,inplace,00d2b8,0x8001cab8,800d28a8,28,13,特殊な能力を持つゾイドや、,Special Zoids,13,yes,draft,table-driven; use pointer redirection
+TXT-1820,ui,P0,inplace,00d2d4,0x8001cad4,800d28ec,24,11,１パックお買い上げ。,Thanks!,7,yes,draft,table-driven; use pointer redirection
+TXT-1821,ui,P0,inplace,00d2ec,0x8001caec,800d28e4,12,5,まいど〜！,You bought,10,no,draft,table-driven; use pointer redirection
+TXT-1822,ui,P0,inplace,00d2f8,0x8001caf8,800d2908,12,5,これはαの,α card,6,no,draft,table-driven; use pointer redirection
+TXT-1823,ui,P0,inplace,00d304,0x8001cb04,800d2924,28,13,カードの補給はもういいの？,Done shopping?,14,no,draft,table-driven; use pointer redirection
+TXT-1824,ui,P0,inplace,00d320,0x8001cb20,800d2940,24,11,お待ちしておりま〜す！,next time!,10,yes,draft,table-driven; use pointer redirection
+TXT-1825,ui,P0,inplace,00d338,0x8001cb38,800d293c,16,7,またのご利用を,See you,7,yes,draft,table-driven; use pointer redirection
+TXT-1826,ui,P0,inplace,00d348,0x8001cb48,800d2960,32,15,ポイント足りないじゃないの！,on points!,10,yes,draft,table-driven; use pointer redirection
+TXT-1827,ui,P0,inplace,00d368,0x8001cb68,800d295c,16,7,ちょっとぉー！,You're short,12,no,draft,table-driven; use pointer redirection
+TXT-1828,ui,P0,inplace,00d378,0x8001cb78,800d2a10,16,7,待ってるから。,back anytime!,13,no,draft,table-driven; use pointer redirection
+TXT-1829,ui,P0,inplace,00d388,0x8001cb88,800d2a0c,28,13,またウチの店へ来るんだよ！,cards? Come,11,yes,draft,table-driven; use pointer redirection
+TXT-1830,ui,P0,inplace,00d3a4,0x8001cba4,800d2a08,28,13,カードを購入したい時は、,Need more,9,yes,draft,table-driven; use pointer redirection
+TXT-1831,ui,P0,inplace,00d3c0,0x8001cbc0,800d29f4,24,11,心から感謝しなさいね。,would be nice!,14,no,draft,table-driven; use pointer redirection
+TXT-1832,ui,P0,inplace,00d3d8,0x8001cbd8,800d29f0,16,7,言うんだから、,so a thank-you,14,no,draft,table-driven; use pointer redirection
+TXT-1833,ui,P0,inplace,00d3e8,0x8001cbe8,800d29ec,28,13,この私がタダであげるって,"It's on me,",11,yes,draft,table-driven; use pointer redirection
+TXT-1834,ui,P0,inplace,00d404,0x8001cc04,800d29d4,20,9,１枚プレゼント！,on the house!,13,no,draft,table-driven; use pointer redirection
+TXT-1835,ui,P0,inplace,00d418,0x8001cc18,800d29d0,20,9,『二連速射砲』を,Rapid-Fire Gun,14,no,draft,table-driven; use pointer redirection
+TXT-1836,ui,P0,inplace,00d42c,0x8001cc2c,800d29cc,20,9,なんと今回に限って,Here's a Twin,13,no,draft,table-driven; use pointer redirection
+TXT-1837,ui,P0,inplace,00d440,0x8001cc40,800d299c,28,13,超ビックな出血大サービス！,for you today!,14,no,draft,table-driven; use pointer redirection
+TXT-1838,ui,P0,inplace,00d45c,0x8001cc5c,800d2998,24,11,感謝の気持ちを込めて,a special gift,14,no,draft,table-driven; use pointer redirection
+TXT-1839,ui,P0,inplace,00d474,0x8001cc74,800d2994,24,11,そんなアナタへ今日は,I've got,8,yes,draft,table-driven; use pointer redirection
+TXT-1840,ui,P0,inplace,00d48c,0x8001cc8c,800d2980,16,7,ありがとう。,stopping by!,12,no,draft,table-driven; use pointer redirection
+TXT-1841,ui,P0,inplace,00d49c,0x8001cc9c,800d297c,224,111,いつも来てくれて,Thanks for,10,yes,draft,table-driven; use pointer redirection
+TXT-1842,ui,P0,inplace,00d57c,0x8001cd7c,8001cdd4,28,13,ブースターパックＶＯＬ１,Booster Pack 1,14,no,draft,table-driven; use pointer redirection
+TXT-1843,ui,P0,inplace,00d598,0x8001cd98,8001cdd8,28,13,ブースターパックＶＯＬ２,Booster Pack 2,14,no,draft,table-driven; use pointer redirection
+TXT-1844,ui,P0,inplace,00d5b4,0x8001cdb4,8001cddc,60,29,ブースターパックＶＯＬ３,Booster Pack 3,14,yes,draft,table-driven; use pointer redirection
 TXT-1845,ui,P0,inplace,00d5f0,0x8001cdf0,8001ce18,16,7,イベントカード,Event Card,10,no,draft,table-driven; use pointer redirection
 TXT-1846,ui,P0,inplace,00d600,0x8001ce00,8001ce1c,17,8,パイロットカード,Pilot Card,10,no,draft,table-driven; use pointer redirection
 TXT-1847,ui,P0,hash,00da08,0x8001d208,,12,5,キャンセル,Back,4,yes,draft,hash-safe; no in-place patch

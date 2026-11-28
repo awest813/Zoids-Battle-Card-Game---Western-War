@@ -10,7 +10,7 @@ POLISH = {
     "TXT-0700": "It is a key point overlooking the area.",
     "TXT-0701": "That place is key to Europa.",
     "TXT-0740": "Enemy base activity has stopped.",
-    "TXT-0770": "A Twin Rapid-Fire Cannon? We'll take it.",
+    "TXT-0770": "A Twin Rapid-Fire Gun? We'll take it.",
     "TXT-0795": "Same unit as Lt. Col. Schwarz",
     "TXT-0807": "Your Excellency, reinforcements are here.",
     "TXT-0815": "The enemy relies on quality over quantity.",

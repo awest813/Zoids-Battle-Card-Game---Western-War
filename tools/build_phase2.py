@@ -283,6 +283,18 @@ def source_text(source):
     return raw, raw.decode("shift_jis")
 
 
+# The retail pack-name table includes a Starter Pack before the three tracked boosters.
+starter_slot = 0x8001CDD0
+slot_offset = starter_slot - RAM_BASE
+starter_source = int.from_bytes(executable[slot_offset:slot_offset + 4], "little")
+raw, japanese = source_text(starter_source)
+if japanese != "スターターパック":
+    raise ValueError("Unexpected Starter Pack label in the retail shop table")
+starter_lines = supplemental_lines(raw, japanese, starter_source, [starter_slot], "Starter Pack",
+                                  "Supply pack name outside static tracker")
+pending_lines += starter_lines
+master_lines += starter_lines
+
 added_labels = set()
 tracked_sources = {int(row["ram_addr"], 16) for row in tracker}
 for kind, slot, source in zoid_label_slots(executable):

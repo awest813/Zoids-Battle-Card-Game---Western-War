@@ -766,9 +766,9 @@ TXT-0764,006e0c,8001660c,11,5,story,inplace,3,800ca600,12,5,11,P1,translated,ま
 TXT-0765,006e18,80016618,21,10,story,inplace,1,800ca5d4,24,11,23,P1,translated,通信妨害をかけます。,We'll jam their communications.,1 pointer(s); pointer redirection
 TXT-0766,006e30,80016630,27,13,story,inplace,1,800ca5d0,28,13,27,P1,translated,敵の部隊に発見されました。,We've been spotted by enemy units.,1 pointer(s); pointer redirection
 TXT-0767,006e4c,8001664c,9,4,story,inplace,1,800ca598,12,5,11,P1,translated,何事だ！,What is it!,1 pointer(s); pointer redirection
-TXT-0768,006e58,80016658,15,7,story,inplace,1,800ca764,16,7,15,P1,translated,『二連速射砲』,Twin Rapid-Fire Cannon,1 pointer(s); pointer redirection
+TXT-0768,006e58,80016658,15,7,story,inplace,1,800ca764,16,7,15,P1,translated,『二連速射砲』,Twin Rapid-Fire Gun,1 pointer(s); pointer redirection
 TXT-0769,006e68,80016668,9,4,story,inplace,1,800ca718,12,5,11,P1,translated,ないな。,there isn't.,1 pointer(s); pointer redirection
-TXT-0770,006e74,80016674,27,13,story,inplace,1,800ca714,28,13,27,P1,translated,二連速射砲か、使わない手は,A Twin Rapid-Fire Cannon? We'll take it.,1 pointer(s); pointer redirection
+TXT-0770,006e74,80016674,27,13,story,inplace,1,800ca714,28,13,27,P1,translated,二連速射砲か、使わない手は,A Twin Rapid-Fire Gun? We'll take it.,1 pointer(s); pointer redirection
 TXT-0771,006e90,80016690,21,10,story,inplace,1,800ca6e8,24,11,23,P1,translated,奪いとってあります。,We've seized it.,1 pointer(s); pointer redirection
 TXT-0772,006ea8,800166a8,27,13,story,inplace,1,800ca6e4,28,13,27,P1,translated,敵ゾイドから、新しい兵器を,"From the enemy Zoid, a new weapon",1 pointer(s); pointer redirection
 TXT-0773,006ec4,800166c4,27,13,story,inplace,1,800ca6b8,28,13,27,P1,translated,気づかれなかったようだな。,It seems we weren't noticed.,1 pointer(s); pointer redirection
@@ -1258,7 +1258,7 @@ TXT-1256,009d00,80019500,19,9,story,inplace,1,800cd87c,20,9,19,P1,translated,お
 TXT-1257,009d14,80019514,23,11,story,inplace,1,800cd878,24,11,23,P1,translated,よし、一般市民に被害が,Aim for the base.,1 pointer(s); pointer redirection
 TXT-1258,009d2c,8001952c,27,13,story,inplace,1,800cd84c,28,13,27,P1,translated,ガイガロスに到着しました。,We've arrived at Gaigalus.,1 pointer(s); pointer redirection
 TXT-1259,009d48,80019548,23,11,story,inplace,1,800cd9c0,24,11,23,P1,translated,×１を手にいれました。,Obtained x1.,1 pointer(s); pointer redirection
-TXT-1260,009d60,80019560,15,7,story,inplace,1,800cd9bc,16,7,15,P1,translated,『ニ連速射砲』,Twin Rapid-Fire Cannon,1 pointer(s); pointer redirection
+TXT-1260,009d60,80019560,15,7,story,inplace,1,800cd9bc,16,7,15,P1,translated,『ニ連速射砲』,Twin Rapid-Fire Gun,1 pointer(s); pointer redirection
 TXT-1261,009d70,80019570,23,11,story,inplace,1,800cd970,24,11,23,P1,translated,逃走した部隊を追うぞ。,pursue the retreating troops!,1 pointer(s); pointer redirection
 TXT-1262,009d88,80019588,23,11,story,inplace,1,800cd96c,24,11,23,P1,translated,よし、回収したらすぐに,"Once they've recovered it,",1 pointer(s); pointer redirection
 TXT-1263,009da0,800195a0,25,12,story,inplace,1,800cd940,28,13,27,P1,translated,工作班が回収しています。,Our engineers are recovering it.,1 pointer(s); pointer redirection
@@ -1801,48 +1801,48 @@ TXT-1799,00d0d8,8001c8d8,25,12,ui,inplace,1,800d25a8,28,13,27,P0,translated,装�
 TXT-1800,00d0f4,8001c8f4,25,12,ui,inplace,1,800d25a4,28,13,27,P0,translated,ダメージを与える代わりに,"instead of dealing damage,",1 pointer(s); pointer redirection
 TXT-1801,00d110,8001c910,29,14,ui,inplace,1,800d27bc,32,15,31,P0,translated,カード補給エリアへようこそ！,Moonbay's shop,1 pointer(s); pointer redirection
 TXT-1802,00d130,8001c930,11,5,ui,inplace,1,800d27b8,12,5,11,P0,translated,ムンベイの,Welcome to,1 pointer(s); pointer redirection
-TXT-1803,00d13c,8001c93c,17,8,ui,inplace,1,800d27e0,20,9,19,P0,translated,入手できるのよ。,you can get it.,1 pointer(s); pointer redirection
-TXT-1804,00d150,8001c950,23,11,ui,inplace,1,800d27dc,24,11,23,P0,translated,新しいゾイドやカードを,new Zoids and cards,1 pointer(s); pointer redirection
-TXT-1805,00d168,8001c968,27,13,ui,inplace,1,800d27d8,28,13,27,P0,translated,ここではパックを購入して、,Buy packs here,1 pointer(s); pointer redirection
-TXT-1806,00d184,8001c984,21,10,ui,inplace,1,800d2800,24,11,23,P0,translated,方向キーで選んでね。,choose with the D-pad.,1 pointer(s); pointer redirection
-TXT-1807,00d19c,8001c99c,17,8,ui,inplace,1,800d27fc,20,9,19,P0,translated,購入するパックを,the pack to buy,1 pointer(s); pointer redirection
-TXT-1808,00d1b0,8001c9b0,15,7,ui,inplace,3,800d2854,16,7,15,P0,translated,これでいいの？,Is this okay?,3 pointer(s); pointer redirection
+TXT-1803,00d13c,8001c93c,17,8,ui,inplace,1,800d27e0,20,9,19,P0,translated,入手できるのよ。,and cards.,1 pointer(s); pointer redirection
+TXT-1804,00d150,8001c950,23,11,ui,inplace,1,800d27dc,24,11,23,P0,translated,新しいゾイドやカードを,new Zoids,1 pointer(s); pointer redirection
+TXT-1805,00d168,8001c968,27,13,ui,inplace,1,800d27d8,28,13,27,P0,translated,ここではパックを購入して、,Buy packs for,1 pointer(s); pointer redirection
+TXT-1806,00d184,8001c984,21,10,ui,inplace,1,800d2800,24,11,23,P0,translated,方向キーで選んでね。,with the D-pad,1 pointer(s); pointer redirection
+TXT-1807,00d19c,8001c99c,17,8,ui,inplace,1,800d27fc,20,9,19,P0,translated,購入するパックを,Pick a pack,1 pointer(s); pointer redirection
+TXT-1808,00d1b0,8001c9b0,15,7,ui,inplace,3,800d2854,16,7,15,P0,translated,これでいいの？,Buy this pack?,3 pointer(s); pointer redirection
 TXT-1809,00d1c0,8001c9c0,23,11,ui,inplace,3,800d2850,24,11,23,P0,translated,γポイントになるけど、,γ points.,3 pointer(s); pointer redirection
 TXT-1810,00d1d8,8001c9d8,19,9,ui,inplace,3,800d284c,20,9,19,P0,translated,１パック分の価格が,One pack costs,3 pointer(s); pointer redirection
-TXT-1811,00d1ec,8001c9ec,21,10,ui,inplace,1,800d2838,24,11,23,P0,translated,多く含まれてるわよ。,contains extra.,1 pointer(s); pointer redirection
-TXT-1812,00d204,8001ca04,23,11,ui,inplace,1,800d2834,24,11,23,P0,translated,使用頻度の高いカードが,commonly used cards,1 pointer(s); pointer redirection
-TXT-1813,00d21c,8001ca1c,29,14,ui,inplace,1,800d2830,32,15,31,P0,translated,基本的な能力を持つゾイドや、,basic Zoids and,1 pointer(s); pointer redirection
-TXT-1814,00d23c,8001ca3c,19,9,ui,inplace,1,800d2874,20,9,19,P0,translated,追加されてるわよ。,are included.,1 pointer(s); pointer redirection
-TXT-1815,00d250,8001ca50,29,14,ui,inplace,1,800d2870,32,15,31,P0,translated,新たに『パイロットカード』が,New Pilot cards,1 pointer(s); pointer redirection
-TXT-1816,00d270,8001ca70,23,11,ui,inplace,1,800d286c,24,11,23,P0,translated,従来までのカードの他、,"in addition to the usual cards,",1 pointer(s); pointer redirection
-TXT-1817,00d288,8001ca88,17,8,ui,inplace,1,800d28b0,20,9,19,P0,translated,含まれてるわよ。,are included.,1 pointer(s); pointer redirection
-TXT-1818,00d29c,8001ca9c,25,12,ui,inplace,1,800d28ac,28,13,27,P0,translated,使用場所の難しいカードが,cards that are hard to use,1 pointer(s); pointer redirection
-TXT-1819,00d2b8,8001cab8,27,13,ui,inplace,1,800d28a8,28,13,27,P0,translated,特殊な能力を持つゾイドや、,Zoids with special abilities and,1 pointer(s); pointer redirection
-TXT-1820,00d2d4,8001cad4,21,10,ui,inplace,1,800d28ec,24,11,23,P0,translated,１パックお買い上げ。,Pack purchased.,1 pointer(s); pointer redirection
-TXT-1821,00d2ec,8001caec,11,5,ui,inplace,1,800d28e4,12,5,11,P0,translated,まいど〜！,Thanks!,1 pointer(s); pointer redirection
-TXT-1822,00d2f8,8001caf8,11,5,ui,inplace,1,800d2908,12,5,11,P0,translated,これはαの,From α:,1 pointer(s); pointer redirection
-TXT-1823,00d304,8001cb04,27,13,ui,inplace,1,800d2924,28,13,27,P0,translated,カードの補給はもういいの？,Done restocking cards?,1 pointer(s); pointer redirection
-TXT-1824,00d320,8001cb20,23,11,ui,inplace,1,800d2940,24,11,23,P0,translated,お待ちしておりま〜す！,Welcome!,1 pointer(s); pointer redirection
-TXT-1825,00d338,8001cb38,15,7,ui,inplace,1,800d293c,16,7,15,P0,translated,またのご利用を,Please come again,1 pointer(s); pointer redirection
-TXT-1826,00d348,8001cb48,29,14,ui,inplace,1,800d2960,32,15,31,P0,translated,ポイント足りないじゃないの！,You don't have enough points!,1 pointer(s); pointer redirection
-TXT-1827,00d368,8001cb68,15,7,ui,inplace,1,800d295c,16,7,15,P0,translated,ちょっとぉー！,Hey!,1 pointer(s); pointer redirection
-TXT-1828,00d378,8001cb78,15,7,ui,inplace,2,800d2a10,16,7,15,P0,translated,待ってるから。,I'll be waiting.,2 pointer(s); pointer redirection
-TXT-1829,00d388,8001cb88,27,13,ui,inplace,2,800d2a0c,28,13,27,P0,translated,またウチの店へ来るんだよ！,Come back to my shop!,2 pointer(s); pointer redirection
-TXT-1830,00d3a4,8001cba4,25,12,ui,inplace,2,800d2a08,28,13,27,P0,translated,カードを購入したい時は、,"When you want to buy cards,",2 pointer(s); pointer redirection
-TXT-1831,00d3c0,8001cbc0,23,11,ui,inplace,2,800d29f4,24,11,23,P0,translated,心から感謝しなさいね。,be truly grateful.,2 pointer(s); pointer redirection
-TXT-1832,00d3d8,8001cbd8,15,7,ui,inplace,2,800d29f0,16,7,15,P0,translated,言うんだから、,"since you say that,",2 pointer(s); pointer redirection
-TXT-1833,00d3e8,8001cbe8,25,12,ui,inplace,2,800d29ec,28,13,27,P0,translated,この私がタダであげるって,I'll give it to you free,2 pointer(s); pointer redirection
-TXT-1834,00d404,8001cc04,17,8,ui,inplace,2,800d29d4,20,9,19,P0,translated,１枚プレゼント！,One free card!,2 pointer(s); pointer redirection
-TXT-1835,00d418,8001cc18,17,8,ui,inplace,2,800d29d0,20,9,19,P0,translated,『二連速射砲』を,Double Rapid Cannon,2 pointer(s); pointer redirection
-TXT-1836,00d42c,8001cc2c,19,9,ui,inplace,2,800d29cc,20,9,19,P0,translated,なんと今回に限って,"just this once,",2 pointer(s); pointer redirection
-TXT-1837,00d440,8001cc40,27,13,ui,inplace,2,800d299c,28,13,27,P0,translated,超ビックな出血大サービス！,a super big giveaway!,2 pointer(s); pointer redirection
-TXT-1838,00d45c,8001cc5c,21,10,ui,inplace,2,800d2998,24,11,23,P0,translated,感謝の気持ちを込めて,"with gratitude,",2 pointer(s); pointer redirection
-TXT-1839,00d474,8001cc74,21,10,ui,inplace,2,800d2994,24,11,23,P0,translated,そんなアナタへ今日は,"to you today,",2 pointer(s); pointer redirection
-TXT-1840,00d48c,8001cc8c,13,6,ui,inplace,2,800d2980,16,7,15,P0,translated,ありがとう。,Thank you.,2 pointer(s); pointer redirection
-TXT-1841,00d49c,8001cc9c,17,8,ui,inplace,2,800d297c,224,111,223,P0,translated,いつも来てくれて,for always coming,2 pointer(s); pointer redirection
-TXT-1842,00d57c,8001cd7c,25,12,ui,inplace,1,8001cdd4,28,13,27,P0,translated,ブースターパックＶＯＬ１,Booster Pack Vol.1,1 pointer(s); pointer redirection
-TXT-1843,00d598,8001cd98,25,12,ui,inplace,1,8001cdd8,28,13,27,P0,translated,ブースターパックＶＯＬ２,Booster Pack Vol.2,1 pointer(s); pointer redirection
-TXT-1844,00d5b4,8001cdb4,25,12,ui,inplace,1,8001cddc,60,29,59,P0,translated,ブースターパックＶＯＬ３,Booster Pack Vol.3,1 pointer(s); pointer redirection
+TXT-1811,00d1ec,8001c9ec,21,10,ui,inplace,1,800d2838,24,11,23,P0,translated,多く含まれてるわよ。,staple cards.,1 pointer(s); pointer redirection
+TXT-1812,00d204,8001ca04,23,11,ui,inplace,1,800d2834,24,11,23,P0,translated,使用頻度の高いカードが,Zoids and,1 pointer(s); pointer redirection
+TXT-1813,00d21c,8001ca1c,29,14,ui,inplace,1,800d2830,32,15,31,P0,translated,基本的な能力を持つゾイドや、,Mostly basic,1 pointer(s); pointer redirection
+TXT-1814,00d23c,8001ca3c,19,9,ui,inplace,1,800d2874,20,9,19,P0,translated,追加されてるわよ。,Pilot cards.,1 pointer(s); pointer redirection
+TXT-1815,00d250,8001ca50,29,14,ui,inplace,1,800d2870,32,15,31,P0,translated,新たに『パイロットカード』が,"cards, plus",1 pointer(s); pointer redirection
+TXT-1816,00d270,8001ca70,23,11,ui,inplace,1,800d286c,24,11,23,P0,translated,従来までのカードの他、,The usual,1 pointer(s); pointer redirection
+TXT-1817,00d288,8001ca88,17,8,ui,inplace,1,800d28b0,20,9,19,P0,translated,含まれてるわよ。,take practice.,1 pointer(s); pointer redirection
+TXT-1818,00d29c,8001ca9c,25,12,ui,inplace,1,800d28ac,28,13,27,P0,translated,使用場所の難しいカードが,and cards that,1 pointer(s); pointer redirection
+TXT-1819,00d2b8,8001cab8,27,13,ui,inplace,1,800d28a8,28,13,27,P0,translated,特殊な能力を持つゾイドや、,Special Zoids,1 pointer(s); pointer redirection
+TXT-1820,00d2d4,8001cad4,21,10,ui,inplace,1,800d28ec,24,11,23,P0,translated,１パックお買い上げ。,Thanks!,1 pointer(s); pointer redirection
+TXT-1821,00d2ec,8001caec,11,5,ui,inplace,1,800d28e4,12,5,11,P0,translated,まいど〜！,You bought,1 pointer(s); pointer redirection
+TXT-1822,00d2f8,8001caf8,11,5,ui,inplace,1,800d2908,12,5,11,P0,translated,これはαの,α card,1 pointer(s); pointer redirection
+TXT-1823,00d304,8001cb04,27,13,ui,inplace,1,800d2924,28,13,27,P0,translated,カードの補給はもういいの？,Done shopping?,1 pointer(s); pointer redirection
+TXT-1824,00d320,8001cb20,23,11,ui,inplace,1,800d2940,24,11,23,P0,translated,お待ちしておりま〜す！,next time!,1 pointer(s); pointer redirection
+TXT-1825,00d338,8001cb38,15,7,ui,inplace,1,800d293c,16,7,15,P0,translated,またのご利用を,See you,1 pointer(s); pointer redirection
+TXT-1826,00d348,8001cb48,29,14,ui,inplace,1,800d2960,32,15,31,P0,translated,ポイント足りないじゃないの！,on points!,1 pointer(s); pointer redirection
+TXT-1827,00d368,8001cb68,15,7,ui,inplace,1,800d295c,16,7,15,P0,translated,ちょっとぉー！,You're short,1 pointer(s); pointer redirection
+TXT-1828,00d378,8001cb78,15,7,ui,inplace,2,800d2a10,16,7,15,P0,translated,待ってるから。,back anytime!,2 pointer(s); pointer redirection
+TXT-1829,00d388,8001cb88,27,13,ui,inplace,2,800d2a0c,28,13,27,P0,translated,またウチの店へ来るんだよ！,cards? Come,2 pointer(s); pointer redirection
+TXT-1830,00d3a4,8001cba4,25,12,ui,inplace,2,800d2a08,28,13,27,P0,translated,カードを購入したい時は、,Need more,2 pointer(s); pointer redirection
+TXT-1831,00d3c0,8001cbc0,23,11,ui,inplace,2,800d29f4,24,11,23,P0,translated,心から感謝しなさいね。,would be nice!,2 pointer(s); pointer redirection
+TXT-1832,00d3d8,8001cbd8,15,7,ui,inplace,2,800d29f0,16,7,15,P0,translated,言うんだから、,so a thank-you,2 pointer(s); pointer redirection
+TXT-1833,00d3e8,8001cbe8,25,12,ui,inplace,2,800d29ec,28,13,27,P0,translated,この私がタダであげるって,"It's on me,",2 pointer(s); pointer redirection
+TXT-1834,00d404,8001cc04,17,8,ui,inplace,2,800d29d4,20,9,19,P0,translated,１枚プレゼント！,on the house!,2 pointer(s); pointer redirection
+TXT-1835,00d418,8001cc18,17,8,ui,inplace,2,800d29d0,20,9,19,P0,translated,『二連速射砲』を,Rapid-Fire Gun,2 pointer(s); pointer redirection
+TXT-1836,00d42c,8001cc2c,19,9,ui,inplace,2,800d29cc,20,9,19,P0,translated,なんと今回に限って,Here's a Twin,2 pointer(s); pointer redirection
+TXT-1837,00d440,8001cc40,27,13,ui,inplace,2,800d299c,28,13,27,P0,translated,超ビックな出血大サービス！,for you today!,2 pointer(s); pointer redirection
+TXT-1838,00d45c,8001cc5c,21,10,ui,inplace,2,800d2998,24,11,23,P0,translated,感謝の気持ちを込めて,a special gift,2 pointer(s); pointer redirection
+TXT-1839,00d474,8001cc74,21,10,ui,inplace,2,800d2994,24,11,23,P0,translated,そんなアナタへ今日は,I've got,2 pointer(s); pointer redirection
+TXT-1840,00d48c,8001cc8c,13,6,ui,inplace,2,800d2980,16,7,15,P0,translated,ありがとう。,stopping by!,2 pointer(s); pointer redirection
+TXT-1841,00d49c,8001cc9c,17,8,ui,inplace,2,800d297c,224,111,223,P0,translated,いつも来てくれて,Thanks for,2 pointer(s); pointer redirection
+TXT-1842,00d57c,8001cd7c,25,12,ui,inplace,1,8001cdd4,28,13,27,P0,translated,ブースターパックＶＯＬ１,Booster Pack 1,1 pointer(s); pointer redirection
+TXT-1843,00d598,8001cd98,25,12,ui,inplace,1,8001cdd8,28,13,27,P0,translated,ブースターパックＶＯＬ２,Booster Pack 2,1 pointer(s); pointer redirection
+TXT-1844,00d5b4,8001cdb4,25,12,ui,inplace,1,8001cddc,60,29,59,P0,translated,ブースターパックＶＯＬ３,Booster Pack 3,1 pointer(s); pointer redirection
 TXT-1845,00d5f0,8001cdf0,15,7,ui,inplace,1,8001ce18,16,7,15,P0,translated,イベントカード,Event Card,1 pointer(s); pointer redirection
 TXT-1846,00d600,8001ce00,17,8,ui,inplace,1,8001ce1c,17,8,16,P0,translated,パイロットカード,Pilot Card,1 pointer(s); pointer redirection
 TXT-1847,00da08,8001d208,11,5,ui,hash,0,,12,5,11,P0,translated,キャンセル,Back,dispatch-arg content hash; fallback static patch
