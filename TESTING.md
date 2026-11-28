@@ -109,7 +109,7 @@ The retail battle script renderer uses a 30-byte stack buffer for each line. The
 
 The English runtime wraps those groups to fourteen glyphs and displays up to three lines per page. For a pagination regression test, use a disposable English stage and two objective lines that wrap to five lines total. Confirm only after the indicator appears. The first confirmation should advance to page two and the second should resume the battle. Save and reload on the second page to check that confirmation still returns to the original script. Keep the fixture text and save files local.
 
-Add `--choices` to the script audit to scan prompts followed by Yes/No. For the End Turn prompt, confirm the first page and wait for both options on the second page. Repeat from a test state and try both answers to check that the choice advances the original script.
+Add `--choices` to the script audit to scan prompts followed by Yes/No. Choose Pass from the empty-tile command menu and wait for both answers. Repeat from the same battle checkpoint to test declining and accepting the prompt.
 
 For dialogue with substituted values, check a greeting after naming the commander, a card acquisition or equip message, and the shop price prompt. Check that the name or number appears and that confirmation returns to the original script. In a disposable test, use a card name that pushes the message onto a second page and check each line against the fourteen-glyph limit.
 
@@ -215,7 +215,7 @@ Scroll through the Card Album to check `Zoids`, `Pilots`, `Custom`, and `Events`
 - [ ] Battle voice/tutorial prompts are English.
 - [ ] Card album: 10+ cards across Zoid/Pilot/Custom/Event.
 - [ ] Card detail: effect text reads in order.
-- [ ] Deck editor: main prompts English.
+- [x] Deck selection, name entry, category list, card preview and registration displayed in English.
 - [x] Supply greeting, pack selection, price, purchase receipt, insufficient-points warning, and exit prompt displayed in English.
 
 ### Runtime
@@ -274,17 +274,33 @@ The capture comparison aligned each portrait and checked the nameplate. It also 
 
 | Menu family | Evidence | Coverage still open |
 | --- | --- | --- |
-| Mode Select, Scenario, Free Mode | Opened all five branches from Mode Select. Checked Scenario commands, the empty-card message and Free Mode nation selection. | All combinations of Free Mode settings |
+| Mode Select, Scenario, Free Mode | Opened all five branches from Mode Select. Checked Scenario commands, the empty-card message, nation selection and the names of all eight Free Mode maps. | Playing each Free Mode map |
 | Trade | Exchanged Iguan for Shield Liger between two populated memory cards. Checked both offer lists, overwrite prompts and saved inventories. | Cancellation during a proposed exchange |
 | Album | Opened the English album selector. Card detail, Zoid Album and Movie Album have in-game captures. All 153 Movie Album clips returned to their selected tiles. | Unlock progression through normal campaigns |
-| Options | Opened Options and changed the button mapping. | Persistence of every setting after restart |
-| Deployment, deck and gameplay | Existing captures cover roster and deck selection, card targeting, turn banners and all four battle phases. | Every deck-editor operation and every scripted choice |
-| Operations Base, Supply, Save | Existing English captures cover Sortie, Info, Hand, Supply and Save, the shop buttons and save prompts. A legacy checkpoint without a matching HD resource sidecar can restore Japanese button art. | Late-pack unlock progression and save error paths |
+| Options | Changed sound, button mapping and battle animations in a battle, saved to a native card and checked all three after a cold restart. | Other button layouts |
+| Deployment, deck and gameplay | Checked deck creation and editing, card targeting, turn banners, all four battle phases and the empty-tile command menu. | Deck deletion and the remaining scripted choices |
+| Operations Base, Supply, Save | Checked all five Operations Base commands, both shops' stage requirements and the battle save overwrite prompt. | Playing the late unlock missions through victory and testing save errors |
 | Battle Results | Both factions displayed English headings and points using deployment fixtures. A regular Republic training victory awarded 2,000 points and advanced to the next briefing. | Empire campaign completion |
 
 To reproduce the trade check, put a copy of the same campaign save in each slot. Each copy in this test held two Iguan and two Shield Liger cards. Select an empty offer space in each row and press Circle to choose a card. Offer Iguan from slot 1 and Shield Liger from slot 2. Press Start, confirm the exchange, and save to each card. At each overwrite prompt, move up from No to Yes and confirm. The resulting memory-card files held one Iguan and three Shield Ligers in slot 1, and three Iguan and one Shield Liger in slot 2. The other 272 inventory counters on each card matched the starting save.
 
 The text audit checks 59 menu, 228 UI and 67 system records alongside 1,231 story records. Its pointer and coverage checks complement the screen checks above. A translated record alone cannot verify its order or fit in a scene.
+
+### Deck editor and Free Mode
+
+From Operations Base, select Hand and open an existing deck. Confirm the name to enter Deck Making. In the All list, Circle opens the card face and Cross closes it. Left added a third Chobham Armor and raised the deck count from 40 to 41. Right removed that copy and restored the count to 40. After renaming the deck to `RepublicA`, saving at Operations Base and cold-loading the native card, Deck Select showed the new name, 20 Custom cards and 20 Event cards.
+
+An empty slot reads `New Deck`. Its former label clipped to `Register N`. Select the slot, confirm the default name and check that OK is disabled at zero cards. Adding 20 Custom and 20 Event cards enabled OK. Confirming it registered `Deck 2` in slot 2 alongside the original deck.
+
+On the Free Mode stage selector, cycle through all eight maps with Right, then reverse with Left. Check Forest Lake → Title Logo → Ancient and Ocean World → Octagon in particular. The selector reuses one texture row. Each English label writes all eleven cells to clear the previous name. After entering Free Mode with the rebuilt table, all eight name strips matched pixel for pixel between the two directions.
+
+### Battle settings and save
+
+On the Republic Stage 2 map with Type A controls, close the Move command list with Cross, move to an empty tile and press Circle. This opens Bin, Opts, Save and Pass. The command formerly labeled Swap ends the player's turn. In Opts, set Sound to Mono, Button to Type B and Battle to Off. Select Exit and confirm with Circle. In Save, the native card overwrite prompt defaults to No. Choosing Yes returned to the battle map.
+
+Two fresh boots used copies of that same memory card. Scenario Mode → Load Game opened Operations Base. Scenario Mode → Continue restored the battle map with the deployed Zoids. Opening Opts there showed all three saved settings, including Square for Back and Cross for Info.
+
+In the resumed battle, Pass displayed “End your turn and let the enemy act?” across three lines with both answers on screen. Square declined and returned to the same map. From the same checkpoint, Circle accepted and the enemy's Custom Phase began.
 ### Supply purchases and rewards
 
 At Republic Stage 2, a Starter Pack cost the full 2,000-point balance. The English picker and receipt both displayed `Starter Pack`. A second purchase at zero points displayed Moonbay's insufficient-points message. Cross leaves the reward grid. At Operations Base, choose Save, move the overwrite selection from No to Yes, and confirm.
@@ -292,6 +308,15 @@ At Republic Stage 2, a Starter Pack cost the full 2,000-point balance. The Engli
 One saved Starter Pack contained Shield Liger, Jump Booster, Long Cannon, Spy, and two Zoid Core Boosters. The five affected inventory counters increased by six cards in total. The other 269 counts matched the starting save. A cold boot from the resulting native memory card restored all 274 counts and a zero-point balance.
 
 With later campaign flags and points set in disposable RAM, the Republic shop offered Booster Pack 1 for 4,000 points and Booster Pack 2 for 6,000. Each purchase added six cards and deducted the displayed price. The selector returned to Starter Pack after Booster Pack 2. The disc also contains a fourth pack-name pointer for Booster Pack 3. The translation audit checks all four retail pointers.
+
+| Pack | Available after clearing | Republic mission | Empire mission | Price |
+| --- | --- | --- | --- | ---: |
+| Booster Pack 1 | Stage 7 | Land Blockade | Ruins Base | 4,000 points |
+| Booster Pack 2 | Stage 13 | Activation | Road to Gaigalus | 6,000 points |
+
+The stage numbers above come from the retail title cards. Branches share display numbers. In SLPS-03255 the campaign selects one of 24 records per faction from `0x800E9794`. On first clearance it adds the record's mask at offset `0x2C` to the completed-stage flags at `0x8014BD3C`. The shop checks `0x80` for the first booster in both campaigns. For the second it checks `0x4000` in the Republic and `0x10000` in the Empire.
+
+Six in-game shop checks covered the starter-only, first-booster and second-booster states for each faction. Each selector cycled through the expected packs and returned to the starter. These tests staged the faction and completion flags on a copy of an early save. The normal late-stage victory and first shop visit are still open for direct playthrough verification. The retail carousel stops at Booster Pack 2 for both factions.
 
 A separate checkpoint set the shop visit counter to 19. On the next visit, Moonbay offered a Twin Rapid-Fire Gun. The game keeps separate copies of this card for the two factions. The gift dialogue and related campaign messages use the name printed on the card.
 

@@ -25,7 +25,7 @@ PACKED_MENU = {
     "TXT-1918": (("決定", "OK"), ("戻る", "BK")),
     "TXT-1919": (("修　　復", "Fix"), ("情　　報", "Info"), ("終　　了", "End"), ("装　　備", "Gear")),
     "TXT-1920": (("取り外し", "Rmve"), ("は　い", "Yes"), ("いいえ", "No"), ("反　　撃", "Cntr")),
-    "TXT-1921": (("交　　代", "Swap"), ("記　　録", "Save"), ("設　　定", "Opts"), ("捨て場", "Bin")),
+    "TXT-1921": (("交　　代", "Pass"), ("記　　録", "Save"), ("設　　定", "Opts"), ("捨て場", "Bin")),
     "TXT-1922": (("帝国軍基地", "EBase"), ("　　　", ""), ("共和国軍基地", "R Base")),
 }
 
@@ -74,7 +74,7 @@ MENU = {
     "TXT-1909": "Select Deck",
     "TXT-1910": "Choose a Deck",
     "TXT-1911": "Empty Deck",
-    "TXT-1912": "Register New Deck",
+    "TXT-1912": "New Deck",
     "TXT-1914": "OK",
     "TXT-1915": "Add Cards",
     "TXT-1917": "YesNo ",

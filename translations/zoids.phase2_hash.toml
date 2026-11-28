@@ -521,7 +521,7 @@ record_addr = 0x8001ff84
 term = "nul"
 pad = "slot"
 orig_w = 8
-en = "Register New Deck"
+en = "New Deck"
 note = "menu hash max=29"
 
 [[entry]]

@@ -1643,9 +1643,9 @@ TXT-1641,ui,P0,inplace,00c19c,0x8001b99c,800d0034,28,13,結局、帝国の主力
 TXT-1642,ui,P0,inplace,00c1b8,0x8001b9b8,800d0020,32,15,止められたが、被害は大きい。,"was stopped, but the damage is great.",37,no,draft,table-driven; use pointer redirection
 TXT-1643,ui,P0,inplace,00c1d8,0x8001b9d8,800d001c,28,13,デススティンガーの暴走は,The Death Stinger's rampage...,30,no,draft,table-driven; use pointer redirection
 TXT-1644,ui,P0,inplace,00c1f4,0x8001b9f4,800d0664,28,13,のカードを使用しますか？,Use the card?,13,yes,draft,table-driven; use pointer redirection
-TXT-1645,ui,P0,inplace,00c210,0x8001ba10,800d06a8,20,9,よろしいですか？,Proceed?,8,yes,draft,table-driven; use pointer redirection
-TXT-1646,ui,P0,inplace,00c224,0x8001ba24,800d06a4,24,11,敵軍の行動へ移行しても,and pass the turn to the enemy.,31,no,draft,table-driven; use pointer redirection
-TXT-1647,ui,P0,inplace,00c23c,0x8001ba3c,800d06a0,24,11,自軍の行動を終了させ、,End your army's actions,23,no,draft,table-driven; use pointer redirection
+TXT-1645,ui,P0,inplace,00c210,0x8001ba10,800d06a8,20,9,よろしいですか？,enemy act?,10,no,draft,table-driven; use pointer redirection
+TXT-1646,ui,P0,inplace,00c224,0x8001ba24,800d06a4,24,11,敵軍の行動へ移行しても,and let the,11,yes,draft,table-driven; use pointer redirection
+TXT-1647,ui,P0,inplace,00c23c,0x8001ba3c,800d06a0,24,11,自軍の行動を終了させ、,End your turn,13,no,draft,table-driven; use pointer redirection
 TXT-1648,ui,P0,inplace,00c254,0x8001ba54,800d06e8,20,9,を装備しました。, equipped.,10,no,draft,table-driven; use pointer redirection
 TXT-1649,ui,P0,inplace,00c268,0x8001ba68,800d0724,28,13,こちらでよろしいですか？,Is this okay?,13,yes,draft,table-driven; use pointer redirection
 TXT-1650,ui,P0,inplace,00c284,0x8001ba84,800d0760,24,11,カードを使用しますか？,Use a card?,11,yes,draft,table-driven; use pointer redirection
@@ -1897,7 +1897,7 @@ TXT-1908,menu,P0,hash,010714,0x8001ff14,,28,13,変　更消　去戻　るデッ
 TXT-1909,menu,P0,hash,010730,0x8001ff30,,32,15,使用するデッキを選んで下さい,Select Deck,11,yes,draft,hash-safe; no in-place patch
 TXT-1910,menu,P0,hash,010750,0x8001ff50,,32,15,編集するデッキを選んで下さい,Choose a Deck,13,yes,draft,hash-safe; no in-place patch
 TXT-1911,menu,P0,hash,010770,0x8001ff70,,20,9,登録されていません,Empty Deck,10,no,draft,hash-safe; no in-place patch
-TXT-1912,menu,P0,hash,010784,0x8001ff84,,60,29,新規デッキの登録,Register New Deck,17,yes,draft,hash-safe; no in-place patch
+TXT-1912,menu,P0,hash,010784,0x8001ff84,,60,29,新規デッキの登録,New Deck,8,yes,draft,hash-safe; no in-place patch
 TXT-1913,menu,P0,hash,0107c0,0x8001ffc0,,36,17,全カードパイロットカスタムイベント,All PilotCustEvnt,17,yes,draft,hash-safe; no in-place patch
 TXT-1914,menu,P0,hash,0107e4,0x8001ffe4,,12,5,決　　定,OK,2,yes,draft,hash-safe; no in-place patch
 TXT-1915,menu,P0,hash,0107f0,0x8001fff0,,68,33,デッキへ入れるカードを選んで下さい,Add Cards,9,yes,draft,hash-safe; no in-place patch
@@ -1906,7 +1906,7 @@ TXT-1917,menu,P0,hash,010844,0x80020044,,16,7,は　いいいえ,YesNo ,6,yes,dr
 TXT-1918,menu,P0,hash,010854,0x80020054,,9,4,決定戻る,OKBK,4,yes,draft,hash-safe; no in-place patch
 TXT-1919,menu,P0,inplace,011028,0x80020828,800208b0,36,17,修　　復情　　報終　　了装　　備,Fix InfoEnd Gear,16,yes,draft,table-driven; use pointer redirection
 TXT-1920,menu,P0,inplace,01104c,0x8002084c,800208b4,32,15,取り外しは　いいいえ反　　撃,RmveYesNo Cntr,14,yes,draft,table-driven; use pointer redirection
-TXT-1921,menu,P0,inplace,01106c,0x8002086c,800208b8,32,15,交　　代記　　録設　　定捨て場,SwapSaveOptsBin,15,yes,draft,table-driven; use pointer redirection
+TXT-1921,menu,P0,inplace,01106c,0x8002086c,800208b8,32,15,交　　代記　　録設　　定捨て場,PassSaveOptsBin,15,yes,draft,table-driven; use pointer redirection
 TXT-1922,menu,P0,inplace,01108c,0x8002088c,800208bc,29,14,帝国軍基地　　　共和国軍基地,EBase   R Base,14,yes,draft,table-driven; use pointer redirection
 TXT-1923,menu,P0,inplace,0112d4,0x80020ad4,80020afc,20,9,ジャンプブースター,JUMP BOOSTER,12,no,draft,table-driven; use pointer redirection
 TXT-1924,menu,P0,inplace,0112e8,0x80020ae8,80020b00,13,6,高速ビーグル,HS BEAGLE,9,no,draft,table-driven; use pointer redirection

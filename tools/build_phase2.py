@@ -216,6 +216,11 @@ for r, ptrs, en in translation_records():
     max_cells = int(r["max_fullwidth_cells"])
     ptr = KEYPAD_LABEL_SLOTS.get(r["id"], r["primary_ptr_source"])
     pad = "slot" if r["category"] in ("system", "menu") else "none"
+    # Free Mode redraws every stage name into the same texture row.
+    if 0x8001E770 <= int(ptr or "0", 16) <= 0x8001E78C:
+        if len(en) > 11:
+            raise ValueError(f"{r['id']} exceeds the Free Mode stage-name field")
+        en = en.ljust(11)
     lines = [
         "[[entry]]",
         f'src_hex = "{raw.hex()}"',

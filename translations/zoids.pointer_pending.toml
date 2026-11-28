@@ -21751,7 +21751,7 @@ ptr_addrs = ["0x800d06a8"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "Proceed?"
+en = "enemy act?"
 note = "ui inplace max=9"
 
 [[entry]]
@@ -21764,7 +21764,7 @@ ptr_addrs = ["0x800d06a4"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "and pass the turn to the enemy."
+en = "and let the"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -21777,7 +21777,7 @@ ptr_addrs = ["0x800d06a0"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "End your army's actions"
+en = "End your turn"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -24403,7 +24403,7 @@ ptr_addrs = ["0x8001e778"]
 term = "nul"
 pad = "slot"
 orig_w = 7
-en = "Rocky Area"
+en = "Rocky Area "
 note = "menu inplace max=9"
 
 [[entry]]
@@ -24429,7 +24429,7 @@ ptr_addrs = ["0x8001e780"]
 term = "nul"
 pad = "slot"
 orig_w = 6
-en = "Title Logo"
+en = "Title Logo "
 note = "menu inplace max=9"
 
 [[entry]]
@@ -24442,7 +24442,7 @@ ptr_addrs = ["0x8001e784"]
 term = "nul"
 pad = "slot"
 orig_w = 7
-en = "Ancient"
+en = "Ancient    "
 note = "menu inplace max=9"
 
 [[entry]]
@@ -24455,7 +24455,7 @@ ptr_addrs = ["0x8001e788"]
 term = "nul"
 pad = "slot"
 orig_w = 6
-en = "Tightrope"
+en = "Tightrope  "
 note = "menu inplace max=9"
 
 [[entry]]
@@ -24468,7 +24468,7 @@ ptr_addrs = ["0x8001e78c"]
 term = "nul"
 pad = "slot"
 orig_w = 5
-en = "Octagon"
+en = "Octagon    "
 note = "menu inplace max=65"
 
 [[entry]]
@@ -24533,7 +24533,7 @@ ptr_addrs = ["0x800208b8"]
 term = "nul"
 pad = "slot"
 orig_w = 15
-en = "SwapSaveOptsBin"
+en = "PassSaveOptsBin"
 note = "menu inplace max=15"
 
 [[entry]]
