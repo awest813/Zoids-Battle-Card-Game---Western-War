@@ -4,8 +4,8 @@ import re
 import tomllib
 from collections import Counter
 
-from battle_script import short_dialogue_slots
-from card_catalog import zoid_label_slots
+from battle_script import dialogue_groups, short_dialogue_slots
+from card_catalog import english_names, zoid_label_slots
 from card_text_table import EXE, RAM_BASE, card_text_slots
 from translations_polish import SLOT_TRANSLATIONS
 from translations_dialogue_short import SHORT_DIALOGUE
@@ -50,6 +50,19 @@ live_files = (
     "translations/zoids.card_short.toml",
 )
 executable = EXE.read_bytes()
+# The award script places the card name immediately before the quantity receipt.
+reward_receipt = next(int(row["ram_addr"], 16) for row in rows if row["id"] == "TXT-0413")
+catalog_names = english_names()
+reward_aliases = {"シールドライガーＤＣＳＪ": "シールドライガーＤＣＳ−Ｊ", "ニ連大型キャノン": "二連大型キャノン"}
+reward_names = {}
+for group, _, sources in dialogue_groups(executable):
+    if len(sources) >= 2 and sources[-1] == reward_receipt:
+        source = sources[-2]
+        offset = source - RAM_BASE
+        name = executable[offset:executable.index(b"\0", offset)].decode("shift_jis").strip("『』")
+        slot = group + 12 + 4 * (len(sources) - 2)
+        reward_names[slot, source] = catalog_names[reward_aliases.get(name, name)]
+verified_rewards = set()
 covered = set()
 objective_addresses = {int(row["ram_addr"], 16): row["id"] for row in rows
                        if row["id"] in OBJECTIVES}
@@ -106,6 +119,8 @@ for f in ("translations/zoids.master.toml", *live_files):
                 source_bytes = bytes.fromhex(e["src_hex"])
                 if executable[offset:offset + len(source_bytes)] == source_bytes:
                     covered.add((slot_address, source))
+                    if reward_names.get((slot_address, source)) == e["en"]:
+                        verified_rewards.add((slot_address, source))
     if f in ("translations/zoids.master.toml", "translations/zoids.pointer_pending.toml"):
         missing_slots = slot_text.keys() - found_slots
         print("  context-specific translations", len(found_slots), "missing", len(missing_slots))
@@ -142,6 +157,12 @@ for kind in ("type", "ability"):
     for address, source in missing_labels:
         print(f"  slot {address:#010x}, source {source:#010x}")
     errors |= bool(missing_labels)
+
+missing_rewards = reward_names.keys() - verified_rewards
+print("campaign award names", len(reward_names), "unverified", len(missing_rewards))
+for key in sorted(missing_rewards):
+    print(f"  award slot {key[0]:#010x} should display {reward_names[key]!r}")
+errors |= bool(missing_rewards)
 
 print("\n== supply packs ==")
 missing_packs = []

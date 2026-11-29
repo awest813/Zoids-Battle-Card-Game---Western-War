@@ -347,6 +347,10 @@ A separate checkpoint set the shop visit counter to 19. On the next visit, Moonb
 
 ### Shared campaign dialogue
 
+The campaign award scripts name 47 distinct cards across 63 awards. The audit compares each English award name with the Card Album catalog. All 63 names also matched when read back from the running English game. Six award screens were opened at a checkpoint, including both appearances of Burgan Dane, Twin Heavy Cannon, Ceres Ardoise, Marin Bluegar and Shield Liger DCS-J.
+
+The Republic Activation briefing identifies the enemy base on the Bront Plain, reports that Death Saurer is powering up and orders a strike before it deploys. The subsequent pack announcement addresses the commander and fits on one page. The West Europa checkpoint review also covered the orders to concentrate the enemy in the northwest, the defenders' retreat and the discovery of an Ultrasaurus in storage.
+
 The game reuses short Japanese sentence endings across briefings and battle reports. The English ending can depend on the preceding line. For example, the same Japanese record completes both the report about New Helic City and the order limiting Zoid deployment. The tracker lists the English for the primary pointer. The pointer-redirection plan lists the wording at each script location.
 
 The build checks the configured endings against the retail pointer map. The audit checks the original pointers against the extracted executable and the English text against both generated tables. A Republic training checkpoint was used to read back all 18 contextual endings across six shared Japanese records, along with the surrounding tracked lines. The retreat report was also checked at both of its script locations.

@@ -6099,7 +6099,7 @@ ptr_addrs = ["0x800c548c"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Coolant Spray Device"
+en = "Coolant Sprayer"
 note = "story inplace max=9"
 
 [[entry]]
@@ -6905,7 +6905,7 @@ ptr_addrs = ["0x800c6754"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Self-Repair Booster Unit"
+en = "Self-Repair Unit"
 note = "story inplace max=13"
 
 [[entry]]
@@ -9713,7 +9713,7 @@ ptr_addrs = ["0x800ca0e0", "0x800ca3c4"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Bargen Dein"
+en = "Burgan Dane"
 note = "story inplace max=11"
 
 [[entry]]
@@ -9830,7 +9830,7 @@ ptr_addrs = ["0x800c9fec", "0x800ca2d0"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "By the way, Brigadier General Bargen."
+en = "By the way, Brigadier General Burgan."
 note = "story inplace max=13"
 
 [[entry]]
@@ -9908,7 +9908,7 @@ ptr_addrs = ["0x800c9f6c", "0x800ca250"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "Brigadier General Bargen."
+en = "Brigadier General Burgan."
 note = "story inplace max=9"
 
 [[entry]]
@@ -10259,7 +10259,7 @@ ptr_addrs = ["0x800ca600", "0x800cf2bc", "0x800cf618"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "that's bad."
+en = "That's bad."
 note = "story inplace max=5"
 
 [[entry]]
@@ -13223,7 +13223,7 @@ ptr_addrs = ["0x800cbec8"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Stop by the shop!"
+en = "Visit my shop!"
 note = "story inplace max=9"
 
 [[entry]]
@@ -13236,7 +13236,7 @@ ptr_addrs = ["0x800cbec4", "0x800ce27c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "New packs are in stock, so"
+en = "New packs!"
 note = "story inplace max=13"
 
 [[entry]]
@@ -13873,7 +13873,7 @@ ptr_addrs = ["0x800cc1f8"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Saber Tiger AT-P"
+en = "Saber Tiger AT P"
 note = "story inplace max=15"
 
 [[entry]]
@@ -17253,7 +17253,7 @@ ptr_addrs = ["0x800cdd38"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Ray Gregg"
+en = "Ray Greck"
 note = "story inplace max=9"
 
 [[entry]]
@@ -17383,7 +17383,7 @@ ptr_addrs = ["0x800cdc50"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Lieutenant Ray Gregg."
+en = "Lieutenant Ray Greck."
 note = "story inplace max=11"
 
 [[entry]]
@@ -17539,7 +17539,7 @@ ptr_addrs = ["0x800ce280"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Stop by the shop later!"
+en = "Drop by later!"
 note = "story inplace max=13"
 
 [[entry]]
@@ -17591,7 +17591,7 @@ ptr_addrs = ["0x800ce15c"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Bardi Garter"
+en = "Baldi Garta"
 note = "story inplace max=11"
 
 [[entry]]
@@ -17851,7 +17851,7 @@ ptr_addrs = ["0x800cdf90"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "I'm Bardi Garter."
+en = "I'm Baldi Garta."
 note = "story inplace max=11"
 
 [[entry]]
@@ -19190,7 +19190,7 @@ ptr_addrs = ["0x800ceef4"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Twin Large Cannon"
+en = "Twin Heavy Cannon"
 note = "story inplace max=11"
 
 [[entry]]
@@ -19450,7 +19450,7 @@ ptr_addrs = ["0x800cf1ac"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "I've stocked new packs!"
+en = "packs for you!"
 note = "story inplace max=11"
 
 [[entry]]
@@ -19463,7 +19463,7 @@ ptr_addrs = ["0x800cf1a8"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "take a look."
+en = "I've got more"
 note = "story inplace max=13"
 
 [[entry]]
@@ -19489,7 +19489,7 @@ ptr_addrs = ["0x800cf15c"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Shield Liger DCSJ"
+en = "Shield Liger DCS-J"
 note = "story inplace max=15"
 
 [[entry]]
@@ -19502,7 +19502,7 @@ ptr_addrs = ["0x800cf120"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Marin Blueger"
+en = "Marin Bluegar"
 note = "story inplace max=11"
 
 [[entry]]
@@ -19515,7 +19515,7 @@ ptr_addrs = ["0x800cf0e4"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Celes Aldwars"
+en = "Ceres Ardoise"
 note = "story inplace max=13"
 
 [[entry]]
@@ -19528,7 +19528,7 @@ ptr_addrs = ["0x800cf094"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "I'm Sergeant Major Marin Blueger."
+en = "I'm Sergeant Major Marin Bluegar."
 note = "story inplace max=15"
 
 [[entry]]
@@ -19554,7 +19554,7 @@ ptr_addrs = ["0x800cf064"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "I'm Lieutenant Celes Aldwars."
+en = "I'm Lieutenant Ceres Ardoise."
 note = "story inplace max=15"
 
 [[entry]]
@@ -19736,7 +19736,7 @@ ptr_addrs = ["0x800cf234"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "We'll choose as we go."
+en = "as the battle unfolds."
 note = "story inplace max=11"
 
 [[entry]]
@@ -19749,7 +19749,7 @@ ptr_addrs = ["0x800cf230"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Depending on the situation, the route"
+en = "we'll choose our route"
 note = "story inplace max=11"
 
 [[entry]]
@@ -19762,7 +19762,7 @@ ptr_addrs = ["0x800cf22c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "We, as a mobile force,"
+en = "As the mobile reserve,"
 note = "story inplace max=13"
 
 [[entry]]
@@ -19775,7 +19775,7 @@ ptr_addrs = ["0x800cf218"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Assemble them and strike!"
+en = "then strike them there!"
 note = "story inplace max=13"
 
 [[entry]]
@@ -19788,7 +19788,7 @@ ptr_addrs = ["0x800cf214"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Send the Imperials northwest of West Europa."
+en = "Draw them to the northwest of West Europa,"
 note = "story inplace max=13"
 
 [[entry]]
@@ -19801,7 +19801,7 @@ ptr_addrs = ["0x800cf200"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Apply pressure from both sides,"
+en = "both North and South Europa."
 note = "story inplace max=15"
 
 [[entry]]
@@ -19814,7 +19814,7 @@ ptr_addrs = ["0x800cf1fc"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "North Europa and South Europa's"
+en = "We'll press the enemy from"
 note = "story inplace max=13"
 
 [[entry]]
@@ -19827,7 +19827,7 @@ ptr_addrs = ["0x800cf1e8"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Now, we enter the final operation."
+en = "The final operation begins now."
 note = "story inplace max=13"
 
 [[entry]]
@@ -19840,7 +19840,7 @@ ptr_addrs = ["0x800cf2dc"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "We'll rush there!"
+en = "in West Europa. Hurry!"
 note = "story inplace max=5"
 
 [[entry]]
@@ -19853,7 +19853,7 @@ ptr_addrs = ["0x800cf2d8"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "To the allied base on the West Europa side"
+en = "Head for our base"
 note = "story inplace max=13"
 
 [[entry]]
@@ -19866,7 +19866,7 @@ ptr_addrs = ["0x800cf2c4"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "The entry route is blocked."
+en = "our route in from West Europa."
 note = "story inplace max=11"
 
 [[entry]]
@@ -19879,7 +19879,7 @@ ptr_addrs = ["0x800cf2c0"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "At this rate, from West Europa"
+en = "They could cut off"
 note = "story inplace max=15"
 
 [[entry]]
@@ -19892,7 +19892,7 @@ ptr_addrs = ["0x800cf290"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Remaining forces flee north."
+en = "The survivors are fleeing north."
 note = "story inplace max=11"
 
 [[entry]]
@@ -19905,7 +19905,7 @@ ptr_addrs = ["0x800cf28c"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Base destruction confirmed."
+en = "The base is down."
 note = "story inplace max=9"
 
 [[entry]]
@@ -19918,7 +19918,7 @@ ptr_addrs = ["0x800cf348"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "We'll advance by the western route."
+en = "western route."
 note = "story inplace max=9"
 
 [[entry]]
@@ -19931,7 +19931,7 @@ ptr_addrs = ["0x800cf344"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Good, we'll continue as is."
+en = "Good. Take the"
 note = "story inplace max=13"
 
 [[entry]]
@@ -19944,7 +19944,7 @@ ptr_addrs = ["0x800cf318"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Enemy Zoids, annihilated."
+en = "All enemy Zoids are down."
 note = "story inplace max=13"
 
 [[entry]]
@@ -19957,7 +19957,7 @@ ptr_addrs = ["0x800cf3d0"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "Defend the base!"
+en = "Hold the base!"
 note = "story inplace max=9"
 
 [[entry]]
@@ -19970,7 +19970,7 @@ ptr_addrs = ["0x800cf3cc"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "They came this way as expected."
+en = "As expected."
 note = "story inplace max=15"
 
 [[entry]]
@@ -19983,7 +19983,7 @@ ptr_addrs = ["0x800cf394"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "It's the enemy's remaining force."
+en = "The rest of the enemy force."
 note = "story inplace max=9"
 
 [[entry]]
@@ -19996,7 +19996,7 @@ ptr_addrs = ["0x800cf390"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "They've come."
+en = "Here they come!"
 note = "story inplace max=5"
 
 [[entry]]
@@ -20022,7 +20022,7 @@ ptr_addrs = ["0x800cf4bc"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "Probably..."
+en = "find a use for it..."
 note = "story inplace max=5"
 
 [[entry]]
@@ -20035,7 +20035,7 @@ ptr_addrs = ["0x800cf4b8"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Well, it's not unusable."
+en = "Well, I'm sure we can"
 note = "story inplace max=13"
 
 [[entry]]
@@ -20048,7 +20048,7 @@ ptr_addrs = ["0x800cf4b4"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "Hm... an underwater type..."
+en = "An aquatic Zoid, eh?"
 note = "story inplace max=9"
 
 [[entry]]
@@ -20061,7 +20061,7 @@ ptr_addrs = ["0x800cf488"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "It's an Ultrasaurus, but..."
+en = "is an Ultrasaurus..."
 note = "story inplace max=13"
 
 [[entry]]
@@ -20074,7 +20074,7 @@ ptr_addrs = ["0x800cf484"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "The Zoid stored inside,"
+en = "the Zoid in storage"
 note = "story inplace max=13"
 
 [[entry]]
@@ -20087,7 +20087,7 @@ ptr_addrs = ["0x800cf480"]
 term = "nul"
 pad = "none"
 orig_w = 4
-en = "Um,"
+en = "Um, sir..."
 note = "story inplace max=5"
 
 [[entry]]
@@ -20100,7 +20100,7 @@ ptr_addrs = ["0x800cf454"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "Let's hurry!"
+en = "unit. Move out!"
 note = "story inplace max=7"
 
 [[entry]]
@@ -20113,7 +20113,7 @@ ptr_addrs = ["0x800cf450"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Good, add that Zoid to the unit."
+en = "Add it to our"
 note = "story inplace max=15"
 
 [[entry]]
@@ -20126,7 +20126,7 @@ ptr_addrs = ["0x800cf424"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "It seems safe."
+en = "looks unharmed, too."
 note = "story inplace max=9"
 
 [[entry]]
@@ -20139,7 +20139,7 @@ ptr_addrs = ["0x800cf420"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "The Zoids stored at the base too"
+en = "The Zoid in storage"
 note = "story inplace max=13"
 
 [[entry]]
@@ -20152,7 +20152,7 @@ ptr_addrs = ["0x800cf40c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "The base damage seems light."
+en = "The base took little damage."
 note = "story inplace max=13"
 
 [[entry]]
@@ -20165,7 +20165,7 @@ ptr_addrs = ["0x800cf620"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "Annihilate them!"
+en = "their main force arrives!"
 note = "story inplace max=9"
 
 [[entry]]
@@ -20178,7 +20178,7 @@ ptr_addrs = ["0x800cf61c"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Before the enemy main force arrives,"
+en = "Wipe them out before"
 note = "story inplace max=11"
 
 [[entry]]

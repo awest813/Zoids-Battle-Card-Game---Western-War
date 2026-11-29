@@ -104,7 +104,7 @@ STORY_OPEN = {
     "TXT-0445": "I'll repay this debt for sure.",
     "TXT-0446": "We're retreating!",
     "TXT-0447": "They're not just all talk.",
-    "TXT-0448": "Coolant Spray Device",
+    "TXT-0448": "Coolant Sprayer",
     "TXT-0449": "No choice. Let's retreat.",
     "TXT-0450": " destroyed",
 }

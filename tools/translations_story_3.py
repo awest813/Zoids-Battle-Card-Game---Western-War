@@ -14,7 +14,7 @@ STORY_3 = {
     "TXT-0761": "they will be reinforced.",
     "TXT-0762": "The defense of the Rob Plain base",
     "TXT-0763": "If our troop movement is discovered,",
-    "TXT-0764": "that's bad.",
+    "TXT-0764": "That's bad.",
     "TXT-0765": "We'll jam their communications.",
     "TXT-0766": "We've been spotted by enemy units.",
     "TXT-0767": "What is it!",

@@ -469,7 +469,7 @@ TXT-0444,story,基地を捨てることになるとは…,0x80014898,1,800c5348,
 TXT-0445,story,この借りは必ず返すぜ。,0x800148b8,1,800c53cc,24,11,I'll repay this debt for sure.
 TXT-0446,story,撤退する！,0x800148d0,1,800c540c,12,5,We're retreating!
 TXT-0447,story,口先だけではないようだ。,0x800148dc,1,800c5408,28,13,They're not just all talk.
-TXT-0448,story,『冷却剤噴霧装置』,0x800148f8,1,800c548c,20,9,Coolant Spray Device
+TXT-0448,story,『冷却剤噴霧装置』,0x800148f8,1,800c548c,20,9,Coolant Sprayer
 TXT-0449,story,やむをえない、撤退しよう。,0x8001490c,3,800c54cc;800c56e0;800c5828,28,13,No choice. Let's retreat.
 TXT-0450,story,　　　の破壊,0x80014928,1,800c5540,16,7, destroyed
 TXT-0451,story,勝利：ゴジュラス　ジ・オーガ,0x80014938,1,800c553c,32,15,Gojulas Ogre
@@ -531,7 +531,7 @@ TXT-0505,story,戦場のカンはにぶっていない,0x80014e10,1,800c6638,28,
 TXT-0506,story,すぐに、体制をたてなおせ！,0x80014e2c,1,800c66d4,28,13,Regroup immediately!
 TXT-0507,story,一時退却！,0x80014e48,1,800c66d0,12,5,Retreat for now!
 TXT-0508,story,勝利：レッドホーンの破壊,0x80014e54,1,800c6710,28,13,Win: Red Horn
-TXT-0509,story,『自己修復強化ユニット』,0x80014e70,1,800c6754,28,13,Self-Repair Booster Unit
+TXT-0509,story,『自己修復強化ユニット』,0x80014e70,1,800c6754,28,13,Self-Repair Unit
 TXT-0510,story,一時退却する！,0x80014e8c,1,800c679c,16,7,Retreat for now!
 TXT-0511,story,ようだな…。,0x80014e9c,1,800c6798,16,7,I see...
 TXT-0512,story,帝国もかなり準備していた,0x80014eac,1,800c6794,28,13,The Empire was well prepared.
@@ -747,7 +747,7 @@ TXT-0718,story,ただし、パイロットは,0x800161cc,3,800ca128;800ca40c;800
 TXT-0719,story,同じように使います。,0x800161e4,3,800ca114;800ca3f8;800cdde4,24,11,Use it the same way.
 TXT-0720,story,フェイズで、カスタムカードと,0x800161fc,3,800ca110;800ca3f4;800cdde0,32,15,"In the phase, Custom Cards and"
 TXT-0721,story,パイロットカードは、カスタム,0x8001621c,3,800ca10c;800ca3f0;800cdddc,32,15,Pilot Cards are used in the Custom Phase
-TXT-0722,story,『バーガン・デイン』,0x8001623c,2,800ca0e0;800ca3c4,24,11,Bargen Dein
+TXT-0722,story,『バーガン・デイン』,0x8001623c,2,800ca0e0;800ca3c4,24,11,Burgan Dane
 TXT-0723,story,パイロット,0x80016254,12,800ca0dc;800ca3c0;800caa74;800caab0;800cbe60;800cdd34;800cdd70;800ce158;800ce194;800ce590;800cf0e0;800cf11c,12,5,Pilot
 TXT-0724,story,『ブラキオス』,0x80016260,2,800ca0a4;800ca388,16,7,Brachios
 TXT-0725,story,以後、よろしく頼む。,0x80016270,2,800ca058;800ca33c,24,11,I look forward to working with you.
@@ -756,13 +756,13 @@ TXT-0727,story,ご命令とあらば。,0x8001629c,2,800ca03c;800ca320,20,9,If y
 TXT-0728,story,もらいたい。,0x800162b0,2,800ca00c;800ca2f0,16,7,under you in this operation.
 TXT-0729,story,元で、作戦に参加して,0x800162c0,2,800ca008;800ca2ec,24,11,I'd like to serve
 TXT-0730,story,今後の話だが…,0x800162d8,2,800c9ff0;800ca2d4,16,7,About the future...
-TXT-0731,story,ところで、バーガン准将。,0x800162e8,2,800c9fec;800ca2d0,28,13,"By the way, Brigadier General Bargen."
+TXT-0731,story,ところで、バーガン准将。,0x800162e8,2,800c9fec;800ca2d0,28,13,"By the way, Brigadier General Burgan."
 TXT-0732,story,基地と呼べるかどうか。,0x80016304,2,800c9fd8;800ca2bc,24,11,Whether you can call it a base.
 TXT-0733,story,あのようなモノ。,0x8001631c,2,800c9fd4;800ca2b8,20,9,That thing.
 TXT-0734,story,順調のようですな。,0x80016330,2,800c9fa4;800ca288,20,9,It seems to be going well.
 TXT-0735,story,共和国の基地を攻略とは、,0x80016344,2,800c9fa0;800ca284,28,13,"To capture a Republic base,"
 TXT-0736,story,おひさしぶりです閣下。,0x80016360,2,800c9f9c;800ca280,24,11,"It's been a while, Your Excellency."
-TXT-0737,story,バーガン准将か。,0x80016378,2,800c9f6c;800ca250,20,9,Brigadier General Bargen.
+TXT-0737,story,バーガン准将か。,0x80016378,2,800c9f6c;800ca250,20,9,Brigadier General Burgan.
 TXT-0738,story,パイロットが到着しています。,0x8001638c,2,800c9f40;800ca224,32,15,The pilot has arrived.
 TXT-0739,story,本国より、ブラキオスおよび,0x800163ac,2,800c9f3c;800ca220,28,13,"From the homeland, Brachios and"
 TXT-0740,story,敵基地の活動停止を確認。,0x800163c8,2,800c9f28;800ca20c,28,13,Enemy base activity has stopped.
@@ -789,7 +789,7 @@ TXT-0760,story,他の部隊と合流するまえに,0x800165ac,1,800ca630,28,13,
 TXT-0761,story,強化されよう。,0x800165c8,1,800ca61c,16,7,they will be reinforced.
 TXT-0762,story,ロブ平野の基地の防衛が,0x800165d8,1,800ca618,24,11,The defense of the Rob Plain base
 TXT-0763,story,部隊の移動が発覚すれば、,0x800165f0,1,800ca614,28,13,"If our troop movement is discovered,"
-TXT-0764,story,まずいな。,0x8001660c,3,800ca600;800cf2bc;800cf618,12,5,that's bad.
+TXT-0764,story,まずいな。,0x8001660c,3,800ca600;800cf2bc;800cf618,12,5,That's bad.
 TXT-0765,story,通信妨害をかけます。,0x80016618,1,800ca5d4,24,11,We'll jam their communications.
 TXT-0766,story,敵の部隊に発見されました。,0x80016630,1,800ca5d0,28,13,We've been spotted by enemy units.
 TXT-0767,story,何事だ！,0x8001664c,1,800ca598,12,5,What is it!
@@ -1017,8 +1017,8 @@ TXT-0981,story,戦闘の準備はできています。,0x80017aa4,1,800cbbc8,28,
 TXT-0982,story,こちらも基地を建設し、,0x80017ac0,1,800cbbc4,24,11,"We'll also build a base here,"
 TXT-0983,story,共和国の最後の拠点だな。,0x80017ad8,1,800cbb98,28,13,It's the Republic's last stronghold.
 TXT-0984,story,あれが、西エウロペの,0x80017af4,1,800cbb94,24,11,That's West Europa's
-TXT-0985,story,お店によってよね！,0x80017b0c,1,800cbec8,20,9,Stop by the shop!
-TXT-0986,story,新しいパックが入荷したから,0x80017b20,2,800cbec4;800ce27c,28,13,"New packs are in stock, so"
+TXT-0985,story,お店によってよね！,0x80017b0c,1,800cbec8,20,9,Visit my shop!
+TXT-0986,story,新しいパックが入荷したから,0x80017b20,2,800cbec4;800ce27c,28,13,New packs!
 TXT-0987,story,掘り出し物。,0x80017b3c,1,800cbeb0,16,7,A rare find.
 TXT-0988,story,掘り出し物よ！,0x80017b4c,1,800cbeac,16,7,It's a rare find!
 TXT-0989,story,『ハンナ・ハンナ』,0x80017b5c,1,800cbe64,20,9,Hanna Hanna
@@ -1067,7 +1067,7 @@ TXT-1028,story,何か原因があるのでは…？,0x80017f10,1,800cc078,28,13,
 TXT-1029,story,こんなところで、群れをつくる,0x80017f2c,1,800cc070,32,15,Forming a pack in a place like this
 TXT-1030,story,野良ゾイドのようだ。,0x80017f4c,1,800cc044,24,11,They seem to be wild Zoids.
 TXT-1031,story,前方にゾイドの群れを確認。,0x80017f64,1,800cc040,28,13,Zoid pack confirmed ahead.
-TXT-1032,story,『セイバータイガーＡＴ・Ｐ』,0x80017f80,1,800cc1f8,32,15,Saber Tiger AT-P
+TXT-1032,story,『セイバータイガーＡＴ・Ｐ』,0x80017f80,1,800cc1f8,32,15,Saber Tiger AT P
 TXT-1033,story,するか。,0x80017fa0,1,800cc1ac,12,5,Shall we?
 TXT-1034,story,補給が追いついたので良しと,0x80017fac,1,800cc1a8,28,13,"The supplies caught up, so it's fine."
 TXT-1035,story,ガイガロスより、ゾイドが,0x80017fc8,1,800cc178,28,13,Zoids have arrived
@@ -1327,7 +1327,7 @@ TXT-1284,story,セイバータイガー１台です。,0x80019798,1,800cda14,28,
 TXT-1285,story,敵機発見。,0x800197b4,1,800cda00,12,5,Enemy unit spotted.
 TXT-1286,story,『シールドライガーＤＣＳ』,0x800197c0,1,800cddb0,28,13,Shield Liger DCS
 TXT-1287,story,『マミ・ブリジット』,0x800197dc,1,800cdd74,24,11,Mami Bridget
-TXT-1288,story,『レイ・グレック』,0x800197f4,1,800cdd38,20,9,Ray Gregg
+TXT-1288,story,『レイ・グレック』,0x800197f4,1,800cdd38,20,9,Ray Greck
 TXT-1289,story,お願いしたい。,0x80019808,1,800cdce8,16,7,I want to ask you.
 TXT-1290,story,２人には建設中の基地防衛を,0x80019818,1,800cdce4,28,13,You two will defend the new base.
 TXT-1291,story,わけではないだろう。,0x80019834,1,800cdcd0,24,11,It's not that.
@@ -1337,7 +1337,7 @@ TXT-1294,story,南エウロペの最北に防衛拠点を,0x80019874,1,800cdcb4,
 TXT-1295,story,これから、われわれは,0x80019894,1,800cdcb0,24,11,"From now on, we"
 TXT-1296,story,よろしくおねがいします。,0x800198ac,1,800cdc84,28,13,Pleased to meet you.
 TXT-1297,story,マミ・ブリジット少尉です。,0x800198c8,1,800cdc80,28,13,Second Lieutenant Mami Bridget.
-TXT-1298,story,レイ・グレック中尉だ。,0x800198e4,1,800cdc50,24,11,Lieutenant Ray Gregg.
+TXT-1298,story,レイ・グレック中尉だ。,0x800198e4,1,800cdc50,24,11,Lieutenant Ray Greck.
 TXT-1299,story,ゾイド１台です。,0x800198fc,1,800cdc24,20,9,One Zoid.
 TXT-1300,story,パイロット２名と,0x80019910,1,800cdc20,20,9,Two pilots and
 TXT-1301,story,増援が到着しています。,0x80019924,2,800cdc0c;800cebc8,24,11,Reinforcements have arrived.
@@ -1349,11 +1349,11 @@ TXT-1306,story,敵ゾイド、高速で離脱。,0x800199a8,1,800cdb98,24,11,"En
 TXT-1307,story,建設中の基地には近づけるな！,0x800199c0,1,800cdeb0,32,15,Keep them away from the new base!
 TXT-1308,story,やはり、きたか。,0x800199e0,1,800cde9c,20,9,"As expected, they came."
 TXT-1309,story,敵機接近。,0x800199f4,1,800cde64,12,5,Enemy approaching.
-TXT-1310,story,後でお店の方によってね！,0x80019a00,1,800ce280,28,13,Stop by the shop later!
+TXT-1310,story,後でお店の方によってね！,0x80019a00,1,800ce280,28,13,Drop by later!
 TXT-1311,story,調子はどう？,0x80019a1c,1,800ce268,16,7,How's it going?
 TXT-1312,story,『ゴルドス』,0x80019a2c,1,800ce1d4,16,7,Gordos
 TXT-1313,story,『トミー・パリス』,0x80019a3c,1,800ce198,20,9,Tommy Paris
-TXT-1314,story,『バルディ・ガータ』,0x80019a50,1,800ce15c,24,11,Bardi Garter
+TXT-1314,story,『バルディ・ガータ』,0x80019a50,1,800ce15c,24,11,Baldi Garta
 TXT-1315,story,良く考えて行動してほしい。,0x80019a68,1,800ce110,28,13,I want you to think carefully and act.
 TXT-1316,story,出撃させることはできなく,0x80019a84,1,800ce0f4,28,13,deploy extra
 TXT-1317,story,今後は、余分なゾイドを,0x80019aa0,1,800ce0f0,24,11,We can't
@@ -1373,7 +1373,7 @@ TXT-1330,story,力になれるはずだ。,0x80019bec,1,800cdfdc,20,9,I should b
 TXT-1331,story,どこぞの筋肉バカよりは,0x80019c00,1,800cdfd8,24,11,Better than some muscle-headed fool.
 TXT-1332,story,トミー・パリス大尉だ。,0x80019c18,1,800cdfc0,24,11,I'm Captain Tommy Paris.
 TXT-1333,story,よろしくたのむぜ。,0x80019c30,1,800cdf94,20,9,Nice to meet you.
-TXT-1334,story,バルディ・ガータだ。,0x80019c44,1,800cdf90,24,11,I'm Bardi Garter.
+TXT-1334,story,バルディ・ガータだ。,0x80019c44,1,800cdf90,24,11,I'm Baldi Garta.
 TXT-1335,story,よぉ、オレ様の名は,0x80019c5c,1,800cdf8c,20,9,"Yo, my name is"
 TXT-1336,story,パイロット２名とゾイド１台,0x80019c70,1,800cdf5c,28,13,Two pilots and one Zoid
 TXT-1337,story,新たに増援が到着しています。,0x80019c8c,1,800cdf48,32,15,New reinforcements have arrived.
@@ -1476,7 +1476,7 @@ TXT-1432,story,この前の借りを返させて,0x8001a58c,1,800ced40,24,11,Let
 TXT-1433,story,ひさしぶり…というべきか。,0x8001a5a4,1,800ced2c,28,13,"It's been a while, hasn't it?"
 TXT-1434,story,む、あの部隊は…。,0x8001a5c0,1,800ced00,20,9,"Hm, that unit is..."
 TXT-1435,story,敵部隊と遭遇しました。,0x8001a5d4,1,800cecd4,24,11,Enemy unit encountered.
-TXT-1436,story,『ニ連大型キャノン』,0x8001a5ec,1,800ceef4,24,11,Twin Large Cannon
+TXT-1436,story,『ニ連大型キャノン』,0x8001a5ec,1,800ceef4,24,11,Twin Heavy Cannon
 TXT-1437,story,ってことだな。,0x8001a604,1,800ceea8,16,7,for my Gordos or Mammoth!
 TXT-1438,story,オレのゴルドスかマンモス向き,0x8001a614,1,800ceea4,32,15,Then it's just the thing
 TXT-1439,story,がはははは。,0x8001a634,1,800ceea0,16,7,Hahahaha.
@@ -1496,15 +1496,15 @@ TXT-1452,story,デスザウラーが出撃する前に,0x8001a778,1,800cef80,28,
 TXT-1453,story,入っているという情報です。,0x8001a794,1,800cef54,28,13,the Death Saurer is powering up.
 TXT-1454,story,デスザウラーが起動準備に,0x8001a7b0,1,800cef50,28,13,Intelligence reports that
 TXT-1455,story,ブロント平地の敵基地を確認,0x8001a7cc,1,800cef38,28,13,We found their
-TXT-1456,story,入荷しといたからねっ！,0x8001a7e8,1,800cf1ac,24,11,I've stocked new packs!
-TXT-1457,story,ために、また新しいパックを,0x8001a800,1,800cf1a8,28,13,take a look.
+TXT-1456,story,入荷しといたからねっ！,0x8001a7e8,1,800cf1ac,24,11,packs for you!
+TXT-1457,story,ために、また新しいパックを,0x8001a800,1,800cf1a8,28,13,I've got more
 TXT-1458,story,ずいぶん活躍してるじゃない！,0x8001a81c,1,800cf190,32,15,You've been doing great!
-TXT-1459,story,『シールドライガーＤＣＳＪ』,0x8001a83c,1,800cf15c,32,15,Shield Liger DCSJ
-TXT-1460,story,『マリン・ブルーガー』,0x8001a85c,1,800cf120,24,11,Marin Blueger
-TXT-1461,story,『セレス・アルドワーズ』,0x8001a874,1,800cf0e4,28,13,Celes Aldwars
-TXT-1462,story,マリン・ブルーガー曹長です。,0x8001a890,1,800cf094,32,15,I'm Sergeant Major Marin Blueger.
+TXT-1459,story,『シールドライガーＤＣＳＪ』,0x8001a83c,1,800cf15c,32,15,Shield Liger DCS-J
+TXT-1460,story,『マリン・ブルーガー』,0x8001a85c,1,800cf120,24,11,Marin Bluegar
+TXT-1461,story,『セレス・アルドワーズ』,0x8001a874,1,800cf0e4,28,13,Ceres Ardoise
+TXT-1462,story,マリン・ブルーガー曹長です。,0x8001a890,1,800cf094,32,15,I'm Sergeant Major Marin Bluegar.
 TXT-1463,story,よろしくな。,0x8001a8b0,1,800cf068,16,7,Nice to meet you.
-TXT-1464,story,セレス・アルドワーズ中尉だ。,0x8001a8c0,1,800cf064,32,15,I'm Lieutenant Celes Aldwars.
+TXT-1464,story,セレス・アルドワーズ中尉だ。,0x8001a8c0,1,800cf064,32,15,I'm Lieutenant Ceres Ardoise.
 TXT-1465,story,フッ…。,0x8001a8e0,1,800cf060,12,5,Hmph...
 TXT-1466,story,向けて、パイロットとゾイドが,0x8001a8ec,1,800cf030,32,15,for the final operation
 TXT-1467,story,西エウロペの最終作戦に,0x8001a90c,1,800cf02c,24,11,Pilots and Zoids have arrived
@@ -1518,41 +1518,41 @@ TXT-1474,story,退却した。,0x8001a9ac,1,800cefc8,12,5,withdrawn from North E
 TXT-1475,story,これで、北エウロペの帝国軍も,0x8001a9b8,1,800cefc4,32,15,The Imperial forces have
 TXT-1476,story,南の入り口にある基地を,0x8001a9d8,1,800cf24c,24,11,at the southern entrance
 TXT-1477,story,まずは、この西エウロペの,0x8001a9f0,1,800cf248,28,13,"First, we'll take the base"
-TXT-1478,story,選んでゆくことになる。,0x8001aa0c,1,800cf234,24,11,We'll choose as we go.
-TXT-1479,story,状況に応じてルートを,0x8001aa24,1,800cf230,24,11,"Depending on the situation, the route"
-TXT-1480,story,われわれは、遊軍として、,0x8001aa3c,1,800cf22c,28,13,"We, as a mobile force,"
-TXT-1481,story,集結させて、これをたたく！,0x8001aa58,1,800cf218,28,13,Assemble them and strike!
-TXT-1482,story,帝国軍を西エウロペの北西へ,0x8001aa74,1,800cf214,28,13,Send the Imperials northwest of West Europa.
-TXT-1483,story,両サイドからゆさぶりをかけ、,0x8001aa90,1,800cf200,32,15,"Apply pressure from both sides,"
-TXT-1484,story,北エウロペ、南エウロペの,0x8001aab0,1,800cf1fc,28,13,North Europa and South Europa's
-TXT-1485,story,これより、最終作戦に入る。,0x8001aacc,1,800cf1e8,28,13,"Now, we enter the final operation."
-TXT-1486,story,急行する！,0x8001aae8,1,800cf2dc,12,5,We'll rush there!
-TXT-1487,story,西エウロペ側の味方基地に,0x8001aaf4,1,800cf2d8,28,13,To the allied base on the West Europa side
-TXT-1488,story,進入経路をふさがれる。,0x8001ab10,1,800cf2c4,24,11,The entry route is blocked.
-TXT-1489,story,この分では、西エウロペからの,0x8001ab28,1,800cf2c0,32,15,"At this rate, from West Europa"
-TXT-1490,story,残存兵力は北方に逃走。,0x8001ab48,1,800cf290,24,11,Remaining forces flee north.
-TXT-1491,story,基地の破壊を確認。,0x8001ab60,1,800cf28c,20,9,Base destruction confirmed.
-TXT-1492,story,西側ルートで進む。,0x8001ab74,1,800cf348,20,9,We'll advance by the western route.
-TXT-1493,story,よし、われわれは、このまま,0x8001ab88,1,800cf344,28,13,"Good, we'll continue as is."
-TXT-1494,story,敵ゾイド、全滅しました。,0x8001aba4,1,800cf318,28,13,"Enemy Zoids, annihilated."
-TXT-1495,story,基地を守るんだ！,0x8001abc0,1,800cf3d0,20,9,Defend the base!
-TXT-1496,story,思ったとおりこっちに来たか。,0x8001abd4,1,800cf3cc,32,15,They came this way as expected.
-TXT-1497,story,敵の残存兵力です。,0x8001abf4,1,800cf394,20,9,It's the enemy's remaining force.
-TXT-1498,story,来ました。,0x8001ac08,1,800cf390,12,5,They've come.
+TXT-1478,story,選んでゆくことになる。,0x8001aa0c,1,800cf234,24,11,as the battle unfolds.
+TXT-1479,story,状況に応じてルートを,0x8001aa24,1,800cf230,24,11,we'll choose our route
+TXT-1480,story,われわれは、遊軍として、,0x8001aa3c,1,800cf22c,28,13,"As the mobile reserve,"
+TXT-1481,story,集結させて、これをたたく！,0x8001aa58,1,800cf218,28,13,then strike them there!
+TXT-1482,story,帝国軍を西エウロペの北西へ,0x8001aa74,1,800cf214,28,13,"Draw them to the northwest of West Europa,"
+TXT-1483,story,両サイドからゆさぶりをかけ、,0x8001aa90,1,800cf200,32,15,both North and South Europa.
+TXT-1484,story,北エウロペ、南エウロペの,0x8001aab0,1,800cf1fc,28,13,We'll press the enemy from
+TXT-1485,story,これより、最終作戦に入る。,0x8001aacc,1,800cf1e8,28,13,The final operation begins now.
+TXT-1486,story,急行する！,0x8001aae8,1,800cf2dc,12,5,in West Europa. Hurry!
+TXT-1487,story,西エウロペ側の味方基地に,0x8001aaf4,1,800cf2d8,28,13,Head for our base
+TXT-1488,story,進入経路をふさがれる。,0x8001ab10,1,800cf2c4,24,11,our route in from West Europa.
+TXT-1489,story,この分では、西エウロペからの,0x8001ab28,1,800cf2c0,32,15,They could cut off
+TXT-1490,story,残存兵力は北方に逃走。,0x8001ab48,1,800cf290,24,11,The survivors are fleeing north.
+TXT-1491,story,基地の破壊を確認。,0x8001ab60,1,800cf28c,20,9,The base is down.
+TXT-1492,story,西側ルートで進む。,0x8001ab74,1,800cf348,20,9,western route.
+TXT-1493,story,よし、われわれは、このまま,0x8001ab88,1,800cf344,28,13,Good. Take the
+TXT-1494,story,敵ゾイド、全滅しました。,0x8001aba4,1,800cf318,28,13,All enemy Zoids are down.
+TXT-1495,story,基地を守るんだ！,0x8001abc0,1,800cf3d0,20,9,Hold the base!
+TXT-1496,story,思ったとおりこっちに来たか。,0x8001abd4,1,800cf3cc,32,15,As expected.
+TXT-1497,story,敵の残存兵力です。,0x8001abf4,1,800cf394,20,9,The rest of the enemy force.
+TXT-1498,story,来ました。,0x8001ac08,1,800cf390,12,5,Here they come!
 TXT-1499,story,『ウルトラザウルス・Ｋ』,0x8001ac14,2,800cf508;800cf6e0,28,13,Ultrasaurus K
-TXT-1500,story,だろう…。,0x8001ac30,1,800cf4bc,12,5,Probably...
-TXT-1501,story,まぁ、使えないことも無い,0x8001ac3c,1,800cf4b8,28,13,"Well, it's not unusable."
-TXT-1502,story,む…水中用か…。,0x8001ac58,1,800cf4b4,20,9,Hm... an underwater type...
-TXT-1503,story,ウルトラザウルスですが…。,0x8001ac6c,1,800cf488,28,13,"It's an Ultrasaurus, but..."
-TXT-1504,story,格納してあったゾイドは、,0x8001ac88,1,800cf484,28,13,"The Zoid stored inside,"
-TXT-1505,story,あのー、,0x8001aca4,1,800cf480,12,5,"Um,"
-TXT-1506,story,先を急ぐぞ！,0x8001acb0,1,800cf454,16,7,Let's hurry!
-TXT-1507,story,よし、そのゾイドも部隊に加え,0x8001acc0,1,800cf450,32,15,"Good, add that Zoid to the unit."
-TXT-1508,story,無事のようです。,0x8001ace0,1,800cf424,20,9,It seems safe.
-TXT-1509,story,基地に格納していたゾイドも,0x8001acf4,1,800cf420,28,13,The Zoids stored at the base too
-TXT-1510,story,基地の損傷は軽いようです。,0x8001ad10,1,800cf40c,28,13,The base damage seems light.
-TXT-1511,story,全滅させるんだ！,0x8001ad2c,1,800cf620,20,9,Annihilate them!
-TXT-1512,story,敵の本隊が来る前に、,0x8001ad40,1,800cf61c,24,11,"Before the enemy main force arrives,"
+TXT-1500,story,だろう…。,0x8001ac30,1,800cf4bc,12,5,find a use for it...
+TXT-1501,story,まぁ、使えないことも無い,0x8001ac3c,1,800cf4b8,28,13,"Well, I'm sure we can"
+TXT-1502,story,む…水中用か…。,0x8001ac58,1,800cf4b4,20,9,"An aquatic Zoid, eh?"
+TXT-1503,story,ウルトラザウルスですが…。,0x8001ac6c,1,800cf488,28,13,is an Ultrasaurus...
+TXT-1504,story,格納してあったゾイドは、,0x8001ac88,1,800cf484,28,13,the Zoid in storage
+TXT-1505,story,あのー、,0x8001aca4,1,800cf480,12,5,"Um, sir..."
+TXT-1506,story,先を急ぐぞ！,0x8001acb0,1,800cf454,16,7,unit. Move out!
+TXT-1507,story,よし、そのゾイドも部隊に加え,0x8001acc0,1,800cf450,32,15,Add it to our
+TXT-1508,story,無事のようです。,0x8001ace0,1,800cf424,20,9,"looks unharmed, too."
+TXT-1509,story,基地に格納していたゾイドも,0x8001acf4,1,800cf420,28,13,The Zoid in storage
+TXT-1510,story,基地の損傷は軽いようです。,0x8001ad10,1,800cf40c,28,13,The base took little damage.
+TXT-1511,story,全滅させるんだ！,0x8001ad2c,1,800cf620,20,9,their main force arrives!
+TXT-1512,story,敵の本隊が来る前に、,0x8001ad40,1,800cf61c,24,11,Wipe them out before
 TXT-1513,story,敵の偵察部隊です。,0x8001ad58,1,800cf5ec,20,9,It's an enemy scout unit.
 TXT-1514,story,現在、調整中です。,0x8001ad6c,1,800cf57c,20,9,It's currently under adjustment.
 TXT-1515,story,順調に進んでいるか？,0x8001ad80,1,800cf550,24,11,Is it going smoothly?

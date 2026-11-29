@@ -70,7 +70,7 @@ STORY_7 = {
     "TXT-1433": "It's been a while, hasn't it?",
     "TXT-1434": "Hm, that unit is...",
     "TXT-1435": "Enemy unit encountered.",
-    "TXT-1436": "Twin Large Cannon",
+    "TXT-1436": "Twin Heavy Cannon",
     "TXT-1437": "for my Gordos or Mammoth!",
     "TXT-1438": "Then it's just the thing",
     "TXT-1439": "Hahahaha.",

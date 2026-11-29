@@ -59,7 +59,7 @@ STORY_1 = {
     "TXT-0506": "Regroup immediately!",
     "TXT-0507": "Retreat for now!",
     "TXT-0508": "Victory: Destroy the Red Horn",
-    "TXT-0509": "Self-Repair Booster Unit",
+    "TXT-0509": "Self-Repair Unit",
     "TXT-0510": "Retreat for now!",
     "TXT-0511": "I see...",
     "TXT-0512": "The Empire was well prepared.",
