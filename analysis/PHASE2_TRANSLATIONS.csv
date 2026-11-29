@@ -1674,7 +1674,7 @@ TXT-1672,ui,P0,inplace,00c478,0x8001bc78,800d0c9c,32,15,敵ゾイドを選択し
 TXT-1673,ui,P0,inplace,00c498,0x8001bc98,800d0c98,28,13,カスタムカードを取り外す,Pick an enemy,13,yes,draft,table-driven; use pointer redirection
 TXT-1674,ui,P0,inplace,00c4b4,0x8001bcb4,800d0d84,28,13,カードが３枚配布されます。,3 cards are dealt.,18,no,draft,table-driven; use pointer redirection
 TXT-1675,ui,P0,inplace,00c4d0,0x8001bcd0,800d0de8,24,11,修復させる味方ゾイドを,Choose an ally,14,no,draft,table-driven; use pointer redirection
-TXT-1676,ui,P0,inplace,00c4e8,0x8001bce8,800d0e28,28,13,もう１機分回復できます。,One more Zoid can recover.,26,no,draft,table-driven; use pointer redirection
+TXT-1676,ui,P0,inplace,00c4e8,0x8001bce8,800d0e28,28,13,もう１機分回復できます。,Repair another,14,no,draft,table-driven; use pointer redirection
 TXT-1677,ui,P0,inplace,00c504,0x8001bd04,800d0e90,28,13,バリケードを設置するマスを,Pick a tile,11,yes,draft,table-driven; use pointer redirection
 TXT-1678,ui,P0,inplace,00c520,0x8001bd20,800d0ef8,24,11,除去するバリケードを,Remove which,12,no,draft,table-driven; use pointer redirection
 TXT-1679,ui,P0,inplace,00c538,0x8001bd38,800d0f68,20,9,＋１されました。,this turn.,10,no,draft,table-driven; use pointer redirection
@@ -1691,7 +1691,7 @@ TXT-1689,ui,P0,inplace,00c624,0x8001be24,800d10f8,20,9,無効化しました。,
 TXT-1690,ui,P0,inplace,00c638,0x8001be38,800d10f4,12,5,『α』を,α,1,yes,draft,table-driven; use pointer redirection
 TXT-1691,ui,P0,inplace,00c644,0x8001be44,800d10f0,16,7,『保安部隊』で,Security Unit!,14,no,draft,table-driven; use pointer redirection
 TXT-1692,ui,P0,inplace,00c654,0x8001be54,800d115c,28,13,手札に戻すイベントカードを,Return an,9,yes,draft,table-driven; use pointer redirection
-TXT-1693,ui,P0,inplace,00c670,0x8001be70,800d120c,28,13,『最後の一撃』のカードを,Final Blow.,11,yes,draft,table-driven; use pointer redirection
+TXT-1693,ui,P0,inplace,00c670,0x8001be70,800d120c,28,13,『最後の一撃』のカードを,Play Final,10,yes,draft,table-driven; use pointer redirection
 TXT-1694,ui,P0,inplace,00c68c,0x8001be8c,800d1208,32,15,味方ゾイドが撃破されました。,Ally defeated.,14,yes,draft,table-driven; use pointer redirection
 TXT-1695,ui,P0,inplace,00c6ac,0x8001beac,800d127c,12,5,ください。,your base.,10,no,draft,table-driven; use pointer redirection
 TXT-1696,ui,P0,inplace,00c6b8,0x8001beb8,800d1278,24,11,味方ゾイドを選択して,to defend,9,yes,draft,table-driven; use pointer redirection
@@ -1723,11 +1723,11 @@ TXT-1721,ui,P0,inplace,00c93c,0x8001c13c,800d1798,20,9,選択してください,
 TXT-1722,ui,P0,inplace,00c950,0x8001c150,800d1794,28,13,向きを変更する味方ゾイドを,Choose an ally,14,no,draft,table-driven; use pointer redirection
 TXT-1723,ui,P0,inplace,00c96c,0x8001c16c,800d17d8,28,13,の向きが変更されました。,turned.,7,yes,draft,table-driven; use pointer redirection
 TXT-1724,ui,P0,inplace,00c988,0x8001c188,800d183c,28,13,敵に『スパイ』のカードを,The enemy,9,yes,draft,table-driven; use pointer redirection
-TXT-1725,ui,P0,inplace,00c9a4,0x8001c1a4,800d187c,28,13,『二重スパイ』のカードを,Double Agent.,13,yes,draft,table-driven; use pointer redirection
+TXT-1725,ui,P0,inplace,00c9a4,0x8001c1a4,800d187c,28,13,『二重スパイ』のカードを,Play Double,11,yes,draft,table-driven; use pointer redirection
 TXT-1726,ui,P0,inplace,00c9c0,0x8001c1c0,800d18c0,16,7,発動しました。,took effect.,12,no,draft,table-driven; use pointer redirection
 TXT-1727,ui,P0,inplace,00c9d0,0x8001c1d0,800d18bc,24,11,『二重スパイ』の効果が,Double Agent,12,no,draft,table-driven; use pointer redirection
 TXT-1728,ui,P0,inplace,00c9e8,0x8001c1e8,800d19ac,24,11,ミサイルの着弾地点を,Choose the,10,yes,draft,table-driven; use pointer redirection
-TXT-1729,ui,P0,inplace,00ca00,0x8001c200,800d19ec,24,11,ミサイルの着弾地点は,Missile target,14,no,draft,table-driven; use pointer redirection
+TXT-1729,ui,P0,inplace,00ca00,0x8001c200,800d19ec,24,11,ミサイルの着弾地点は,Fire a missile,14,no,draft,table-driven; use pointer redirection
 TXT-1730,ui,P0,inplace,00ca18,0x8001c218,800d1a80,20,9,ＨＰが回復します。,per pip rolled.,15,no,draft,table-driven; use pointer redirection
 TXT-1731,ui,P0,inplace,00ca2c,0x8001c22c,800d1a7c,28,13,ダイス目×１００ポイントの,Heal 100 HP,11,yes,draft,table-driven; use pointer redirection
 TXT-1732,ui,P0,inplace,00ca48,0x8001c248,800d1aec,28,13,攻撃や反撃が行えません。,until next turn.,16,no,draft,table-driven; use pointer redirection

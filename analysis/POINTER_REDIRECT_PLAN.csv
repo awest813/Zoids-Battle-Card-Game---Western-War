@@ -1689,9 +1689,13 @@ TXT-1645,ui,よろしいですか？,0x8001ba10,1,800d06a8,20,9,enemy act?
 TXT-1646,ui,敵軍の行動へ移行しても,0x8001ba24,1,800d06a4,24,11,and let the
 TXT-1647,ui,自軍の行動を終了させ、,0x8001ba3c,1,800d06a0,24,11,End your turn
 TXT-1648,ui,を装備しました。,0x8001ba54,1,800d06e8,20,9, equipped.
-TXT-1649,ui,こちらでよろしいですか？,0x8001ba68,2,800d0724;800d19f0,28,13,Is this okay?
+TXT-1649,ui,こちらでよろしいですか？,0x8001ba68,1,800d0724,28,13,Is this okay?
+TXT-1649,ui,こちらでよろしいですか？,0x8001ba68,1,800d19f0,28,13,at this tile?
 TXT-1650,ui,カードを使用しますか？,0x8001ba84,1,800d0760,24,11,Use a card?
-TXT-1651,ui,使用しますか？,0x8001ba9c,4,800d079c;800d0e2c;800d1210;800d1880,16,7,Use it?
+TXT-1651,ui,使用しますか？,0x8001ba9c,1,800d079c,16,7,Use it?
+TXT-1651,ui,使用しますか？,0x8001ba9c,1,800d0e2c,16,7,Zoid?
+TXT-1651,ui,使用しますか？,0x8001ba9c,1,800d1210,16,7,Blow?
+TXT-1651,ui,使用しますか？,0x8001ba9c,1,800d1880,16,7,Agent?
 TXT-1652,ui,選択してください。,0x8001baac,1,800d0804,20,9,to move.
 TXT-1652,ui,選択してください。,0x8001baac,1,800d08d4,20,9,to move.
 TXT-1652,ui,選択してください。,0x8001baac,1,800d097c,20,9,Custom card to your hand.
@@ -1745,7 +1749,7 @@ TXT-1673,ui,カスタムカードを取り外す,0x8001bc98,1,800d0c98,28,13,Pic
 TXT-1673,ui,カスタムカードを取り外す,0x8001bc98,1,800d1548,28,13,Remove a
 TXT-1674,ui,カードが３枚配布されます。,0x8001bcb4,1,800d0d84,28,13,3 cards are dealt.
 TXT-1675,ui,修復させる味方ゾイドを,0x8001bcd0,2,800d0de8;800d1e34,24,11,Choose an ally
-TXT-1676,ui,もう１機分回復できます。,0x8001bce8,1,800d0e28,28,13,One more Zoid can recover.
+TXT-1676,ui,もう１機分回復できます。,0x8001bce8,1,800d0e28,28,13,Repair another
 TXT-1677,ui,バリケードを設置するマスを,0x8001bd04,1,800d0e90,28,13,Pick a tile
 TXT-1678,ui,除去するバリケードを,0x8001bd20,1,800d0ef8,24,11,Remove which
 TXT-1679,ui,＋１されました。,0x8001bd38,1,800d0f68,20,9,this turn.
@@ -1763,7 +1767,7 @@ TXT-1689,ui,無効化しました。,0x8001be24,1,800d10f8,20,9,was canceled.
 TXT-1690,ui,『α』を,0x8001be38,5,800d10f4;800d1b50;800d1bb8;800d2080;800d2308,12,5,α
 TXT-1691,ui,『保安部隊』で,0x8001be44,1,800d10f0,16,7,Security Unit!
 TXT-1692,ui,手札に戻すイベントカードを,0x8001be54,1,800d115c,28,13,Return an
-TXT-1693,ui,『最後の一撃』のカードを,0x8001be70,1,800d120c,28,13,Final Blow.
+TXT-1693,ui,『最後の一撃』のカードを,0x8001be70,1,800d120c,28,13,Play Final
 TXT-1694,ui,味方ゾイドが撃破されました。,0x8001be8c,1,800d1208,32,15,Ally defeated.
 TXT-1695,ui,ください。,0x8001beac,1,800d127c,12,5,your base.
 TXT-1695,ui,ください。,0x8001beac,1,800d1f40,12,5,press Start.
@@ -1798,11 +1802,11 @@ TXT-1721,ui,選択してください,0x8001c13c,1,800d1798,20,9,to turn.
 TXT-1722,ui,向きを変更する味方ゾイドを,0x8001c150,1,800d1794,28,13,Choose an ally
 TXT-1723,ui,の向きが変更されました。,0x8001c16c,1,800d17d8,28,13,turned.
 TXT-1724,ui,敵に『スパイ』のカードを,0x8001c188,1,800d183c,28,13,The enemy
-TXT-1725,ui,『二重スパイ』のカードを,0x8001c1a4,1,800d187c,28,13,Double Agent.
+TXT-1725,ui,『二重スパイ』のカードを,0x8001c1a4,1,800d187c,28,13,Play Double
 TXT-1726,ui,発動しました。,0x8001c1c0,1,800d18c0,16,7,took effect.
 TXT-1727,ui,『二重スパイ』の効果が,0x8001c1d0,1,800d18bc,24,11,Double Agent
 TXT-1728,ui,ミサイルの着弾地点を,0x8001c1e8,1,800d19ac,24,11,Choose the
-TXT-1729,ui,ミサイルの着弾地点は,0x8001c200,1,800d19ec,24,11,Missile target
+TXT-1729,ui,ミサイルの着弾地点は,0x8001c200,1,800d19ec,24,11,Fire a missile
 TXT-1730,ui,ＨＰが回復します。,0x8001c218,1,800d1a80,20,9,per pip rolled.
 TXT-1731,ui,ダイス目×１００ポイントの,0x8001c22c,1,800d1a7c,28,13,Heal 100 HP
 TXT-1732,ui,攻撃や反撃が行えません。,0x8001c248,1,800d1aec,28,13,until next turn.

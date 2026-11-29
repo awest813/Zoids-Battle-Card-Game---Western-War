@@ -21955,11 +21955,24 @@ src_jp = "こちらでよろしいですか？"
 src_addr = 0x8001ba68
 record_addr = 0x8001ba68
 ptr_addr = 0x800d0724
-ptr_addrs = ["0x800d0724", "0x800d19f0"]
+ptr_addrs = ["0x800d0724"]
 term = "nul"
 pad = "none"
 orig_w = 12
 en = "Is this okay?"
+note = "ui inplace max=13"
+
+[[entry]]
+src_hex = "82b182bf82e782c582e682eb82b582a282c582b782a98148"
+src_jp = "こちらでよろしいですか？"
+src_addr = 0x8001ba68
+record_addr = 0x8001ba68
+ptr_addr = 0x800d19f0
+ptr_addrs = ["0x800d19f0"]
+term = "nul"
+pad = "none"
+orig_w = 12
+en = "at this tile?"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -21981,11 +21994,50 @@ src_jp = "使用しますか？"
 src_addr = 0x8001ba9c
 record_addr = 0x8001ba9c
 ptr_addr = 0x800d079c
-ptr_addrs = ["0x800d079c", "0x800d0e2c", "0x800d1210", "0x800d1880"]
+ptr_addrs = ["0x800d079c"]
 term = "nul"
 pad = "none"
 orig_w = 7
 en = "Use it?"
+note = "ui inplace max=7"
+
+[[entry]]
+src_hex = "8e67977082b582dc82b782a98148"
+src_jp = "使用しますか？"
+src_addr = 0x8001ba9c
+record_addr = 0x8001ba9c
+ptr_addr = 0x800d0e2c
+ptr_addrs = ["0x800d0e2c"]
+term = "nul"
+pad = "none"
+orig_w = 7
+en = "Zoid?"
+note = "ui inplace max=7"
+
+[[entry]]
+src_hex = "8e67977082b582dc82b782a98148"
+src_jp = "使用しますか？"
+src_addr = 0x8001ba9c
+record_addr = 0x8001ba9c
+ptr_addr = 0x800d1210
+ptr_addrs = ["0x800d1210"]
+term = "nul"
+pad = "none"
+orig_w = 7
+en = "Blow?"
+note = "ui inplace max=7"
+
+[[entry]]
+src_hex = "8e67977082b582dc82b782a98148"
+src_jp = "使用しますか？"
+src_addr = 0x8001ba9c
+record_addr = 0x8001ba9c
+ptr_addr = 0x800d1880
+ptr_addrs = ["0x800d1880"]
+term = "nul"
+pad = "none"
+orig_w = 7
+en = "Agent?"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -22687,7 +22739,7 @@ ptr_addrs = ["0x800d0e28"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "One more Zoid can recover."
+en = "Repair another"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22921,7 +22973,7 @@ ptr_addrs = ["0x800d120c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Final Blow."
+en = "Play Final"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23376,7 +23428,7 @@ ptr_addrs = ["0x800d187c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Double Agent."
+en = "Play Double"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23428,7 +23480,7 @@ ptr_addrs = ["0x800d19ec"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Missile target"
+en = "Fire a missile"
 note = "ui inplace max=11"
 
 [[entry]]

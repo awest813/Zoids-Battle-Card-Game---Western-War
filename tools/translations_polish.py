@@ -93,6 +93,13 @@ STORY_SLOT_ENDINGS = {
 
 # Shared Japanese targeting instructions take different endings in English.
 TARGET_SLOT_TEXT = {
+    "TXT-1649": {0x800D0724: "Is this okay?", 0x800D19F0: "at this tile?"},
+    "TXT-1651": {
+        0x800D079C: "Use it?",
+        0x800D0E2C: "Zoid?",
+        0x800D1210: "Blow?",
+        0x800D1880: "Agent?",
+    },
     "TXT-1686": {
         0x800D1078: "was used.",
         0x800D1840: "played Spy.",

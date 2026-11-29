@@ -1674,7 +1674,7 @@ TXT-1672,00c478,8001bc78,29,14,ui,inplace,1,800d0c9c,32,15,31,P0,translated,敵�
 TXT-1673,00c498,8001bc98,25,12,ui,inplace,2,800d0c98,28,13,27,P0,translated,カスタムカードを取り外す,Pick an enemy,2 pointer(s); pointer redirection
 TXT-1674,00c4b4,8001bcb4,27,13,ui,inplace,1,800d0d84,28,13,27,P0,translated,カードが３枚配布されます。,3 cards are dealt.,1 pointer(s); pointer redirection
 TXT-1675,00c4d0,8001bcd0,23,11,ui,inplace,2,800d0de8,24,11,23,P0,translated,修復させる味方ゾイドを,Choose an ally,2 pointer(s); pointer redirection
-TXT-1676,00c4e8,8001bce8,25,12,ui,inplace,1,800d0e28,28,13,27,P0,translated,もう１機分回復できます。,One more Zoid can recover.,1 pointer(s); pointer redirection
+TXT-1676,00c4e8,8001bce8,25,12,ui,inplace,1,800d0e28,28,13,27,P0,translated,もう１機分回復できます。,Repair another,1 pointer(s); pointer redirection
 TXT-1677,00c504,8001bd04,27,13,ui,inplace,1,800d0e90,28,13,27,P0,translated,バリケードを設置するマスを,Pick a tile,1 pointer(s); pointer redirection
 TXT-1678,00c520,8001bd20,21,10,ui,inplace,1,800d0ef8,24,11,23,P0,translated,除去するバリケードを,Remove which,1 pointer(s); pointer redirection
 TXT-1679,00c538,8001bd38,17,8,ui,inplace,1,800d0f68,20,9,19,P0,translated,＋１されました。,this turn.,1 pointer(s); pointer redirection
@@ -1691,7 +1691,7 @@ TXT-1689,00c624,8001be24,17,8,ui,inplace,1,800d10f8,20,9,19,P0,translated,無効
 TXT-1690,00c638,8001be38,9,4,ui,inplace,5,800d10f4,12,5,11,P0,translated,『α』を,α,5 pointer(s); pointer redirection
 TXT-1691,00c644,8001be44,15,7,ui,inplace,1,800d10f0,16,7,15,P0,translated,『保安部隊』で,Security Unit!,1 pointer(s); pointer redirection
 TXT-1692,00c654,8001be54,27,13,ui,inplace,1,800d115c,28,13,27,P0,translated,手札に戻すイベントカードを,Return an,1 pointer(s); pointer redirection
-TXT-1693,00c670,8001be70,25,12,ui,inplace,1,800d120c,28,13,27,P0,translated,『最後の一撃』のカードを,Final Blow.,1 pointer(s); pointer redirection
+TXT-1693,00c670,8001be70,25,12,ui,inplace,1,800d120c,28,13,27,P0,translated,『最後の一撃』のカードを,Play Final,1 pointer(s); pointer redirection
 TXT-1694,00c68c,8001be8c,29,14,ui,inplace,1,800d1208,32,15,31,P0,translated,味方ゾイドが撃破されました。,Ally defeated.,1 pointer(s); pointer redirection
 TXT-1695,00c6ac,8001beac,11,5,ui,inplace,2,800d127c,12,5,11,P0,translated,ください。,your base.,2 pointer(s); pointer redirection
 TXT-1696,00c6b8,8001beb8,21,10,ui,inplace,1,800d1278,24,11,23,P0,translated,味方ゾイドを選択して,to defend,1 pointer(s); pointer redirection
@@ -1723,11 +1723,11 @@ TXT-1721,00c93c,8001c13c,17,8,ui,inplace,1,800d1798,20,9,19,P0,translated,選択
 TXT-1722,00c950,8001c150,27,13,ui,inplace,1,800d1794,28,13,27,P0,translated,向きを変更する味方ゾイドを,Choose an ally,1 pointer(s); pointer redirection
 TXT-1723,00c96c,8001c16c,25,12,ui,inplace,1,800d17d8,28,13,27,P0,translated,の向きが変更されました。,turned.,1 pointer(s); pointer redirection
 TXT-1724,00c988,8001c188,25,12,ui,inplace,1,800d183c,28,13,27,P0,translated,敵に『スパイ』のカードを,The enemy,1 pointer(s); pointer redirection
-TXT-1725,00c9a4,8001c1a4,25,12,ui,inplace,1,800d187c,28,13,27,P0,translated,『二重スパイ』のカードを,Double Agent.,1 pointer(s); pointer redirection
+TXT-1725,00c9a4,8001c1a4,25,12,ui,inplace,1,800d187c,28,13,27,P0,translated,『二重スパイ』のカードを,Play Double,1 pointer(s); pointer redirection
 TXT-1726,00c9c0,8001c1c0,15,7,ui,inplace,1,800d18c0,16,7,15,P0,translated,発動しました。,took effect.,1 pointer(s); pointer redirection
 TXT-1727,00c9d0,8001c1d0,23,11,ui,inplace,1,800d18bc,24,11,23,P0,translated,『二重スパイ』の効果が,Double Agent,1 pointer(s); pointer redirection
 TXT-1728,00c9e8,8001c1e8,21,10,ui,inplace,1,800d19ac,24,11,23,P0,translated,ミサイルの着弾地点を,Choose the,1 pointer(s); pointer redirection
-TXT-1729,00ca00,8001c200,21,10,ui,inplace,1,800d19ec,24,11,23,P0,translated,ミサイルの着弾地点は,Missile target,1 pointer(s); pointer redirection
+TXT-1729,00ca00,8001c200,21,10,ui,inplace,1,800d19ec,24,11,23,P0,translated,ミサイルの着弾地点は,Fire a missile,1 pointer(s); pointer redirection
 TXT-1730,00ca18,8001c218,19,9,ui,inplace,1,800d1a80,20,9,19,P0,translated,ＨＰが回復します。,per pip rolled.,1 pointer(s); pointer redirection
 TXT-1731,00ca2c,8001c22c,27,13,ui,inplace,1,800d1a7c,28,13,27,P0,translated,ダイス目×１００ポイントの,Heal 100 HP,1 pointer(s); pointer redirection
 TXT-1732,00ca48,8001c248,25,12,ui,inplace,1,800d1aec,28,13,27,P0,translated,攻撃や反撃が行えません。,until next turn.,1 pointer(s); pointer redirection
