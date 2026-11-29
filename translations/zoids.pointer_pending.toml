@@ -12391,7 +12391,7 @@ ptr_addrs = ["0x800cb4d8"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Recover the discovered Zoid."
+en = "we found in the enemy base ruins."
 note = "story inplace max=15"
 
 [[entry]]
@@ -12404,7 +12404,7 @@ ptr_addrs = ["0x800cb4d4"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Also, from the ruins of the enemy base,"
+en = "We'll recover the Zoid"
 note = "story inplace max=13"
 
 [[entry]]
@@ -12430,7 +12430,7 @@ ptr_addrs = ["0x800cb494"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "We'll make it in time."
+en = "in South Europa."
 note = "story inplace max=9"
 
 [[entry]]
@@ -12443,7 +12443,7 @@ ptr_addrs = ["0x800cb490"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Assemble in South Europa by sea."
+en = "take the sea route to the rendezvous"
 note = "story inplace max=15"
 
 [[entry]]
@@ -12456,7 +12456,7 @@ ptr_addrs = ["0x800cb478"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "That's bad."
+en = "longer than I expected."
 note = "story inplace max=7"
 
 [[entry]]
@@ -12469,7 +12469,7 @@ ptr_addrs = ["0x800cb474"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "It took longer than expected."
+en = "That took"
 note = "story inplace max=13"
 
 [[entry]]
@@ -12482,7 +12482,7 @@ ptr_addrs = ["0x800cb448"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Completely destroyed."
+en = "is destroyed."
 note = "story inplace max=11"
 
 [[entry]]
@@ -12495,7 +12495,7 @@ ptr_addrs = ["0x800cb444"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Gojulas the Ogre,"
+en = "Gojulas the Ogre"
 note = "story inplace max=13"
 
 [[entry]]
@@ -12508,7 +12508,7 @@ ptr_addrs = ["0x800cb680"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "cannot deploy."
+en = "in the base."
 note = "story inplace max=9"
 
 [[entry]]
@@ -12521,7 +12521,7 @@ ptr_addrs = ["0x800cb67c"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Flying-type Zoids"
+en = "can't deploy"
 note = "story inplace max=11"
 
 [[entry]]
@@ -12534,7 +12534,7 @@ ptr_addrs = ["0x800cb678"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Also, since we're inside the base,"
+en = "Flying Zoids"
 note = "story inplace max=9"
 
 [[entry]]
@@ -12547,7 +12547,7 @@ ptr_addrs = ["0x800cb664"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Stop the Death Stinger."
+en = "Stop Death Stinger."
 note = "story inplace max=13"
 
 [[entry]]
@@ -12560,7 +12560,7 @@ ptr_addrs = ["0x800cb660"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "The mission is,"
+en = "Your orders:"
 note = "story inplace max=7"
 
 [[entry]]
@@ -12573,7 +12573,7 @@ ptr_addrs = ["0x800cb64c"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Please deploy."
+en = "move out!"
 note = "story inplace max=9"
 
 [[entry]]
@@ -12586,7 +12586,7 @@ ptr_addrs = ["0x800cb61c"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Protect the other Zoids!"
+en = "have to destroy Death Stinger!"
 note = "story inplace max=11"
 
 [[entry]]
@@ -12599,7 +12599,7 @@ ptr_addrs = ["0x800cb618"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Even if we destroy the Death Stinger"
+en = "Save the other Zoids, even if you"
 note = "story inplace max=15"
 
 [[entry]]
@@ -12612,7 +12612,7 @@ ptr_addrs = ["0x800cb5ec"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "they will be destroyed."
+en = "the other Zoids!"
 note = "story inplace max=11"
 
 [[entry]]
@@ -12625,7 +12625,7 @@ ptr_addrs = ["0x800cb5e8"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "At this rate, the other Zoids"
+en = "It'll destroy"
 note = "story inplace max=13"
 
 [[entry]]
@@ -12634,7 +12634,20 @@ src_jp = "暴走しています。"
 src_addr = 0x80017694
 record_addr = 0x80017694
 ptr_addr = 0x800cb5d4
-ptr_addrs = ["0x800cb5d4", "0x800cfebc"]
+ptr_addrs = ["0x800cb5d4"]
+term = "nul"
+pad = "none"
+orig_w = 8
+en = "has gone berserk!"
+note = "story inplace max=9"
+
+[[entry]]
+src_hex = "965c919682b582c482a282dc82b78142"
+src_jp = "暴走しています。"
+src_addr = 0x80017694
+record_addr = 0x80017694
+ptr_addr = 0x800cfebc
+ptr_addrs = ["0x800cfebc"]
 term = "nul"
 pad = "none"
 orig_w = 8
@@ -12651,7 +12664,7 @@ ptr_addrs = ["0x800cb5d0"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "The Death Stinger under adjustment"
+en = "The Death Stinger we were tuning"
 note = "story inplace max=13"
 
 [[entry]]
@@ -12664,7 +12677,7 @@ ptr_addrs = ["0x800cb5bc"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "Emergency! Emergency!"
+en = "Emergency!"
 note = "story inplace max=7"
 
 [[entry]]
@@ -12677,7 +12690,7 @@ ptr_addrs = ["0x800cb584"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "Wh-what!"
+en = "Wh-what is it?"
 note = "story inplace max=7"
 
 [[entry]]
@@ -12703,7 +12716,7 @@ ptr_addrs = ["0x800cb734"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Please handle it with care."
+en = "handle it with care."
 note = "story inplace max=15"
 
 [[entry]]
@@ -12716,7 +12729,7 @@ ptr_addrs = ["0x800cb71c"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "I think so, but..."
+en = "in the right hands..."
 note = "story inplace max=7"
 
 [[entry]]
@@ -12729,7 +12742,7 @@ ptr_addrs = ["0x800cb718"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Used well, it could be a fine weapon."
+en = "It could be a powerful weapon"
 note = "story inplace max=15"
 
 [[entry]]
@@ -12742,7 +12755,7 @@ ptr_addrs = ["0x800cb704"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "That was."
+en = "destructive power!"
 note = "story inplace max=5"
 
 [[entry]]
@@ -12755,7 +12768,7 @@ ptr_addrs = ["0x800cb700"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "But what tremendous destructive power."
+en = "What"
 note = "story inplace max=13"
 
 [[entry]]
@@ -12768,7 +12781,7 @@ ptr_addrs = ["0x800cb6ec"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "It seems to have calmed down..."
+en = "It seems to have settled down..."
 note = "story inplace max=11"
 
 [[entry]]
@@ -12781,7 +12794,7 @@ ptr_addrs = ["0x800cb6c0"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "Normal operation confirmed."
+en = "Systems OK."
 note = "story inplace max=9"
 
 [[entry]]
@@ -12794,7 +12807,7 @@ ptr_addrs = ["0x800cb6bc"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Death Stinger stopped."
+en = "Death Stinger halted."
 note = "story inplace max=11"
 
 [[entry]]
@@ -12820,7 +12833,7 @@ ptr_addrs = ["0x800cb820"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "Sorry I'm late."
+en = "to spot them."
 note = "story inplace max=7"
 
 [[entry]]
@@ -12833,7 +12846,7 @@ ptr_addrs = ["0x800cb81c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "They approached underwater, so detection was"
+en = "They came in underwater. We were late"
 note = "story inplace max=13"
 
 [[entry]]
@@ -12846,7 +12859,7 @@ ptr_addrs = ["0x800cb818"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "The enemy are underwater combat Zoids."
+en = "Enemy aquatic Zoids!"
 note = "story inplace max=13"
 
 [[entry]]
@@ -12885,7 +12898,7 @@ ptr_addrs = ["0x800cb7c8"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "Right."
+en = "in time."
 note = "story inplace max=5"
 
 [[entry]]
@@ -12898,7 +12911,7 @@ ptr_addrs = ["0x800cb7c4"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "We somehow made it in time."
+en = "Looks like we'll arrive"
 note = "story inplace max=13"
 
 [[entry]]

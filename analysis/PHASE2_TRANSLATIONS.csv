@@ -914,46 +914,46 @@ TXT-0912,story,P1,inplace,007c64,0x80017464,800cb388,24,11,思われる機体を
 TXT-0913,story,P1,inplace,007c7c,0x8001747c,800cb384,24,11,施設中央にゴジュラスと,"In the center of the facility, a Gojulas and",44,no,draft,table-driven; use pointer redirection
 TXT-0914,story,P1,inplace,007c94,0x80017494,800cb370,28,13,共和国の研究施設に接近。,Approaching the Republic research facility.,43,no,draft,table-driven; use pointer redirection
 TXT-0915,story,P1,inplace,007cb0,0x800174b0,800cb524,24,11,『ブラックライモス』,Black Rhimos,12,no,draft,table-driven; use pointer redirection
-TXT-0916,story,P1,inplace,007cc8,0x800174c8,800cb4d8,32,15,発見したゾイドを回収します。,Recover the discovered Zoid.,28,no,draft,table-driven; use pointer redirection
-TXT-0917,story,P1,inplace,007ce8,0x800174e8,800cb4d4,28,13,また、敵基地の遺跡跡から、,"Also, from the ruins of the enemy base,",39,no,draft,table-driven; use pointer redirection
+TXT-0916,story,P1,inplace,007cc8,0x800174c8,800cb4d8,32,15,発見したゾイドを回収します。,we found in the enemy base ruins.,33,no,draft,table-driven; use pointer redirection
+TXT-0917,story,P1,inplace,007ce8,0x800174e8,800cb4d4,28,13,また、敵基地の遺跡跡から、,We'll recover the Zoid,22,no,draft,table-driven; use pointer redirection
 TXT-0918,story,P1,inplace,007d04,0x80017504,800cb4c0,16,7,了解しました。,Understood.,11,no,draft,table-driven; use pointer redirection
-TXT-0919,story,P1,inplace,007d14,0x80017514,800cb494,20,9,間に合わせよう。,We'll make it in time.,22,no,draft,table-driven; use pointer redirection
-TXT-0920,story,P1,inplace,007d28,0x80017528,800cb490,32,15,海路を使い、南エウロペ集結に,Assemble in South Europa by sea.,32,no,draft,table-driven; use pointer redirection
-TXT-0921,story,P1,inplace,007d48,0x80017548,800cb478,16,7,しまったな。,That's bad.,11,no,draft,table-driven; use pointer redirection
-TXT-0922,story,P1,inplace,007d58,0x80017558,800cb474,28,13,思ったより時間がかかって,It took longer than expected.,29,no,draft,table-driven; use pointer redirection
-TXT-0923,story,P1,inplace,007d74,0x80017574,800cb448,24,11,完全に破壊しました。,Completely destroyed.,21,no,draft,table-driven; use pointer redirection
-TXT-0924,story,P1,inplace,007d8c,0x8001758c,800cb444,28,13,ゴジュラス　ジ・オーガ、,"Gojulas the Ogre,",17,no,draft,table-driven; use pointer redirection
-TXT-0925,story,P1,inplace,007da8,0x800175a8,800cb680,20,9,出撃不可能です。,cannot deploy.,14,no,draft,table-driven; use pointer redirection
-TXT-0926,story,P1,inplace,007dbc,0x800175bc,800cb67c,24,11,飛行タイプのゾイドは,Flying-type Zoids,17,no,draft,table-driven; use pointer redirection
-TXT-0927,story,P1,inplace,007dd4,0x800175d4,800cb678,20,9,なお基地内のため、,"Also, since we're inside the base,",34,no,draft,table-driven; use pointer redirection
-TXT-0928,story,P1,inplace,007de8,0x800175e8,800cb664,28,13,デススティンガーの制止。,Stop the Death Stinger.,23,no,draft,table-driven; use pointer redirection
-TXT-0929,story,P1,inplace,007e04,0x80017604,800cb660,16,7,ミッションは、,"The mission is,",15,no,draft,table-driven; use pointer redirection
-TXT-0930,story,P1,inplace,007e14,0x80017614,800cb64c,20,9,出撃してください。,Please deploy.,14,no,draft,table-driven; use pointer redirection
-TXT-0931,story,P1,inplace,007e28,0x80017628,800cb61c,24,11,他のゾイドを守るんだ！,Protect the other Zoids!,24,no,draft,table-driven; use pointer redirection
-TXT-0932,story,P1,inplace,007e40,0x80017640,800cb618,32,15,デススティンガーを破壊しても,Even if we destroy the Death Stinger,36,no,draft,table-driven; use pointer redirection
-TXT-0933,story,P1,inplace,007e60,0x80017660,800cb5ec,24,11,破壊されてしまいます。,they will be destroyed.,23,no,draft,table-driven; use pointer redirection
-TXT-0934,story,P1,inplace,007e78,0x80017678,800cb5e8,28,13,このままでは、他のゾイドが,"At this rate, the other Zoids",29,no,draft,table-driven; use pointer redirection
-TXT-0935,story,P1,inplace,007e94,0x80017694,800cb5d4,20,9,暴走しています。,are going berserk.,18,no,draft,table-driven; use pointer redirection
-TXT-0936,story,P1,inplace,007ea8,0x800176a8,800cb5d0,28,13,調整中のデススティンガーが,The Death Stinger under adjustment,34,no,draft,table-driven; use pointer redirection
-TXT-0937,story,P1,inplace,007ec4,0x800176c4,800cb5bc,16,7,緊急事態発生！,Emergency! Emergency!,21,no,draft,table-driven; use pointer redirection
-TXT-0938,story,P1,inplace,007ed4,0x800176d4,800cb584,16,7,な、なんだ！,Wh-what!,8,no,draft,table-driven; use pointer redirection
+TXT-0919,story,P1,inplace,007d14,0x80017514,800cb494,20,9,間に合わせよう。,in South Europa.,16,no,draft,table-driven; use pointer redirection
+TXT-0920,story,P1,inplace,007d28,0x80017528,800cb490,32,15,海路を使い、南エウロペ集結に,take the sea route to the rendezvous,36,no,draft,table-driven; use pointer redirection
+TXT-0921,story,P1,inplace,007d48,0x80017548,800cb478,16,7,しまったな。,longer than I expected.,23,no,draft,table-driven; use pointer redirection
+TXT-0922,story,P1,inplace,007d58,0x80017558,800cb474,28,13,思ったより時間がかかって,That took,9,yes,draft,table-driven; use pointer redirection
+TXT-0923,story,P1,inplace,007d74,0x80017574,800cb448,24,11,完全に破壊しました。,is destroyed.,13,no,draft,table-driven; use pointer redirection
+TXT-0924,story,P1,inplace,007d8c,0x8001758c,800cb444,28,13,ゴジュラス　ジ・オーガ、,Gojulas the Ogre,16,no,draft,table-driven; use pointer redirection
+TXT-0925,story,P1,inplace,007da8,0x800175a8,800cb680,20,9,出撃不可能です。,in the base.,12,no,draft,table-driven; use pointer redirection
+TXT-0926,story,P1,inplace,007dbc,0x800175bc,800cb67c,24,11,飛行タイプのゾイドは,can't deploy,12,no,draft,table-driven; use pointer redirection
+TXT-0927,story,P1,inplace,007dd4,0x800175d4,800cb678,20,9,なお基地内のため、,Flying Zoids,12,no,draft,table-driven; use pointer redirection
+TXT-0928,story,P1,inplace,007de8,0x800175e8,800cb664,28,13,デススティンガーの制止。,Stop Death Stinger.,19,no,draft,table-driven; use pointer redirection
+TXT-0929,story,P1,inplace,007e04,0x80017604,800cb660,16,7,ミッションは、,Your orders:,12,no,draft,table-driven; use pointer redirection
+TXT-0930,story,P1,inplace,007e14,0x80017614,800cb64c,20,9,出撃してください。,move out!,9,yes,draft,table-driven; use pointer redirection
+TXT-0931,story,P1,inplace,007e28,0x80017628,800cb61c,24,11,他のゾイドを守るんだ！,have to destroy Death Stinger!,30,no,draft,table-driven; use pointer redirection
+TXT-0932,story,P1,inplace,007e40,0x80017640,800cb618,32,15,デススティンガーを破壊しても,"Save the other Zoids, even if you",33,no,draft,table-driven; use pointer redirection
+TXT-0933,story,P1,inplace,007e60,0x80017660,800cb5ec,24,11,破壊されてしまいます。,the other Zoids!,16,no,draft,table-driven; use pointer redirection
+TXT-0934,story,P1,inplace,007e78,0x80017678,800cb5e8,28,13,このままでは、他のゾイドが,It'll destroy,13,yes,draft,table-driven; use pointer redirection
+TXT-0935,story,P1,inplace,007e94,0x80017694,800cb5d4,20,9,暴走しています。,has gone berserk!,17,no,draft,table-driven; use pointer redirection
+TXT-0936,story,P1,inplace,007ea8,0x800176a8,800cb5d0,28,13,調整中のデススティンガーが,The Death Stinger we were tuning,32,no,draft,table-driven; use pointer redirection
+TXT-0937,story,P1,inplace,007ec4,0x800176c4,800cb5bc,16,7,緊急事態発生！,Emergency!,10,no,draft,table-driven; use pointer redirection
+TXT-0938,story,P1,inplace,007ed4,0x800176d4,800cb584,16,7,な、なんだ！,Wh-what is it?,14,no,draft,table-driven; use pointer redirection
 TXT-0939,story,P1,inplace,007ee4,0x800176e4,800cb780,24,11,『デススティンガー』,Death Stinger,13,no,draft,table-driven; use pointer redirection
-TXT-0940,story,P1,inplace,007efc,0x800176fc,800cb734,32,15,あつかいには注意してほしい。,Please handle it with care.,27,no,draft,table-driven; use pointer redirection
-TXT-0941,story,P1,inplace,007f1c,0x8001771c,800cb71c,16,7,とは思うが…。,"I think so, but...",18,no,draft,table-driven; use pointer redirection
-TXT-0942,story,P1,inplace,007f2c,0x8001772c,800cb718,32,15,うまく、使えば良い戦力になる,"Used well, it could be a fine weapon.",37,no,draft,table-driven; use pointer redirection
-TXT-0943,story,P1,inplace,007f4c,0x8001774c,800cb704,12,5,だったな。,That was.,9,no,draft,table-driven; use pointer redirection
-TXT-0944,story,P1,inplace,007f58,0x80017758,800cb700,28,13,しかし、すさまじい破壊力,But what tremendous destructive power.,38,no,draft,table-driven; use pointer redirection
-TXT-0945,story,P1,inplace,007f74,0x80017774,800cb6ec,24,11,おさまったようだ…。,It seems to have calmed down...,31,no,draft,table-driven; use pointer redirection
-TXT-0946,story,P1,inplace,007f8c,0x8001778c,800cb6c0,20,9,正常動作を確認。,Normal operation confirmed.,27,no,draft,table-driven; use pointer redirection
-TXT-0947,story,P1,inplace,007fa0,0x800177a0,800cb6bc,24,11,デススティンガー停止。,Death Stinger stopped.,22,no,draft,table-driven; use pointer redirection
+TXT-0940,story,P1,inplace,007efc,0x800176fc,800cb734,32,15,あつかいには注意してほしい。,handle it with care.,20,no,draft,table-driven; use pointer redirection
+TXT-0941,story,P1,inplace,007f1c,0x8001771c,800cb71c,16,7,とは思うが…。,in the right hands...,21,no,draft,table-driven; use pointer redirection
+TXT-0942,story,P1,inplace,007f2c,0x8001772c,800cb718,32,15,うまく、使えば良い戦力になる,It could be a powerful weapon,29,no,draft,table-driven; use pointer redirection
+TXT-0943,story,P1,inplace,007f4c,0x8001774c,800cb704,12,5,だったな。,destructive power!,18,no,draft,table-driven; use pointer redirection
+TXT-0944,story,P1,inplace,007f58,0x80017758,800cb700,28,13,しかし、すさまじい破壊力,What,4,yes,draft,table-driven; use pointer redirection
+TXT-0945,story,P1,inplace,007f74,0x80017774,800cb6ec,24,11,おさまったようだ…。,It seems to have settled down...,32,no,draft,table-driven; use pointer redirection
+TXT-0946,story,P1,inplace,007f8c,0x8001778c,800cb6c0,20,9,正常動作を確認。,Systems OK.,11,no,draft,table-driven; use pointer redirection
+TXT-0947,story,P1,inplace,007fa0,0x800177a0,800cb6bc,24,11,デススティンガー停止。,Death Stinger halted.,21,no,draft,table-driven; use pointer redirection
 TXT-0948,story,P1,inplace,007fb8,0x800177b8,800cb858,16,7,全員戦闘配備！,"All hands, battle stations!",27,no,draft,table-driven; use pointer redirection
-TXT-0949,story,P1,inplace,007fc8,0x800177c8,800cb820,16,7,遅れました。,Sorry I'm late.,15,no,draft,table-driven; use pointer redirection
-TXT-0950,story,P1,inplace,007fd8,0x800177d8,800cb81c,28,13,水中からの接近のため発見が,"They approached underwater, so detection was",44,no,draft,table-driven; use pointer redirection
-TXT-0951,story,P1,inplace,007ff4,0x800177f4,800cb818,28,13,敵は水中戦闘ゾイドです。,The enemy are underwater combat Zoids.,38,no,draft,table-driven; use pointer redirection
+TXT-0949,story,P1,inplace,007fc8,0x800177c8,800cb820,16,7,遅れました。,to spot them.,13,no,draft,table-driven; use pointer redirection
+TXT-0950,story,P1,inplace,007fd8,0x800177d8,800cb81c,28,13,水中からの接近のため発見が,They came in underwater. We were late,37,no,draft,table-driven; use pointer redirection
+TXT-0951,story,P1,inplace,007ff4,0x800177f4,800cb818,28,13,敵は水中戦闘ゾイドです。,Enemy aquatic Zoids!,20,no,draft,table-driven; use pointer redirection
 TXT-0952,story,P1,inplace,008010,0x80017810,800cb804,20,9,囲まれています。,We're surrounded.,17,no,draft,table-driven; use pointer redirection
 TXT-0953,story,P1,inplace,008024,0x80017824,800cb800,20,9,レーダーに反応！,Radar contact!,14,no,draft,table-driven; use pointer redirection
-TXT-0954,story,P1,inplace,008038,0x80017838,800cb7c8,12,5,そうだな。,Right.,6,no,draft,table-driven; use pointer redirection
-TXT-0955,story,P1,inplace,008044,0x80017844,800cb7c4,28,13,なんとか、時間には間に合い,We somehow made it in time.,27,no,draft,table-driven; use pointer redirection
+TXT-0954,story,P1,inplace,008038,0x80017838,800cb7c8,12,5,そうだな。,in time.,8,no,draft,table-driven; use pointer redirection
+TXT-0955,story,P1,inplace,008044,0x80017844,800cb7c4,28,13,なんとか、時間には間に合い,Looks like we'll arrive,23,no,draft,table-driven; use pointer redirection
 TXT-0956,story,P1,inplace,008060,0x80017860,800cb948,20,9,『外部荷電粒子砲』,External Charged Particle Cannon,32,no,draft,table-driven; use pointer redirection
 TXT-0957,story,P1,inplace,008074,0x80017874,800cb8fc,20,9,聞いていたが…。,in the works.,13,no,draft,table-driven; use pointer redirection
 TXT-0958,story,P1,inplace,008088,0x80017888,800cb8f8,20,9,開発しているとは,I heard it was,14,no,draft,table-driven; use pointer redirection

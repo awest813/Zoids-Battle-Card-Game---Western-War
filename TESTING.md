@@ -377,6 +377,8 @@ Twelve campaign passages contain a translated Japanese fragment represented by a
 
 The Empire damaged-hatch briefing now says that L-types cannot deploy. In three pilot lessons the same Japanese ending completes a different rule, one copy of each pilot per deck. All three lessons fit on one page each. In a copied battle checkpoint, the hatch briefing and both versions of the External Charged Particle Cannon report took two pages each.
 
+The Empire Death Stinger briefing orders the player to protect the other Zoids, even if that means destroying Death Stinger. The flying-Zoid deployment restriction fits on one page. The aquatic ambush report explains that the underwater approach delayed detection. A copied battle checkpoint displayed 25 passages across 32 pages, including the Republic underground-bay warning that shares the Japanese ending for going berserk.
+
 Both factions' deployment lessons now show three pages. The first explains that each Zoid has a point cost, the second asks the player to add the costs, and the third says deployment is unavailable above the stage limit. The retail counterattack lesson shares a Japanese sentence ending with this lesson. Check both factions at a checkpoint to verify that only the counterattack lesson mentions enemy range.
 
 The West Europa checks displayed 23 dialogue groups over 38 pages, including the barricade report, radio jamming, the warning about attacking the base, and the request to stand watch. On a page waiting for Confirm, the Continue marker occupies the last cell of the third row. The barricade report now carries the entire word “up” onto the next page. Both reinforcement reports move the 14-letter word intact to the next page. The final Yes/No overlay retains the full text width.

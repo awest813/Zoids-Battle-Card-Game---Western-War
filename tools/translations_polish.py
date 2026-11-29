@@ -9,9 +9,6 @@ POLISH = {
     "TXT-0807": "Your Excellency, reinforcements are here.",
     "TXT-0849": "There is still time before the operation.",
     "TXT-0903": "Now's our chance while it's being serviced.",
-    "TXT-0920": "Assemble in South Europa by sea.",
-    "TXT-0942": "Used well, it could be a fine weapon.",
-    "TXT-0950": "They approached underwater, so detection was",
     "TXT-1000": "Nothing should trouble Your Excellency.",
     "TXT-1038": "There's still time before the operation.",
     "TXT-1089": "The search found the Zoid and the girl",
@@ -74,6 +71,10 @@ STORY_SLOT_ENDINGS = {
         0x800CD90C: "for now.",
         0x800CE0F8: "Zoids anymore.",
         0x800CFD98: "our last battle here.",
+    },
+    "TXT-0935": {
+        0x800CB5D4: "has gone berserk!",
+        0x800CFEBC: "are going berserk.",
     },
     "TXT-0960": {
         0x800CB8C8: "from home.",
