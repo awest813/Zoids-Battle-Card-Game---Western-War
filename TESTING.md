@@ -344,7 +344,7 @@ Red Horn destroyed Command Wolf on turn four while other enemy Zoids remained. B
 
 At Red Last (Empire Stage 4), the briefing led to Deck Select and a five-Zoid deployment with no type restrictions. A 65-point team reached the first Custom Phase. Replaying from Operations Base with one Saber Tiger also reached the mission orders. The lookout reported “Enemy Zoids!” and the officer replied “Laughable. Hold the base with so few?” in a single three-line panel. The mission orders then showed “Rout foes/base” and “Lose: All down”.
 
-During the second enemy turn at Red Last, the “Use it?” prompt appeared during a Stealth Viper attack. Cross declined the optional card and combat resumed with Iguan at 1,100 HP. At the next player turn, Iguan had 700 HP.
+During the second enemy turn at Red Last, the “Use it?” prompt appeared during a Stealth Viper attack. Cross declined the optional card and combat resumed with Iguan at 1,100 HP. At the next player turn, Iguan had 700 HP. On turn eleven, selecting Support Unit from the hand displayed its name above the card-use prompt. Confirming displayed the single-attack bonus of +200. A separate "Use a card?" prompt appeared when Saber Tiger attacked the Republic base. From the same checkpoint, Yes opened the Hand/End menu and No returned to the Normal Attack panel with the base still at 1,500 HP.
 
 The Death Saurer V1 discovery report, the route-retreat message and the base-defense report were checked against their Japanese fragments in script order. A disposable copy replayed each record in the briefing window. Each complete English message fit on one three-line page.
 
