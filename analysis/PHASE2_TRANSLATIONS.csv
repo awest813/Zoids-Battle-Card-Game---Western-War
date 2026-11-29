@@ -976,50 +976,50 @@ TXT-0974,story,P1,inplace,0081f4,0x800179f4,800cbad0,24,11,武器が到着して
 TXT-0975,story,P1,inplace,00820c,0x80017a0c,800cbacc,32,15,本国のドクトルＦより、資材と,Dr. F has sent us,17,no,draft,table-driven; use pointer redirection
 TXT-0976,story,P1,inplace,00822c,0x80017a2c,800cbaa0,16,7,修理を急ごう。,Hurry the repairs.,18,no,draft,table-driven; use pointer redirection
 TXT-0977,story,P1,inplace,00823c,0x80017a3c,800cba8c,28,13,なんとかなったようだ…。,We somehow managed...,21,no,draft,table-driven; use pointer redirection
-TXT-0978,story,P1,inplace,008258,0x80017a58,800cbbfc,24,11,気合をいれてゆくぞ！,Let's go with spirit!,21,no,draft,table-driven; use pointer redirection
-TXT-0979,story,P1,inplace,008270,0x80017a70,800cbbf8,28,13,西エウロペの作戦は終了だ。,The West Europa operation is over.,34,no,draft,table-driven; use pointer redirection
-TXT-0980,story,P1,inplace,00828c,0x80017a8c,800cbbf4,24,11,よし、ここを落とせば、,"Good, if we take this,",22,no,draft,table-driven; use pointer redirection
+TXT-0978,story,P1,inplace,008258,0x80017a58,800cbbfc,24,11,気合をいれてゆくぞ！,Give it all you've got!,23,no,draft,table-driven; use pointer redirection
+TXT-0979,story,P1,inplace,008270,0x80017a70,800cbbf8,28,13,西エウロペの作戦は終了だ。,to finish the West Europa campaign.,35,no,draft,table-driven; use pointer redirection
+TXT-0980,story,P1,inplace,00828c,0x80017a8c,800cbbf4,24,11,よし、ここを落とせば、,Take this base,14,no,draft,table-driven; use pointer redirection
 TXT-0981,story,P1,inplace,0082a4,0x80017aa4,800cbbc8,28,13,戦闘の準備はできています。,We're ready for battle.,23,no,draft,table-driven; use pointer redirection
 TXT-0982,story,P1,inplace,0082c0,0x80017ac0,800cbbc4,24,11,こちらも基地を建設し、,Our base is up.,15,no,draft,table-driven; use pointer redirection
 TXT-0983,story,P1,inplace,0082d8,0x80017ad8,800cbb98,28,13,共和国の最後の拠点だな。,last stronghold in West Europa.,31,no,draft,table-driven; use pointer redirection
 TXT-0984,story,P1,inplace,0082f4,0x80017af4,800cbb94,24,11,あれが、西エウロペの,That's the Republic's,21,no,draft,table-driven; use pointer redirection
-TXT-0985,story,P1,inplace,00830c,0x80017b0c,800cbec8,20,9,お店によってよね！,Visit my shop!,14,no,draft,table-driven; use pointer redirection
-TXT-0986,story,P1,inplace,008320,0x80017b20,800cbec4,28,13,新しいパックが入荷したから,New packs!,10,yes,draft,table-driven; use pointer redirection
+TXT-0985,story,P1,inplace,00830c,0x80017b0c,800cbec8,20,9,お店によってよね！,Come visit!,11,no,draft,table-driven; use pointer redirection
+TXT-0986,story,P1,inplace,008320,0x80017b20,800cbec4,28,13,新しいパックが入荷したから,New packs are in.,17,no,draft,table-driven; use pointer redirection
 TXT-0987,story,P1,inplace,00833c,0x80017b3c,800cbeb0,16,7,掘り出し物。,A rare find.,12,no,draft,table-driven; use pointer redirection
 TXT-0988,story,P1,inplace,00834c,0x80017b4c,800cbeac,16,7,掘り出し物よ！,It's a rare find!,17,no,draft,table-driven; use pointer redirection
 TXT-0989,story,P1,inplace,00835c,0x80017b5c,800cbe64,20,9,『ハンナ・ハンナ』,Hanna Hanna,11,no,draft,table-driven; use pointer redirection
 TXT-0990,story,P1,inplace,008370,0x80017b70,800cbe28,24,11,『アイアンコングＰＫ』,Iron Kong PK,12,no,draft,table-driven; use pointer redirection
-TXT-0991,story,P1,inplace,008388,0x80017b88,800cbddc,20,9,　いいのに…。）,it would have been fine...),27,no,draft,table-driven; use pointer redirection
-TXT-0992,story,P1,inplace,00839c,0x80017b9c,800cbdd8,28,13,（カールも何か言い返せば,"(Karl, if you'd just say something back",39,no,draft,table-driven; use pointer redirection
-TXT-0993,story,P1,inplace,0083b8,0x80017bb8,800cbdac,28,13,指揮権をおゆずりします。,I will yield command.,21,no,draft,table-driven; use pointer redirection
-TXT-0994,story,P1,inplace,0083d4,0x80017bd4,800cbd7c,32,15,（これだから、政治家は…。）,(This is why politicians...),28,no,draft,table-driven; use pointer redirection
-TXT-0995,story,P1,inplace,0083f4,0x80017bf4,800cbd68,28,13,　自分のものにするわけね）,to make it my own),18,no,draft,table-driven; use pointer redirection
-TXT-0996,story,P1,inplace,008410,0x80017c10,800cbd64,28,13,　しないで、最後に手柄は,"without doing that, in the end the credit",41,no,draft,table-driven; use pointer redirection
-TXT-0997,story,P1,inplace,00842c,0x80017c2c,800cbd60,28,13,（辺境の西エウロペには出撃,"(For the remote West Europa, sortie",35,no,draft,table-driven; use pointer redirection
-TXT-0998,story,P1,inplace,008448,0x80017c48,800cbd34,28,13,親衛隊におまかせください。,Leave it to the Imperial Guard.,31,no,draft,table-driven; use pointer redirection
-TXT-0999,story,P1,inplace,008464,0x80017c64,800cbd30,16,7,ございません。,There is none.,14,no,draft,table-driven; use pointer redirection
-TXT-1000,story,P1,inplace,008474,0x80017c74,800cbd2c,32,15,閣下の手をわずらわせることは,Nothing should trouble Your Excellency.,39,no,draft,table-driven; use pointer redirection
-TXT-1001,story,P1,inplace,008494,0x80017c94,800cbcd4,28,13,出撃することもあるだろう。,There may be times when I sortie myself.,40,no,draft,table-driven; use pointer redirection
-TXT-1002,story,P1,inplace,0084b0,0x80017cb0,800cbcd0,28,13,場合によっては、私自身が,"Depending on the situation, I myself",36,no,draft,table-driven; use pointer redirection
-TXT-1003,story,P1,inplace,0084cc,0x80017ccc,800cbcbc,20,9,私が指揮をとろう。,I will take command.,20,no,draft,table-driven; use pointer redirection
-TXT-1004,story,P1,inplace,0084e0,0x80017ce0,800cbcb8,20,9,南エウロペの作戦は,The South Europa operation,26,no,draft,table-driven; use pointer redirection
-TXT-1005,story,P1,inplace,0084f4,0x80017cf4,800cbca0,20,9,成功したそうだな。,I hear it succeeded.,20,no,draft,table-driven; use pointer redirection
-TXT-1006,story,P1,inplace,008508,0x80017d08,800cbc9c,20,9,西エウロペの作戦は,The West Europa operation,25,no,draft,table-driven; use pointer redirection
+TXT-0991,story,P1,inplace,008388,0x80017b88,800cbddc,20,9,　いいのに…。）,would speak up...),18,no,draft,table-driven; use pointer redirection
+TXT-0992,story,P1,inplace,00839c,0x80017b9c,800cbdd8,28,13,（カールも何か言い返せば,(If only Karl,13,yes,draft,table-driven; use pointer redirection
+TXT-0993,story,P1,inplace,0083b8,0x80017bb8,800cbdac,28,13,指揮権をおゆずりします。,Command is yours.,17,no,draft,table-driven; use pointer redirection
+TXT-0994,story,P1,inplace,0083d4,0x80017bd4,800cbd7c,32,15,（これだから、政治家は…。）,(Politicians!),14,yes,draft,table-driven; use pointer redirection
+TXT-0995,story,P1,inplace,0083f4,0x80017bf4,800cbd68,28,13,　自分のものにするわけね）,the credit.),12,yes,draft,table-driven; use pointer redirection
+TXT-0996,story,P1,inplace,008410,0x80017c10,800cbd64,28,13,　しないで、最後に手柄は,Now he takes,12,yes,draft,table-driven; use pointer redirection
+TXT-0997,story,P1,inplace,00842c,0x80017c2c,800cbd60,28,13,（辺境の西エウロペには出撃,(He sat out West Europa.,24,no,draft,table-driven; use pointer redirection
+TXT-0998,story,P1,inplace,008448,0x80017c48,800cbd34,28,13,親衛隊におまかせください。,Leave it to the Guard.,22,no,draft,table-driven; use pointer redirection
+TXT-0999,story,P1,inplace,008464,0x80017c64,800cbd30,16,7,ございません。,Your Excellency.,16,no,draft,table-driven; use pointer redirection
+TXT-1000,story,P1,inplace,008474,0x80017c74,800cbd2c,32,15,閣下の手をわずらわせることは,"No need,",8,yes,draft,table-driven; use pointer redirection
+TXT-1001,story,P1,inplace,008494,0x80017c94,800cbcd4,28,13,出撃することもあるだろう。,I'll deploy myself.,19,no,draft,table-driven; use pointer redirection
+TXT-1002,story,P1,inplace,0084b0,0x80017cb0,800cbcd0,28,13,場合によっては、私自身が,"If need be,",11,yes,draft,table-driven; use pointer redirection
+TXT-1003,story,P1,inplace,0084cc,0x80017ccc,800cbcbc,20,9,私が指揮をとろう。,South Europa campaign.,22,no,draft,table-driven; use pointer redirection
+TXT-1004,story,P1,inplace,0084e0,0x80017ce0,800cbcb8,20,9,南エウロペの作戦は,I'll lead the,13,no,draft,table-driven; use pointer redirection
+TXT-1005,story,P1,inplace,0084f4,0x80017cf4,800cbca0,20,9,成功したそうだな。,in West Europa.,15,no,draft,table-driven; use pointer redirection
+TXT-1006,story,P1,inplace,008508,0x80017d08,800cbc9c,20,9,西エウロペの作戦は,I hear you succeeded,20,no,draft,table-driven; use pointer redirection
 TXT-1007,story,P1,inplace,00851c,0x80017d1c,800cbc70,20,9,到着しています。,from Gaigalus.,14,no,draft,table-driven; use pointer redirection
 TXT-1008,story,P1,inplace,008530,0x80017d30,800cbc6c,20,9,プロイツェン閣下が,Prozen has arrived,18,no,draft,table-driven; use pointer redirection
 TXT-1009,story,P1,inplace,008544,0x80017d44,800cbc68,20,9,ガイガロスより、,His Excellency,14,no,draft,table-driven; use pointer redirection
-TXT-1010,story,P1,inplace,008558,0x80017d58,800cbfb0,24,11,早めにたたいてしまえ。,Strike them early.,18,no,draft,table-driven; use pointer redirection
-TXT-1011,story,P1,inplace,008570,0x80017d70,800cbfac,28,13,合流されるとめんどうだな。,It will be troublesome if they join up.,39,no,draft,table-driven; use pointer redirection
-TXT-1012,story,P1,inplace,00858c,0x80017d8c,800cbf80,24,11,約１５分で合流します。,In about 15 minutes.,20,no,draft,table-driven; use pointer redirection
-TXT-1013,story,P1,inplace,0085a4,0x80017da4,800cbf7c,16,7,ありません。,soon.,5,yes,draft,table-driven; use pointer redirection
-TXT-1014,story,P1,inplace,0085b4,0x80017db4,800cbf78,24,11,合流まであまり時間が,They'll join forces,19,no,draft,table-driven; use pointer redirection
-TXT-1015,story,P1,inplace,0085cc,0x80017dcc,800cbf64,32,15,近辺に、共和国の部隊を確認。,Republic units confirmed nearby.,32,no,draft,table-driven; use pointer redirection
-TXT-1016,story,P1,inplace,0085ec,0x80017dec,800cbf38,24,11,いたぶってやろうか？,Shall we toy with them?,23,no,draft,table-driven; use pointer redirection
-TXT-1017,story,P1,inplace,008604,0x80017e04,800cbf34,20,9,フフ…、じっくりと,Heh... slowly.,14,no,draft,table-driven; use pointer redirection
-TXT-1018,story,P1,inplace,008618,0x80017e18,800cbf08,28,13,共和国の物資を運搬中です。,They're transporting Republic supplies.,39,no,draft,table-driven; use pointer redirection
-TXT-1019,story,P1,inplace,008634,0x80017e34,800cbf04,24,11,前方にグスタフ確認。,Gustav confirmed ahead.,23,no,draft,table-driven; use pointer redirection
-TXT-1020,story,P1,inplace,00864c,0x80017e4c,800cc004,24,11,つんでおくにかぎるな。,Best to load up.,16,no,draft,table-driven; use pointer redirection
-TXT-1021,story,P1,inplace,008664,0x80017e64,800cc000,28,13,脅威となる芽は、早いうちに,Threats should be nipped in the bud.,36,no,draft,table-driven; use pointer redirection
+TXT-1010,story,P1,inplace,008558,0x80017d58,800cbfb0,24,11,早めにたたいてしまえ。,Strike now.,11,yes,draft,table-driven; use pointer redirection
+TXT-1011,story,P1,inplace,008570,0x80017d70,800cbfac,28,13,合流されるとめんどうだな。,Don't let them join forces.,27,no,draft,table-driven; use pointer redirection
+TXT-1012,story,P1,inplace,00858c,0x80017d8c,800cbf80,24,11,約１５分で合流します。,15 minutes.,11,yes,draft,table-driven; use pointer redirection
+TXT-1013,story,P1,inplace,0085a4,0x80017da4,800cbf7c,16,7,ありません。,in about,8,no,draft,table-driven; use pointer redirection
+TXT-1014,story,P1,inplace,0085b4,0x80017db4,800cbf78,24,11,合流まであまり時間が,They'll meet,12,no,draft,table-driven; use pointer redirection
+TXT-1015,story,P1,inplace,0085cc,0x80017dcc,800cbf64,32,15,近辺に、共和国の部隊を確認。,Republic troops nearby.,23,no,draft,table-driven; use pointer redirection
+TXT-1016,story,P1,inplace,0085ec,0x80017dec,800cbf38,24,11,いたぶってやろうか？,toying with them?,17,no,draft,table-driven; use pointer redirection
+TXT-1017,story,P1,inplace,008604,0x80017e04,800cbf34,20,9,フフ…、じっくりと,Heh... Shall we take our time,29,no,draft,table-driven; use pointer redirection
+TXT-1018,story,P1,inplace,008618,0x80017e18,800cbf08,28,13,共和国の物資を運搬中です。,It's hauling Republic supplies.,31,no,draft,table-driven; use pointer redirection
+TXT-1019,story,P1,inplace,008634,0x80017e34,800cbf04,24,11,前方にグスタフ確認。,Gustav ahead.,13,no,draft,table-driven; use pointer redirection
+TXT-1020,story,P1,inplace,00864c,0x80017e4c,800cc004,24,11,つんでおくにかぎるな。,threats early.,14,no,draft,table-driven; use pointer redirection
+TXT-1021,story,P1,inplace,008664,0x80017e64,800cc000,28,13,脅威となる芽は、早いうちに,Best to stop,12,yes,draft,table-driven; use pointer redirection
 TXT-1022,story,P1,inplace,008680,0x80017e80,800cc10c,28,13,さっさとかたづけてしまえ。,Get rid of them quickly.,24,no,draft,table-driven; use pointer redirection
 TXT-1023,story,P1,inplace,00869c,0x80017e9c,800cc108,20,9,逃げ出すだろう。,They'll run away.,17,no,draft,table-driven; use pointer redirection
 TXT-1024,story,P1,inplace,0086b0,0x80017eb0,800cc104,28,13,群れのリーダーを倒せば、,"If we defeat the pack leader,",29,no,draft,table-driven; use pointer redirection

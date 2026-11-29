@@ -1019,53 +1019,54 @@ TXT-0974,story,武器が到着しています。,0x800179f4,1,800cbad0,24,11,sup
 TXT-0975,story,本国のドクトルＦより、資材と,0x80017a0c,1,800cbacc,32,15,Dr. F has sent us
 TXT-0976,story,修理を急ごう。,0x80017a2c,1,800cbaa0,16,7,Hurry the repairs.
 TXT-0977,story,なんとかなったようだ…。,0x80017a3c,1,800cba8c,28,13,We somehow managed...
-TXT-0978,story,気合をいれてゆくぞ！,0x80017a58,1,800cbbfc,24,11,Let's go with spirit!
-TXT-0979,story,西エウロペの作戦は終了だ。,0x80017a70,2,800cbbf8;800cbc3c,28,13,The West Europa operation is over.
-TXT-0980,story,よし、ここを落とせば、,0x80017a8c,1,800cbbf4,24,11,"Good, if we take this,"
+TXT-0978,story,気合をいれてゆくぞ！,0x80017a58,1,800cbbfc,24,11,Give it all you've got!
+TXT-0979,story,西エウロペの作戦は終了だ。,0x80017a70,1,800cbbf8,28,13,to finish the West Europa campaign.
+TXT-0979,story,西エウロペの作戦は終了だ。,0x80017a70,1,800cbc3c,28,13,the West Europa operation is over.
+TXT-0980,story,よし、ここを落とせば、,0x80017a8c,1,800cbbf4,24,11,Take this base
 TXT-0981,story,戦闘の準備はできています。,0x80017aa4,1,800cbbc8,28,13,We're ready for battle.
 TXT-0982,story,こちらも基地を建設し、,0x80017ac0,1,800cbbc4,24,11,Our base is up.
 TXT-0983,story,共和国の最後の拠点だな。,0x80017ad8,1,800cbb98,28,13,last stronghold in West Europa.
 TXT-0984,story,あれが、西エウロペの,0x80017af4,1,800cbb94,24,11,That's the Republic's
-TXT-0985,story,お店によってよね！,0x80017b0c,1,800cbec8,20,9,Visit my shop!
-TXT-0986,story,新しいパックが入荷したから,0x80017b20,2,800cbec4;800ce27c,28,13,New packs!
+TXT-0985,story,お店によってよね！,0x80017b0c,1,800cbec8,20,9,Come visit!
+TXT-0986,story,新しいパックが入荷したから,0x80017b20,2,800cbec4;800ce27c,28,13,New packs are in.
 TXT-0987,story,掘り出し物。,0x80017b3c,1,800cbeb0,16,7,A rare find.
 TXT-0988,story,掘り出し物よ！,0x80017b4c,1,800cbeac,16,7,It's a rare find!
 TXT-0989,story,『ハンナ・ハンナ』,0x80017b5c,1,800cbe64,20,9,Hanna Hanna
 TXT-0990,story,『アイアンコングＰＫ』,0x80017b70,1,800cbe28,24,11,Iron Kong PK
-TXT-0991,story,　いいのに…。）,0x80017b88,1,800cbddc,20,9,it would have been fine...)
-TXT-0992,story,（カールも何か言い返せば,0x80017b9c,1,800cbdd8,28,13,"(Karl, if you'd just say something back"
-TXT-0993,story,指揮権をおゆずりします。,0x80017bb8,1,800cbdac,28,13,I will yield command.
-TXT-0994,story,（これだから、政治家は…。）,0x80017bd4,1,800cbd7c,32,15,(This is why politicians...)
-TXT-0995,story,　自分のものにするわけね）,0x80017bf4,1,800cbd68,28,13,to make it my own)
-TXT-0996,story,　しないで、最後に手柄は,0x80017c10,1,800cbd64,28,13,"without doing that, in the end the credit"
-TXT-0997,story,（辺境の西エウロペには出撃,0x80017c2c,1,800cbd60,28,13,"(For the remote West Europa, sortie"
-TXT-0998,story,親衛隊におまかせください。,0x80017c48,1,800cbd34,28,13,Leave it to the Imperial Guard.
-TXT-0999,story,ございません。,0x80017c64,1,800cbd30,16,7,There is none.
-TXT-1000,story,閣下の手をわずらわせることは,0x80017c74,1,800cbd2c,32,15,Nothing should trouble Your Excellency.
-TXT-1001,story,出撃することもあるだろう。,0x80017c94,1,800cbcd4,28,13,There may be times when I sortie myself.
-TXT-1002,story,場合によっては、私自身が,0x80017cb0,1,800cbcd0,28,13,"Depending on the situation, I myself"
-TXT-1003,story,私が指揮をとろう。,0x80017ccc,1,800cbcbc,20,9,I will take command.
-TXT-1004,story,南エウロペの作戦は,0x80017ce0,1,800cbcb8,20,9,The South Europa operation
-TXT-1005,story,成功したそうだな。,0x80017cf4,1,800cbca0,20,9,I hear it succeeded.
-TXT-1006,story,西エウロペの作戦は,0x80017d08,1,800cbc9c,20,9,The West Europa operation
+TXT-0991,story,　いいのに…。）,0x80017b88,1,800cbddc,20,9,would speak up...)
+TXT-0992,story,（カールも何か言い返せば,0x80017b9c,1,800cbdd8,28,13,(If only Karl
+TXT-0993,story,指揮権をおゆずりします。,0x80017bb8,1,800cbdac,28,13,Command is yours.
+TXT-0994,story,（これだから、政治家は…。）,0x80017bd4,1,800cbd7c,32,15,(Politicians!)
+TXT-0995,story,　自分のものにするわけね）,0x80017bf4,1,800cbd68,28,13,the credit.)
+TXT-0996,story,　しないで、最後に手柄は,0x80017c10,1,800cbd64,28,13,Now he takes
+TXT-0997,story,（辺境の西エウロペには出撃,0x80017c2c,1,800cbd60,28,13,(He sat out West Europa.
+TXT-0998,story,親衛隊におまかせください。,0x80017c48,1,800cbd34,28,13,Leave it to the Guard.
+TXT-0999,story,ございません。,0x80017c64,1,800cbd30,16,7,Your Excellency.
+TXT-1000,story,閣下の手をわずらわせることは,0x80017c74,1,800cbd2c,32,15,"No need,"
+TXT-1001,story,出撃することもあるだろう。,0x80017c94,1,800cbcd4,28,13,I'll deploy myself.
+TXT-1002,story,場合によっては、私自身が,0x80017cb0,1,800cbcd0,28,13,"If need be,"
+TXT-1003,story,私が指揮をとろう。,0x80017ccc,1,800cbcbc,20,9,South Europa campaign.
+TXT-1004,story,南エウロペの作戦は,0x80017ce0,1,800cbcb8,20,9,I'll lead the
+TXT-1005,story,成功したそうだな。,0x80017cf4,1,800cbca0,20,9,in West Europa.
+TXT-1006,story,西エウロペの作戦は,0x80017d08,1,800cbc9c,20,9,I hear you succeeded
 TXT-1007,story,到着しています。,0x80017d1c,1,800cbc70,20,9,from Gaigalus.
 TXT-1007,story,到着しています。,0x80017d1c,1,800cf034,20,9,in West Europa.
 TXT-1008,story,プロイツェン閣下が,0x80017d30,1,800cbc6c,20,9,Prozen has arrived
 TXT-1009,story,ガイガロスより、,0x80017d44,1,800cbc68,20,9,His Excellency
-TXT-1010,story,早めにたたいてしまえ。,0x80017d58,1,800cbfb0,24,11,Strike them early.
-TXT-1011,story,合流されるとめんどうだな。,0x80017d70,1,800cbfac,28,13,It will be troublesome if they join up.
-TXT-1012,story,約１５分で合流します。,0x80017d8c,1,800cbf80,24,11,In about 15 minutes.
-TXT-1013,story,ありません。,0x80017da4,1,800cbf7c,16,7,soon.
+TXT-1010,story,早めにたたいてしまえ。,0x80017d58,1,800cbfb0,24,11,Strike now.
+TXT-1011,story,合流されるとめんどうだな。,0x80017d70,1,800cbfac,28,13,Don't let them join forces.
+TXT-1012,story,約１５分で合流します。,0x80017d8c,1,800cbf80,24,11,15 minutes.
+TXT-1013,story,ありません。,0x80017da4,1,800cbf7c,16,7,in about
 TXT-1013,story,ありません。,0x80017da4,1,800cc4b8,16,7,survey the ruins.
 TXT-1013,story,ありません。,0x80017da4,1,800cc694,16,7,soon. Time is short.
-TXT-1014,story,合流まであまり時間が,0x80017db4,1,800cbf78,24,11,They'll join forces
-TXT-1015,story,近辺に、共和国の部隊を確認。,0x80017dcc,1,800cbf64,32,15,Republic units confirmed nearby.
-TXT-1016,story,いたぶってやろうか？,0x80017dec,1,800cbf38,24,11,Shall we toy with them?
-TXT-1017,story,フフ…、じっくりと,0x80017e04,1,800cbf34,20,9,Heh... slowly.
-TXT-1018,story,共和国の物資を運搬中です。,0x80017e18,1,800cbf08,28,13,They're transporting Republic supplies.
-TXT-1019,story,前方にグスタフ確認。,0x80017e34,1,800cbf04,24,11,Gustav confirmed ahead.
-TXT-1020,story,つんでおくにかぎるな。,0x80017e4c,1,800cc004,24,11,Best to load up.
-TXT-1021,story,脅威となる芽は、早いうちに,0x80017e64,1,800cc000,28,13,Threats should be nipped in the bud.
+TXT-1014,story,合流まであまり時間が,0x80017db4,1,800cbf78,24,11,They'll meet
+TXT-1015,story,近辺に、共和国の部隊を確認。,0x80017dcc,1,800cbf64,32,15,Republic troops nearby.
+TXT-1016,story,いたぶってやろうか？,0x80017dec,1,800cbf38,24,11,toying with them?
+TXT-1017,story,フフ…、じっくりと,0x80017e04,1,800cbf34,20,9,Heh... Shall we take our time
+TXT-1018,story,共和国の物資を運搬中です。,0x80017e18,1,800cbf08,28,13,It's hauling Republic supplies.
+TXT-1019,story,前方にグスタフ確認。,0x80017e34,1,800cbf04,24,11,Gustav ahead.
+TXT-1020,story,つんでおくにかぎるな。,0x80017e4c,1,800cc004,24,11,threats early.
+TXT-1021,story,脅威となる芽は、早いうちに,0x80017e64,1,800cc000,28,13,Best to stop
 TXT-1022,story,さっさとかたづけてしまえ。,0x80017e80,1,800cc10c,28,13,Get rid of them quickly.
 TXT-1023,story,逃げ出すだろう。,0x80017e9c,1,800cc108,20,9,They'll run away.
 TXT-1024,story,群れのリーダーを倒せば、,0x80017eb0,1,800cc104,28,13,"If we defeat the pack leader,"

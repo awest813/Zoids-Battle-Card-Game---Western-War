@@ -13298,7 +13298,7 @@ ptr_addrs = ["0x800cbbfc"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Let's go with spirit!"
+en = "Give it all you've got!"
 note = "story inplace max=11"
 
 [[entry]]
@@ -13307,11 +13307,24 @@ src_jp = "西エウロペの作戦は終了だ。"
 src_addr = 0x80017a70
 record_addr = 0x80017a70
 ptr_addr = 0x800cbbf8
-ptr_addrs = ["0x800cbbf8", "0x800cbc3c"]
+ptr_addrs = ["0x800cbbf8"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "The West Europa operation is over."
+en = "to finish the West Europa campaign."
+note = "story inplace max=13"
+
+[[entry]]
+src_hex = "90bc83478345838d837982cc8dec90ed82cd8f4997b982be8142"
+src_jp = "西エウロペの作戦は終了だ。"
+src_addr = 0x80017a70
+record_addr = 0x80017a70
+ptr_addr = 0x800cbc3c
+ptr_addrs = ["0x800cbc3c"]
+term = "nul"
+pad = "none"
+orig_w = 13
+en = "the West Europa operation is over."
 note = "story inplace max=13"
 
 [[entry]]
@@ -13324,7 +13337,7 @@ ptr_addrs = ["0x800cbbf4"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Good, if we take this,"
+en = "Take this base"
 note = "story inplace max=11"
 
 [[entry]]
@@ -13389,7 +13402,7 @@ ptr_addrs = ["0x800cbec8"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Visit my shop!"
+en = "Come visit!"
 note = "story inplace max=9"
 
 [[entry]]
@@ -13402,7 +13415,7 @@ ptr_addrs = ["0x800cbec4", "0x800ce27c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "New packs!"
+en = "New packs are in."
 note = "story inplace max=13"
 
 [[entry]]
@@ -13467,7 +13480,7 @@ ptr_addrs = ["0x800cbddc"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "it would have been fine...)"
+en = "would speak up...)"
 note = "story inplace max=9"
 
 [[entry]]
@@ -13480,7 +13493,7 @@ ptr_addrs = ["0x800cbdd8"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "(Karl, if you'd just say something back"
+en = "(If only Karl"
 note = "story inplace max=13"
 
 [[entry]]
@@ -13493,7 +13506,7 @@ ptr_addrs = ["0x800cbdac"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "I will yield command."
+en = "Command is yours."
 note = "story inplace max=13"
 
 [[entry]]
@@ -13506,7 +13519,7 @@ ptr_addrs = ["0x800cbd7c"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "(This is why politicians...)"
+en = "(Politicians!)"
 note = "story inplace max=15"
 
 [[entry]]
@@ -13519,7 +13532,7 @@ ptr_addrs = ["0x800cbd68"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "to make it my own)"
+en = "the credit.)"
 note = "story inplace max=13"
 
 [[entry]]
@@ -13532,7 +13545,7 @@ ptr_addrs = ["0x800cbd64"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "without doing that, in the end the credit"
+en = "Now he takes"
 note = "story inplace max=13"
 
 [[entry]]
@@ -13545,7 +13558,7 @@ ptr_addrs = ["0x800cbd60"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "(For the remote West Europa, sortie"
+en = "(He sat out West Europa."
 note = "story inplace max=13"
 
 [[entry]]
@@ -13558,7 +13571,7 @@ ptr_addrs = ["0x800cbd34"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Leave it to the Imperial Guard."
+en = "Leave it to the Guard."
 note = "story inplace max=13"
 
 [[entry]]
@@ -13571,7 +13584,7 @@ ptr_addrs = ["0x800cbd30"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "There is none."
+en = "Your Excellency."
 note = "story inplace max=7"
 
 [[entry]]
@@ -13584,7 +13597,7 @@ ptr_addrs = ["0x800cbd2c"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Nothing should trouble Your Excellency."
+en = "No need,"
 note = "story inplace max=15"
 
 [[entry]]
@@ -13597,7 +13610,7 @@ ptr_addrs = ["0x800cbcd4"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "There may be times when I sortie myself."
+en = "I'll deploy myself."
 note = "story inplace max=13"
 
 [[entry]]
@@ -13610,7 +13623,7 @@ ptr_addrs = ["0x800cbcd0"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Depending on the situation, I myself"
+en = "If need be,"
 note = "story inplace max=13"
 
 [[entry]]
@@ -13623,7 +13636,7 @@ ptr_addrs = ["0x800cbcbc"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "I will take command."
+en = "South Europa campaign."
 note = "story inplace max=9"
 
 [[entry]]
@@ -13636,7 +13649,7 @@ ptr_addrs = ["0x800cbcb8"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "The South Europa operation"
+en = "I'll lead the"
 note = "story inplace max=9"
 
 [[entry]]
@@ -13649,7 +13662,7 @@ ptr_addrs = ["0x800cbca0"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "I hear it succeeded."
+en = "in West Europa."
 note = "story inplace max=9"
 
 [[entry]]
@@ -13662,7 +13675,7 @@ ptr_addrs = ["0x800cbc9c"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "The West Europa operation"
+en = "I hear you succeeded"
 note = "story inplace max=9"
 
 [[entry]]
@@ -13727,7 +13740,7 @@ ptr_addrs = ["0x800cbfb0"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Strike them early."
+en = "Strike now."
 note = "story inplace max=11"
 
 [[entry]]
@@ -13740,7 +13753,7 @@ ptr_addrs = ["0x800cbfac"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "It will be troublesome if they join up."
+en = "Don't let them join forces."
 note = "story inplace max=13"
 
 [[entry]]
@@ -13753,7 +13766,7 @@ ptr_addrs = ["0x800cbf80"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "In about 15 minutes."
+en = "15 minutes."
 note = "story inplace max=11"
 
 [[entry]]
@@ -13766,7 +13779,7 @@ ptr_addrs = ["0x800cbf7c"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "soon."
+en = "in about"
 note = "story inplace max=7"
 
 [[entry]]
@@ -13805,7 +13818,7 @@ ptr_addrs = ["0x800cbf78"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "They'll join forces"
+en = "They'll meet"
 note = "story inplace max=11"
 
 [[entry]]
@@ -13818,7 +13831,7 @@ ptr_addrs = ["0x800cbf64"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Republic units confirmed nearby."
+en = "Republic troops nearby."
 note = "story inplace max=15"
 
 [[entry]]
@@ -13831,7 +13844,7 @@ ptr_addrs = ["0x800cbf38"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Shall we toy with them?"
+en = "toying with them?"
 note = "story inplace max=11"
 
 [[entry]]
@@ -13844,7 +13857,7 @@ ptr_addrs = ["0x800cbf34"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Heh... slowly."
+en = "Heh... Shall we take our time"
 note = "story inplace max=9"
 
 [[entry]]
@@ -13857,7 +13870,7 @@ ptr_addrs = ["0x800cbf08"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "They're transporting Republic supplies."
+en = "It's hauling Republic supplies."
 note = "story inplace max=13"
 
 [[entry]]
@@ -13870,7 +13883,7 @@ ptr_addrs = ["0x800cbf04"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Gustav confirmed ahead."
+en = "Gustav ahead."
 note = "story inplace max=11"
 
 [[entry]]
@@ -13883,7 +13896,7 @@ ptr_addrs = ["0x800cc004"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Best to load up."
+en = "threats early."
 note = "story inplace max=11"
 
 [[entry]]
@@ -13896,7 +13909,7 @@ ptr_addrs = ["0x800cc000"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Threats should be nipped in the bud."
+en = "Best to stop"
 note = "story inplace max=13"
 
 [[entry]]

@@ -9,7 +9,6 @@ POLISH = {
     "TXT-0807": "Your Excellency, reinforcements are here.",
     "TXT-0849": "There is still time before the operation.",
     "TXT-0903": "Now's our chance while it's being serviced.",
-    "TXT-1000": "Nothing should trouble Your Excellency.",
     "TXT-1038": "There's still time before the operation.",
     "TXT-1089": "The search found the Zoid and the girl",
     "TXT-1137": "Sorry, but I need you to run a drill.",
@@ -82,6 +81,10 @@ STORY_SLOT_ENDINGS = {
         0x800CC3AC: "from Gaigalus.",
         0x800CEE14: "it just arrived.",
     },
+    "TXT-0979": {
+        0x800CBBF8: "to finish the West Europa campaign.",
+        0x800CBC3C: "the West Europa operation is over.",
+    },
     "TXT-1007": {
         0x800CBC70: "from Gaigalus.",
         0x800CF034: "in West Europa.",
@@ -93,7 +96,7 @@ STORY_SLOT_ENDINGS = {
         0x800D1328: "the damage.",
     },
     "TXT-1013": {
-        0x800CBF7C: "soon.",
+        0x800CBF7C: "in about",
         0x800CC4B8: "survey the ruins.",
         0x800CC694: "soon. Time is short.",
     },
