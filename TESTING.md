@@ -340,6 +340,10 @@ Red Horn destroyed Command Wolf on turn four while other enemy Zoids remained. B
 
 At Red Last (Empire Stage 4), the briefing led to Deck Select and a five-Zoid deployment with no type restrictions. A 65-point team reached the first Custom Phase. Replaying from Operations Base with one Saber Tiger also reached the mission orders. The lookout reported “Enemy Zoids!” and the officer replied “Laughable. Hold the base with so few?” in a single three-line panel. The mission orders then showed “Rout foes/base” and “Lose: All down”.
 
+During the second enemy turn at Red Last, the “Use it?” prompt appeared during a Stealth Viper attack. Cross declined the optional card and combat resumed with Iguan at 1,100 HP. At the next player turn, Iguan had 700 HP.
+
+The Death Saurer V1 discovery report, the route-retreat message and the base-defense report were checked against their Japanese fragments in script order. A disposable copy replayed each record in the briefing window. Each complete English message fit on one three-line page.
+
 During ordinary Republic Stage 2 play, Barricade placed an obstacle on the chosen tile and reduced the hand from seven cards to six. Discarding this Event card alone left Junk Dealer unavailable. Equipping and then removing Core Booster supplied an eligible Custom card. Junk Dealer offered Core Booster in the discard picker and returned it to the hand after confirmation.
 
 After a fresh English boot, restoring the Junk Dealer checkpoint displayed `DISCARDS` above Core Booster and the receipt “CORE BOOSTER returned to your hand.” Five related instructions each fit on one dialogue page in a battle checkpoint. They explain the seven-card hand limit, sharing damage with Guard, removing Long Cannon to use another attack, discarding Long Cannon, and discarding a single-use Custom card.

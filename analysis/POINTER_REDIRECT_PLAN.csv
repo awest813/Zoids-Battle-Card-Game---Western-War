@@ -448,20 +448,20 @@ TXT-0420,story,笑わせる。,0x8001469c,1,800c4d38,12,5,Laughable.
 TXT-0421,story,敵ゾイド出現。,0x800146a8,1,800c4d0c,16,7,Enemy Zoids!
 TXT-0422,story,『パイルバンカー』,0x800146b8,1,800c4dc4,20,9,Pile Bunker
 TXT-0423,story,『デスザウラー・Ｖ１』,0x800146cc,1,800c4eb4,24,11,Death Saurer V1
-TXT-0424,story,発見しました。,0x800146e4,2,800c4e84;800cd698,16,7,Zoids.
-TXT-0425,story,敵基地より、ゾイドを,0x800146f4,1,800c4e80,24,11,At the enemy base we found
+TXT-0424,story,発見しました。,0x800146e4,2,800c4e84;800cd698,16,7,a Zoid at the enemy base.
+TXT-0425,story,敵基地より、ゾイドを,0x800146f4,1,800c4e80,24,11,We found
 TXT-0426,story,　　　２０ターン経過,0x8001470c,6,800c4ff8;800c5b60;800c7338;800c73e8;800c76bc;800c79e4,24,11,20 turns pass
-TXT-0427,story,いけないか…。,0x80014724,1,800c503c,16,7,This won't do...
-TXT-0428,story,ルートを見なおさなくては,0x80014734,1,800c5038,28,13,We need to rethink the route.
-TXT-0429,story,一時撤退して、,0x80014750,1,800c5034,16,7,We'll retreat for now and
+TXT-0427,story,いけないか…。,0x80014724,1,800c503c,16,7,new route...
+TXT-0428,story,ルートを見なおさなくては,0x80014734,1,800c5038,28,13,We need a
+TXT-0429,story,一時撤退して、,0x80014750,1,800c5034,16,7,Fall back.
 TXT-0430,story,『電磁ネット弾』,0x80014760,2,800c50bc;800c7428,20,9,Electromagnetic Net Round
 TXT-0431,story,一時撤退せよ。,0x80014774,1,800c5100,16,7,Retreat for now.
 TXT-0432,story,くっ…。,0x80014784,3,800c50fc;800cfafc;800cff00,12,5,Ugh...
 TXT-0433,story,『ホバーユニット』,0x80014790,5,800c5180;800c6e7c;800c75f4;800cd4c0;800cd5c8,20,9,Hover Unit
 TXT-0434,story,さすがに守りはかたいな…。,0x800147a4,1,800c51c0,28,13,Their defense is solid...
 TXT-0435,story,迎撃にうつってください。,0x800147c0,1,800c5238,28,13,Prepare to intercept.
-TXT-0436,story,わが帝国基地のようです。,0x800147dc,1,800c5224,28,13,It appears to be our base.
-TXT-0437,story,狙いは、,0x800147f8,1,800c5220,12,5,Their target is
+TXT-0436,story,わが帝国基地のようです。,0x800147dc,1,800c5224,28,13,our base.
+TXT-0437,story,狙いは、,0x800147f8,1,800c5220,12,5,They seem to be targeting
 TXT-0438,story,共和国の部隊が接近。,0x80014804,1,800c520c,24,11,Republic forces approaching.
 TXT-0439,story,レーダーに反応。,0x8001481c,1,800c5208,20,9,Radar contact.
 TXT-0440,story,　　　味方基地の破壊,0x80014830,10,800c5288;800c5724;800c57a8;800c5e08;800c5f0c;800c5f50;800c6ba0;800c72b4;800c74b0;800c78ec,24,11,Our base falls

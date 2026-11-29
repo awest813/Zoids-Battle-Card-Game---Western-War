@@ -5826,7 +5826,7 @@ ptr_addrs = ["0x800c4e84", "0x800cd698"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "Zoids."
+en = "a Zoid at the enemy base."
 note = "story inplace max=7"
 
 [[entry]]
@@ -5839,7 +5839,7 @@ ptr_addrs = ["0x800c4e80"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "At the enemy base we found"
+en = "We found"
 note = "story inplace max=11"
 
 [[entry]]
@@ -5865,7 +5865,7 @@ ptr_addrs = ["0x800c503c"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "This won't do..."
+en = "new route..."
 note = "story inplace max=7"
 
 [[entry]]
@@ -5878,7 +5878,7 @@ ptr_addrs = ["0x800c5038"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "We need to rethink the route."
+en = "We need a"
 note = "story inplace max=13"
 
 [[entry]]
@@ -5891,7 +5891,7 @@ ptr_addrs = ["0x800c5034"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "We'll retreat for now and"
+en = "Fall back."
 note = "story inplace max=7"
 
 [[entry]]
@@ -5982,7 +5982,7 @@ ptr_addrs = ["0x800c5224"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "It appears to be our base."
+en = "our base."
 note = "story inplace max=13"
 
 [[entry]]
@@ -5995,7 +5995,7 @@ ptr_addrs = ["0x800c5220"]
 term = "nul"
 pad = "none"
 orig_w = 4
-en = "Their target is"
+en = "They seem to be targeting"
 note = "story inplace max=5"
 
 [[entry]]

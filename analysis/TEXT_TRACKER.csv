@@ -422,20 +422,20 @@ TXT-0420,004e9c,8001469c,11,5,story,inplace,1,800c4d38,12,5,11,P1,translated,笑
 TXT-0421,004ea8,800146a8,15,7,story,inplace,1,800c4d0c,16,7,15,P1,translated,敵ゾイド出現。,Enemy Zoids!,1 pointer(s); pointer redirection
 TXT-0422,004eb8,800146b8,19,9,story,inplace,1,800c4dc4,20,9,19,P1,translated,『パイルバンカー』,Pile Bunker,1 pointer(s); pointer redirection
 TXT-0423,004ecc,800146cc,23,11,story,inplace,1,800c4eb4,24,11,23,P1,translated,『デスザウラー・Ｖ１』,Death Saurer V1,1 pointer(s); pointer redirection
-TXT-0424,004ee4,800146e4,15,7,story,inplace,2,800c4e84,16,7,15,P1,translated,発見しました。,Zoids.,2 pointer(s); pointer redirection
-TXT-0425,004ef4,800146f4,21,10,story,inplace,1,800c4e80,24,11,23,P1,translated,敵基地より、ゾイドを,At the enemy base we found,1 pointer(s); pointer redirection
+TXT-0424,004ee4,800146e4,15,7,story,inplace,2,800c4e84,16,7,15,P1,translated,発見しました。,a Zoid at the enemy base.,2 pointer(s); pointer redirection
+TXT-0425,004ef4,800146f4,21,10,story,inplace,1,800c4e80,24,11,23,P1,translated,敵基地より、ゾイドを,We found,1 pointer(s); pointer redirection
 TXT-0426,004f0c,8001470c,21,10,story,inplace,6,800c4ff8,24,11,23,P1,translated,　　　２０ターン経過,20 turns pass,6 pointer(s); pointer redirection
-TXT-0427,004f24,80014724,15,7,story,inplace,1,800c503c,16,7,15,P1,translated,いけないか…。,This won't do...,1 pointer(s); pointer redirection
-TXT-0428,004f34,80014734,25,12,story,inplace,1,800c5038,28,13,27,P1,translated,ルートを見なおさなくては,We need to rethink the route.,1 pointer(s); pointer redirection
-TXT-0429,004f50,80014750,15,7,story,inplace,1,800c5034,16,7,15,P1,translated,一時撤退して、,We'll retreat for now and,1 pointer(s); pointer redirection
+TXT-0427,004f24,80014724,15,7,story,inplace,1,800c503c,16,7,15,P1,translated,いけないか…。,new route...,1 pointer(s); pointer redirection
+TXT-0428,004f34,80014734,25,12,story,inplace,1,800c5038,28,13,27,P1,translated,ルートを見なおさなくては,We need a,1 pointer(s); pointer redirection
+TXT-0429,004f50,80014750,15,7,story,inplace,1,800c5034,16,7,15,P1,translated,一時撤退して、,Fall back.,1 pointer(s); pointer redirection
 TXT-0430,004f60,80014760,17,8,story,inplace,2,800c50bc,20,9,19,P1,translated,『電磁ネット弾』,Electromagnetic Net Round,2 pointer(s); pointer redirection
 TXT-0431,004f74,80014774,15,7,story,inplace,1,800c5100,16,7,15,P1,translated,一時撤退せよ。,Retreat for now.,1 pointer(s); pointer redirection
 TXT-0432,004f84,80014784,9,4,story,inplace,3,800c50fc,12,5,11,P1,translated,くっ…。,Ugh...,3 pointer(s); pointer redirection
 TXT-0433,004f90,80014790,19,9,story,inplace,5,800c5180,20,9,19,P1,translated,『ホバーユニット』,Hover Unit,5 pointer(s); pointer redirection
 TXT-0434,004fa4,800147a4,27,13,story,inplace,1,800c51c0,28,13,27,P1,translated,さすがに守りはかたいな…。,Their defense is solid...,1 pointer(s); pointer redirection
 TXT-0435,004fc0,800147c0,25,12,story,inplace,1,800c5238,28,13,27,P1,translated,迎撃にうつってください。,Prepare to intercept.,1 pointer(s); pointer redirection
-TXT-0436,004fdc,800147dc,25,12,story,inplace,1,800c5224,28,13,27,P1,translated,わが帝国基地のようです。,It appears to be our base.,1 pointer(s); pointer redirection
-TXT-0437,004ff8,800147f8,9,4,story,inplace,1,800c5220,12,5,11,P1,translated,狙いは、,Their target is,1 pointer(s); pointer redirection
+TXT-0436,004fdc,800147dc,25,12,story,inplace,1,800c5224,28,13,27,P1,translated,わが帝国基地のようです。,our base.,1 pointer(s); pointer redirection
+TXT-0437,004ff8,800147f8,9,4,story,inplace,1,800c5220,12,5,11,P1,translated,狙いは、,They seem to be targeting,1 pointer(s); pointer redirection
 TXT-0438,005004,80014804,21,10,story,inplace,1,800c520c,24,11,23,P1,translated,共和国の部隊が接近。,Republic forces approaching.,1 pointer(s); pointer redirection
 TXT-0439,00501c,8001481c,17,8,story,inplace,1,800c5208,20,9,19,P1,translated,レーダーに反応。,Radar contact.,1 pointer(s); pointer redirection
 TXT-0440,005030,80014830,21,10,story,inplace,10,800c5288,24,11,23,P1,translated,　　　味方基地の破壊,Our base falls,10 pointer(s); pointer redirection
