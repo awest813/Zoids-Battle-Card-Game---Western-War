@@ -410,7 +410,7 @@ TXT-0408,story,P1,inplace,004d90,0x80014590,800c4bd0,16,7,『敵カード無』,
 TXT-0409,story,P1,inplace,004da0,0x800145a0,800c4bbc,20,9,敗北：味方の全滅,Lose: All down,14,no,draft,table-driven; use pointer redirection
 TXT-0410,story,P1,inplace,004db4,0x800145b4,800c4bb8,16,7,勝利：敵の全滅,Win: Rout foes,14,no,draft,table-driven; use pointer redirection
 TXT-0411,story,P1,inplace,004dc4,0x800145c4,800c4c10,24,11,やむをえん、撤退しろ。,We have no choice. Retreat.,27,no,draft,table-driven; use pointer redirection
-TXT-0412,story,P1,inplace,004ddc,0x800145dc,800c4c4c,28,13,勝利：コマンドウルフの破壊,Win: Cmd Wolf,13,yes,draft,table-driven; use pointer redirection
+TXT-0412,story,P1,inplace,004ddc,0x800145dc,800c4c4c,28,13,勝利：コマンドウルフの破壊,Beat Cmd Wolf,13,yes,draft,table-driven; use pointer redirection
 TXT-0413,story,P1,inplace,004df8,0x800145f8,800c4c94,24,11,×１を入手しました。,Obtained x1.,12,no,draft,table-driven; use pointer redirection
 TXT-0414,story,P1,inplace,004e10,0x80014610,800c4c90,24,11,『ゾイドコア強化剤』,Zoid Core Booster,17,no,draft,table-driven; use pointer redirection
 TXT-0415,story,P1,inplace,004e28,0x80014628,800c4c8c,12,5,カスタム,Custom,6,no,draft,table-driven; use pointer redirection

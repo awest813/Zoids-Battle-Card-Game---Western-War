@@ -5670,7 +5670,7 @@ ptr_addrs = ["0x800c4c4c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Win: Cmd Wolf"
+en = "Beat Cmd Wolf"
 note = "story inplace max=13"
 
 [[entry]]

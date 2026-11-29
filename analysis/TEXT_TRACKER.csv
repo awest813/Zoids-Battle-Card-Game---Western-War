@@ -410,7 +410,7 @@ TXT-0408,004d90,80014590,15,7,story,inplace,8,800c4bd0,16,7,15,P1,translated,『
 TXT-0409,004da0,800145a0,17,8,story,inplace,58,800c4bbc,20,9,19,P1,translated,敗北：味方の全滅,Lose: All down,58 pointer(s); pointer redirection
 TXT-0410,004db4,800145b4,15,7,story,inplace,21,800c4bb8,16,7,15,P1,translated,勝利：敵の全滅,Win: Rout foes,21 pointer(s); pointer redirection
 TXT-0411,004dc4,800145c4,23,11,story,inplace,9,800c4c10,24,11,23,P1,translated,やむをえん、撤退しろ。,We have no choice. Retreat.,9 pointer(s); pointer redirection
-TXT-0412,004ddc,800145dc,27,13,story,inplace,1,800c4c4c,28,13,27,P1,translated,勝利：コマンドウルフの破壊,Win: Cmd Wolf,1 pointer(s); pointer redirection
+TXT-0412,004ddc,800145dc,27,13,story,inplace,1,800c4c4c,28,13,27,P1,translated,勝利：コマンドウルフの破壊,Beat Cmd Wolf,1 pointer(s); pointer redirection
 TXT-0413,004df8,800145f8,21,10,story,inplace,63,800c4c94,24,11,23,P1,translated,×１を入手しました。,Obtained x1.,63 pointer(s); pointer redirection
 TXT-0414,004e10,80014610,21,10,story,inplace,4,800c4c90,24,11,23,P1,translated,『ゾイドコア強化剤』,Zoid Core Booster,4 pointer(s); pointer redirection
 TXT-0415,004e28,80014628,9,4,story,inplace,32,800c4c8c,12,5,11,P1,translated,カスタム,Custom,32 pointer(s); pointer redirection
