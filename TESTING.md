@@ -367,6 +367,8 @@ On turn three of the Empire drill, Gear equipped Missile Pod on Saber Tiger. The
 
 The Empire base and radar-base scripts share Burgan’s recruitment scene. All 29 dialogue groups from the first base sighting through the alternate recruitment were read back from a running English game. Eight groups were also displayed at a checkpoint. Both versions of “Commander, Burgan will report to you.” fit on one page. The Pilot lesson explains when to play the card, the one-pilot limit per Zoid, and the one-copy limit for each named pilot in a deck.
 
+At an English battle checkpoint, 18 Empire dialogue groups from the Mount Olympus, Lake Hesperides and Rob Plain briefings and debriefings displayed across 25 pages. Check that the Lake Hesperides report places the base on the far shore and that Prozen expects prepared defenders. Before Rob Plain, the warning about reinforcements should take two pages and the 20-minute arrival report should fit on one.
+
 The campaign award scripts name 47 distinct cards across 63 awards. The audit compares each English award name with the Card Album catalog. All 63 names also matched when read back from the running English game. Six award screens were opened at a checkpoint, including both appearances of Burgan Dane, Twin Heavy Cannon, Ceres Ardoise, Marin Bluegar and Shield Liger DCS-J.
 
 The Republic Activation briefing identifies the enemy base on the Bront Plain, reports that Death Saurer is powering up and orders a strike before it deploys. The subsequent pack announcement addresses the commander and fits on one page. The West Europa checkpoint review also covered the orders to concentrate the enemy in the northwest, the defenders' retreat and the discovery of an Ultrasaurus in storage.

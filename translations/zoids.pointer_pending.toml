@@ -9388,7 +9388,7 @@ ptr_addrs = ["0x800c9e6c"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "It might be useful."
+en = "may come in handy."
 note = "story inplace max=11"
 
 [[entry]]
@@ -9401,7 +9401,7 @@ ptr_addrs = ["0x800c9e68"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "So, the unit from the homeland"
+en = "The Float Unit"
 note = "story inplace max=13"
 
 [[entry]]
@@ -9414,7 +9414,7 @@ ptr_addrs = ["0x800c9e64"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "is surrounded by a lake."
+en = "A lake surrounds the mountain."
 note = "story inplace max=13"
 
 [[entry]]
@@ -10025,7 +10025,7 @@ ptr_addrs = ["0x800ca4e8"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "It doesn't seem so."
+en = "no trouble."
 note = "story inplace max=9"
 
 [[entry]]
@@ -10038,7 +10038,7 @@ ptr_addrs = ["0x800ca4e4"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Well, with you, there should be no problem."
+en = "Still, you should have"
 note = "story inplace max=13"
 
 [[entry]]
@@ -10051,7 +10051,7 @@ ptr_addrs = ["0x800ca4d0"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "There shouldn't be any problem."
+en = "unprepared."
 note = "story inplace max=9"
 
 [[entry]]
@@ -10064,7 +10064,7 @@ ptr_addrs = ["0x800ca4cc"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "They aren't prepared for anything either."
+en = "I doubt we'll catch them"
 note = "story inplace max=15"
 
 [[entry]]
@@ -10077,7 +10077,7 @@ ptr_addrs = ["0x800ca4a0"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "It's that kind of terrain."
+en = "suits me perfectly."
 note = "story inplace max=7"
 
 [[entry]]
@@ -10090,7 +10090,7 @@ ptr_addrs = ["0x800ca49c"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Indeed, just right for me"
+en = "This terrain"
 note = "story inplace max=15"
 
 [[entry]]
@@ -10103,7 +10103,7 @@ ptr_addrs = ["0x800ca470"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Enemy base confirmed across the river."
+en = "There's a base on the far shore."
 note = "story inplace max=9"
 
 [[entry]]
@@ -10116,7 +10116,7 @@ ptr_addrs = ["0x800ca46c"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Arrived at Lake Hesperides."
+en = "We've reached Lake Hesperides."
 note = "story inplace max=11"
 
 [[entry]]
@@ -10142,7 +10142,7 @@ ptr_addrs = ["0x800ca53c"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "One more."
+en = "remains in North Europa."
 note = "story inplace max=7"
 
 [[entry]]
@@ -10155,7 +10155,7 @@ ptr_addrs = ["0x800ca538"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "The Republic base in North Europa"
+en = "Only one Republic base"
 note = "story inplace max=13"
 
 [[entry]]
@@ -10168,7 +10168,7 @@ ptr_addrs = ["0x800ca664"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "will arrive."
+en = "arrive in 20 minutes."
 note = "story inplace max=7"
 
 [[entry]]
@@ -10181,7 +10181,7 @@ ptr_addrs = ["0x800ca660"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Enemy units nearby, in 20 minutes"
+en = "Enemy units"
 note = "story inplace max=11"
 
 [[entry]]
@@ -10194,7 +10194,7 @@ ptr_addrs = ["0x800ca634"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Strike them no matter what."
+en = "before they can link up."
 note = "story inplace max=11"
 
 [[entry]]
@@ -10207,7 +10207,7 @@ ptr_addrs = ["0x800ca630"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Before they join other units"
+en = "Take them out"
 note = "story inplace max=13"
 
 [[entry]]
@@ -10220,7 +10220,7 @@ ptr_addrs = ["0x800ca61c"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "they will be reinforced."
+en = "to the Rob Plain base."
 note = "story inplace max=7"
 
 [[entry]]
@@ -10233,7 +10233,7 @@ ptr_addrs = ["0x800ca618"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "The defense of the Rob Plain base"
+en = "could bring reinforcements"
 note = "story inplace max=11"
 
 [[entry]]
@@ -10246,7 +10246,7 @@ ptr_addrs = ["0x800ca614"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "If our troop movement is discovered,"
+en = "Word of our advance"
 note = "story inplace max=13"
 
 [[entry]]
@@ -10285,7 +10285,7 @@ ptr_addrs = ["0x800ca5d0"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "We've been spotted by enemy units."
+en = "Enemy troops spotted us."
 note = "story inplace max=13"
 
 [[entry]]
@@ -10298,7 +10298,7 @@ ptr_addrs = ["0x800ca598"]
 term = "nul"
 pad = "none"
 orig_w = 4
-en = "What is it!"
+en = "What's going on?"
 note = "story inplace max=5"
 
 [[entry]]
@@ -10324,7 +10324,7 @@ ptr_addrs = ["0x800ca718"]
 term = "nul"
 pad = "none"
 orig_w = 4
-en = "there isn't."
+en = "Let's put it to use."
 note = "story inplace max=5"
 
 [[entry]]
@@ -10337,7 +10337,7 @@ ptr_addrs = ["0x800ca714"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "A Twin Rapid-Fire Gun? We'll take it."
+en = "A Twin Rapid-Fire Gun?"
 note = "story inplace max=13"
 
 [[entry]]
@@ -10350,7 +10350,7 @@ ptr_addrs = ["0x800ca6e8"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "We've seized it."
+en = "from an enemy Zoid."
 note = "story inplace max=11"
 
 [[entry]]
@@ -10363,7 +10363,7 @@ ptr_addrs = ["0x800ca6e4"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "From the enemy Zoid, a new weapon"
+en = "We seized a new weapon"
 note = "story inplace max=13"
 
 [[entry]]
@@ -10376,7 +10376,7 @@ ptr_addrs = ["0x800ca6b8"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "It seems we weren't noticed."
+en = "never spotted us."
 note = "story inplace max=13"
 
 [[entry]]
@@ -10389,7 +10389,7 @@ ptr_addrs = ["0x800ca6b4"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "We somehow reached their base."
+en = "Their base"
 note = "story inplace max=13"
 
 [[entry]]

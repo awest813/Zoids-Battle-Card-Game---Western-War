@@ -722,9 +722,9 @@ TXT-0694,story,ついでだ、その基地とやらも,0x80015f90,1,800c9c58,28,
 TXT-0695,story,あるもようです。,0x80015fac,1,800c9c2c,20,9,in the desert they fled to.
 TXT-0695,story,あるもようです。,0x80015fac,1,800ce868,20,9,on Mount Olympus.
 TXT-0696,story,敵の逃げこんだ砂漠に、基地が,0x80015fc0,1,800c9c28,32,15,the enemy seems to have a base
-TXT-0697,story,役に立つかもしれん。,0x80015fe0,1,800c9e6c,24,11,It might be useful.
-TXT-0698,story,ので、本国からのユニットが,0x80015ff8,1,800c9e68,28,13,"So, the unit from the homeland"
-TXT-0699,story,まわりが湖にかこまれている,0x80016014,1,800c9e64,28,13,is surrounded by a lake.
+TXT-0697,story,役に立つかもしれん。,0x80015fe0,1,800c9e6c,24,11,may come in handy.
+TXT-0698,story,ので、本国からのユニットが,0x80015ff8,1,800c9e68,28,13,The Float Unit
+TXT-0699,story,まわりが湖にかこまれている,0x80016014,1,800c9e64,28,13,A lake surrounds the mountain.
 TXT-0700,story,見わたす重要なポイントだ。,0x80016030,1,800c9e50,28,13,overlooking Europa.
 TXT-0701,story,あそこは、エウロペ大陸を,0x8001604c,1,800c9e4c,28,13,It's a key position
 TXT-0702,story,しよう。,0x80016068,2,800c9e38;800cae18,12,5,to Mount Olympus.
@@ -771,35 +771,35 @@ TXT-0742,story,基地をたたけば、やつらの目は,0x800163f8,1,800ca1cc,
 TXT-0743,story,あったはずだ。,0x80016418,1,800ca1b8,16,7,radar base here.
 TXT-0744,story,ここに共和国のレーダー基地が,0x80016428,1,800ca1b4,32,15,There should be a Republic
 TXT-0745,story,オリンポス山に到着しました。,0x80016448,2,800ca188;800cea60,32,15,We have arrived at Mount Olympus.
-TXT-0746,story,なさそうだがな。,0x80016468,1,800ca4e8,20,9,It doesn't seem so.
-TXT-0747,story,まぁ、おまえなら何も問題は,0x8001647c,1,800ca4e4,28,13,"Well, with you, there should be no problem."
-TXT-0748,story,ワケではあるまい。,0x80016498,1,800ca4d0,20,9,There shouldn't be any problem.
-TXT-0749,story,やつらも、何も準備していない,0x800164ac,1,800ca4cc,32,15,They aren't prepared for anything either.
-TXT-0750,story,地形ですな。,0x800164cc,1,800ca4a0,16,7,It's that kind of terrain.
-TXT-0751,story,確かに、私におあつらえ向きの,0x800164dc,1,800ca49c,32,15,"Indeed, just right for me"
-TXT-0752,story,対岸に基地を確認。,0x800164fc,1,800ca470,20,9,Enemy base confirmed across the river.
-TXT-0753,story,ヘスペリデス湖に到着。,0x80016510,1,800ca46c,24,11,Arrived at Lake Hesperides.
+TXT-0746,story,なさそうだがな。,0x80016468,1,800ca4e8,20,9,no trouble.
+TXT-0747,story,まぁ、おまえなら何も問題は,0x8001647c,1,800ca4e4,28,13,"Still, you should have"
+TXT-0748,story,ワケではあるまい。,0x80016498,1,800ca4d0,20,9,unprepared.
+TXT-0749,story,やつらも、何も準備していない,0x800164ac,1,800ca4cc,32,15,I doubt we'll catch them
+TXT-0750,story,地形ですな。,0x800164cc,1,800ca4a0,16,7,suits me perfectly.
+TXT-0751,story,確かに、私におあつらえ向きの,0x800164dc,1,800ca49c,32,15,This terrain
+TXT-0752,story,対岸に基地を確認。,0x800164fc,1,800ca470,20,9,There's a base on the far shore.
+TXT-0753,story,ヘスペリデス湖に到着。,0x80016510,1,800ca46c,24,11,We've reached Lake Hesperides.
 TXT-0754,story,が、油断は禁物だぞ。,0x80016528,1,800ca550,24,11,But don't let your guard down.
-TXT-0755,story,あとひとつだ。,0x80016540,1,800ca53c,16,7,One more.
-TXT-0756,story,北エウロペの共和国基地は,0x80016550,1,800ca538,28,13,The Republic base in North Europa
-TXT-0757,story,到着します。,0x8001656c,1,800ca664,16,7,will arrive.
-TXT-0758,story,付近の敵部隊、２０分で,0x8001657c,1,800ca660,24,11,"Enemy units nearby, in 20 minutes"
-TXT-0759,story,なんとしてもたたけ。,0x80016594,1,800ca634,24,11,Strike them no matter what.
-TXT-0760,story,他の部隊と合流するまえに,0x800165ac,1,800ca630,28,13,Before they join other units
-TXT-0761,story,強化されよう。,0x800165c8,1,800ca61c,16,7,they will be reinforced.
-TXT-0762,story,ロブ平野の基地の防衛が,0x800165d8,1,800ca618,24,11,The defense of the Rob Plain base
-TXT-0763,story,部隊の移動が発覚すれば、,0x800165f0,1,800ca614,28,13,"If our troop movement is discovered,"
+TXT-0755,story,あとひとつだ。,0x80016540,1,800ca53c,16,7,remains in North Europa.
+TXT-0756,story,北エウロペの共和国基地は,0x80016550,1,800ca538,28,13,Only one Republic base
+TXT-0757,story,到着します。,0x8001656c,1,800ca664,16,7,arrive in 20 minutes.
+TXT-0758,story,付近の敵部隊、２０分で,0x8001657c,1,800ca660,24,11,Enemy units
+TXT-0759,story,なんとしてもたたけ。,0x80016594,1,800ca634,24,11,before they can link up.
+TXT-0760,story,他の部隊と合流するまえに,0x800165ac,1,800ca630,28,13,Take them out
+TXT-0761,story,強化されよう。,0x800165c8,1,800ca61c,16,7,to the Rob Plain base.
+TXT-0762,story,ロブ平野の基地の防衛が,0x800165d8,1,800ca618,24,11,could bring reinforcements
+TXT-0763,story,部隊の移動が発覚すれば、,0x800165f0,1,800ca614,28,13,Word of our advance
 TXT-0764,story,まずいな。,0x8001660c,3,800ca600;800cf2bc;800cf618,12,5,That's bad.
 TXT-0765,story,通信妨害をかけます。,0x80016618,1,800ca5d4,24,11,We'll jam their communications.
-TXT-0766,story,敵の部隊に発見されました。,0x80016630,1,800ca5d0,28,13,We've been spotted by enemy units.
-TXT-0767,story,何事だ！,0x8001664c,1,800ca598,12,5,What is it!
+TXT-0766,story,敵の部隊に発見されました。,0x80016630,1,800ca5d0,28,13,Enemy troops spotted us.
+TXT-0767,story,何事だ！,0x8001664c,1,800ca598,12,5,What's going on?
 TXT-0768,story,『二連速射砲』,0x80016658,1,800ca764,16,7,Twin Rapid-Fire Gun
-TXT-0769,story,ないな。,0x80016668,1,800ca718,12,5,there isn't.
-TXT-0770,story,二連速射砲か、使わない手は,0x80016674,1,800ca714,28,13,A Twin Rapid-Fire Gun? We'll take it.
-TXT-0771,story,奪いとってあります。,0x80016690,1,800ca6e8,24,11,We've seized it.
-TXT-0772,story,敵ゾイドから、新しい兵器を,0x800166a8,1,800ca6e4,28,13,"From the enemy Zoid, a new weapon"
-TXT-0773,story,気づかれなかったようだな。,0x800166c4,1,800ca6b8,28,13,It seems we weren't noticed.
-TXT-0774,story,なんとか、やつらの基地には,0x800166e0,1,800ca6b4,28,13,We somehow reached their base.
+TXT-0769,story,ないな。,0x80016668,1,800ca718,12,5,Let's put it to use.
+TXT-0770,story,二連速射砲か、使わない手は,0x80016674,1,800ca714,28,13,A Twin Rapid-Fire Gun?
+TXT-0771,story,奪いとってあります。,0x80016690,1,800ca6e8,24,11,from an enemy Zoid.
+TXT-0772,story,敵ゾイドから、新しい兵器を,0x800166a8,1,800ca6e4,28,13,We seized a new weapon
+TXT-0773,story,気づかれなかったようだな。,0x800166c4,1,800ca6b8,28,13,never spotted us.
+TXT-0774,story,なんとか、やつらの基地には,0x800166e0,1,800ca6b4,28,13,Their base
 TXT-0775,story,期待しているぞ。,0x800166fc,1,800ca824,20,9,I'm counting on you.
 TXT-0776,story,上陸ルートは失われる。,0x80016710,1,800ca80c,24,11,loses its landing route.
 TXT-0777,story,ここを落とせば、共和国の,0x80016728,1,800ca808,28,13,"Take it, and the Republic"
