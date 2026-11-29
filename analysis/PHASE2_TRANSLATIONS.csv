@@ -416,10 +416,10 @@ TXT-0414,story,P1,inplace,004e10,0x80014610,800c4c90,24,11,『ゾイドコア強
 TXT-0415,story,P1,inplace,004e28,0x80014628,800c4c8c,12,5,カスタム,Custom,6,no,draft,table-driven; use pointer redirection
 TXT-0416,story,P1,inplace,004e34,0x80014634,800c4d80,32,15,勝利：敵の全滅・敵基地の破壊,Rout foes/base,14,yes,draft,table-driven; use pointer redirection
 TXT-0417,story,P1,inplace,004e54,0x80014654,800c4d54,24,11,こざかしいやつらだ。,Clever little pests.,20,no,draft,table-driven; use pointer redirection
-TXT-0418,story,P1,inplace,004e6c,0x8001466c,800c4d40,20,9,守ろうというのか？,They intend to defend it?,25,no,draft,table-driven; use pointer redirection
-TXT-0419,story,P1,inplace,004e80,0x80014680,800c4d3c,28,13,あんな少数のゾイドで基地を,"With so few Zoids, they think",29,no,draft,table-driven; use pointer redirection
-TXT-0420,story,P1,inplace,004e9c,0x8001469c,800c4d38,12,5,笑わせる。,they can protect the base?,26,no,draft,table-driven; use pointer redirection
-TXT-0421,story,P1,inplace,004ea8,0x800146a8,800c4d0c,16,7,敵ゾイド出現。,Enemy Zoid appeared.,20,no,draft,table-driven; use pointer redirection
+TXT-0418,story,P1,inplace,004e6c,0x8001466c,800c4d40,20,9,守ろうというのか？,with so few?,12,no,draft,table-driven; use pointer redirection
+TXT-0419,story,P1,inplace,004e80,0x80014680,800c4d3c,28,13,あんな少数のゾイドで基地を,Hold the base,13,yes,draft,table-driven; use pointer redirection
+TXT-0420,story,P1,inplace,004e9c,0x8001469c,800c4d38,12,5,笑わせる。,Laughable.,10,no,draft,table-driven; use pointer redirection
+TXT-0421,story,P1,inplace,004ea8,0x800146a8,800c4d0c,16,7,敵ゾイド出現。,Enemy Zoids!,12,no,draft,table-driven; use pointer redirection
 TXT-0422,story,P1,inplace,004eb8,0x800146b8,800c4dc4,20,9,『パイルバンカー』,Pile Bunker,11,no,draft,table-driven; use pointer redirection
 TXT-0423,story,P1,inplace,004ecc,0x800146cc,800c4eb4,24,11,『デスザウラー・Ｖ１』,Death Saurer V1,15,no,draft,table-driven; use pointer redirection
 TXT-0424,story,P1,inplace,004ee4,0x800146e4,800c4e84,16,7,発見しました。,Zoids.,6,yes,draft,table-driven; use pointer redirection

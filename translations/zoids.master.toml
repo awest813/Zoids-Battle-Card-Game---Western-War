@@ -5797,7 +5797,7 @@ ptr_addrs = ["0x800c4d40"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "They intend to defend it?"
+en = "with so few?"
 note = "story inplace max=9"
 
 [[entry]]
@@ -5810,7 +5810,7 @@ ptr_addrs = ["0x800c4d3c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "With so few Zoids, they think"
+en = "Hold the base"
 note = "story inplace max=13"
 
 [[entry]]
@@ -5823,7 +5823,7 @@ ptr_addrs = ["0x800c4d38"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "they can protect the base?"
+en = "Laughable."
 note = "story inplace max=5"
 
 [[entry]]
@@ -5836,7 +5836,7 @@ ptr_addrs = ["0x800c4d0c"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "Enemy Zoid appeared."
+en = "Enemy Zoids!"
 note = "story inplace max=7"
 
 [[entry]]

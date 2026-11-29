@@ -442,10 +442,10 @@ TXT-0414,story,『ゾイドコア強化剤』,0x80014610,4,800c4c90;800c4f74;800
 TXT-0415,story,カスタム,0x80014628,32,800c4c8c;800c4dc0;800c4f70;800c50b8;800c517c;800c52c4;800c5488;800c5580;800c57e4;800c58a8;800c5984;800c5a44;800c6750;800c6948;800c6a0c;800c6ad0;800c6c5c;800c6e78;800c70f8;800c7228;800c7424;800c74ec;800c75f0;800c9d34;800c9df8;800ca760;800cb944;800cbb4c;800cd4bc;800cd5c4;800cd9b8;800ceef0,12,5,Custom
 TXT-0416,story,勝利：敵の全滅・敵基地の破壊,0x80014634,24,800c4d80;800c4e40;800c4f30;800c5078;800c513c;800c5448;800c57a0;800c5a04;800c5d40;800c5dc0;800c5e00;800c5e84;800c5f04;800c6908;800c69cc;800c6c1c;800c6e38;800c70b8;800c71e8;800c7750;800c78a4;800c78e4;800c7928;800c7a60,32,15,Rout foes/base
 TXT-0417,story,こざかしいやつらだ。,0x80014654,1,800c4d54,24,11,Clever little pests.
-TXT-0418,story,守ろうというのか？,0x8001466c,1,800c4d40,20,9,They intend to defend it?
-TXT-0419,story,あんな少数のゾイドで基地を,0x80014680,1,800c4d3c,28,13,"With so few Zoids, they think"
-TXT-0420,story,笑わせる。,0x8001469c,1,800c4d38,12,5,they can protect the base?
-TXT-0421,story,敵ゾイド出現。,0x800146a8,1,800c4d0c,16,7,Enemy Zoid appeared.
+TXT-0418,story,守ろうというのか？,0x8001466c,1,800c4d40,20,9,with so few?
+TXT-0419,story,あんな少数のゾイドで基地を,0x80014680,1,800c4d3c,28,13,Hold the base
+TXT-0420,story,笑わせる。,0x8001469c,1,800c4d38,12,5,Laughable.
+TXT-0421,story,敵ゾイド出現。,0x800146a8,1,800c4d0c,16,7,Enemy Zoids!
 TXT-0422,story,『パイルバンカー』,0x800146b8,1,800c4dc4,20,9,Pile Bunker
 TXT-0423,story,『デスザウラー・Ｖ１』,0x800146cc,1,800c4eb4,24,11,Death Saurer V1
 TXT-0424,story,発見しました。,0x800146e4,2,800c4e84;800cd698,16,7,Zoids.

@@ -416,10 +416,10 @@ TXT-0414,004e10,80014610,21,10,story,inplace,4,800c4c90,24,11,23,P1,translated,�
 TXT-0415,004e28,80014628,9,4,story,inplace,32,800c4c8c,12,5,11,P1,translated,カスタム,Custom,32 pointer(s); pointer redirection
 TXT-0416,004e34,80014634,29,14,story,inplace,24,800c4d80,32,15,31,P1,translated,勝利：敵の全滅・敵基地の破壊,Rout foes/base,24 pointer(s); pointer redirection
 TXT-0417,004e54,80014654,21,10,story,inplace,1,800c4d54,24,11,23,P1,translated,こざかしいやつらだ。,Clever little pests.,1 pointer(s); pointer redirection
-TXT-0418,004e6c,8001466c,19,9,story,inplace,1,800c4d40,20,9,19,P1,translated,守ろうというのか？,They intend to defend it?,1 pointer(s); pointer redirection
-TXT-0419,004e80,80014680,27,13,story,inplace,1,800c4d3c,28,13,27,P1,translated,あんな少数のゾイドで基地を,"With so few Zoids, they think",1 pointer(s); pointer redirection
-TXT-0420,004e9c,8001469c,11,5,story,inplace,1,800c4d38,12,5,11,P1,translated,笑わせる。,they can protect the base?,1 pointer(s); pointer redirection
-TXT-0421,004ea8,800146a8,15,7,story,inplace,1,800c4d0c,16,7,15,P1,translated,敵ゾイド出現。,Enemy Zoid appeared.,1 pointer(s); pointer redirection
+TXT-0418,004e6c,8001466c,19,9,story,inplace,1,800c4d40,20,9,19,P1,translated,守ろうというのか？,with so few?,1 pointer(s); pointer redirection
+TXT-0419,004e80,80014680,27,13,story,inplace,1,800c4d3c,28,13,27,P1,translated,あんな少数のゾイドで基地を,Hold the base,1 pointer(s); pointer redirection
+TXT-0420,004e9c,8001469c,11,5,story,inplace,1,800c4d38,12,5,11,P1,translated,笑わせる。,Laughable.,1 pointer(s); pointer redirection
+TXT-0421,004ea8,800146a8,15,7,story,inplace,1,800c4d0c,16,7,15,P1,translated,敵ゾイド出現。,Enemy Zoids!,1 pointer(s); pointer redirection
 TXT-0422,004eb8,800146b8,19,9,story,inplace,1,800c4dc4,20,9,19,P1,translated,『パイルバンカー』,Pile Bunker,1 pointer(s); pointer redirection
 TXT-0423,004ecc,800146cc,23,11,story,inplace,1,800c4eb4,24,11,23,P1,translated,『デスザウラー・Ｖ１』,Death Saurer V1,1 pointer(s); pointer redirection
 TXT-0424,004ee4,800146e4,15,7,story,inplace,2,800c4e84,16,7,15,P1,translated,発見しました。,Zoids.,2 pointer(s); pointer redirection
