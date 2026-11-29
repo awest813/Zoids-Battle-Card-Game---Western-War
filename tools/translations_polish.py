@@ -33,9 +33,6 @@ POLISH = {
     "TXT-1347": "Good, the North Europa base is",
     "TXT-1410": "Then if we're going to strike,",
     "TXT-1536": "Imperial Zoids closing from four sides.",
-    "TXT-1551": "Little time remains before the operation.",
-    "TXT-1560": "Deployment preparations aren't complete,",
-    "TXT-1577": "With the units from the northern route",
 }
 
 # Some Japanese endings complete different English sentences at each script pointer.

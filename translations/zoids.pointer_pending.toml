@@ -20672,7 +20672,7 @@ ptr_addrs = ["0x800cfa64"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "It doesn't seem so."
+en = "time before the operation."
 note = "story inplace max=7"
 
 [[entry]]
@@ -20685,7 +20685,7 @@ ptr_addrs = ["0x800cfa60"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Little time remains before the operation."
+en = "We have little"
 note = "story inplace max=13"
 
 [[entry]]
@@ -20698,7 +20698,7 @@ ptr_addrs = ["0x800cfa4c"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "Carry out preparations."
+en = "at Grey Last."
 note = "story inplace max=7"
 
 [[entry]]
@@ -20711,7 +20711,7 @@ ptr_addrs = ["0x800cfa48"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Good, the landing at Grey Last"
+en = "Good. Prepare to land"
 note = "story inplace max=15"
 
 [[entry]]
@@ -20724,7 +20724,7 @@ ptr_addrs = ["0x800cfa1c", "0x800cfb58"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Enemy retreat confirmed."
+en = "The enemy has withdrawn."
 note = "story inplace max=13"
 
 [[entry]]
@@ -20737,7 +20737,7 @@ ptr_addrs = ["0x800cfb1c"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Hold out somehow!"
+en = "Hold out!"
 note = "story inplace max=15"
 
 [[entry]]
@@ -20750,7 +20750,7 @@ ptr_addrs = ["0x800cfb18"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Aim for the enemy leader!"
+en = "Target their leader!"
 note = "story inplace max=11"
 
 [[entry]]
@@ -20763,7 +20763,7 @@ ptr_addrs = ["0x800cfb04"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Just when it was almost over..."
+en = "to their base at Grey Last..."
 note = "story inplace max=13"
 
 [[entry]]
@@ -20776,7 +20776,7 @@ ptr_addrs = ["0x800cfb00"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "To the enemy base at Grey Last,"
+en = "We were so close"
 note = "story inplace max=13"
 
 [[entry]]
@@ -20789,7 +20789,7 @@ ptr_addrs = ["0x800cfac4"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "L-type and larger cannot deploy!"
+en = "L-types and larger can't deploy!"
 note = "story inplace max=13"
 
 [[entry]]
@@ -20802,7 +20802,7 @@ ptr_addrs = ["0x800cfac0"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Deployment preparations aren't complete,"
+en = "We're still getting ready."
 note = "story inplace max=15"
 
 [[entry]]
@@ -20815,7 +20815,7 @@ ptr_addrs = ["0x800cfaac"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Many Imperial Zoids appeared."
+en = "Imperial Zoids are here in force!"
 note = "story inplace max=11"
 
 [[entry]]
@@ -20841,7 +20841,7 @@ ptr_addrs = ["0x800cfb8c"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "Let's leave it."
+en = "Resupply here."
 note = "story inplace max=7"
 
 [[entry]]
@@ -20854,7 +20854,7 @@ ptr_addrs = ["0x800cfb88"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Here, receive supplies for a while and"
+en = "just ahead."
 note = "story inplace max=13"
 
 [[entry]]
@@ -20867,7 +20867,7 @@ ptr_addrs = ["0x800cfb84"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Grey Last is right before our eyes."
+en = "Grey Last is"
 note = "story inplace max=15"
 
 [[entry]]
@@ -20880,7 +20880,7 @@ ptr_addrs = ["0x800cfc54"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Get away from the battlefield!"
+en = "hurry north off the field!"
 note = "story inplace max=11"
 
 [[entry]]
@@ -20893,7 +20893,7 @@ ptr_addrs = ["0x800cfc50"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "After landing, hurry north and"
+en = "Once ashore,"
 note = "story inplace max=13"
 
 [[entry]]
@@ -20906,7 +20906,7 @@ ptr_addrs = ["0x800cfc3c"]
 term = "nul"
 pad = "none"
 orig_w = 4
-en = "We're landing."
+en = "Focus on the landing."
 note = "story inplace max=5"
 
 [[entry]]
@@ -20919,7 +20919,7 @@ ptr_addrs = ["0x800cfc38"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "It is expected, but the objective remains"
+en = "as we come ashore."
 note = "story inplace max=13"
 
 [[entry]]
@@ -20932,7 +20932,7 @@ ptr_addrs = ["0x800cfc34"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "At landing, enemy attack is expected"
+en = "Expect enemy fire"
 note = "story inplace max=13"
 
 [[entry]]
@@ -20945,7 +20945,7 @@ ptr_addrs = ["0x800cfc20"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "We begin."
+en = "will land now."
 note = "story inplace max=5"
 
 [[entry]]
@@ -20958,7 +20958,7 @@ ptr_addrs = ["0x800cfc1c"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "The main force will now land."
+en = "Our main force"
 note = "story inplace max=11"
 
 [[entry]]
@@ -20971,7 +20971,7 @@ ptr_addrs = ["0x800cfcec"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Don't neglect preparations!"
+en = "Make sure we're ready!"
 note = "story inplace max=9"
 
 [[entry]]
@@ -20984,7 +20984,7 @@ ptr_addrs = ["0x800cfcd8"]
 term = "nul"
 pad = "none"
 orig_w = 4
-en = "We attack."
+en = "the Empire's final stronghold."
 note = "story inplace max=5"
 
 [[entry]]
@@ -20997,7 +20997,7 @@ ptr_addrs = ["0x800cfcd4"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "At last, the Empire's final point"
+en = "At last we can strike"
 note = "story inplace max=15"
 
 [[entry]]
@@ -21010,7 +21010,7 @@ ptr_addrs = ["0x800cfca8"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Join up and receive supplies."
+en = "and collect our supplies."
 note = "story inplace max=15"
 
 [[entry]]
@@ -21023,7 +21023,7 @@ ptr_addrs = ["0x800cfca4"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "With the units from the northern route"
+en = "We'll meet the northern column"
 note = "story inplace max=15"
 
 [[entry]]
@@ -21036,7 +21036,7 @@ ptr_addrs = ["0x800cfc90"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "We have safely completed the landing."
+en = "We've landed safely."
 note = "story inplace max=13"
 
 [[entry]]
@@ -21049,7 +21049,7 @@ ptr_addrs = ["0x800cfdb0"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "I want you to be prepared."
+en = "Be ready for anything."
 note = "story inplace max=11"
 
 [[entry]]
@@ -21075,7 +21075,7 @@ ptr_addrs = ["0x800cfd80"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "We've cornered them."
+en = "the Empire at last."
 note = "story inplace max=7"
 
 [[entry]]
@@ -21088,7 +21088,7 @@ ptr_addrs = ["0x800cfd7c"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "At last, the Empire to this point"
+en = "We've cornered"
 note = "story inplace max=11"
 
 [[entry]]
@@ -21101,7 +21101,7 @@ ptr_addrs = ["0x800cfe24"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Rest a little."
+en = "Get some rest for now."
 note = "story inplace max=11"
 
 [[entry]]
@@ -21114,7 +21114,7 @@ ptr_addrs = ["0x800cfe20"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "We pursue."
+en = "we'll go after them."
 note = "story inplace max=5"
 
 [[entry]]
@@ -21127,7 +21127,7 @@ ptr_addrs = ["0x800cfe1c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Once preparations are complete,"
+en = "As soon as we're ready,"
 note = "story inplace max=13"
 
 [[entry]]
@@ -21140,7 +21140,7 @@ ptr_addrs = ["0x800cfe08"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "They seem to have retreated."
+en = "seems to have withdrawn."
 note = "story inplace max=9"
 
 [[entry]]
@@ -21153,7 +21153,7 @@ ptr_addrs = ["0x800cfe04"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "However, the Empire's main force"
+en = "But the Empire's main force"
 note = "story inplace max=13"
 
 [[entry]]
@@ -21205,7 +21205,7 @@ ptr_addrs = ["0x800cffc8"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "cannot deploy here."
+en = "L-types and larger can't deploy."
 note = "story inplace max=9"
 
 [[entry]]
@@ -21218,7 +21218,7 @@ ptr_addrs = ["0x800cffc4"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "L-type and larger Zoids"
+en = "We're inside the base."
 note = "story inplace max=13"
 
 [[entry]]
@@ -21231,7 +21231,7 @@ ptr_addrs = ["0x800cff98"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Send out the Zoids!"
+en = "Deploy your Zoids!"
 note = "story inplace max=13"
 
 [[entry]]
@@ -21244,7 +21244,7 @@ ptr_addrs = ["0x800cff94"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Rest can wait."
+en = "Your rest will have to wait."
 note = "story inplace max=9"
 
 [[entry]]
@@ -21283,7 +21283,7 @@ ptr_addrs = ["0x800cff4c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "At this rate, the other Zoids"
+en = "If this keeps up, the other Zoids"
 note = "story inplace max=13"
 
 [[entry]]
@@ -21296,7 +21296,7 @@ ptr_addrs = ["0x800cff48"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Four units are out of control."
+en = "Four are out of control."
 note = "story inplace max=9"
 
 [[entry]]
@@ -21309,7 +21309,7 @@ ptr_addrs = ["0x800cff1c"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "retreated so easily..."
+en = "main force pull out so easily..."
 note = "story inplace max=11"
 
 [[entry]]
@@ -21322,7 +21322,7 @@ ptr_addrs = ["0x800cff18"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "No wonder the main force"
+en = "No wonder they let their"
 note = "story inplace max=15"
 
 [[entry]]
@@ -21348,7 +21348,7 @@ ptr_addrs = ["0x800cfed4"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "It's the Death Stinger!"
+en = "They're Death Stingers!"
 note = "story inplace max=11"
 
 [[entry]]
@@ -21361,7 +21361,7 @@ ptr_addrs = ["0x800cfed0"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "The one going berserk is..."
+en = "The ones running wild..."
 note = "story inplace max=11"
 
 [[entry]]
@@ -21374,7 +21374,7 @@ ptr_addrs = ["0x800cfeb8"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "of the Imperial base,"
+en = "Zoids in the underground bay"
 note = "story inplace max=11"
 
 [[entry]]
@@ -21387,7 +21387,7 @@ ptr_addrs = ["0x800cfeb4"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "In the underground Zoid bay"
+en = "One by one,"
 note = "story inplace max=13"
 
 [[entry]]
@@ -21400,7 +21400,7 @@ ptr_addrs = ["0x800cfea0"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "Something terrible!"
+en = "We've got trouble!"
 note = "story inplace max=5"
 
 [[entry]]
@@ -21439,7 +21439,7 @@ ptr_addrs = ["0x800d027c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = " days of battle will come.)"
+en = "we'll fight again.)"
 note = "story inplace max=13"
 
 [[entry]]
@@ -21452,7 +21452,7 @@ ptr_addrs = ["0x800d0278"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "(Whether we like it or not,"
+en = "(Like it or not,"
 note = "story inplace max=13"
 
 [[entry]]
@@ -21465,7 +21465,7 @@ ptr_addrs = ["0x800d0264"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = " of victory while we can.)"
+en = "while we can.)"
 note = "story inplace max=5"
 
 [[entry]]
@@ -21478,7 +21478,7 @@ ptr_addrs = ["0x800d0260"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = " let us savor the wine"
+en = "let's savor this victory"
 note = "story inplace max=13"
 
 [[entry]]
@@ -21491,7 +21491,7 @@ ptr_addrs = ["0x800d025c"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "(Yes... for now,"
+en = "(For now, though,"
 note = "story inplace max=15"
 
 [[entry]]
@@ -21530,7 +21530,7 @@ ptr_addrs = ["0x800d01f0"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = " long war...)"
+en = "of a long war.)"
 note = "story inplace max=7"
 
 [[entry]]
@@ -21543,7 +21543,7 @@ ptr_addrs = ["0x800d01ec"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = " the prologue to a"
+en = "the beginning"
 note = "story inplace max=15"
 
 [[entry]]
@@ -21556,7 +21556,7 @@ ptr_addrs = ["0x800d01e8"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "(Perhaps this is just"
+en = "(Perhaps this was only"
 note = "story inplace max=11"
 
 [[entry]]
@@ -21569,7 +21569,7 @@ ptr_addrs = ["0x800d01d4"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = " again before long...)"
+en = "Europa again...)"
 note = "story inplace max=9"
 
 [[entry]]
@@ -21582,7 +21582,7 @@ ptr_addrs = ["0x800d01d0"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "(They will invade Europa"
+en = "(They'll probably invade"
 note = "story inplace max=13"
 
 [[entry]]
@@ -21595,7 +21595,7 @@ ptr_addrs = ["0x800d01bc"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = " many more Zoids and weapons.)"
+en = "and weapons we've never seen.)"
 note = "story inplace max=13"
 
 [[entry]]
@@ -21608,7 +21608,7 @@ ptr_addrs = ["0x800d01b8"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "(They must still have"
+en = "(They must have plenty of Zoids"
 note = "story inplace max=15"
 
 [[entry]]
@@ -21621,7 +21621,7 @@ ptr_addrs = ["0x800d01a4"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = " Europa until now...)"
+en = "all of Europa...)"
 note = "story inplace max=13"
 
 [[entry]]
@@ -21634,7 +21634,7 @@ ptr_addrs = ["0x800d01a0"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "(The Empire that ruled"
+en = "(The Empire once ruled"
 note = "story inplace max=13"
 
 [[entry]]
@@ -21647,7 +21647,7 @@ ptr_addrs = ["0x800d018c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "rendezvous with the unit.)"
+en = "on Nix.)"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -21660,7 +21660,7 @@ ptr_addrs = ["0x800d0188"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "That means the Nix continent's"
+en = "will join their forces"
 note = "ui inplace max=15"
 
 [[entry]]
@@ -21673,7 +21673,7 @@ ptr_addrs = ["0x800d0184"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "(The Empire's main force retreated"
+en = "(The Empire's retreating troops"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -21699,7 +21699,7 @@ ptr_addrs = ["0x800d012c"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "We were able to take it back."
+en = "back from the Empire."
 note = "ui inplace max=15"
 
 [[entry]]
@@ -21712,7 +21712,7 @@ ptr_addrs = ["0x800d0128"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "The Republic took Europa from the Empire"
+en = "The Republic has taken Europa"
 note = "ui inplace max=15"
 
 [[entry]]
@@ -21764,7 +21764,7 @@ ptr_addrs = ["0x800d00a0"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "They're gone now."
+en = "are out of Europa."
 note = "ui inplace max=11"
 
 [[entry]]
@@ -21777,7 +21777,7 @@ ptr_addrs = ["0x800d009c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "The Imperial army has left Europa"
+en = "At least the Imperials"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -21803,7 +21803,7 @@ ptr_addrs = ["0x800d006c"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "They got us good..."
+en = "a parting gift."
 note = "ui inplace max=9"
 
 [[entry]]
@@ -21816,7 +21816,7 @@ ptr_addrs = ["0x800d0068"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Leaving a present like that..."
+en = "They left us quite"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -21829,7 +21829,7 @@ ptr_addrs = ["0x800d0064"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "It can't be helped,"
+en = "What could we do?"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -21842,7 +21842,7 @@ ptr_addrs = ["0x800d0038"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "We couldn't do it..."
+en = "main force got away..."
 note = "ui inplace max=15"
 
 [[entry]]
@@ -21855,7 +21855,7 @@ ptr_addrs = ["0x800d0034"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "In the end, pursuing the main Imperial force"
+en = "In the end, the Empire's"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -21868,7 +21868,7 @@ ptr_addrs = ["0x800d0020"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "was stopped, but the damage is great."
+en = "but the damage is severe."
 note = "ui inplace max=15"
 
 [[entry]]
@@ -21881,7 +21881,7 @@ ptr_addrs = ["0x800d001c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "The Death Stinger's rampage..."
+en = "We stopped the Death Stingers,"
 note = "ui inplace max=13"
 
 [[entry]]

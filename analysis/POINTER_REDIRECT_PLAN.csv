@@ -1590,100 +1590,100 @@ TXT-1546,story,ブラキオスを中心とした,0x8001b074,1,800cf988,24,11,Wit
 TXT-1547,story,敵ゾイドが接近してきます。,0x8001b08c,1,800cf984,28,13,Enemy Zoids are approaching.
 TXT-1548,story,海路で、グレイラストに上陸,0x8001b0a8,1,800cf948,28,13,Land at Grey Last by sea route.
 TXT-1549,story,ここダイノ島で、装備を整え、,0x8001b0c4,1,800cf944,32,15,"Here on Dino Island, prepare equipment,"
-TXT-1550,story,ないようだ。,0x8001b0e4,1,800cfa64,16,7,It doesn't seem so.
-TXT-1551,story,作戦開始まであまり時間は,0x8001b0f4,1,800cfa60,28,13,Little time remains before the operation.
-TXT-1552,story,準備を行う。,0x8001b110,1,800cfa4c,16,7,Carry out preparations.
-TXT-1553,story,よし、グレイラストへの上陸の,0x8001b120,1,800cfa48,32,15,"Good, the landing at Grey Last"
-TXT-1554,story,敵の退却を確認しました。,0x8001b140,2,800cfa1c;800cfb58,28,13,Enemy retreat confirmed.
-TXT-1555,story,なんとか、持ちこたえるんだ！,0x8001b15c,1,800cfb1c,32,15,Hold out somehow!
-TXT-1556,story,敵のリーダーをねらえ！,0x8001b17c,1,800cfb18,24,11,Aim for the enemy leader!
-TXT-1557,story,あとわずかというところで…,0x8001b194,1,800cfb04,28,13,Just when it was almost over...
-TXT-1558,story,グレイラストの敵基地まで、,0x8001b1b0,1,800cfb00,28,13,"To the enemy base at Grey Last,"
-TXT-1559,story,Ｌ型以上は出撃できません！,0x8001b1cc,1,800cfac4,28,13,L-type and larger cannot deploy!
-TXT-1560,story,出撃準備が整っていないため、,0x8001b1e8,1,800cfac0,32,15,"Deployment preparations aren't complete,"
-TXT-1561,story,帝国のゾイド多数出現。,0x8001b208,1,800cfaac,24,11,Many Imperial Zoids appeared.
+TXT-1550,story,ないようだ。,0x8001b0e4,1,800cfa64,16,7,time before the operation.
+TXT-1551,story,作戦開始まであまり時間は,0x8001b0f4,1,800cfa60,28,13,We have little
+TXT-1552,story,準備を行う。,0x8001b110,1,800cfa4c,16,7,at Grey Last.
+TXT-1553,story,よし、グレイラストへの上陸の,0x8001b120,1,800cfa48,32,15,Good. Prepare to land
+TXT-1554,story,敵の退却を確認しました。,0x8001b140,2,800cfa1c;800cfb58,28,13,The enemy has withdrawn.
+TXT-1555,story,なんとか、持ちこたえるんだ！,0x8001b15c,1,800cfb1c,32,15,Hold out!
+TXT-1556,story,敵のリーダーをねらえ！,0x8001b17c,1,800cfb18,24,11,Target their leader!
+TXT-1557,story,あとわずかというところで…,0x8001b194,1,800cfb04,28,13,to their base at Grey Last...
+TXT-1558,story,グレイラストの敵基地まで、,0x8001b1b0,1,800cfb00,28,13,We were so close
+TXT-1559,story,Ｌ型以上は出撃できません！,0x8001b1cc,1,800cfac4,28,13,L-types and larger can't deploy!
+TXT-1560,story,出撃準備が整っていないため、,0x8001b1e8,1,800cfac0,32,15,We're still getting ready.
+TXT-1561,story,帝国のゾイド多数出現。,0x8001b208,1,800cfaac,24,11,Imperial Zoids are here in force!
 TXT-1562,story,『ゴジュラス　ジ・オーガ』,0x8001b220,2,800cfbd8;800cfd38,28,13,Gojulas the Ogre
-TXT-1563,story,おくとしよう。,0x8001b23c,1,800cfb8c,16,7,Let's leave it.
-TXT-1564,story,ここで、一時、補給を受けて,0x8001b24c,1,800cfb88,28,13,"Here, receive supplies for a while and"
-TXT-1565,story,グレイラストは目と鼻の先だ。,0x8001b268,1,800cfb84,32,15,Grey Last is right before our eyes.
-TXT-1566,story,戦場からはなれてくれ！,0x8001b288,1,800cfc54,24,11,Get away from the battlefield!
-TXT-1567,story,上陸後、すみやかに北上して,0x8001b2a0,1,800cfc50,28,13,"After landing, hurry north and"
-TXT-1568,story,上陸だ。,0x8001b2bc,1,800cfc3c,12,5,We're landing.
-TXT-1569,story,されるが、目的はあくまでも,0x8001b2c8,1,800cfc38,28,13,"It is expected, but the objective remains"
-TXT-1570,story,上陸時に、敵の攻撃が予想,0x8001b2e4,1,800cfc34,28,13,"At landing, enemy attack is expected"
-TXT-1571,story,開始する。,0x8001b300,1,800cfc20,12,5,We begin.
-TXT-1572,story,本隊はこれより、上陸を,0x8001b30c,1,800cfc1c,24,11,The main force will now land.
-TXT-1573,story,準備をおこたるな！,0x8001b324,1,800cfcec,20,9,Don't neglect preparations!
-TXT-1574,story,攻める。,0x8001b338,1,800cfcd8,12,5,We attack.
-TXT-1575,story,ついに、帝国の最終ポイントを,0x8001b344,1,800cfcd4,32,15,"At last, the Empire's final point"
-TXT-1576,story,合流し、物資を受け取ります。,0x8001b364,1,800cfca8,32,15,Join up and receive supplies.
-TXT-1577,story,北上ルートを通ってきた部隊と,0x8001b384,1,800cfca4,32,15,With the units from the northern route
-TXT-1578,story,無事、上陸を完了しました。,0x8001b3a4,1,800cfc90,28,13,We have safely completed the landing.
-TXT-1579,story,心してかかって欲しい。,0x8001b3c0,1,800cfdb0,24,11,I want you to be prepared.
+TXT-1563,story,おくとしよう。,0x8001b23c,1,800cfb8c,16,7,Resupply here.
+TXT-1564,story,ここで、一時、補給を受けて,0x8001b24c,1,800cfb88,28,13,just ahead.
+TXT-1565,story,グレイラストは目と鼻の先だ。,0x8001b268,1,800cfb84,32,15,Grey Last is
+TXT-1566,story,戦場からはなれてくれ！,0x8001b288,1,800cfc54,24,11,hurry north off the field!
+TXT-1567,story,上陸後、すみやかに北上して,0x8001b2a0,1,800cfc50,28,13,"Once ashore,"
+TXT-1568,story,上陸だ。,0x8001b2bc,1,800cfc3c,12,5,Focus on the landing.
+TXT-1569,story,されるが、目的はあくまでも,0x8001b2c8,1,800cfc38,28,13,as we come ashore.
+TXT-1570,story,上陸時に、敵の攻撃が予想,0x8001b2e4,1,800cfc34,28,13,Expect enemy fire
+TXT-1571,story,開始する。,0x8001b300,1,800cfc20,12,5,will land now.
+TXT-1572,story,本隊はこれより、上陸を,0x8001b30c,1,800cfc1c,24,11,Our main force
+TXT-1573,story,準備をおこたるな！,0x8001b324,1,800cfcec,20,9,Make sure we're ready!
+TXT-1574,story,攻める。,0x8001b338,1,800cfcd8,12,5,the Empire's final stronghold.
+TXT-1575,story,ついに、帝国の最終ポイントを,0x8001b344,1,800cfcd4,32,15,At last we can strike
+TXT-1576,story,合流し、物資を受け取ります。,0x8001b364,1,800cfca8,32,15,and collect our supplies.
+TXT-1577,story,北上ルートを通ってきた部隊と,0x8001b384,1,800cfca4,32,15,We'll meet the northern column
+TXT-1578,story,無事、上陸を完了しました。,0x8001b3a4,1,800cfc90,28,13,We've landed safely.
+TXT-1579,story,心してかかって欲しい。,0x8001b3c0,1,800cfdb0,24,11,Be ready for anything.
 TXT-1580,story,ここが、最終決戦の場所に,0x8001b3d8,1,800cfd94,28,13,We may fight
-TXT-1581,story,追いつめた。,0x8001b3f4,1,800cfd80,16,7,We've cornered them.
-TXT-1582,story,ついに、帝国をここまで,0x8001b404,1,800cfd7c,24,11,"At last, the Empire to this point"
-TXT-1583,story,少し休んでいてくれ。,0x8001b41c,1,800cfe24,24,11,Rest a little.
-TXT-1584,story,追撃する。,0x8001b434,1,800cfe20,12,5,We pursue.
-TXT-1585,story,準備が整いしだい、これを,0x8001b440,1,800cfe1c,28,13,"Once preparations are complete,"
-TXT-1586,story,退却したようだ。,0x8001b45c,1,800cfe08,20,9,They seem to have retreated.
-TXT-1587,story,しかし、帝国の主力部隊は,0x8001b470,1,800cfe04,28,13,"However, the Empire's main force"
+TXT-1581,story,追いつめた。,0x8001b3f4,1,800cfd80,16,7,the Empire at last.
+TXT-1582,story,ついに、帝国をここまで,0x8001b404,1,800cfd7c,24,11,We've cornered
+TXT-1583,story,少し休んでいてくれ。,0x8001b41c,1,800cfe24,24,11,Get some rest for now.
+TXT-1584,story,追撃する。,0x8001b434,1,800cfe20,12,5,we'll go after them.
+TXT-1585,story,準備が整いしだい、これを,0x8001b440,1,800cfe1c,28,13,"As soon as we're ready,"
+TXT-1586,story,退却したようだ。,0x8001b45c,1,800cfe08,20,9,seems to have withdrawn.
+TXT-1587,story,しかし、帝国の主力部隊は,0x8001b470,1,800cfe04,28,13,But the Empire's main force
 TXT-1588,story,良くやってくれた。,0x8001b48c,1,800cfdf0,20,9,Well done.
 TXT-1589,story,がんばってください。,0x8001b4a0,1,800cffe0,24,11,do your best.
 TXT-1590,story,戦力的に難しい状況ですが、,0x8001b4b8,1,800cffdc,28,13,"This will be tough, but"
-TXT-1591,story,出撃できません。,0x8001b4d4,1,800cffc8,20,9,cannot deploy here.
-TXT-1592,story,基地内ですので、Ｌ型以上は,0x8001b4e8,1,800cffc4,28,13,L-type and larger Zoids
-TXT-1593,story,ゾイドを出撃させてくれ！,0x8001b504,1,800cff98,28,13,Send out the Zoids!
-TXT-1594,story,休みは後まわしだ。,0x8001b520,1,800cff94,20,9,Rest can wait.
+TXT-1591,story,出撃できません。,0x8001b4d4,1,800cffc8,20,9,L-types and larger can't deploy.
+TXT-1592,story,基地内ですので、Ｌ型以上は,0x8001b4e8,1,800cffc4,28,13,We're inside the base.
+TXT-1593,story,ゾイドを出撃させてくれ！,0x8001b504,1,800cff98,28,13,Deploy your Zoids!
+TXT-1594,story,休みは後まわしだ。,0x8001b520,1,800cff94,20,9,Your rest will have to wait.
 TXT-1595,story,倒すしかないというわけか。,0x8001b534,1,800cff7c,28,13,Then we must destroy them.
 TXT-1596,story,暴走します。,0x8001b550,1,800cff50,16,7,will go berserk too.
-TXT-1597,story,このままだと、他のゾイドも,0x8001b560,1,800cff4c,28,13,"At this rate, the other Zoids"
-TXT-1598,story,現在、４機が暴走。,0x8001b57c,1,800cff48,20,9,Four units are out of control.
-TXT-1599,story,を退却させたわけだ…。,0x8001b590,1,800cff1c,24,11,retreated so easily...
-TXT-1600,story,どおりでやすやすと、主力部隊,0x8001b5a8,1,800cff18,32,15,No wonder the main force
+TXT-1597,story,このままだと、他のゾイドも,0x8001b560,1,800cff4c,28,13,"If this keeps up, the other Zoids"
+TXT-1598,story,現在、４機が暴走。,0x8001b57c,1,800cff48,20,9,Four are out of control.
+TXT-1599,story,を退却させたわけだ…。,0x8001b590,1,800cff1c,24,11,main force pull out so easily...
+TXT-1600,story,どおりでやすやすと、主力部隊,0x8001b5a8,1,800cff18,32,15,No wonder they let their
 TXT-1601,story,帝国のおきみやげか…。,0x8001b5c8,1,800cff04,24,11,The Empire's parting gift...
-TXT-1602,story,デススティンガーです！,0x8001b5e0,1,800cfed4,24,11,It's the Death Stinger!
-TXT-1603,story,暴走しているのは…。,0x8001b5f8,1,800cfed0,24,11,The one going berserk is...
-TXT-1604,story,施設で、次々にゾイドが,0x8001b610,1,800cfeb8,24,11,"of the Imperial base,"
-TXT-1605,story,帝国基地の地下のゾイド調整,0x8001b628,1,800cfeb4,28,13,In the underground Zoid bay
-TXT-1606,story,大変です！,0x8001b644,1,800cfea0,12,5,Something terrible!
+TXT-1602,story,デススティンガーです！,0x8001b5e0,1,800cfed4,24,11,They're Death Stingers!
+TXT-1603,story,暴走しているのは…。,0x8001b5f8,1,800cfed0,24,11,The ones running wild...
+TXT-1604,story,施設で、次々にゾイドが,0x8001b610,1,800cfeb8,24,11,Zoids in the underground bay
+TXT-1605,story,帝国基地の地下のゾイド調整,0x8001b628,1,800cfeb4,28,13,"One by one,"
+TXT-1606,story,大変です！,0x8001b644,1,800cfea0,12,5,We've got trouble!
 TXT-1607,story,何が爆発した？,0x8001b650,1,800cfe74,16,7,What exploded?
 TXT-1608,story,な、なんだ？,0x8001b660,1,800cfe70,16,7,Wh-what was that?!
-TXT-1609,story,　やってくるのだから。）,0x8001b670,1,800d027c,28,13, days of battle will come.)
-TXT-1610,story,（嫌がおうでも戦いの日々は,0x8001b68c,1,800d0278,28,13,"(Whether we like it or not,"
-TXT-1611,story,　しよう）,0x8001b6a8,1,800d0264,12,5, of victory while we can.)
-TXT-1612,story,　勝利の美酒に酔いしれると,0x8001b6b4,1,800d0260,28,13, let us savor the wine
-TXT-1613,story,（そうだな、今、少しの間は、,0x8001b6d0,1,800d025c,32,15,"(Yes... for now,"
+TXT-1609,story,　やってくるのだから。）,0x8001b670,1,800d027c,28,13,we'll fight again.)
+TXT-1610,story,（嫌がおうでも戦いの日々は,0x8001b68c,1,800d0278,28,13,"(Like it or not,"
+TXT-1611,story,　しよう）,0x8001b6a8,1,800d0264,12,5,while we can.)
+TXT-1612,story,　勝利の美酒に酔いしれると,0x8001b6b4,1,800d0260,28,13,let's savor this victory
+TXT-1613,story,（そうだな、今、少しの間は、,0x8001b6d0,1,800d025c,32,15,"(For now, though,"
 TXT-1614,story,い、いや、なんでもない。,0x8001b6f0,1,800d0248,28,13,"N-no, it's nothing."
 TXT-1615,story,どうしたんですか、少佐？,0x8001b70c,1,800d021c,28,13,"What is it, Major?"
-TXT-1616,story,　しれない）,0x8001b728,1,800d01f0,16,7, long war...)
-TXT-1617,story,　プロローグにすぎないのかも,0x8001b738,1,800d01ec,32,15, the prologue to a
-TXT-1618,story,（これは、長い戦いの,0x8001b758,1,800d01e8,24,11,(Perhaps this is just
-TXT-1619,story,　くるだろうな…）,0x8001b770,1,800d01d4,20,9, again before long...)
-TXT-1620,story,（また、エウロペに侵攻して,0x8001b784,1,800d01d0,28,13,(They will invade Europa
-TXT-1621,story,　兵器も多数あるだろう。）,0x8001b7a0,1,800d01bc,28,13, many more Zoids and weapons.)
-TXT-1622,story,（われわれがまだ見ぬゾイドや,0x8001b7bc,1,800d01b8,32,15,(They must still have
-TXT-1623,story,　まとめていた帝国だ…）,0x8001b7dc,1,800d01a4,28,13, Europa until now...)
-TXT-1624,story,（今まで、エウロペ大陸を,0x8001b7f8,1,800d01a0,28,13,(The Empire that ruled
-TXT-1625,ui,　部隊と合流することだ。）,0x8001b814,1,800d018c,28,13,rendezvous with the unit.)
-TXT-1626,ui,　ということは、ニクス大陸の,0x8001b830,1,800d0188,32,15,That means the Nix continent's
-TXT-1627,ui,（帝国の主力部隊が退却した,0x8001b850,1,800d0184,28,13,(The Empire's main force retreated
+TXT-1616,story,　しれない）,0x8001b728,1,800d01f0,16,7,of a long war.)
+TXT-1617,story,　プロローグにすぎないのかも,0x8001b738,1,800d01ec,32,15,the beginning
+TXT-1618,story,（これは、長い戦いの,0x8001b758,1,800d01e8,24,11,(Perhaps this was only
+TXT-1619,story,　くるだろうな…）,0x8001b770,1,800d01d4,20,9,Europa again...)
+TXT-1620,story,（また、エウロペに侵攻して,0x8001b784,1,800d01d0,28,13,(They'll probably invade
+TXT-1621,story,　兵器も多数あるだろう。）,0x8001b7a0,1,800d01bc,28,13,and weapons we've never seen.)
+TXT-1622,story,（われわれがまだ見ぬゾイドや,0x8001b7bc,1,800d01b8,32,15,(They must have plenty of Zoids
+TXT-1623,story,　まとめていた帝国だ…）,0x8001b7dc,1,800d01a4,28,13,all of Europa...)
+TXT-1624,story,（今まで、エウロペ大陸を,0x8001b7f8,1,800d01a0,28,13,(The Empire once ruled
+TXT-1625,ui,　部隊と合流することだ。）,0x8001b814,1,800d018c,28,13,on Nix.)
+TXT-1626,ui,　ということは、ニクス大陸の,0x8001b830,1,800d0188,32,15,will join their forces
+TXT-1627,ui,（帝国の主力部隊が退却した,0x8001b850,1,800d0184,28,13,(The Empire's retreating troops
 TXT-1628,ui,共和国の勝利だ！,0x8001b86c,1,800d0140,20,9,The Republic has won!
-TXT-1629,ui,手から取り戻すことができた。,0x8001b880,1,800d012c,32,15,We were able to take it back.
-TXT-1630,ui,共和国はエウロペ大陸を帝国の,0x8001b8a0,1,800d0128,32,15,The Republic took Europa from the Empire
+TXT-1629,ui,手から取り戻すことができた。,0x8001b880,1,800d012c,32,15,back from the Empire.
+TXT-1630,ui,共和国はエウロペ大陸を帝国の,0x8001b8a0,1,800d0128,32,15,The Republic has taken Europa
 TXT-1631,ui,みんな、,0x8001b8c0,1,800d0110,12,5,"Everyone,"
 TXT-1632,ui,そうだな…。,0x8001b8cc,1,800d00f8,16,7,I suppose so...
 TXT-1633,ui,そういうことだ。,0x8001b8dc,1,800d00cc,20,9,That's right.
-TXT-1634,ui,いなくなったんですし。,0x8001b8f0,1,800d00a0,24,11,They're gone now.
-TXT-1635,ui,エウロペ大陸から帝国軍は,0x8001b908,1,800d009c,28,13,The Imperial army has left Europa
+TXT-1634,ui,いなくなったんですし。,0x8001b8f0,1,800d00a0,24,11,are out of Europa.
+TXT-1635,ui,エウロペ大陸から帝国軍は,0x8001b908,1,800d009c,28,13,At least the Imperials
 TXT-1636,ui,そうですよ。,0x8001b924,1,800d0098,16,7,That's right.
-TXT-1637,ui,いかれちゃあなぁ。,0x8001b934,1,800d006c,20,9,They got us good...
-TXT-1638,ui,あんなプレゼントを置いて,0x8001b948,1,800d0068,28,13,Leaving a present like that...
-TXT-1639,ui,しょうがないだろう、,0x8001b964,1,800d0064,24,11,"It can't be helped,"
-TXT-1640,ui,することはできなかったか…。,0x8001b97c,1,800d0038,32,15,We couldn't do it...
-TXT-1641,ui,結局、帝国の主力部隊を追撃,0x8001b99c,1,800d0034,28,13,"In the end, pursuing the main Imperial force"
-TXT-1642,ui,止められたが、被害は大きい。,0x8001b9b8,1,800d0020,32,15,"was stopped, but the damage is great."
-TXT-1643,ui,デススティンガーの暴走は,0x8001b9d8,1,800d001c,28,13,The Death Stinger's rampage...
+TXT-1637,ui,いかれちゃあなぁ。,0x8001b934,1,800d006c,20,9,a parting gift.
+TXT-1638,ui,あんなプレゼントを置いて,0x8001b948,1,800d0068,28,13,They left us quite
+TXT-1639,ui,しょうがないだろう、,0x8001b964,1,800d0064,24,11,What could we do?
+TXT-1640,ui,することはできなかったか…。,0x8001b97c,1,800d0038,32,15,main force got away...
+TXT-1641,ui,結局、帝国の主力部隊を追撃,0x8001b99c,1,800d0034,28,13,"In the end, the Empire's"
+TXT-1642,ui,止められたが、被害は大きい。,0x8001b9b8,1,800d0020,32,15,but the damage is severe.
+TXT-1643,ui,デススティンガーの暴走は,0x8001b9d8,1,800d001c,28,13,"We stopped the Death Stingers,"
 TXT-1644,ui,のカードを使用しますか？,0x8001b9f4,1,800d0664,28,13,Use the card?
 TXT-1645,ui,よろしいですか？,0x8001ba10,1,800d06a8,20,9,enemy act?
 TXT-1646,ui,敵軍の行動へ移行しても,0x8001ba24,1,800d06a4,24,11,and let the
