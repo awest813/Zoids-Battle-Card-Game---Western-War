@@ -737,39 +737,39 @@ TXT-0708,story,閣下、捕らえた敵パイロット,0x800160fc,1,800c9d7c,28,
 TXT-0709,story,つぶせ。,0x80016118,1,800c9eec,12,5,Crush it.
 TXT-0710,story,つまらん。,0x80016124,1,800c9ed8,12,5,How boring.
 TXT-0711,story,小さい基地だな…。,0x80016130,1,800c9ed4,20,9,A small base...
-TXT-0712,story,共和国基地を発見。,0x80016144,1,800c9ea8,20,9,Republic base discovered.
-TXT-0713,story,できません。,0x80016158,4,800ca14c;800ca430;800cba1c;800cde1c,16,7,cannot.
-TXT-0714,story,２枚以上いれることも,0x80016168,3,800ca148;800ca42c;800cde18,24,11,You cannot put two or more
-TXT-0715,story,デッキに同名のパイロットを,0x80016180,3,800ca144;800ca428;800cde14,28,13,"In your deck, pilot cards with the same name"
-TXT-0716,story,つけられません。,0x8001619c,3,800ca130;800ca414;800cde00,20,9,cannot be attached.
-TXT-0717,story,ゾイド１機につき、１人しか,0x800161b0,3,800ca12c;800ca410;800cddfc,28,13,Only one pilot per Zoid.
-TXT-0718,story,ただし、パイロットは,0x800161cc,3,800ca128;800ca40c;800cddf8,24,11,"However, pilots"
-TXT-0719,story,同じように使います。,0x800161e4,3,800ca114;800ca3f8;800cdde4,24,11,Use it the same way.
-TXT-0720,story,フェイズで、カスタムカードと,0x800161fc,3,800ca110;800ca3f4;800cdde0,32,15,"In the phase, Custom Cards and"
-TXT-0721,story,パイロットカードは、カスタム,0x8001621c,3,800ca10c;800ca3f0;800cdddc,32,15,Pilot Cards are used in the Custom Phase
+TXT-0712,story,共和国基地を発見。,0x80016144,1,800c9ea8,20,9,We've found a Republic base.
+TXT-0713,story,できません。,0x80016158,4,800ca14c;800ca430;800cba1c;800cde1c,16,7,of each pilot.
+TXT-0714,story,２枚以上いれることも,0x80016168,3,800ca148;800ca42c;800cde18,24,11,only one copy
+TXT-0715,story,デッキに同名のパイロットを,0x80016180,3,800ca144;800ca428;800cde14,28,13,Your deck can hold
+TXT-0716,story,つけられません。,0x8001619c,3,800ca130;800ca414;800cde00,20,9,one pilot.
+TXT-0717,story,ゾイド１機につき、１人しか,0x800161b0,3,800ca12c;800ca410;800cddfc,28,13,can have only
+TXT-0718,story,ただし、パイロットは,0x800161cc,3,800ca128;800ca40c;800cddf8,24,11,Each Zoid
+TXT-0719,story,同じように使います。,0x800161e4,3,800ca114;800ca3f8;800cdde4,24,11,just like Custom cards.
+TXT-0720,story,フェイズで、カスタムカードと,0x800161fc,3,800ca110;800ca3f4;800cdde0,32,15,"in the Custom Phase,"
+TXT-0721,story,パイロットカードは、カスタム,0x8001621c,3,800ca10c;800ca3f0;800cdddc,32,15,Play Pilot cards
 TXT-0722,story,『バーガン・デイン』,0x8001623c,2,800ca0e0;800ca3c4,24,11,Burgan Dane
 TXT-0723,story,パイロット,0x80016254,12,800ca0dc;800ca3c0;800caa74;800caab0;800cbe60;800cdd34;800cdd70;800ce158;800ce194;800ce590;800cf0e0;800cf11c,12,5,Pilot
 TXT-0724,story,『ブラキオス』,0x80016260,2,800ca0a4;800ca388,16,7,Brachios
-TXT-0725,story,以後、よろしく頼む。,0x80016270,2,800ca058;800ca33c,24,11,I look forward to working with you.
-TXT-0726,story,ということでだ、,0x80016288,2,800ca050;800ca334,20,9,"So, then,"
-TXT-0727,story,ご命令とあらば。,0x8001629c,2,800ca03c;800ca320,20,9,If you command it.
-TXT-0728,story,もらいたい。,0x800162b0,2,800ca00c;800ca2f0,16,7,under you in this operation.
-TXT-0729,story,元で、作戦に参加して,0x800162c0,2,800ca008;800ca2ec,24,11,I'd like to serve
-TXT-0730,story,今後の話だが…,0x800162d8,2,800c9ff0;800ca2d4,16,7,About the future...
-TXT-0731,story,ところで、バーガン准将。,0x800162e8,2,800c9fec;800ca2d0,28,13,"By the way, Brigadier General Burgan."
-TXT-0732,story,基地と呼べるかどうか。,0x80016304,2,800c9fd8;800ca2bc,24,11,Whether you can call it a base.
-TXT-0733,story,あのようなモノ。,0x8001631c,2,800c9fd4;800ca2b8,20,9,That thing.
-TXT-0734,story,順調のようですな。,0x80016330,2,800c9fa4;800ca288,20,9,It seems to be going well.
-TXT-0735,story,共和国の基地を攻略とは、,0x80016344,2,800c9fa0;800ca284,28,13,"To capture a Republic base,"
+TXT-0725,story,以後、よろしく頼む。,0x80016270,2,800ca058;800ca33c,24,11,I look forward to serving with you.
+TXT-0726,story,ということでだ、,0x80016288,2,800ca050;800ca334,20,9,"Well then,"
+TXT-0727,story,ご命令とあらば。,0x8001629c,2,800ca03c;800ca320,20,9,As you command.
+TXT-0728,story,もらいたい。,0x800162b0,2,800ca00c;800ca2f0,16,7,report to you.
+TXT-0729,story,元で、作戦に参加して,0x800162c0,2,800ca008;800ca2ec,24,11,Burgan will
+TXT-0730,story,今後の話だが…,0x800162d8,2,800c9ff0;800ca2d4,16,7,about your next assignment...
+TXT-0731,story,ところで、バーガン准将。,0x800162e8,2,800c9fec;800ca2d0,28,13,"General Burgan,"
+TXT-0732,story,基地と呼べるかどうか。,0x80016304,2,800c9fd8;800ca2bc,24,11,I'd hardly call it a base.
+TXT-0733,story,あのようなモノ。,0x8001631c,2,800c9fd4;800ca2b8,20,9,That little outpost?
+TXT-0734,story,順調のようですな。,0x80016330,2,800c9fa4;800ca288,20,9,The campaign is going well.
+TXT-0735,story,共和国の基地を攻略とは、,0x80016344,2,800c9fa0;800ca284,28,13,You've taken a Republic base.
 TXT-0736,story,おひさしぶりです閣下。,0x80016360,2,800c9f9c;800ca280,24,11,"It's been a while, Your Excellency."
-TXT-0737,story,バーガン准将か。,0x80016378,2,800c9f6c;800ca250,20,9,Brigadier General Burgan.
-TXT-0738,story,パイロットが到着しています。,0x8001638c,2,800c9f40;800ca224,32,15,The pilot has arrived.
-TXT-0739,story,本国より、ブラキオスおよび,0x800163ac,2,800c9f3c;800ca220,28,13,"From the homeland, Brachios and"
-TXT-0740,story,敵基地の活動停止を確認。,0x800163c8,2,800c9f28;800ca20c,28,13,Enemy base activity has stopped.
-TXT-0741,story,失われたも同然だ。,0x800163e4,1,800ca1d0,20,9,It is as good as lost.
-TXT-0742,story,基地をたたけば、やつらの目は,0x800163f8,1,800ca1cc,32,15,"If we strike the base, their eyes"
-TXT-0743,story,あったはずだ。,0x80016418,1,800ca1b8,16,7,should have been there.
-TXT-0744,story,ここに共和国のレーダー基地が,0x80016428,1,800ca1b4,32,15,Here was the Republic's radar base.
+TXT-0737,story,バーガン准将か。,0x80016378,2,800c9f6c;800ca250,20,9,Brigadier General Burgan?
+TXT-0738,story,パイロットが到着しています。,0x8001638c,2,800c9f40;800ca224,32,15,have arrived from home.
+TXT-0739,story,本国より、ブラキオスおよび,0x800163ac,2,800c9f3c;800ca220,28,13,A Brachios and its pilot
+TXT-0740,story,敵基地の活動停止を確認。,0x800163c8,2,800c9f28;800ca20c,28,13,The enemy base is out of action.
+TXT-0741,story,失われたも同然だ。,0x800163e4,1,800ca1d0,20,9,and they'll be blind.
+TXT-0742,story,基地をたたけば、やつらの目は,0x800163f8,1,800ca1cc,32,15,Take out their radar
+TXT-0743,story,あったはずだ。,0x80016418,1,800ca1b8,16,7,radar base here.
+TXT-0744,story,ここに共和国のレーダー基地が,0x80016428,1,800ca1b4,32,15,There should be a Republic
 TXT-0745,story,オリンポス山に到着しました。,0x80016448,2,800ca188;800cea60,32,15,We have arrived at Mount Olympus.
 TXT-0746,story,なさそうだがな。,0x80016468,1,800ca4e8,20,9,It doesn't seem so.
 TXT-0747,story,まぁ、おまえなら何も問題は,0x8001647c,1,800ca4e4,28,13,"Well, with you, there should be no problem."

@@ -710,39 +710,39 @@ TXT-0708,0068fc,800160fc,27,13,story,inplace,1,800c9d7c,28,13,27,P1,translated,�
 TXT-0709,006918,80016118,9,4,story,inplace,1,800c9eec,12,5,11,P1,translated,つぶせ。,Crush it.,1 pointer(s); pointer redirection
 TXT-0710,006924,80016124,11,5,story,inplace,1,800c9ed8,12,5,11,P1,translated,つまらん。,How boring.,1 pointer(s); pointer redirection
 TXT-0711,006930,80016130,19,9,story,inplace,1,800c9ed4,20,9,19,P1,translated,小さい基地だな…。,A small base...,1 pointer(s); pointer redirection
-TXT-0712,006944,80016144,19,9,story,inplace,1,800c9ea8,20,9,19,P1,translated,共和国基地を発見。,Republic base discovered.,1 pointer(s); pointer redirection
-TXT-0713,006958,80016158,13,6,story,inplace,4,800ca14c,16,7,15,P1,translated,できません。,cannot.,4 pointer(s); pointer redirection
-TXT-0714,006968,80016168,21,10,story,inplace,3,800ca148,24,11,23,P1,translated,２枚以上いれることも,You cannot put two or more,3 pointer(s); pointer redirection
-TXT-0715,006980,80016180,27,13,story,inplace,3,800ca144,28,13,27,P1,translated,デッキに同名のパイロットを,"In your deck, pilot cards with the same name",3 pointer(s); pointer redirection
-TXT-0716,00699c,8001619c,17,8,story,inplace,3,800ca130,20,9,19,P1,translated,つけられません。,cannot be attached.,3 pointer(s); pointer redirection
-TXT-0717,0069b0,800161b0,27,13,story,inplace,3,800ca12c,28,13,27,P1,translated,ゾイド１機につき、１人しか,Only one pilot per Zoid.,3 pointer(s); pointer redirection
-TXT-0718,0069cc,800161cc,21,10,story,inplace,3,800ca128,24,11,23,P1,translated,ただし、パイロットは,"However, pilots",3 pointer(s); pointer redirection
-TXT-0719,0069e4,800161e4,21,10,story,inplace,3,800ca114,24,11,23,P1,translated,同じように使います。,Use it the same way.,3 pointer(s); pointer redirection
-TXT-0720,0069fc,800161fc,29,14,story,inplace,3,800ca110,32,15,31,P1,translated,フェイズで、カスタムカードと,"In the phase, Custom Cards and",3 pointer(s); pointer redirection
-TXT-0721,006a1c,8001621c,29,14,story,inplace,3,800ca10c,32,15,31,P1,translated,パイロットカードは、カスタム,Pilot Cards are used in the Custom Phase,3 pointer(s); pointer redirection
+TXT-0712,006944,80016144,19,9,story,inplace,1,800c9ea8,20,9,19,P1,translated,共和国基地を発見。,We've found a Republic base.,1 pointer(s); pointer redirection
+TXT-0713,006958,80016158,13,6,story,inplace,4,800ca14c,16,7,15,P1,translated,できません。,of each pilot.,4 pointer(s); pointer redirection
+TXT-0714,006968,80016168,21,10,story,inplace,3,800ca148,24,11,23,P1,translated,２枚以上いれることも,only one copy,3 pointer(s); pointer redirection
+TXT-0715,006980,80016180,27,13,story,inplace,3,800ca144,28,13,27,P1,translated,デッキに同名のパイロットを,Your deck can hold,3 pointer(s); pointer redirection
+TXT-0716,00699c,8001619c,17,8,story,inplace,3,800ca130,20,9,19,P1,translated,つけられません。,one pilot.,3 pointer(s); pointer redirection
+TXT-0717,0069b0,800161b0,27,13,story,inplace,3,800ca12c,28,13,27,P1,translated,ゾイド１機につき、１人しか,can have only,3 pointer(s); pointer redirection
+TXT-0718,0069cc,800161cc,21,10,story,inplace,3,800ca128,24,11,23,P1,translated,ただし、パイロットは,Each Zoid,3 pointer(s); pointer redirection
+TXT-0719,0069e4,800161e4,21,10,story,inplace,3,800ca114,24,11,23,P1,translated,同じように使います。,just like Custom cards.,3 pointer(s); pointer redirection
+TXT-0720,0069fc,800161fc,29,14,story,inplace,3,800ca110,32,15,31,P1,translated,フェイズで、カスタムカードと,"in the Custom Phase,",3 pointer(s); pointer redirection
+TXT-0721,006a1c,8001621c,29,14,story,inplace,3,800ca10c,32,15,31,P1,translated,パイロットカードは、カスタム,Play Pilot cards,3 pointer(s); pointer redirection
 TXT-0722,006a3c,8001623c,21,10,story,inplace,2,800ca0e0,24,11,23,P1,translated,『バーガン・デイン』,Burgan Dane,2 pointer(s); pointer redirection
 TXT-0723,006a54,80016254,11,5,story,inplace,12,800ca0dc,12,5,11,P1,translated,パイロット,Pilot,12 pointer(s); pointer redirection
 TXT-0724,006a60,80016260,15,7,story,inplace,2,800ca0a4,16,7,15,P1,translated,『ブラキオス』,Brachios,2 pointer(s); pointer redirection
-TXT-0725,006a70,80016270,21,10,story,inplace,2,800ca058,24,11,23,P1,translated,以後、よろしく頼む。,I look forward to working with you.,2 pointer(s); pointer redirection
-TXT-0726,006a88,80016288,17,8,story,inplace,2,800ca050,20,9,19,P1,translated,ということでだ、,"So, then,",2 pointer(s); pointer redirection
-TXT-0727,006a9c,8001629c,17,8,story,inplace,2,800ca03c,20,9,19,P1,translated,ご命令とあらば。,If you command it.,2 pointer(s); pointer redirection
-TXT-0728,006ab0,800162b0,13,6,story,inplace,2,800ca00c,16,7,15,P1,translated,もらいたい。,under you in this operation.,2 pointer(s); pointer redirection
-TXT-0729,006ac0,800162c0,21,10,story,inplace,2,800ca008,24,11,23,P1,translated,元で、作戦に参加して,I'd like to serve,2 pointer(s); pointer redirection
-TXT-0730,006ad8,800162d8,15,7,story,inplace,2,800c9ff0,16,7,15,P1,translated,今後の話だが…,About the future...,2 pointer(s); pointer redirection
-TXT-0731,006ae8,800162e8,25,12,story,inplace,2,800c9fec,28,13,27,P1,translated,ところで、バーガン准将。,"By the way, Brigadier General Burgan.",2 pointer(s); pointer redirection
-TXT-0732,006b04,80016304,23,11,story,inplace,2,800c9fd8,24,11,23,P1,translated,基地と呼べるかどうか。,Whether you can call it a base.,2 pointer(s); pointer redirection
-TXT-0733,006b1c,8001631c,17,8,story,inplace,2,800c9fd4,20,9,19,P1,translated,あのようなモノ。,That thing.,2 pointer(s); pointer redirection
-TXT-0734,006b30,80016330,19,9,story,inplace,2,800c9fa4,20,9,19,P1,translated,順調のようですな。,It seems to be going well.,2 pointer(s); pointer redirection
-TXT-0735,006b44,80016344,25,12,story,inplace,2,800c9fa0,28,13,27,P1,translated,共和国の基地を攻略とは、,"To capture a Republic base,",2 pointer(s); pointer redirection
+TXT-0725,006a70,80016270,21,10,story,inplace,2,800ca058,24,11,23,P1,translated,以後、よろしく頼む。,I look forward to serving with you.,2 pointer(s); pointer redirection
+TXT-0726,006a88,80016288,17,8,story,inplace,2,800ca050,20,9,19,P1,translated,ということでだ、,"Well then,",2 pointer(s); pointer redirection
+TXT-0727,006a9c,8001629c,17,8,story,inplace,2,800ca03c,20,9,19,P1,translated,ご命令とあらば。,As you command.,2 pointer(s); pointer redirection
+TXT-0728,006ab0,800162b0,13,6,story,inplace,2,800ca00c,16,7,15,P1,translated,もらいたい。,report to you.,2 pointer(s); pointer redirection
+TXT-0729,006ac0,800162c0,21,10,story,inplace,2,800ca008,24,11,23,P1,translated,元で、作戦に参加して,Burgan will,2 pointer(s); pointer redirection
+TXT-0730,006ad8,800162d8,15,7,story,inplace,2,800c9ff0,16,7,15,P1,translated,今後の話だが…,about your next assignment...,2 pointer(s); pointer redirection
+TXT-0731,006ae8,800162e8,25,12,story,inplace,2,800c9fec,28,13,27,P1,translated,ところで、バーガン准将。,"General Burgan,",2 pointer(s); pointer redirection
+TXT-0732,006b04,80016304,23,11,story,inplace,2,800c9fd8,24,11,23,P1,translated,基地と呼べるかどうか。,I'd hardly call it a base.,2 pointer(s); pointer redirection
+TXT-0733,006b1c,8001631c,17,8,story,inplace,2,800c9fd4,20,9,19,P1,translated,あのようなモノ。,That little outpost?,2 pointer(s); pointer redirection
+TXT-0734,006b30,80016330,19,9,story,inplace,2,800c9fa4,20,9,19,P1,translated,順調のようですな。,The campaign is going well.,2 pointer(s); pointer redirection
+TXT-0735,006b44,80016344,25,12,story,inplace,2,800c9fa0,28,13,27,P1,translated,共和国の基地を攻略とは、,You've taken a Republic base.,2 pointer(s); pointer redirection
 TXT-0736,006b60,80016360,23,11,story,inplace,2,800c9f9c,24,11,23,P1,translated,おひさしぶりです閣下。,"It's been a while, Your Excellency.",2 pointer(s); pointer redirection
-TXT-0737,006b78,80016378,17,8,story,inplace,2,800c9f6c,20,9,19,P1,translated,バーガン准将か。,Brigadier General Burgan.,2 pointer(s); pointer redirection
-TXT-0738,006b8c,8001638c,29,14,story,inplace,2,800c9f40,32,15,31,P1,translated,パイロットが到着しています。,The pilot has arrived.,2 pointer(s); pointer redirection
-TXT-0739,006bac,800163ac,27,13,story,inplace,2,800c9f3c,28,13,27,P1,translated,本国より、ブラキオスおよび,"From the homeland, Brachios and",2 pointer(s); pointer redirection
-TXT-0740,006bc8,800163c8,25,12,story,inplace,2,800c9f28,28,13,27,P1,translated,敵基地の活動停止を確認。,Enemy base activity has stopped.,2 pointer(s); pointer redirection
-TXT-0741,006be4,800163e4,19,9,story,inplace,1,800ca1d0,20,9,19,P1,translated,失われたも同然だ。,It is as good as lost.,1 pointer(s); pointer redirection
-TXT-0742,006bf8,800163f8,29,14,story,inplace,1,800ca1cc,32,15,31,P1,translated,基地をたたけば、やつらの目は,"If we strike the base, their eyes",1 pointer(s); pointer redirection
-TXT-0743,006c18,80016418,15,7,story,inplace,1,800ca1b8,16,7,15,P1,translated,あったはずだ。,should have been there.,1 pointer(s); pointer redirection
-TXT-0744,006c28,80016428,29,14,story,inplace,1,800ca1b4,32,15,31,P1,translated,ここに共和国のレーダー基地が,Here was the Republic's radar base.,1 pointer(s); pointer redirection
+TXT-0737,006b78,80016378,17,8,story,inplace,2,800c9f6c,20,9,19,P1,translated,バーガン准将か。,Brigadier General Burgan?,2 pointer(s); pointer redirection
+TXT-0738,006b8c,8001638c,29,14,story,inplace,2,800c9f40,32,15,31,P1,translated,パイロットが到着しています。,have arrived from home.,2 pointer(s); pointer redirection
+TXT-0739,006bac,800163ac,27,13,story,inplace,2,800c9f3c,28,13,27,P1,translated,本国より、ブラキオスおよび,A Brachios and its pilot,2 pointer(s); pointer redirection
+TXT-0740,006bc8,800163c8,25,12,story,inplace,2,800c9f28,28,13,27,P1,translated,敵基地の活動停止を確認。,The enemy base is out of action.,2 pointer(s); pointer redirection
+TXT-0741,006be4,800163e4,19,9,story,inplace,1,800ca1d0,20,9,19,P1,translated,失われたも同然だ。,and they'll be blind.,1 pointer(s); pointer redirection
+TXT-0742,006bf8,800163f8,29,14,story,inplace,1,800ca1cc,32,15,31,P1,translated,基地をたたけば、やつらの目は,Take out their radar,1 pointer(s); pointer redirection
+TXT-0743,006c18,80016418,15,7,story,inplace,1,800ca1b8,16,7,15,P1,translated,あったはずだ。,radar base here.,1 pointer(s); pointer redirection
+TXT-0744,006c28,80016428,29,14,story,inplace,1,800ca1b4,32,15,31,P1,translated,ここに共和国のレーダー基地が,There should be a Republic,1 pointer(s); pointer redirection
 TXT-0745,006c48,80016448,29,14,story,inplace,2,800ca188,32,15,31,P1,translated,オリンポス山に到着しました。,We have arrived at Mount Olympus.,2 pointer(s); pointer redirection
 TXT-0746,006c68,80016468,17,8,story,inplace,1,800ca4e8,20,9,19,P1,translated,なさそうだがな。,It doesn't seem so.,1 pointer(s); pointer redirection
 TXT-0747,006c7c,8001647c,27,13,story,inplace,1,800ca4e4,28,13,27,P1,translated,まぁ、おまえなら何も問題は,"Well, with you, there should be no problem.",1 pointer(s); pointer redirection

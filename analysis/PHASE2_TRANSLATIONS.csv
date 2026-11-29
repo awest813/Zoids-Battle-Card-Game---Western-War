@@ -710,39 +710,39 @@ TXT-0708,story,P1,inplace,0068fc,0x800160fc,800c9d7c,28,13,閣下、捕らえた
 TXT-0709,story,P1,inplace,006918,0x80016118,800c9eec,12,5,つぶせ。,Crush it.,9,no,draft,table-driven; use pointer redirection
 TXT-0710,story,P1,inplace,006924,0x80016124,800c9ed8,12,5,つまらん。,How boring.,11,no,draft,table-driven; use pointer redirection
 TXT-0711,story,P1,inplace,006930,0x80016130,800c9ed4,20,9,小さい基地だな…。,A small base...,15,no,draft,table-driven; use pointer redirection
-TXT-0712,story,P1,inplace,006944,0x80016144,800c9ea8,20,9,共和国基地を発見。,Republic base discovered.,25,no,draft,table-driven; use pointer redirection
-TXT-0713,story,P1,inplace,006958,0x80016158,800ca14c,16,7,できません。,cannot.,7,yes,draft,table-driven; use pointer redirection
-TXT-0714,story,P1,inplace,006968,0x80016168,800ca148,24,11,２枚以上いれることも,You cannot put two or more,26,no,draft,table-driven; use pointer redirection
-TXT-0715,story,P1,inplace,006980,0x80016180,800ca144,28,13,デッキに同名のパイロットを,"In your deck, pilot cards with the same name",44,no,draft,table-driven; use pointer redirection
-TXT-0716,story,P1,inplace,00699c,0x8001619c,800ca130,20,9,つけられません。,cannot be attached.,19,no,draft,table-driven; use pointer redirection
-TXT-0717,story,P1,inplace,0069b0,0x800161b0,800ca12c,28,13,ゾイド１機につき、１人しか,Only one pilot per Zoid.,24,no,draft,table-driven; use pointer redirection
-TXT-0718,story,P1,inplace,0069cc,0x800161cc,800ca128,24,11,ただし、パイロットは,"However, pilots",15,no,draft,table-driven; use pointer redirection
-TXT-0719,story,P1,inplace,0069e4,0x800161e4,800ca114,24,11,同じように使います。,Use it the same way.,20,no,draft,table-driven; use pointer redirection
-TXT-0720,story,P1,inplace,0069fc,0x800161fc,800ca110,32,15,フェイズで、カスタムカードと,"In the phase, Custom Cards and",30,no,draft,table-driven; use pointer redirection
-TXT-0721,story,P1,inplace,006a1c,0x8001621c,800ca10c,32,15,パイロットカードは、カスタム,Pilot Cards are used in the Custom Phase,40,no,draft,table-driven; use pointer redirection
+TXT-0712,story,P1,inplace,006944,0x80016144,800c9ea8,20,9,共和国基地を発見。,We've found a Republic base.,28,no,draft,table-driven; use pointer redirection
+TXT-0713,story,P1,inplace,006958,0x80016158,800ca14c,16,7,できません。,of each pilot.,14,no,draft,table-driven; use pointer redirection
+TXT-0714,story,P1,inplace,006968,0x80016168,800ca148,24,11,２枚以上いれることも,only one copy,13,no,draft,table-driven; use pointer redirection
+TXT-0715,story,P1,inplace,006980,0x80016180,800ca144,28,13,デッキに同名のパイロットを,Your deck can hold,18,no,draft,table-driven; use pointer redirection
+TXT-0716,story,P1,inplace,00699c,0x8001619c,800ca130,20,9,つけられません。,one pilot.,10,no,draft,table-driven; use pointer redirection
+TXT-0717,story,P1,inplace,0069b0,0x800161b0,800ca12c,28,13,ゾイド１機につき、１人しか,can have only,13,yes,draft,table-driven; use pointer redirection
+TXT-0718,story,P1,inplace,0069cc,0x800161cc,800ca128,24,11,ただし、パイロットは,Each Zoid,9,yes,draft,table-driven; use pointer redirection
+TXT-0719,story,P1,inplace,0069e4,0x800161e4,800ca114,24,11,同じように使います。,just like Custom cards.,23,no,draft,table-driven; use pointer redirection
+TXT-0720,story,P1,inplace,0069fc,0x800161fc,800ca110,32,15,フェイズで、カスタムカードと,"in the Custom Phase,",20,no,draft,table-driven; use pointer redirection
+TXT-0721,story,P1,inplace,006a1c,0x8001621c,800ca10c,32,15,パイロットカードは、カスタム,Play Pilot cards,16,no,draft,table-driven; use pointer redirection
 TXT-0722,story,P1,inplace,006a3c,0x8001623c,800ca0e0,24,11,『バーガン・デイン』,Burgan Dane,11,yes,draft,table-driven; use pointer redirection
 TXT-0723,story,P1,inplace,006a54,0x80016254,800ca0dc,12,5,パイロット,Pilot,5,yes,draft,table-driven; use pointer redirection
 TXT-0724,story,P1,inplace,006a60,0x80016260,800ca0a4,16,7,『ブラキオス』,Brachios,8,no,draft,table-driven; use pointer redirection
-TXT-0725,story,P1,inplace,006a70,0x80016270,800ca058,24,11,以後、よろしく頼む。,I look forward to working with you.,35,no,draft,table-driven; use pointer redirection
-TXT-0726,story,P1,inplace,006a88,0x80016288,800ca050,20,9,ということでだ、,"So, then,",9,yes,draft,table-driven; use pointer redirection
-TXT-0727,story,P1,inplace,006a9c,0x8001629c,800ca03c,20,9,ご命令とあらば。,If you command it.,18,no,draft,table-driven; use pointer redirection
-TXT-0728,story,P1,inplace,006ab0,0x800162b0,800ca00c,16,7,もらいたい。,under you in this operation.,28,no,draft,table-driven; use pointer redirection
-TXT-0729,story,P1,inplace,006ac0,0x800162c0,800ca008,24,11,元で、作戦に参加して,I'd like to serve,17,no,draft,table-driven; use pointer redirection
-TXT-0730,story,P1,inplace,006ad8,0x800162d8,800c9ff0,16,7,今後の話だが…,About the future...,19,no,draft,table-driven; use pointer redirection
-TXT-0731,story,P1,inplace,006ae8,0x800162e8,800c9fec,28,13,ところで、バーガン准将。,"By the way, Brigadier General Burgan.",37,no,draft,table-driven; use pointer redirection
-TXT-0732,story,P1,inplace,006b04,0x80016304,800c9fd8,24,11,基地と呼べるかどうか。,Whether you can call it a base.,31,no,draft,table-driven; use pointer redirection
-TXT-0733,story,P1,inplace,006b1c,0x8001631c,800c9fd4,20,9,あのようなモノ。,That thing.,11,no,draft,table-driven; use pointer redirection
-TXT-0734,story,P1,inplace,006b30,0x80016330,800c9fa4,20,9,順調のようですな。,It seems to be going well.,26,no,draft,table-driven; use pointer redirection
-TXT-0735,story,P1,inplace,006b44,0x80016344,800c9fa0,28,13,共和国の基地を攻略とは、,"To capture a Republic base,",27,no,draft,table-driven; use pointer redirection
+TXT-0725,story,P1,inplace,006a70,0x80016270,800ca058,24,11,以後、よろしく頼む。,I look forward to serving with you.,35,no,draft,table-driven; use pointer redirection
+TXT-0726,story,P1,inplace,006a88,0x80016288,800ca050,20,9,ということでだ、,"Well then,",10,no,draft,table-driven; use pointer redirection
+TXT-0727,story,P1,inplace,006a9c,0x8001629c,800ca03c,20,9,ご命令とあらば。,As you command.,15,no,draft,table-driven; use pointer redirection
+TXT-0728,story,P1,inplace,006ab0,0x800162b0,800ca00c,16,7,もらいたい。,report to you.,14,no,draft,table-driven; use pointer redirection
+TXT-0729,story,P1,inplace,006ac0,0x800162c0,800ca008,24,11,元で、作戦に参加して,Burgan will,11,yes,draft,table-driven; use pointer redirection
+TXT-0730,story,P1,inplace,006ad8,0x800162d8,800c9ff0,16,7,今後の話だが…,about your next assignment...,29,no,draft,table-driven; use pointer redirection
+TXT-0731,story,P1,inplace,006ae8,0x800162e8,800c9fec,28,13,ところで、バーガン准将。,"General Burgan,",15,no,draft,table-driven; use pointer redirection
+TXT-0732,story,P1,inplace,006b04,0x80016304,800c9fd8,24,11,基地と呼べるかどうか。,I'd hardly call it a base.,26,no,draft,table-driven; use pointer redirection
+TXT-0733,story,P1,inplace,006b1c,0x8001631c,800c9fd4,20,9,あのようなモノ。,That little outpost?,20,no,draft,table-driven; use pointer redirection
+TXT-0734,story,P1,inplace,006b30,0x80016330,800c9fa4,20,9,順調のようですな。,The campaign is going well.,27,no,draft,table-driven; use pointer redirection
+TXT-0735,story,P1,inplace,006b44,0x80016344,800c9fa0,28,13,共和国の基地を攻略とは、,You've taken a Republic base.,29,no,draft,table-driven; use pointer redirection
 TXT-0736,story,P1,inplace,006b60,0x80016360,800c9f9c,24,11,おひさしぶりです閣下。,"It's been a while, Your Excellency.",35,no,draft,table-driven; use pointer redirection
-TXT-0737,story,P1,inplace,006b78,0x80016378,800c9f6c,20,9,バーガン准将か。,Brigadier General Burgan.,25,no,draft,table-driven; use pointer redirection
-TXT-0738,story,P1,inplace,006b8c,0x8001638c,800c9f40,32,15,パイロットが到着しています。,The pilot has arrived.,22,no,draft,table-driven; use pointer redirection
-TXT-0739,story,P1,inplace,006bac,0x800163ac,800c9f3c,28,13,本国より、ブラキオスおよび,"From the homeland, Brachios and",31,no,draft,table-driven; use pointer redirection
-TXT-0740,story,P1,inplace,006bc8,0x800163c8,800c9f28,28,13,敵基地の活動停止を確認。,Enemy base activity has stopped.,32,no,draft,table-driven; use pointer redirection
-TXT-0741,story,P1,inplace,006be4,0x800163e4,800ca1d0,20,9,失われたも同然だ。,It is as good as lost.,22,no,draft,table-driven; use pointer redirection
-TXT-0742,story,P1,inplace,006bf8,0x800163f8,800ca1cc,32,15,基地をたたけば、やつらの目は,"If we strike the base, their eyes",33,no,draft,table-driven; use pointer redirection
-TXT-0743,story,P1,inplace,006c18,0x80016418,800ca1b8,16,7,あったはずだ。,should have been there.,23,no,draft,table-driven; use pointer redirection
-TXT-0744,story,P1,inplace,006c28,0x80016428,800ca1b4,32,15,ここに共和国のレーダー基地が,Here was the Republic's radar base.,35,no,draft,table-driven; use pointer redirection
+TXT-0737,story,P1,inplace,006b78,0x80016378,800c9f6c,20,9,バーガン准将か。,Brigadier General Burgan?,25,no,draft,table-driven; use pointer redirection
+TXT-0738,story,P1,inplace,006b8c,0x8001638c,800c9f40,32,15,パイロットが到着しています。,have arrived from home.,23,no,draft,table-driven; use pointer redirection
+TXT-0739,story,P1,inplace,006bac,0x800163ac,800c9f3c,28,13,本国より、ブラキオスおよび,A Brachios and its pilot,24,no,draft,table-driven; use pointer redirection
+TXT-0740,story,P1,inplace,006bc8,0x800163c8,800c9f28,28,13,敵基地の活動停止を確認。,The enemy base is out of action.,32,no,draft,table-driven; use pointer redirection
+TXT-0741,story,P1,inplace,006be4,0x800163e4,800ca1d0,20,9,失われたも同然だ。,and they'll be blind.,21,no,draft,table-driven; use pointer redirection
+TXT-0742,story,P1,inplace,006bf8,0x800163f8,800ca1cc,32,15,基地をたたけば、やつらの目は,Take out their radar,20,no,draft,table-driven; use pointer redirection
+TXT-0743,story,P1,inplace,006c18,0x80016418,800ca1b8,16,7,あったはずだ。,radar base here.,16,no,draft,table-driven; use pointer redirection
+TXT-0744,story,P1,inplace,006c28,0x80016428,800ca1b4,32,15,ここに共和国のレーダー基地が,There should be a Republic,26,no,draft,table-driven; use pointer redirection
 TXT-0745,story,P1,inplace,006c48,0x80016448,800ca188,32,15,オリンポス山に到着しました。,We have arrived at Mount Olympus.,33,no,draft,table-driven; use pointer redirection
 TXT-0746,story,P1,inplace,006c68,0x80016468,800ca4e8,20,9,なさそうだがな。,It doesn't seem so.,19,no,draft,table-driven; use pointer redirection
 TXT-0747,story,P1,inplace,006c7c,0x8001647c,800ca4e4,28,13,まぁ、おまえなら何も問題は,"Well, with you, there should be no problem.",43,no,draft,table-driven; use pointer redirection

@@ -9583,7 +9583,7 @@ ptr_addrs = ["0x800c9ea8"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Republic base discovered."
+en = "We've found a Republic base."
 note = "story inplace max=9"
 
 [[entry]]
@@ -9596,7 +9596,7 @@ ptr_addrs = ["0x800ca14c", "0x800ca430", "0x800cba1c", "0x800cde1c"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "cannot."
+en = "of each pilot."
 note = "story inplace max=7"
 
 [[entry]]
@@ -9609,7 +9609,7 @@ ptr_addrs = ["0x800ca148", "0x800ca42c", "0x800cde18"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "You cannot put two or more"
+en = "only one copy"
 note = "story inplace max=11"
 
 [[entry]]
@@ -9622,7 +9622,7 @@ ptr_addrs = ["0x800ca144", "0x800ca428", "0x800cde14"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "In your deck, pilot cards with the same name"
+en = "Your deck can hold"
 note = "story inplace max=13"
 
 [[entry]]
@@ -9635,7 +9635,7 @@ ptr_addrs = ["0x800ca130", "0x800ca414", "0x800cde00"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "cannot be attached."
+en = "one pilot."
 note = "story inplace max=9"
 
 [[entry]]
@@ -9648,7 +9648,7 @@ ptr_addrs = ["0x800ca12c", "0x800ca410", "0x800cddfc"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Only one pilot per Zoid."
+en = "can have only"
 note = "story inplace max=13"
 
 [[entry]]
@@ -9661,7 +9661,7 @@ ptr_addrs = ["0x800ca128", "0x800ca40c", "0x800cddf8"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "However, pilots"
+en = "Each Zoid"
 note = "story inplace max=11"
 
 [[entry]]
@@ -9674,7 +9674,7 @@ ptr_addrs = ["0x800ca114", "0x800ca3f8", "0x800cdde4"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Use it the same way."
+en = "just like Custom cards."
 note = "story inplace max=11"
 
 [[entry]]
@@ -9687,7 +9687,7 @@ ptr_addrs = ["0x800ca110", "0x800ca3f4", "0x800cdde0"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "In the phase, Custom Cards and"
+en = "in the Custom Phase,"
 note = "story inplace max=15"
 
 [[entry]]
@@ -9700,7 +9700,7 @@ ptr_addrs = ["0x800ca10c", "0x800ca3f0", "0x800cdddc"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Pilot Cards are used in the Custom Phase"
+en = "Play Pilot cards"
 note = "story inplace max=15"
 
 [[entry]]
@@ -9752,7 +9752,7 @@ ptr_addrs = ["0x800ca058", "0x800ca33c"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "I look forward to working with you."
+en = "I look forward to serving with you."
 note = "story inplace max=11"
 
 [[entry]]
@@ -9765,7 +9765,7 @@ ptr_addrs = ["0x800ca050", "0x800ca334"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "So, then,"
+en = "Well then,"
 note = "story inplace max=9"
 
 [[entry]]
@@ -9778,7 +9778,7 @@ ptr_addrs = ["0x800ca03c", "0x800ca320"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "If you command it."
+en = "As you command."
 note = "story inplace max=9"
 
 [[entry]]
@@ -9791,7 +9791,7 @@ ptr_addrs = ["0x800ca00c", "0x800ca2f0"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "under you in this operation."
+en = "report to you."
 note = "story inplace max=7"
 
 [[entry]]
@@ -9804,7 +9804,7 @@ ptr_addrs = ["0x800ca008", "0x800ca2ec"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "I'd like to serve"
+en = "Burgan will"
 note = "story inplace max=11"
 
 [[entry]]
@@ -9817,7 +9817,7 @@ ptr_addrs = ["0x800c9ff0", "0x800ca2d4"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "About the future..."
+en = "about your next assignment..."
 note = "story inplace max=7"
 
 [[entry]]
@@ -9830,7 +9830,7 @@ ptr_addrs = ["0x800c9fec", "0x800ca2d0"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "By the way, Brigadier General Burgan."
+en = "General Burgan,"
 note = "story inplace max=13"
 
 [[entry]]
@@ -9843,7 +9843,7 @@ ptr_addrs = ["0x800c9fd8", "0x800ca2bc"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Whether you can call it a base."
+en = "I'd hardly call it a base."
 note = "story inplace max=11"
 
 [[entry]]
@@ -9856,7 +9856,7 @@ ptr_addrs = ["0x800c9fd4", "0x800ca2b8"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "That thing."
+en = "That little outpost?"
 note = "story inplace max=9"
 
 [[entry]]
@@ -9869,7 +9869,7 @@ ptr_addrs = ["0x800c9fa4", "0x800ca288"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "It seems to be going well."
+en = "The campaign is going well."
 note = "story inplace max=9"
 
 [[entry]]
@@ -9882,7 +9882,7 @@ ptr_addrs = ["0x800c9fa0", "0x800ca284"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "To capture a Republic base,"
+en = "You've taken a Republic base."
 note = "story inplace max=13"
 
 [[entry]]
@@ -9908,7 +9908,7 @@ ptr_addrs = ["0x800c9f6c", "0x800ca250"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "Brigadier General Burgan."
+en = "Brigadier General Burgan?"
 note = "story inplace max=9"
 
 [[entry]]
@@ -9921,7 +9921,7 @@ ptr_addrs = ["0x800c9f40", "0x800ca224"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "The pilot has arrived."
+en = "have arrived from home."
 note = "story inplace max=15"
 
 [[entry]]
@@ -9934,7 +9934,7 @@ ptr_addrs = ["0x800c9f3c", "0x800ca220"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "From the homeland, Brachios and"
+en = "A Brachios and its pilot"
 note = "story inplace max=13"
 
 [[entry]]
@@ -9947,7 +9947,7 @@ ptr_addrs = ["0x800c9f28", "0x800ca20c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Enemy base activity has stopped."
+en = "The enemy base is out of action."
 note = "story inplace max=13"
 
 [[entry]]
@@ -9960,7 +9960,7 @@ ptr_addrs = ["0x800ca1d0"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "It is as good as lost."
+en = "and they'll be blind."
 note = "story inplace max=9"
 
 [[entry]]
@@ -9973,7 +9973,7 @@ ptr_addrs = ["0x800ca1cc"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "If we strike the base, their eyes"
+en = "Take out their radar"
 note = "story inplace max=15"
 
 [[entry]]
@@ -9986,7 +9986,7 @@ ptr_addrs = ["0x800ca1b8"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "should have been there."
+en = "radar base here."
 note = "story inplace max=7"
 
 [[entry]]
@@ -9999,7 +9999,7 @@ ptr_addrs = ["0x800ca1b4"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Here was the Republic's radar base."
+en = "There should be a Republic"
 note = "story inplace max=15"
 
 [[entry]]
