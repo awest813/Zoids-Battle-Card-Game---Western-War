@@ -736,8 +736,8 @@ TXT-0734,story,P1,inplace,006b30,0x80016330,800c9fa4,20,9,順調のようです�
 TXT-0735,story,P1,inplace,006b44,0x80016344,800c9fa0,28,13,共和国の基地を攻略とは、,You've taken a Republic base.,29,no,draft,table-driven; use pointer redirection
 TXT-0736,story,P1,inplace,006b60,0x80016360,800c9f9c,24,11,おひさしぶりです閣下。,"It's been a while, Your Excellency.",35,no,draft,table-driven; use pointer redirection
 TXT-0737,story,P1,inplace,006b78,0x80016378,800c9f6c,20,9,バーガン准将か。,Brigadier General Burgan?,25,no,draft,table-driven; use pointer redirection
-TXT-0738,story,P1,inplace,006b8c,0x8001638c,800c9f40,32,15,パイロットが到着しています。,have arrived from home.,23,no,draft,table-driven; use pointer redirection
-TXT-0739,story,P1,inplace,006bac,0x800163ac,800c9f3c,28,13,本国より、ブラキオスおよび,A Brachios and its pilot,24,no,draft,table-driven; use pointer redirection
+TXT-0738,story,P1,inplace,006b8c,0x8001638c,800c9f40,32,15,パイロットが到着しています。,a Brachios and its pilot.,25,no,draft,table-driven; use pointer redirection
+TXT-0739,story,P1,inplace,006bac,0x800163ac,800c9f3c,28,13,本国より、ブラキオスおよび,Home sent us,12,yes,draft,table-driven; use pointer redirection
 TXT-0740,story,P1,inplace,006bc8,0x800163c8,800c9f28,28,13,敵基地の活動停止を確認。,The enemy base is out of action.,32,no,draft,table-driven; use pointer redirection
 TXT-0741,story,P1,inplace,006be4,0x800163e4,800ca1d0,20,9,失われたも同然だ。,and they'll be blind.,21,no,draft,table-driven; use pointer redirection
 TXT-0742,story,P1,inplace,006bf8,0x800163f8,800ca1cc,32,15,基地をたたけば、やつらの目は,Take out their radar,20,no,draft,table-driven; use pointer redirection

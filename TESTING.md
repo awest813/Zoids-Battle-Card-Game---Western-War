@@ -348,6 +348,8 @@ During the second enemy turn at Red Last, the “Use it?” prompt appeared duri
 
 On turn thirteen at Red Last, Saber Tiger destroyed the Republic base with four enemy Zoids still on the board. Battle Results awarded 1,000 Assault Points, 1,500 for three defeated Zoids and 3,000 for the base. The reward screens showed one Brachios and one Burgan Dane. Operations Base showed 12,500 points. After confirming the native save, the Empire clearance mask was 0x0F and the stored balance was 12,500. Sortie opened Stage 5, Lake Hesperides. A separate script replay displayed both rows of the revised mission objective and the complete Burgan assignment in three rows at each of its two script locations.
 
+Replaying the Red Last victory checkpoint showed the complete Brachios arrival report on one page. A single confirmation advanced to the question about Brigadier General Burgan. At Lake Hesperides, the campaign briefing reached Deck Select and the Across the Lake title card. The 90-point roster of two Saber Tigers, two Red Horns, Brachios and two Saicurtises reached turn two with all seven Zoids on the board.
+
 The Death Saurer V1 discovery report, the route-retreat message and the base-defense report were checked against their Japanese fragments in script order. A disposable copy replayed each record in the briefing window. Each complete English message fit on one three-line page.
 
 During ordinary Republic Stage 2 play, Barricade placed an obstacle on the chosen tile and reduced the hand from seven cards to six. Discarding this Event card alone left Junk Dealer unavailable. Equipping and then removing Core Booster supplied an eligible Custom card. Junk Dealer offered Core Booster in the discard picker and returned it to the hand after confirmation.

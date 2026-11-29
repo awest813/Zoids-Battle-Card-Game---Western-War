@@ -10061,7 +10061,7 @@ ptr_addrs = ["0x800c9f40", "0x800ca224"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "have arrived from home."
+en = "a Brachios and its pilot."
 note = "story inplace max=15"
 
 [[entry]]
@@ -10074,7 +10074,7 @@ ptr_addrs = ["0x800c9f3c", "0x800ca220"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "A Brachios and its pilot"
+en = "Home sent us"
 note = "story inplace max=13"
 
 [[entry]]

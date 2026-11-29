@@ -770,8 +770,8 @@ TXT-0734,story,順調のようですな。,0x80016330,2,800c9fa4;800ca288,20,9,T
 TXT-0735,story,共和国の基地を攻略とは、,0x80016344,2,800c9fa0;800ca284,28,13,You've taken a Republic base.
 TXT-0736,story,おひさしぶりです閣下。,0x80016360,2,800c9f9c;800ca280,24,11,"It's been a while, Your Excellency."
 TXT-0737,story,バーガン准将か。,0x80016378,2,800c9f6c;800ca250,20,9,Brigadier General Burgan?
-TXT-0738,story,パイロットが到着しています。,0x8001638c,2,800c9f40;800ca224,32,15,have arrived from home.
-TXT-0739,story,本国より、ブラキオスおよび,0x800163ac,2,800c9f3c;800ca220,28,13,A Brachios and its pilot
+TXT-0738,story,パイロットが到着しています。,0x8001638c,2,800c9f40;800ca224,32,15,a Brachios and its pilot.
+TXT-0739,story,本国より、ブラキオスおよび,0x800163ac,2,800c9f3c;800ca220,28,13,Home sent us
 TXT-0740,story,敵基地の活動停止を確認。,0x800163c8,2,800c9f28;800ca20c,28,13,The enemy base is out of action.
 TXT-0741,story,失われたも同然だ。,0x800163e4,1,800ca1d0,20,9,and they'll be blind.
 TXT-0742,story,基地をたたけば、やつらの目は,0x800163f8,1,800ca1cc,32,15,Take out their radar
