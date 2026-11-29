@@ -81,7 +81,7 @@ record_addr = 0x8001d220
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "BGM Output"
+en = "Set music mode"
 note = "ui hash max=15"
 
 [[entry]]
@@ -92,7 +92,7 @@ record_addr = 0x8001d240
 term = "nul"
 pad = "none"
 orig_w = 18
-en = "Button Layout"
+en = "Set button mapping"
 note = "ui hash max=19"
 
 [[entry]]
@@ -103,7 +103,7 @@ record_addr = 0x8001d268
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "Battle Movies"
+en = "Set battle movies"
 note = "ui hash max=17"
 
 [[entry]]
@@ -114,7 +114,7 @@ record_addr = 0x8001d28c
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "Exit Settings"
+en = "Exit now"
 note = "ui hash max=8"
 
 [[entry]]

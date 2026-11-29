@@ -214,6 +214,11 @@ for r, ptrs, en in translation_records():
     max_cells = int(r["max_fullwidth_cells"])
     ptr = r["primary_ptr_source"]
     pad = "slot" if r["category"] in ("system", "menu") else "none"
+    # Options draws exactly the Japanese caption's glyph count, even past a NUL.
+    if r["id"] in {"TXT-1849", "TXT-1850", "TXT-1851", "TXT-1852"}:
+        if len(en) > len(visible):
+            raise ValueError(f"{r['id']} exceeds its Options caption width")
+        en = en.ljust(len(visible))
     # Free Mode redraws every stage name into the same texture row.
     if 0x8001E770 <= int(ptr or "0", 16) <= 0x8001E78C:
         if len(en) > 11:

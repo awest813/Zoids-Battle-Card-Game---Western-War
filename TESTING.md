@@ -289,7 +289,7 @@ The capture comparison aligned each portrait and checked the nameplate. It also 
 | Mode Select, Scenario, Free Mode | Opened all five branches from Mode Select. Checked Scenario commands, the empty-card message, nation selection and the names of all eight Free Mode maps. | Playing each Free Mode map |
 | Trade | Exchanged Iguan for Shield Liger between two populated memory cards. Checked both offer lists, overwrite prompts, saved inventories and cancellation with two offers on the table. | — |
 | Album | Opened the English album selector. Card detail, Zoid Album and Movie Album have in-game captures. All 153 Movie Album clips returned to their selected tiles. | Unlock progression through normal campaigns |
-| Options | Changed sound, button mapping and battle animations in a battle, saved to a native card and checked all three after a cold restart. | Other button layouts |
+| Options | Changed sound, button mapping and battle animations in a battle, saved to a native card and checked all three after a cold restart. | Info actions under alternate layouts |
 | Deployment, deck and gameplay | Checked deck creation and editing, the registered-slot controls, card targeting, turn banners and all four battle phases. See the scripted choice checks below. | Triggering the situational card effects in ordinary battles |
 | Operations Base, Supply, Save | Checked all five Operations Base commands, both shops' stage requirements and the battle save overwrite prompt. | Playing the late unlock missions through victory and testing save errors |
 | Battle Results | Both training victories displayed English results, awarded 2,000 points and opened the debriefing. | Full campaign playthroughs |
@@ -315,6 +315,8 @@ On the Free Mode stage selector, cycle through all eight maps with Right, then r
 On the Republic Stage 2 map with Type A controls, close the Move command list with Cross, move to an empty tile and press Circle. This opens Bin, Opts, Save and Pass. The command formerly labeled Swap ends the player's turn. In Opts, set Sound to Mono, Button to Type B and Battle to Off. Select Exit and confirm with Circle. In Save, the native card overwrite prompt defaults to No. Choosing Yes returned to the battle map.
 
 Two fresh boots used copies of that same memory card. Scenario Mode → Load Game opened Operations Base. Scenario Mode → Continue restored the battle map with the deployed Zoids. Opening Opts there showed all three saved settings, including Square for Back and Cross for Info.
+
+In title-screen Options, the Sound, Button, Battle and Exit help captions displayed in full at their retail widths of 14, 18, 17 and 8 glyphs. A shorter six-letter test caption on Exit exposed an extra glyph after the text. The builder now pads shorter captions and rejects longer ones for these four fields. The button legend showed Cross for OK on both Type C and Type D. After applying each layout, Cross opened Scenario Mode. Circle returned to Mode Select under Type C and Square returned under Type D.
 
 In the resumed battle, Pass displayed “End your turn and let the enemy act?” across three lines with both answers on screen. Square declined and returned to the same map. From the same checkpoint, Circle accepted and the enemy's Custom Phase began.
 

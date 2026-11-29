@@ -1847,10 +1847,10 @@ TXT-1845,ui,P0,inplace,00d5f0,0x8001cdf0,8001ce18,16,7,イベントカード,Eve
 TXT-1846,ui,P0,inplace,00d600,0x8001ce00,8001ce1c,17,8,パイロットカード,Pilot Card,10,no,draft,table-driven; use pointer redirection
 TXT-1847,ui,P0,hash,00da08,0x8001d208,,12,5,キャンセル,Back,4,yes,draft,hash-safe; no in-place patch
 TXT-1848,ui,P0,hash,00da14,0x8001d214,,12,5,カード説明,Info,4,yes,draft,hash-safe; no in-place patch
-TXT-1849,ui,P0,hash,00da20,0x8001d220,,32,15,ＢＧＭの出力方式を選択します,BGM Output,10,yes,draft,hash-safe; no in-place patch
-TXT-1850,ui,P0,hash,00da40,0x8001d240,,40,19,コントローラのボタン配置を選択します,Button Layout,13,yes,draft,hash-safe; no in-place patch
-TXT-1851,ui,P0,hash,00da68,0x8001d268,,36,17,戦闘ムービー表示の有無を選択します,Battle Movies,13,yes,draft,hash-safe; no in-place patch
-TXT-1852,ui,P0,hash,00da8c,0x8001d28c,,17,8,設定を終了します,Exit Settings,13,no,draft,hash-safe; no in-place patch
+TXT-1849,ui,P0,hash,00da20,0x8001d220,,32,15,ＢＧＭの出力方式を選択します,Set music mode,14,yes,draft,hash-safe; no in-place patch
+TXT-1850,ui,P0,hash,00da40,0x8001d240,,40,19,コントローラのボタン配置を選択します,Set button mapping,18,yes,draft,hash-safe; no in-place patch
+TXT-1851,ui,P0,hash,00da68,0x8001d268,,36,17,戦闘ムービー表示の有無を選択します,Set battle movies,17,yes,draft,hash-safe; no in-place patch
+TXT-1852,ui,P0,hash,00da8c,0x8001d28c,,17,8,設定を終了します,Exit now,8,yes,draft,hash-safe; no in-place patch
 TXT-1853,menu,P0,hash,00ec34,0x8001e434,,24,11,ゾイドを登録できます,Add Zoid,8,yes,draft,hash-safe; no in-place patch
 TXT-1854,menu,P0,hash,00ec4c,0x8001e44c,,24,11,ゾイドを変更できます,Change a Zoid,13,no,draft,hash-safe; no in-place patch
 TXT-1855,menu,P0,hash,00ec64,0x8001e464,,24,11,ゾイドを交代できます,Swap a Zoid,11,yes,draft,hash-safe; no in-place patch

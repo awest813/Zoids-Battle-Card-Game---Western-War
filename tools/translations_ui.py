@@ -225,8 +225,8 @@ UI = {
     "TXT-1846": "Pilot Card",
     "TXT-1847": "Back",
     "TXT-1848": "Info",
-    "TXT-1849": "BGM Output",
-    "TXT-1850": "Button Layout",
-    "TXT-1851": "Battle Movies",
-    "TXT-1852": "Exit Settings",
+    "TXT-1849": "Set music mode",
+    "TXT-1850": "Set button mapping",
+    "TXT-1851": "Set battle movies",
+    "TXT-1852": "Exit now",
 }

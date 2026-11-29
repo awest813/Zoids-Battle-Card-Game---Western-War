@@ -1847,10 +1847,10 @@ TXT-1845,00d5f0,8001cdf0,15,7,ui,inplace,1,8001ce18,16,7,15,P0,translated,イベ
 TXT-1846,00d600,8001ce00,17,8,ui,inplace,1,8001ce1c,17,8,16,P0,translated,パイロットカード,Pilot Card,1 pointer(s); pointer redirection
 TXT-1847,00da08,8001d208,11,5,ui,hash,0,,12,5,11,P0,translated,キャンセル,Back,dispatch-arg content hash; fallback static patch
 TXT-1848,00da14,8001d214,11,5,ui,hash,0,,12,5,11,P0,translated,カード説明,Info,dispatch-arg content hash; fallback static patch
-TXT-1849,00da20,8001d220,29,14,ui,hash,0,,32,15,31,P0,translated,ＢＧＭの出力方式を選択します,BGM Output,dispatch-arg content hash; fallback static patch
-TXT-1850,00da40,8001d240,37,18,ui,hash,0,,40,19,39,P0,translated,コントローラのボタン配置を選択します,Button Layout,dispatch-arg content hash; fallback static patch
-TXT-1851,00da68,8001d268,35,17,ui,hash,0,,36,17,35,P0,translated,戦闘ムービー表示の有無を選択します,Battle Movies,dispatch-arg content hash; fallback static patch
-TXT-1852,00da8c,8001d28c,17,8,ui,hash,0,,17,8,16,P0,translated,設定を終了します,Exit Settings,dispatch-arg content hash; fallback static patch
+TXT-1849,00da20,8001d220,29,14,ui,hash,0,,32,15,31,P0,translated,ＢＧＭの出力方式を選択します,Set music mode,dispatch-arg content hash; fallback static patch
+TXT-1850,00da40,8001d240,37,18,ui,hash,0,,40,19,39,P0,translated,コントローラのボタン配置を選択します,Set button mapping,dispatch-arg content hash; fallback static patch
+TXT-1851,00da68,8001d268,35,17,ui,hash,0,,36,17,35,P0,translated,戦闘ムービー表示の有無を選択します,Set battle movies,dispatch-arg content hash; fallback static patch
+TXT-1852,00da8c,8001d28c,17,8,ui,hash,0,,17,8,16,P0,translated,設定を終了します,Exit now,dispatch-arg content hash; fallback static patch
 TXT-1853,00ec34,8001e434,21,10,menu,hash,0,,24,11,23,P0,translated,ゾイドを登録できます,Add Zoid,dispatch-arg content hash; fallback static patch
 TXT-1854,00ec4c,8001e44c,21,10,menu,hash,0,,24,11,23,P0,translated,ゾイドを変更できます,Change a Zoid,dispatch-arg content hash; fallback static patch
 TXT-1855,00ec64,8001e464,21,10,menu,hash,0,,24,11,23,P0,translated,ゾイドを交代できます,Swap a Zoid,dispatch-arg content hash; fallback static patch
