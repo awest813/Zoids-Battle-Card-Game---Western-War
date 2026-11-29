@@ -56,7 +56,12 @@ catalog_names = english_names()
 reward_aliases = {"シールドライガーＤＣＳＪ": "シールドライガーＤＣＳ−Ｊ", "ニ連大型キャノン": "二連大型キャノン"}
 reward_names = {}
 choice_groups = {}
+objective_addresses = {int(row["ram_addr"], 16): row["id"] for row in rows
+                       if row["id"] in OBJECTIVES}
+third_row_slots = set()
 for group, followup, sources in dialogue_groups(executable):
+    if len(sources) == 3 and all(source in objective_addresses for source in sources):
+        third_row_slots.add(group + 20)
     if followup == 0x13:
         choice_groups[group] = [(group + 12 + 4 * i, source) for i, source in enumerate(sources)]
     if len(sources) >= 2 and sources[-1] == reward_receipt:
@@ -73,8 +78,6 @@ with open("mods/zoids.localization.latin-keypad/1.0.0/manifest.toml", "rb") as m
                     for index in range(len(bytes.fromhex(patch["replace"])))}
 keypad_captions = {0x8001F36C: "ABC", 0x8001F38C: "Hira", 0x8001F3AC: "Kata"}
 verified_captions = set()
-objective_addresses = {int(row["ram_addr"], 16): row["id"] for row in rows
-                       if row["id"] in OBJECTIVES}
 objective_entries = set()
 slot_text = {slot: (int(row["ram_addr"], 16), english)
                  for row in rows for slot, english in SLOT_TRANSLATIONS.get(row["id"], {}).items()}
@@ -111,6 +114,10 @@ for f in ("translations/zoids.master.toml", *live_files):
                 errors = True
         for a in e.get("ptr_addrs", []):
             slot_address = int(a, 0)
+            # The advance icon occupies the last cell on the third row.
+            if f in live_files and slot_address in third_row_slots and len(e.get("en", "")) > 13:
+                print(f"  objective wraps beside the advance icon at {slot_address:#010x} in {f}")
+                errors = True
             if f in live_files:
                 if keypad_bytes.intersection(range(slot_address, slot_address + 4)):
                     print(f"  keypad mod overlaps translation pointer at {slot_address:#010x}")

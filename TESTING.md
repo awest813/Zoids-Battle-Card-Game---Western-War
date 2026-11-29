@@ -105,9 +105,13 @@ To boot with an archived native save, copy it to `card1.mcd` in the test `-SaveD
 
 ### Battle startup regression
 
-In Free Mode, select the Republic and Ocean World. Sortie with the Republic deck and place a Shield Liger. Confirm deployment and wait for the opening objective panel. It should display `Rout foes/base` and `Lose: All down`. Confirm the panel and check that the renderer keeps advancing on the battle map.
+In Free Mode, select the Republic and Ocean World. Sortie with the Republic deck and place a Shield Liger. Confirm deployment and wait for the opening objective panel. It should display `Rout foes/base` and `Lose: Wipeout`. Confirm the panel and check that the renderer keeps advancing on the battle map.
 
 The retail battle script renderer uses a 30-byte stack buffer for each line. The objective and deployment rows allow fourteen fullwidth glyphs plus the terminator. The translation audit checks those emitted rows against this limit. Use `python -B -X utf8 tools/audit_battle_script.py --csv` to list lines that exceed the original width in script groups that wait for confirmation.
+
+The advance icon leaves thirteen cells on the third row. In the Brachios orders, “Our base falls” wrapped its final word onto a second page. The revised “Our base lost” fits on the first page. The audit checks the third pointer in each three-row objective and deployment script. It flagged 42 slots with the earlier translations and zero with the revised table.
+
+An isolated briefing replay displayed the orders to defeat Gustav, three Ligers, Red Horn, four foes, four Gators and Brachios. The Gojulas Ogre, Red Horn and deployment panels also showed their final conditions on one page. Two ruins exchanges were replayed in retail fragment order, including the order to grab the loot and the report of the Gaigalus force's defeat.
 
 The English runtime wraps those groups to fourteen glyphs and displays up to three lines per page. For a pagination regression test, use a disposable English stage and two objective lines that wrap to five lines total. Confirm only after the indicator appears. The first confirmation should advance to page two and the second should resume the battle. Save and reload on the second page to check that confirmation still returns to the original script. Keep the fixture text and save files local.
 

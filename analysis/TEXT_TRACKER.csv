@@ -407,7 +407,7 @@ TXT-0405,004d3c,8001453c,29,14,story,inplace,1,800c4b78,32,15,31,P1,translated,�
 TXT-0406,004d5c,8001455c,19,9,story,inplace,1,800c4b74,20,9,19,P1,translated,なかなかのものだ。,Not bad at all.,1 pointer(s); pointer redirection
 TXT-0407,004d70,80014570,29,14,story,inplace,8,800c4bd4,32,15,31,P1,translated,敵はデッキを持っていません。,The enemy has no deck.,8 pointer(s); pointer redirection
 TXT-0408,004d90,80014590,15,7,story,inplace,8,800c4bd0,16,7,15,P1,translated,『敵カード無』,No Enemy Cards,8 pointer(s); pointer redirection
-TXT-0409,004da0,800145a0,17,8,story,inplace,58,800c4bbc,20,9,19,P1,translated,敗北：味方の全滅,Lose: All down,58 pointer(s); pointer redirection
+TXT-0409,004da0,800145a0,17,8,story,inplace,58,800c4bbc,20,9,19,P1,translated,敗北：味方の全滅,Lose: Wipeout,58 pointer(s); pointer redirection
 TXT-0410,004db4,800145b4,15,7,story,inplace,21,800c4bb8,16,7,15,P1,translated,勝利：敵の全滅,Win: Rout foes,21 pointer(s); pointer redirection
 TXT-0411,004dc4,800145c4,23,11,story,inplace,9,800c4c10,24,11,23,P1,translated,やむをえん、撤退しろ。,We have no choice. Retreat.,9 pointer(s); pointer redirection
 TXT-0412,004ddc,800145dc,27,13,story,inplace,1,800c4c4c,28,13,27,P1,translated,勝利：コマンドウルフの破壊,Beat Cmd Wolf,1 pointer(s); pointer redirection
@@ -438,7 +438,7 @@ TXT-0436,004fdc,800147dc,25,12,story,inplace,1,800c5224,28,13,27,P1,translated,�
 TXT-0437,004ff8,800147f8,9,4,story,inplace,1,800c5220,12,5,11,P1,translated,狙いは、,They seem to be targeting,1 pointer(s); pointer redirection
 TXT-0438,005004,80014804,21,10,story,inplace,1,800c520c,24,11,23,P1,translated,共和国の部隊が接近。,Republic forces approaching.,1 pointer(s); pointer redirection
 TXT-0439,00501c,8001481c,17,8,story,inplace,1,800c5208,20,9,19,P1,translated,レーダーに反応。,Radar contact.,1 pointer(s); pointer redirection
-TXT-0440,005030,80014830,21,10,story,inplace,10,800c5288,24,11,23,P1,translated,　　　味方基地の破壊,Our base falls,10 pointer(s); pointer redirection
+TXT-0440,005030,80014830,21,10,story,inplace,10,800c5288,24,11,23,P1,translated,　　　味方基地の破壊,Our base lost,10 pointer(s); pointer redirection
 TXT-0441,005048,80014848,29,14,story,inplace,1,800c5280,32,15,31,P1,translated,勝利：ストームソーダーの破壊,Win: Storm Sw.,1 pointer(s); pointer redirection
 TXT-0442,005068,80014868,21,10,story,inplace,1,800c52c8,24,11,23,P1,translated,『高機動スラスター』,High-Mobility Thruster,1 pointer(s); pointer redirection
 TXT-0443,005080,80014880,21,10,story,inplace,1,800c534c,24,11,23,P1,translated,撤退して出なおそう。,Let's retreat and try again.,1 pointer(s); pointer redirection
@@ -463,7 +463,7 @@ TXT-0461,00521c,80014a1c,13,6,story,inplace,1,800c565c,16,7,15,P1,translated,な
 TXT-0462,00522c,80014a2c,19,9,story,inplace,1,800c5764,20,9,19,P1,translated,次を準備するんだ！,Prepare the next one!,1 pointer(s); pointer redirection
 TXT-0463,005240,80014a40,17,8,story,inplace,1,800c5760,20,9,19,P1,translated,体制を立て直す。,Regroup.,1 pointer(s); pointer redirection
 TXT-0464,005254,80014a54,23,11,story,inplace,1,800c586c,24,11,23,P1,translated,　　　１５ターンの経過,15 turns pass,1 pointer(s); pointer redirection
-TXT-0465,00526c,80014a6c,21,10,story,inplace,1,800c5864,24,11,23,P1,translated,勝利：グスタフの破壊,Win: Gustav,1 pointer(s); pointer redirection
+TXT-0465,00526c,80014a6c,21,10,story,inplace,1,800c5864,24,11,23,P1,translated,勝利：グスタフの破壊,Beat Gustav,1 pointer(s); pointer redirection
 TXT-0466,005284,80014a84,19,9,story,inplace,2,800c58ac,20,9,19,P1,translated,『ＷＲ増設ラッチ』,WR Expansion Latch,2 pointer(s); pointer redirection
 TXT-0467,005298,80014a98,21,10,story,inplace,1,800c58ec,24,11,23,P1,translated,敵の増援がくるか…。,Enemy reinforcements?,1 pointer(s); pointer redirection
 TXT-0468,0052b0,80014ab0,27,13,story,inplace,1,800c592c,28,13,27,P1,translated,勝利：ジェノザウラーの破壊,Win: Geno Saur,1 pointer(s); pointer redirection
@@ -473,19 +473,19 @@ TXT-0471,005300,80014b00,27,13,story,inplace,1,800c5b1c,28,13,27,P1,translated,�
 TXT-0472,00531c,80014b1c,17,8,story,inplace,1,800c5ba0,20,9,19,P1,translated,間にあうのか…？,Will we make it...?,1 pointer(s); pointer redirection
 TXT-0473,005330,80014b30,9,4,story,inplace,1,800c5b9c,12,5,11,P1,translated,クッ…。,Ugh...,1 pointer(s); pointer redirection
 TXT-0474,00533c,80014b3c,27,13,story,inplace,1,800c5c68,28,13,27,P1,translated,勝利：デッドボーダーの破壊,Dead Border,1 pointer(s); pointer redirection
-TXT-0475,005358,80014b58,17,8,story,inplace,1,800c5c3c,20,9,19,P1,translated,もらっちまおう。,I'll take it.,1 pointer(s); pointer redirection
-TXT-0476,00536c,80014b6c,27,13,story,inplace,1,800c5c38,28,13,27,P1,translated,とっとと倒して、もらうもん,"Hurry up and beat them, then take",1 pointer(s); pointer redirection
+TXT-0475,005358,80014b58,17,8,story,inplace,1,800c5c3c,20,9,19,P1,translated,もらっちまおう。,and grab the loot!,1 pointer(s); pointer redirection
+TXT-0476,00536c,80014b6c,27,13,story,inplace,1,800c5c38,28,13,27,P1,translated,とっとと倒して、もらうもん,Beat 'em quick,1 pointer(s); pointer redirection
 TXT-0477,005388,80014b88,29,14,story,inplace,1,800c5c20,32,15,31,P1,translated,要するにお宝の番人というワケ,"In short, it's a treasure guardian.",1 pointer(s); pointer redirection
 TXT-0478,0053a8,80014ba8,9,4,story,inplace,2,800c5bf4,12,5,11,P1,translated,います。,around a leader.,2 pointer(s); pointer redirection
 TXT-0479,0053b4,80014bb4,29,14,story,inplace,1,800c5bf0,32,15,31,P1,translated,リーダーを中心に群れを作って,They form packs,1 pointer(s); pointer redirection
 TXT-0480,0053d4,80014bd4,27,13,story,inplace,1,800c5bdc,28,13,27,P1,translated,内部にゾイドの反応を確認。,Zoid signals detected inside.,1 pointer(s); pointer redirection
-TXT-0481,0053f0,80014bf0,29,14,story,inplace,1,800c5d14,32,15,31,P1,translated,あれにやられたということか。,So that's what got them.,1 pointer(s); pointer redirection
-TXT-0482,005410,80014c10,29,14,story,inplace,1,800c5d10,32,15,31,P1,translated,とすると、ガイガロスの部隊は,Then the Gaigalus unit,1 pointer(s); pointer redirection
+TXT-0481,0053f0,80014bf0,29,14,story,inplace,1,800c5d14,32,15,31,P1,translated,あれにやられたということか。,the Gaigalus force.,1 pointer(s); pointer redirection
+TXT-0482,005410,80014c10,29,14,story,inplace,1,800c5d10,32,15,31,P1,translated,とすると、ガイガロスの部隊は,So it took out,1 pointer(s); pointer redirection
 TXT-0483,005430,80014c30,29,14,story,inplace,1,800c5cfc,32,15,31,P1,translated,む、あれはウルトラザウルス。,"Hm, that's an Ultrasaurus.",1 pointer(s); pointer redirection
 TXT-0484,005450,80014c50,11,5,story,inplace,1,800c5d84,12,5,11,P1,translated,撤退だ…。,Retreat...,1 pointer(s); pointer redirection
 TXT-0485,00545c,80014c5c,17,8,story,inplace,1,800c5d80,20,9,19,P1,translated,ここまで来て…。,After coming this far...,1 pointer(s); pointer redirection
 TXT-0486,005470,80014c70,21,10,story,inplace,1,800c5e48,24,11,23,P1,translated,敗北：味方基地の破壊,Lose: No base,1 pointer(s); pointer redirection
-TXT-0487,005488,80014c88,25,12,story,inplace,1,800c5e44,28,13,27,P1,translated,勝利：ライガー３体の破壊,Win: 3 Ligers,1 pointer(s); pointer redirection
+TXT-0487,005488,80014c88,25,12,story,inplace,1,800c5e44,28,13,27,P1,translated,勝利：ライガー３体の破壊,Beat 3 Ligers,1 pointer(s); pointer redirection
 TXT-0488,0054a4,80014ca4,19,9,story,inplace,5,800c5fd4,20,9,19,P1,translated,が手に入りました。,was obtained.,5 pointer(s); pointer redirection
 TXT-0489,0054b8,80014cb8,9,4,story,inplace,2,800c5fcc,12,5,11,P1,translated,ゾイドの,The Zoid's,2 pointer(s); pointer redirection
 TXT-0490,0054c4,80014cc4,23,11,story,inplace,2,800c604c,24,11,23,P1,translated,どうかご注意ください。,Please be careful.,2 pointer(s); pointer redirection
@@ -506,12 +506,12 @@ TXT-0504,005604,80014e04,11,5,story,inplace,2,800c663c,12,5,11,P1,translated,よ
 TXT-0505,005610,80014e10,27,13,story,inplace,1,800c6638,28,13,27,P1,translated,戦場のカンはにぶっていない,"Still sharp,",1 pointer(s); pointer redirection
 TXT-0506,00562c,80014e2c,27,13,story,inplace,1,800c66d4,28,13,27,P1,translated,すぐに、体制をたてなおせ！,Regroup immediately!,1 pointer(s); pointer redirection
 TXT-0507,005648,80014e48,11,5,story,inplace,1,800c66d0,12,5,11,P1,translated,一時退却！,Retreat for now!,1 pointer(s); pointer redirection
-TXT-0508,005654,80014e54,25,12,story,inplace,1,800c6710,28,13,27,P1,translated,勝利：レッドホーンの破壊,Win: Red Horn,1 pointer(s); pointer redirection
+TXT-0508,005654,80014e54,25,12,story,inplace,1,800c6710,28,13,27,P1,translated,勝利：レッドホーンの破壊,Beat Red Horn,1 pointer(s); pointer redirection
 TXT-0509,005670,80014e70,25,12,story,inplace,1,800c6754,28,13,27,P1,translated,『自己修復強化ユニット』,Self-Repair Unit,1 pointer(s); pointer redirection
 TXT-0510,00568c,80014e8c,15,7,story,inplace,1,800c679c,16,7,15,P1,translated,一時退却する！,Retreat for now!,1 pointer(s); pointer redirection
 TXT-0511,00569c,80014e9c,13,6,story,inplace,1,800c6798,16,7,15,P1,translated,ようだな…。,I see...,1 pointer(s); pointer redirection
 TXT-0512,0056ac,80014eac,25,12,story,inplace,1,800c6794,28,13,27,P1,translated,帝国もかなり準備していた,The Empire was well prepared.,1 pointer(s); pointer redirection
-TXT-0513,0056c8,80014ec8,19,9,story,inplace,1,800c67d8,20,9,19,P1,translated,勝利：敵４体の破壊,Win: 4 foes,1 pointer(s); pointer redirection
+TXT-0513,0056c8,80014ec8,19,9,story,inplace,1,800c67d8,20,9,19,P1,translated,勝利：敵４体の破壊,Beat 4 foes,1 pointer(s); pointer redirection
 TXT-0514,0056dc,80014edc,13,6,story,inplace,2,800c688c,16,7,15,P1,translated,『フィーネ』,Fine,2 pointer(s); pointer redirection
 TXT-0515,0056ec,80014eec,9,4,story,inplace,2,800c6888,12,5,11,P1,translated,イベント,Event,2 pointer(s); pointer redirection
 TXT-0516,0056f8,80014ef8,21,10,story,inplace,1,800c685c,24,11,23,P1,translated,急いで保護するんだ！,Hurry and protect them!,1 pointer(s); pointer redirection
@@ -545,10 +545,10 @@ TXT-0543,005970,80015170,13,6,story,inplace,1,800c72f4,16,7,15,P1,translated,で
 TXT-0544,005980,80015180,19,9,story,inplace,1,800c73a4,20,9,19,P1,translated,中止して撤退する！,Cancel and retreat!,1 pointer(s); pointer redirection
 TXT-0545,005994,80015194,29,14,story,inplace,1,800c73a0,32,15,31,P1,translated,ウルトラザウルスの積みこみを,Load the Ultrasaurus,1 pointer(s); pointer redirection
 TXT-0546,0059b4,800151b4,19,9,story,inplace,1,800c7374,20,9,19,P1,translated,敵の本隊がきます！,The enemy main force is coming!,1 pointer(s); pointer redirection
-TXT-0547,0059c8,800151c8,25,12,story,inplace,1,800c73e0,28,13,27,P1,translated,勝利：ゲーター４機の破壊,Win: 4 Gators,1 pointer(s); pointer redirection
+TXT-0547,0059c8,800151c8,25,12,story,inplace,1,800c73e0,28,13,27,P1,translated,勝利：ゲーター４機の破壊,Beat 4 Gators,1 pointer(s); pointer redirection
 TXT-0548,0059e4,800151e4,9,4,story,inplace,4,800c746c,12,5,11,P1,translated,とは…。,and...,4 pointer(s); pointer redirection
 TXT-0549,0059f0,800151f0,27,13,story,inplace,3,800c7468,28,13,27,P1,translated,こんなところで足止めされる,To be stopped here,3 pointer(s); pointer redirection
-TXT-0550,005a0c,8001520c,23,11,story,inplace,1,800c74a8,24,11,23,P1,translated,勝利：ブラキオスの破壊,Win: Brachios,1 pointer(s); pointer redirection
+TXT-0550,005a0c,8001520c,23,11,story,inplace,1,800c74a8,24,11,23,P1,translated,勝利：ブラキオスの破壊,Beat Brachios,1 pointer(s); pointer redirection
 TXT-0551,005a24,80015224,15,7,story,inplace,1,800c7534,16,7,15,P1,translated,全機撤退する！,"All units, retreat!",1 pointer(s); pointer redirection
 TXT-0552,005a34,80015234,15,7,story,inplace,1,800c7530,16,7,15,P1,translated,やむをえんな。,It can't be helped.,1 pointer(s); pointer redirection
 TXT-0553,005a44,80015244,29,14,story,inplace,1,800c75b0,32,15,31,P1,translated,勝利：ジェノブレイカーの破壊,Geno Breaker,1 pointer(s); pointer redirection
@@ -569,10 +569,10 @@ TXT-0567,005b98,80015398,21,10,story,inplace,1,800c7930,24,11,23,P1,translated,�
 TXT-0568,005bb0,800153b0,17,8,story,inplace,1,800c7988,20,9,19,P1,translated,　　　基地の破壊,Base falls,1 pointer(s); pointer redirection
 TXT-0569,005bc4,800153c4,21,10,story,inplace,1,800c7984,24,11,23,P1,translated,敗北：２０ターン経過,Lose: 20 turns,1 pointer(s); pointer redirection
 TXT-0570,005bdc,800153dc,21,10,story,inplace,1,800c7970,24,11,23,P1,translated,敗北：味方３体の破壊,Lose: 3 down,1 pointer(s); pointer redirection
-TXT-0571,005bf4,800153f4,25,12,story,inplace,1,800c79cc,28,13,27,P1,translated,　　　レッドホーンの破壊,Red Horn falls,1 pointer(s); pointer redirection
+TXT-0571,005bf4,800153f4,25,12,story,inplace,1,800c79cc,28,13,27,P1,translated,　　　レッドホーンの破壊,Red Horn lost,1 pointer(s); pointer redirection
 TXT-0572,005c10,80015410,25,12,story,inplace,1,800c79c8,28,13,27,P1,translated,　　　ジェノザウラーと、,Geno Saurer +,1 pointer(s); pointer redirection
 TXT-0573,005c2c,8001542c,21,10,story,inplace,1,800c7a68,24,11,23,P1,translated,　　　１５ターン経過,15 turns pass,1 pointer(s); pointer redirection
-TXT-0574,005c44,80015444,15,7,story,inplace,49,800c84f8,16,7,15,P1,translated,出撃制限：なし,No type limits,49 pointer(s); pointer redirection
+TXT-0574,005c44,80015444,15,7,story,inplace,49,800c84f8,16,7,15,P1,translated,出撃制限：なし,Any Zoid type,49 pointer(s); pointer redirection
 TXT-0575,005c54,80015454,25,12,story,inplace,16,800c84f4,28,13,27,P1,translated,出撃可能ゾイド：最大５体,Max 5 Zoids,16 pointer(s); pointer redirection
 TXT-0576,005c70,80015470,23,11,story,inplace,2,800c8538,24,11,23,P1,translated,出撃制限：Ｌ型出撃不可,No L-types,2 pointer(s); pointer redirection
 TXT-0577,005c88,80015488,25,12,story,inplace,24,800c85f4,28,13,27,P1,translated,出撃可能ゾイド：最大７体,Max 7 Zoids,24 pointer(s); pointer redirection

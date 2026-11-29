@@ -5680,7 +5680,7 @@ ptr_addrs = ["0x800c4bbc", "0x800c4c50", "0x800c4d84", "0x800c4e44", "0x800c4f34
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "Lose: All down"
+en = "Lose: Wipeout"
 note = "story inplace max=9"
 
 [[entry]]
@@ -6083,7 +6083,7 @@ ptr_addrs = ["0x800c5288", "0x800c5724", "0x800c57a8", "0x800c5e08", "0x800c5f0c
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Our base falls"
+en = "Our base lost"
 note = "story inplace max=11"
 
 [[entry]]
@@ -6408,7 +6408,7 @@ ptr_addrs = ["0x800c5864"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Win: Gustav"
+en = "Beat Gustav"
 note = "story inplace max=11"
 
 [[entry]]
@@ -6538,7 +6538,7 @@ ptr_addrs = ["0x800c5c3c"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "I'll take it."
+en = "and grab the loot!"
 note = "story inplace max=9"
 
 [[entry]]
@@ -6551,7 +6551,7 @@ ptr_addrs = ["0x800c5c38"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Hurry up and beat them, then take"
+en = "Beat 'em quick"
 note = "story inplace max=13"
 
 [[entry]]
@@ -6629,7 +6629,7 @@ ptr_addrs = ["0x800c5d14"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "So that's what got them."
+en = "the Gaigalus force."
 note = "story inplace max=15"
 
 [[entry]]
@@ -6642,7 +6642,7 @@ ptr_addrs = ["0x800c5d10"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Then the Gaigalus unit"
+en = "So it took out"
 note = "story inplace max=15"
 
 [[entry]]
@@ -6707,7 +6707,7 @@ ptr_addrs = ["0x800c5e44"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Win: 3 Ligers"
+en = "Beat 3 Ligers"
 note = "story inplace max=13"
 
 [[entry]]
@@ -6980,7 +6980,7 @@ ptr_addrs = ["0x800c6710"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Win: Red Horn"
+en = "Beat Red Horn"
 note = "story inplace max=13"
 
 [[entry]]
@@ -7045,7 +7045,7 @@ ptr_addrs = ["0x800c67d8"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Win: 4 foes"
+en = "Beat 4 foes"
 note = "story inplace max=9"
 
 [[entry]]
@@ -7500,7 +7500,7 @@ ptr_addrs = ["0x800c73e0"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Win: 4 Gators"
+en = "Beat 4 Gators"
 note = "story inplace max=13"
 
 [[entry]]
@@ -7539,7 +7539,7 @@ ptr_addrs = ["0x800c74a8"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Win: Brachios"
+en = "Beat Brachios"
 note = "story inplace max=11"
 
 [[entry]]
@@ -7812,7 +7812,7 @@ ptr_addrs = ["0x800c79cc"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Red Horn falls"
+en = "Red Horn lost"
 note = "story inplace max=13"
 
 [[entry]]
@@ -7851,7 +7851,7 @@ ptr_addrs = ["0x800c84f8", "0x800c8578", "0x800c85b8", "0x800c85f8", "0x800c8638
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "No type limits"
+en = "Any Zoid type"
 note = "story inplace max=7"
 
 [[entry]]

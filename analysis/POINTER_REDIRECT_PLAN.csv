@@ -433,7 +433,7 @@ TXT-0405,story,実戦でもこうあってほしいもの,0x8001453c,1,800c4b78,
 TXT-0406,story,なかなかのものだ。,0x8001455c,1,800c4b74,20,9,Not bad at all.
 TXT-0407,story,敵はデッキを持っていません。,0x80014570,8,800c4bd4;800c5620;800c5948;800c5ae0;800c5c84;800c6694;800c67f4;800c7828,32,15,The enemy has no deck.
 TXT-0408,story,『敵カード無』,0x80014590,8,800c4bd0;800c561c;800c5944;800c5adc;800c5c80;800c6690;800c67f0;800c7824,16,7,No Enemy Cards
-TXT-0409,story,敗北：味方の全滅,0x800145a0,58,800c4bbc;800c4c50;800c4d84;800c4e44;800c4f34;800c4ff4;800c507c;800c5140;800c5284;800c538c;800c544c;800c5544;800c5608;800c56a4;800c5720;800c57a4;800c5868;800c5930;800c5a08;800c5ac8;800c5b5c;800c5c6c;800c5d44;800c5dc4;800c5e04;800c5e88;800c5ec8;800c5f08;800c5f4c;800c5f90;800c667c;800c6714;800c67dc;800c690c;800c69d0;800c6a94;800c6b9c;800c6c20;800c6e3c;800c6f00;800c6f80;800c7000;800c70bc;800c71ec;800c72b0;800c7334;800c73e4;800c74ac;800c75b4;800c7754;800c7810;800c78a8;800c78e8;800c792c;800c79e0;800c7a24;800c7a64;800c7aa8,20,9,Lose: All down
+TXT-0409,story,敗北：味方の全滅,0x800145a0,58,800c4bbc;800c4c50;800c4d84;800c4e44;800c4f34;800c4ff4;800c507c;800c5140;800c5284;800c538c;800c544c;800c5544;800c5608;800c56a4;800c5720;800c57a4;800c5868;800c5930;800c5a08;800c5ac8;800c5b5c;800c5c6c;800c5d44;800c5dc4;800c5e04;800c5e88;800c5ec8;800c5f08;800c5f4c;800c5f90;800c667c;800c6714;800c67dc;800c690c;800c69d0;800c6a94;800c6b9c;800c6c20;800c6e3c;800c6f00;800c6f80;800c7000;800c70bc;800c71ec;800c72b0;800c7334;800c73e4;800c74ac;800c75b4;800c7754;800c7810;800c78a8;800c78e8;800c792c;800c79e0;800c7a24;800c7a64;800c7aa8,20,9,Lose: Wipeout
 TXT-0410,story,勝利：敵の全滅,0x800145b4,21,800c4bb8;800c4ff0;800c5388;800c56a0;800c571c;800c5ac4;800c5b58;800c5ec4;800c5f48;800c5f8c;800c6678;800c6b98;800c6efc;800c6ffc;800c72ac;800c7330;800c780c;800c796c;800c79c4;800c7a20;800c7aa4,16,7,Win: Rout foes
 TXT-0411,story,やむをえん、撤退しろ。,0x800145c4,9,800c4c10;800c4cd0;800c4e04;800c4ef4;800c4fb4;800c58f0;800c59c8;800c5a88;800c5cc0,24,11,We have no choice. Retreat.
 TXT-0412,story,勝利：コマンドウルフの破壊,0x800145dc,1,800c4c4c,28,13,Beat Cmd Wolf
@@ -464,7 +464,7 @@ TXT-0436,story,わが帝国基地のようです。,0x800147dc,1,800c5224,28,13,
 TXT-0437,story,狙いは、,0x800147f8,1,800c5220,12,5,They seem to be targeting
 TXT-0438,story,共和国の部隊が接近。,0x80014804,1,800c520c,24,11,Republic forces approaching.
 TXT-0439,story,レーダーに反応。,0x8001481c,1,800c5208,20,9,Radar contact.
-TXT-0440,story,　　　味方基地の破壊,0x80014830,10,800c5288;800c5724;800c57a8;800c5e08;800c5f0c;800c5f50;800c6ba0;800c72b4;800c74b0;800c78ec,24,11,Our base falls
+TXT-0440,story,　　　味方基地の破壊,0x80014830,10,800c5288;800c5724;800c57a8;800c5e08;800c5f0c;800c5f50;800c6ba0;800c72b4;800c74b0;800c78ec,24,11,Our base lost
 TXT-0441,story,勝利：ストームソーダーの破壊,0x80014848,1,800c5280,32,15,Win: Storm Sw.
 TXT-0442,story,『高機動スラスター』,0x80014868,1,800c52c8,24,11,High-Mobility Thruster
 TXT-0443,story,撤退して出なおそう。,0x80014880,1,800c534c,24,11,Let's retreat and try again.
@@ -489,7 +489,7 @@ TXT-0461,story,なんて力だ。,0x80014a1c,1,800c565c,16,7,What power.
 TXT-0462,story,次を準備するんだ！,0x80014a2c,1,800c5764,20,9,Prepare the next one!
 TXT-0463,story,体制を立て直す。,0x80014a40,1,800c5760,20,9,Regroup.
 TXT-0464,story,　　　１５ターンの経過,0x80014a54,1,800c586c,24,11,15 turns pass
-TXT-0465,story,勝利：グスタフの破壊,0x80014a6c,1,800c5864,24,11,Win: Gustav
+TXT-0465,story,勝利：グスタフの破壊,0x80014a6c,1,800c5864,24,11,Beat Gustav
 TXT-0466,story,『ＷＲ増設ラッチ』,0x80014a84,2,800c58ac;800c70fc,20,9,WR Expansion Latch
 TXT-0467,story,敵の増援がくるか…。,0x80014a98,1,800c58ec,24,11,Enemy reinforcements?
 TXT-0468,story,勝利：ジェノザウラーの破壊,0x80014ab0,1,800c592c,28,13,Win: Geno Saur
@@ -499,20 +499,20 @@ TXT-0471,story,やむをえん、一時撤退しろ。,0x80014b00,1,800c5b1c,28,
 TXT-0472,story,間にあうのか…？,0x80014b1c,1,800c5ba0,20,9,Will we make it...?
 TXT-0473,story,クッ…。,0x80014b30,1,800c5b9c,12,5,Ugh...
 TXT-0474,story,勝利：デッドボーダーの破壊,0x80014b3c,1,800c5c68,28,13,Dead Border
-TXT-0475,story,もらっちまおう。,0x80014b58,1,800c5c3c,20,9,I'll take it.
-TXT-0476,story,とっとと倒して、もらうもん,0x80014b6c,1,800c5c38,28,13,"Hurry up and beat them, then take"
+TXT-0475,story,もらっちまおう。,0x80014b58,1,800c5c3c,20,9,and grab the loot!
+TXT-0476,story,とっとと倒して、もらうもん,0x80014b6c,1,800c5c38,28,13,Beat 'em quick
 TXT-0477,story,要するにお宝の番人というワケ,0x80014b88,1,800c5c20,32,15,"In short, it's a treasure guardian."
 TXT-0478,story,います。,0x80014ba8,1,800c5bf4,12,5,around a leader.
 TXT-0478,story,います。,0x80014ba8,1,800cb2d4,12,5,from home.
 TXT-0479,story,リーダーを中心に群れを作って,0x80014bb4,1,800c5bf0,32,15,They form packs
 TXT-0480,story,内部にゾイドの反応を確認。,0x80014bd4,1,800c5bdc,28,13,Zoid signals detected inside.
-TXT-0481,story,あれにやられたということか。,0x80014bf0,1,800c5d14,32,15,So that's what got them.
-TXT-0482,story,とすると、ガイガロスの部隊は,0x80014c10,1,800c5d10,32,15,Then the Gaigalus unit
+TXT-0481,story,あれにやられたということか。,0x80014bf0,1,800c5d14,32,15,the Gaigalus force.
+TXT-0482,story,とすると、ガイガロスの部隊は,0x80014c10,1,800c5d10,32,15,So it took out
 TXT-0483,story,む、あれはウルトラザウルス。,0x80014c30,1,800c5cfc,32,15,"Hm, that's an Ultrasaurus."
 TXT-0484,story,撤退だ…。,0x80014c50,1,800c5d84,12,5,Retreat...
 TXT-0485,story,ここまで来て…。,0x80014c5c,1,800c5d80,20,9,After coming this far...
 TXT-0486,story,敗北：味方基地の破壊,0x80014c70,1,800c5e48,24,11,Lose: No base
-TXT-0487,story,勝利：ライガー３体の破壊,0x80014c88,1,800c5e44,28,13,Win: 3 Ligers
+TXT-0487,story,勝利：ライガー３体の破壊,0x80014c88,1,800c5e44,28,13,Beat 3 Ligers
 TXT-0488,story,が手に入りました。,0x80014ca4,5,800c5fd4;800c6018;800c6090;800c60ac;800c60c8,20,9,was obtained.
 TXT-0489,story,ゾイドの,0x80014cb8,2,800c5fcc;800c6010,12,5,The Zoid's
 TXT-0490,story,どうかご注意ください。,0x80014cc4,2,800c604c;800c60fc,24,11,Please be careful.
@@ -533,12 +533,12 @@ TXT-0504,story,ようだな。,0x80014e04,2,800c663c;800c6ce4,12,5,so it seems.
 TXT-0505,story,戦場のカンはにぶっていない,0x80014e10,1,800c6638,28,13,"Still sharp,"
 TXT-0506,story,すぐに、体制をたてなおせ！,0x80014e2c,1,800c66d4,28,13,Regroup immediately!
 TXT-0507,story,一時退却！,0x80014e48,1,800c66d0,12,5,Retreat for now!
-TXT-0508,story,勝利：レッドホーンの破壊,0x80014e54,1,800c6710,28,13,Win: Red Horn
+TXT-0508,story,勝利：レッドホーンの破壊,0x80014e54,1,800c6710,28,13,Beat Red Horn
 TXT-0509,story,『自己修復強化ユニット』,0x80014e70,1,800c6754,28,13,Self-Repair Unit
 TXT-0510,story,一時退却する！,0x80014e8c,1,800c679c,16,7,Retreat for now!
 TXT-0511,story,ようだな…。,0x80014e9c,1,800c6798,16,7,I see...
 TXT-0512,story,帝国もかなり準備していた,0x80014eac,1,800c6794,28,13,The Empire was well prepared.
-TXT-0513,story,勝利：敵４体の破壊,0x80014ec8,1,800c67d8,20,9,Win: 4 foes
+TXT-0513,story,勝利：敵４体の破壊,0x80014ec8,1,800c67d8,20,9,Beat 4 foes
 TXT-0514,story,『フィーネ』,0x80014edc,2,800c688c;800cc850,16,7,Fine
 TXT-0515,story,イベント,0x80014eec,2,800c6888;800cc84c,12,5,Event
 TXT-0516,story,急いで保護するんだ！,0x80014ef8,1,800c685c,24,11,Hurry and protect them!
@@ -573,10 +573,10 @@ TXT-0543,story,でなおしだ！,0x80015170,1,800c72f4,16,7,We'll try again!
 TXT-0544,story,中止して撤退する！,0x80015180,1,800c73a4,20,9,Cancel and retreat!
 TXT-0545,story,ウルトラザウルスの積みこみを,0x80015194,1,800c73a0,32,15,Load the Ultrasaurus
 TXT-0546,story,敵の本隊がきます！,0x800151b4,1,800c7374,20,9,The enemy main force is coming!
-TXT-0547,story,勝利：ゲーター４機の破壊,0x800151c8,1,800c73e0,28,13,Win: 4 Gators
+TXT-0547,story,勝利：ゲーター４機の破壊,0x800151c8,1,800c73e0,28,13,Beat 4 Gators
 TXT-0548,story,とは…。,0x800151e4,4,800c746c;800c7574;800c7678;800cc074,12,5,and...
 TXT-0549,story,こんなところで足止めされる,0x800151f0,3,800c7468;800c7570;800c7674,28,13,To be stopped here
-TXT-0550,story,勝利：ブラキオスの破壊,0x8001520c,1,800c74a8,24,11,Win: Brachios
+TXT-0550,story,勝利：ブラキオスの破壊,0x8001520c,1,800c74a8,24,11,Beat Brachios
 TXT-0551,story,全機撤退する！,0x80015224,1,800c7534,16,7,"All units, retreat!"
 TXT-0552,story,やむをえんな。,0x80015234,1,800c7530,16,7,It can't be helped.
 TXT-0553,story,勝利：ジェノブレイカーの破壊,0x80015244,1,800c75b0,32,15,Geno Breaker
@@ -597,10 +597,10 @@ TXT-0567,story,　　　１０ターン経過,0x80015398,1,800c7930,24,11,10 tur
 TXT-0568,story,　　　基地の破壊,0x800153b0,1,800c7988,20,9,Base falls
 TXT-0569,story,敗北：２０ターン経過,0x800153c4,1,800c7984,24,11,Lose: 20 turns
 TXT-0570,story,敗北：味方３体の破壊,0x800153dc,1,800c7970,24,11,Lose: 3 down
-TXT-0571,story,　　　レッドホーンの破壊,0x800153f4,1,800c79cc,28,13,Red Horn falls
+TXT-0571,story,　　　レッドホーンの破壊,0x800153f4,1,800c79cc,28,13,Red Horn lost
 TXT-0572,story,　　　ジェノザウラーと、,0x80015410,1,800c79c8,28,13,Geno Saurer +
 TXT-0573,story,　　　１５ターン経過,0x8001542c,1,800c7a68,24,11,15 turns pass
-TXT-0574,story,出撃制限：なし,0x80015444,49,800c84f8;800c8578;800c85b8;800c85f8;800c8638;800c8678;800c86bc;800c8700;800c8744;800c8788;800c87cc;800c8854;800c88dc;800c8920;800c8964;800c89a8;800c89ec;800c8a30;800c8ab8;800c8af8;800c8b7c;800c8bbc;800c8bfc;800c8cdc;800c8d1c;800c8d5c;800c8d9c;800c8ddc;800c8e1c;800c8e5c;800c8e9c;800c8ee0;800c8f7c;800c8fc0;800c9004;800c9048;800c908c;800c90d0;800c9114;800c9158;800c919c;800c91e0;800c9264;800c92c0;800c9348;800c93cc;800c940c;800c944c;800c9518,16,7,No type limits
+TXT-0574,story,出撃制限：なし,0x80015444,49,800c84f8;800c8578;800c85b8;800c85f8;800c8638;800c8678;800c86bc;800c8700;800c8744;800c8788;800c87cc;800c8854;800c88dc;800c8920;800c8964;800c89a8;800c89ec;800c8a30;800c8ab8;800c8af8;800c8b7c;800c8bbc;800c8bfc;800c8cdc;800c8d1c;800c8d5c;800c8d9c;800c8ddc;800c8e1c;800c8e5c;800c8e9c;800c8ee0;800c8f7c;800c8fc0;800c9004;800c9048;800c908c;800c90d0;800c9114;800c9158;800c919c;800c91e0;800c9264;800c92c0;800c9348;800c93cc;800c940c;800c944c;800c9518,16,7,Any Zoid type
 TXT-0575,story,出撃可能ゾイド：最大５体,0x80015454,16,800c84f4;800c8534;800c8574;800c85b4;800c8634;800c86b8;800c891c;800c8960;800c8a70;800c8d18;800c8d58;800c8d98;800c8dd8;800c8e18;800c8e58;800c8e98,28,13,Max 5 Zoids
 TXT-0576,story,出撃制限：Ｌ型出撃不可,0x80015470,2,800c8538;800c8898,24,11,No L-types
 TXT-0577,story,出撃可能ゾイド：最大７体,0x80015488,24,800c85f4;800c8674;800c86fc;800c8740;800c8784;800c87c8;800c880c;800c8850;800c8894;800c89a4;800c89e8;800c8a2c;800c8edc;800c8f78;800c8fbc;800c9000;800c9044;800c9088;800c90cc;800c9110;800c9154;800c91dc;800c9220;800c9300,28,13,Max 7 Zoids
