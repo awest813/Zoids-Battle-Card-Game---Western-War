@@ -22836,11 +22836,24 @@ src_jp = "使用されました。"
 src_addr = 0x8001bddc
 record_addr = 0x8001bddc
 ptr_addr = 0x800d1078
-ptr_addrs = ["0x800d1078", "0x800d1840"]
+ptr_addrs = ["0x800d1078"]
 term = "nul"
 pad = "none"
 orig_w = 8
 en = "was used."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "8e67977082b382ea82dc82b582bd8142"
+src_jp = "使用されました。"
+src_addr = 0x8001bddc
+record_addr = 0x8001bddc
+ptr_addr = 0x800d1840
+ptr_addrs = ["0x800d1840"]
+term = "nul"
+pad = "none"
+orig_w = 8
+en = "played Spy."
 note = "ui inplace max=9"
 
 [[entry]]
@@ -22879,7 +22892,7 @@ ptr_addrs = ["0x800d10f8"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "Nullified."
+en = "was canceled."
 note = "ui inplace max=9"
 
 [[entry]]
@@ -22905,7 +22918,7 @@ ptr_addrs = ["0x800d10f0"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "with Security Unit"
+en = "Security Unit!"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -23334,7 +23347,7 @@ ptr_addrs = ["0x800d1798"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "Please select"
+en = "to turn."
 note = "ui inplace max=9"
 
 [[entry]]
@@ -23347,7 +23360,7 @@ ptr_addrs = ["0x800d1794"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "the allied Zoid to turn"
+en = "Choose an ally"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23360,7 +23373,7 @@ ptr_addrs = ["0x800d17d8"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "facing changed."
+en = "turned."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23373,7 +23386,7 @@ ptr_addrs = ["0x800d183c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "the Spy card to the enemy"
+en = "The enemy"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23399,7 +23412,7 @@ ptr_addrs = ["0x800d18c0"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "activated."
+en = "took effect."
 note = "ui inplace max=7"
 
 [[entry]]
@@ -23412,7 +23425,7 @@ ptr_addrs = ["0x800d18bc"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Double Agent's effect"
+en = "Double Agent"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23451,7 +23464,7 @@ ptr_addrs = ["0x800d1a80"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "HP is restored."
+en = "per pip rolled."
 note = "ui inplace max=9"
 
 [[entry]]
@@ -23464,7 +23477,7 @@ ptr_addrs = ["0x800d1a7c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "die roll x 100 points of"
+en = "Heal 100 HP"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23477,7 +23490,7 @@ ptr_addrs = ["0x800d1aec"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "cannot attack or counter."
+en = "until next turn."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23490,7 +23503,7 @@ ptr_addrs = ["0x800d1ae8"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "until next turn,"
+en = "No attacks or counters"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -23503,7 +23516,7 @@ ptr_addrs = ["0x800d1ae4"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "the Zoid is paralyzed."
+en = "Paralyzed!"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23516,7 +23529,7 @@ ptr_addrs = ["0x800d1b54"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "destroyed."
+en = "was destroyed."
 note = "ui inplace max=7"
 
 [[entry]]
@@ -23542,7 +23555,7 @@ ptr_addrs = ["0x800d1c24", "0x800d1c8c"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "changed to plain."
+en = "Now plains."
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23555,7 +23568,7 @@ ptr_addrs = ["0x800d1c20"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "γ forest tiles"
+en = "Forest tiles: γ"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -23568,7 +23581,7 @@ ptr_addrs = ["0x800d1c88"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "γ water tiles"
+en = "Water tiles: γ"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -23607,7 +23620,7 @@ ptr_addrs = ["0x800d1d3c"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Transfer complete."
+en = "Transfer done."
 note = "ui inplace max=9"
 
 [[entry]]
@@ -23620,7 +23633,7 @@ ptr_addrs = ["0x800d1d34"]
 term = "nul"
 pad = "none"
 orig_w = 4
-en = "Pilot α"
+en = "α pilots"
 note = "ui inplace max=5"
 
 [[entry]]

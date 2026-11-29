@@ -1753,12 +1753,13 @@ TXT-1682,ui,行動順番に従い移動させます。,0x8001bd7c,1,800d0fd0,32,
 TXT-1683,ui,水際にいるゾイドを,0x8001bd9c,1,800d0fcc,20,9,Move shoreline Zoids
 TXT-1684,ui,を終了させます。,0x8001bdb0,1,800d1010,20,9,ends.
 TXT-1685,ui,『強襲上陸カプセル』,0x8001bdc4,1,800d100c,24,11,Assault Landing Capsule
-TXT-1686,ui,使用されました。,0x8001bddc,2,800d1078;800d1840,20,9,was used.
+TXT-1686,ui,使用されました。,0x8001bddc,1,800d1078,20,9,was used.
+TXT-1686,ui,使用されました。,0x8001bddc,1,800d1840,20,9,played Spy.
 TXT-1687,ui,『α』のカードを,0x8001bdf0,1,800d1074,20,9,α
 TXT-1688,ui,『保安部隊』を使用しますか？,0x8001be04,1,800d10b4,32,15,Use Security Unit?
-TXT-1689,ui,無効化しました。,0x8001be24,1,800d10f8,20,9,Nullified.
+TXT-1689,ui,無効化しました。,0x8001be24,1,800d10f8,20,9,was canceled.
 TXT-1690,ui,『α』を,0x8001be38,5,800d10f4;800d1b50;800d1bb8;800d2080;800d2308,12,5,α
-TXT-1691,ui,『保安部隊』で,0x8001be44,1,800d10f0,16,7,with Security Unit
+TXT-1691,ui,『保安部隊』で,0x8001be44,1,800d10f0,16,7,Security Unit!
 TXT-1692,ui,手札に戻すイベントカードを,0x8001be54,1,800d115c,28,13,Return an
 TXT-1693,ui,『最後の一撃』のカードを,0x8001be70,1,800d120c,28,13,Final Blow.
 TXT-1694,ui,味方ゾイドが撃破されました。,0x8001be8c,1,800d1208,32,15,Ally defeated.
@@ -1791,29 +1792,29 @@ TXT-1717,ui,自軍領地内にいる全ゾイドの,0x8001c0d0,1,800d167c,28,13,
 TXT-1718,ui,行動の順番を交代する,0x8001c0ec,1,800d16e4,24,11,Choose an ally
 TXT-1719,ui,順番を交代する味方ゾイドを,0x8001c104,1,800d172c,28,13,pick the
 TXT-1720,ui,さきほど選んだ味方ゾイドと,0x8001c120,1,800d1728,28,13,Swap order:
-TXT-1721,ui,選択してください,0x8001c13c,1,800d1798,20,9,Please select
-TXT-1722,ui,向きを変更する味方ゾイドを,0x8001c150,1,800d1794,28,13,the allied Zoid to turn
-TXT-1723,ui,の向きが変更されました。,0x8001c16c,1,800d17d8,28,13,facing changed.
-TXT-1724,ui,敵に『スパイ』のカードを,0x8001c188,1,800d183c,28,13,the Spy card to the enemy
+TXT-1721,ui,選択してください,0x8001c13c,1,800d1798,20,9,to turn.
+TXT-1722,ui,向きを変更する味方ゾイドを,0x8001c150,1,800d1794,28,13,Choose an ally
+TXT-1723,ui,の向きが変更されました。,0x8001c16c,1,800d17d8,28,13,turned.
+TXT-1724,ui,敵に『スパイ』のカードを,0x8001c188,1,800d183c,28,13,The enemy
 TXT-1725,ui,『二重スパイ』のカードを,0x8001c1a4,1,800d187c,28,13,Double Agent.
-TXT-1726,ui,発動しました。,0x8001c1c0,1,800d18c0,16,7,activated.
-TXT-1727,ui,『二重スパイ』の効果が,0x8001c1d0,1,800d18bc,24,11,Double Agent's effect
+TXT-1726,ui,発動しました。,0x8001c1c0,1,800d18c0,16,7,took effect.
+TXT-1727,ui,『二重スパイ』の効果が,0x8001c1d0,1,800d18bc,24,11,Double Agent
 TXT-1728,ui,ミサイルの着弾地点を,0x8001c1e8,1,800d19ac,24,11,Choose the
 TXT-1729,ui,ミサイルの着弾地点は,0x8001c200,1,800d19ec,24,11,Missile target
-TXT-1730,ui,ＨＰが回復します。,0x8001c218,1,800d1a80,20,9,HP is restored.
-TXT-1731,ui,ダイス目×１００ポイントの,0x8001c22c,1,800d1a7c,28,13,die roll x 100 points of
-TXT-1732,ui,攻撃や反撃が行えません。,0x8001c248,1,800d1aec,28,13,cannot attack or counter.
-TXT-1733,ui,次ターンまで、,0x8001c264,1,800d1ae8,16,7,"until next turn,"
-TXT-1734,ui,ゾイドはマヒしました。,0x8001c274,1,800d1ae4,24,11,the Zoid is paralyzed.
-TXT-1735,ui,破壊しました。,0x8001c28c,1,800d1b54,16,7,destroyed.
+TXT-1730,ui,ＨＰが回復します。,0x8001c218,1,800d1a80,20,9,per pip rolled.
+TXT-1731,ui,ダイス目×１００ポイントの,0x8001c22c,1,800d1a7c,28,13,Heal 100 HP
+TXT-1732,ui,攻撃や反撃が行えません。,0x8001c248,1,800d1aec,28,13,until next turn.
+TXT-1733,ui,次ターンまで、,0x8001c264,1,800d1ae8,16,7,No attacks or counters
+TXT-1734,ui,ゾイドはマヒしました。,0x8001c274,1,800d1ae4,24,11,Paralyzed!
+TXT-1735,ui,破壊しました。,0x8001c28c,1,800d1b54,16,7,was destroyed.
 TXT-1736,ui,トラッシュしました。,0x8001c29c,3,800d1bbc;800d228c;800d230c,24,11,was discarded.
-TXT-1737,ui,平地へと変えました。,0x8001c2b4,2,800d1c24;800d1c8c,24,11,changed to plain.
-TXT-1738,ui,γマス分の森を,0x8001c2cc,1,800d1c20,16,7,γ forest tiles
-TXT-1739,ui,γマス分の水を,0x8001c2dc,1,800d1c88,16,7,γ water tiles
+TXT-1737,ui,平地へと変えました。,0x8001c2b4,2,800d1c24;800d1c8c,24,11,Now plains.
+TXT-1738,ui,γマス分の森を,0x8001c2cc,1,800d1c20,16,7,Forest tiles: γ
+TXT-1739,ui,γマス分の水を,0x8001c2dc,1,800d1c88,16,7,Water tiles: γ
 TXT-1740,ui,乗り移る先の味方ゾイドを,0x8001c2ec,1,800d1cf4,28,13,Choose an ally
 TXT-1741,ui,高速ビーグルで、パイロットが,0x8001c308,1,800d1cf0,32,15,High-Speed Beagle:
-TXT-1742,ui,に乗り移りました。,0x8001c328,1,800d1d3c,20,9,Transfer complete.
-TXT-1743,ui,『α』が,0x8001c33c,1,800d1d34,12,5,Pilot α
+TXT-1742,ui,に乗り移りました。,0x8001c328,1,800d1d3c,20,9,Transfer done.
+TXT-1743,ui,『α』が,0x8001c33c,1,800d1d34,12,5,α pilots
 TXT-1744,ui,乗機ゾイドからＨＰを与える,0x8001c348,1,800d1df4,28,13,to an adjacent
 TXT-1745,ui,隣接しているゾイド１機に、,0x8001c364,1,800d1df0,28,13,Give your HP
 TXT-1746,ui,命中判定を＋１できます。,0x8001c380,1,800d1e7c,28,13,in the next Battle Phase.

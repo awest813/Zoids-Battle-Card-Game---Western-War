@@ -324,6 +324,8 @@ Thirteen Pilot and movement messages were checked against their Japanese script 
 
 The transport capacity, passenger selection and landing prompts each fit on one page at a battle checkpoint. The capacity message excludes L-types and allows up to two M-types or four S-types. The next prompt identifies Start as the button that finishes passenger selection. Lightning Saix's Ambush and the effect that breaks one equipped Custom card also fit on one page. Death Stinger's berserk attack on an ally uses two pages.
 
+Eleven battle reports and prompts were displayed at a checkpoint. Test values showed Irvine piloting Shield Liger on one page, Security Unit canceling Saboteur, and forest and water conversion counts of 1 and 12. The paralysis message took two pages to explain that attacks and counters are unavailable until the next turn. The translation audit also checks the name and number placeholders in each alternate wording for shared Japanese text.
+
 ### Supply purchases and rewards
 
 At Republic Stage 2, a Starter Pack cost the full 2,000-point balance. The English picker and receipt both displayed `Starter Pack`. A second purchase at zero points displayed Moonbay's insufficient-points message. Cross leaves the reward grid. At Operations Base, choose Save, move the overwrite selection from No to Yes, and confirm.

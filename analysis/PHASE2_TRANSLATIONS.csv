@@ -1687,9 +1687,9 @@ TXT-1685,ui,P0,inplace,00c5c4,0x8001bdc4,800d100c,24,11,『強襲上陸カプセ
 TXT-1686,ui,P0,inplace,00c5dc,0x8001bddc,800d1078,20,9,使用されました。,was used.,9,yes,draft,table-driven; use pointer redirection
 TXT-1687,ui,P0,inplace,00c5f0,0x8001bdf0,800d1074,20,9,『α』のカードを,α,1,yes,draft,table-driven; use pointer redirection
 TXT-1688,ui,P0,inplace,00c604,0x8001be04,800d10b4,32,15,『保安部隊』を使用しますか？,Use Security Unit?,18,no,draft,table-driven; use pointer redirection
-TXT-1689,ui,P0,inplace,00c624,0x8001be24,800d10f8,20,9,無効化しました。,Nullified.,10,no,draft,table-driven; use pointer redirection
+TXT-1689,ui,P0,inplace,00c624,0x8001be24,800d10f8,20,9,無効化しました。,was canceled.,13,no,draft,table-driven; use pointer redirection
 TXT-1690,ui,P0,inplace,00c638,0x8001be38,800d10f4,12,5,『α』を,α,1,yes,draft,table-driven; use pointer redirection
-TXT-1691,ui,P0,inplace,00c644,0x8001be44,800d10f0,16,7,『保安部隊』で,with Security Unit,18,no,draft,table-driven; use pointer redirection
+TXT-1691,ui,P0,inplace,00c644,0x8001be44,800d10f0,16,7,『保安部隊』で,Security Unit!,14,no,draft,table-driven; use pointer redirection
 TXT-1692,ui,P0,inplace,00c654,0x8001be54,800d115c,28,13,手札に戻すイベントカードを,Return an,9,yes,draft,table-driven; use pointer redirection
 TXT-1693,ui,P0,inplace,00c670,0x8001be70,800d120c,28,13,『最後の一撃』のカードを,Final Blow.,11,yes,draft,table-driven; use pointer redirection
 TXT-1694,ui,P0,inplace,00c68c,0x8001be8c,800d1208,32,15,味方ゾイドが撃破されました。,Ally defeated.,14,yes,draft,table-driven; use pointer redirection
@@ -1719,29 +1719,29 @@ TXT-1717,ui,P0,inplace,00c8d0,0x8001c0d0,800d167c,28,13,自軍領地内にいる
 TXT-1718,ui,P0,inplace,00c8ec,0x8001c0ec,800d16e4,24,11,行動の順番を交代する,Choose an ally,14,no,draft,table-driven; use pointer redirection
 TXT-1719,ui,P0,inplace,00c904,0x8001c104,800d172c,28,13,順番を交代する味方ゾイドを,pick the,8,yes,draft,table-driven; use pointer redirection
 TXT-1720,ui,P0,inplace,00c920,0x8001c120,800d1728,28,13,さきほど選んだ味方ゾイドと,Swap order:,11,yes,draft,table-driven; use pointer redirection
-TXT-1721,ui,P0,inplace,00c93c,0x8001c13c,800d1798,20,9,選択してください,Please select,13,no,draft,table-driven; use pointer redirection
-TXT-1722,ui,P0,inplace,00c950,0x8001c150,800d1794,28,13,向きを変更する味方ゾイドを,the allied Zoid to turn,23,no,draft,table-driven; use pointer redirection
-TXT-1723,ui,P0,inplace,00c96c,0x8001c16c,800d17d8,28,13,の向きが変更されました。,facing changed.,15,no,draft,table-driven; use pointer redirection
-TXT-1724,ui,P0,inplace,00c988,0x8001c188,800d183c,28,13,敵に『スパイ』のカードを,the Spy card to the enemy,25,no,draft,table-driven; use pointer redirection
+TXT-1721,ui,P0,inplace,00c93c,0x8001c13c,800d1798,20,9,選択してください,to turn.,8,yes,draft,table-driven; use pointer redirection
+TXT-1722,ui,P0,inplace,00c950,0x8001c150,800d1794,28,13,向きを変更する味方ゾイドを,Choose an ally,14,no,draft,table-driven; use pointer redirection
+TXT-1723,ui,P0,inplace,00c96c,0x8001c16c,800d17d8,28,13,の向きが変更されました。,turned.,7,yes,draft,table-driven; use pointer redirection
+TXT-1724,ui,P0,inplace,00c988,0x8001c188,800d183c,28,13,敵に『スパイ』のカードを,The enemy,9,yes,draft,table-driven; use pointer redirection
 TXT-1725,ui,P0,inplace,00c9a4,0x8001c1a4,800d187c,28,13,『二重スパイ』のカードを,Double Agent.,13,yes,draft,table-driven; use pointer redirection
-TXT-1726,ui,P0,inplace,00c9c0,0x8001c1c0,800d18c0,16,7,発動しました。,activated.,10,no,draft,table-driven; use pointer redirection
-TXT-1727,ui,P0,inplace,00c9d0,0x8001c1d0,800d18bc,24,11,『二重スパイ』の効果が,Double Agent's effect,21,no,draft,table-driven; use pointer redirection
+TXT-1726,ui,P0,inplace,00c9c0,0x8001c1c0,800d18c0,16,7,発動しました。,took effect.,12,no,draft,table-driven; use pointer redirection
+TXT-1727,ui,P0,inplace,00c9d0,0x8001c1d0,800d18bc,24,11,『二重スパイ』の効果が,Double Agent,12,no,draft,table-driven; use pointer redirection
 TXT-1728,ui,P0,inplace,00c9e8,0x8001c1e8,800d19ac,24,11,ミサイルの着弾地点を,Choose the,10,yes,draft,table-driven; use pointer redirection
 TXT-1729,ui,P0,inplace,00ca00,0x8001c200,800d19ec,24,11,ミサイルの着弾地点は,Missile target,14,no,draft,table-driven; use pointer redirection
-TXT-1730,ui,P0,inplace,00ca18,0x8001c218,800d1a80,20,9,ＨＰが回復します。,HP is restored.,15,no,draft,table-driven; use pointer redirection
-TXT-1731,ui,P0,inplace,00ca2c,0x8001c22c,800d1a7c,28,13,ダイス目×１００ポイントの,die roll x 100 points of,24,no,draft,table-driven; use pointer redirection
-TXT-1732,ui,P0,inplace,00ca48,0x8001c248,800d1aec,28,13,攻撃や反撃が行えません。,cannot attack or counter.,25,no,draft,table-driven; use pointer redirection
-TXT-1733,ui,P0,inplace,00ca64,0x8001c264,800d1ae8,16,7,次ターンまで、,"until next turn,",16,no,draft,table-driven; use pointer redirection
-TXT-1734,ui,P0,inplace,00ca74,0x8001c274,800d1ae4,24,11,ゾイドはマヒしました。,the Zoid is paralyzed.,22,no,draft,table-driven; use pointer redirection
-TXT-1735,ui,P0,inplace,00ca8c,0x8001c28c,800d1b54,16,7,破壊しました。,destroyed.,10,no,draft,table-driven; use pointer redirection
+TXT-1730,ui,P0,inplace,00ca18,0x8001c218,800d1a80,20,9,ＨＰが回復します。,per pip rolled.,15,no,draft,table-driven; use pointer redirection
+TXT-1731,ui,P0,inplace,00ca2c,0x8001c22c,800d1a7c,28,13,ダイス目×１００ポイントの,Heal 100 HP,11,yes,draft,table-driven; use pointer redirection
+TXT-1732,ui,P0,inplace,00ca48,0x8001c248,800d1aec,28,13,攻撃や反撃が行えません。,until next turn.,16,no,draft,table-driven; use pointer redirection
+TXT-1733,ui,P0,inplace,00ca64,0x8001c264,800d1ae8,16,7,次ターンまで、,No attacks or counters,22,no,draft,table-driven; use pointer redirection
+TXT-1734,ui,P0,inplace,00ca74,0x8001c274,800d1ae4,24,11,ゾイドはマヒしました。,Paralyzed!,10,yes,draft,table-driven; use pointer redirection
+TXT-1735,ui,P0,inplace,00ca8c,0x8001c28c,800d1b54,16,7,破壊しました。,was destroyed.,14,no,draft,table-driven; use pointer redirection
 TXT-1736,ui,P0,inplace,00ca9c,0x8001c29c,800d1bbc,24,11,トラッシュしました。,was discarded.,14,no,draft,table-driven; use pointer redirection
-TXT-1737,ui,P0,inplace,00cab4,0x8001c2b4,800d1c24,24,11,平地へと変えました。,changed to plain.,17,no,draft,table-driven; use pointer redirection
-TXT-1738,ui,P0,inplace,00cacc,0x8001c2cc,800d1c20,16,7,γマス分の森を,γ forest tiles,14,no,draft,table-driven; use pointer redirection
-TXT-1739,ui,P0,inplace,00cadc,0x8001c2dc,800d1c88,16,7,γマス分の水を,γ water tiles,13,no,draft,table-driven; use pointer redirection
+TXT-1737,ui,P0,inplace,00cab4,0x8001c2b4,800d1c24,24,11,平地へと変えました。,Now plains.,11,yes,draft,table-driven; use pointer redirection
+TXT-1738,ui,P0,inplace,00cacc,0x8001c2cc,800d1c20,16,7,γマス分の森を,Forest tiles: γ,15,no,draft,table-driven; use pointer redirection
+TXT-1739,ui,P0,inplace,00cadc,0x8001c2dc,800d1c88,16,7,γマス分の水を,Water tiles: γ,14,no,draft,table-driven; use pointer redirection
 TXT-1740,ui,P0,inplace,00caec,0x8001c2ec,800d1cf4,28,13,乗り移る先の味方ゾイドを,Choose an ally,14,no,draft,table-driven; use pointer redirection
 TXT-1741,ui,P0,inplace,00cb08,0x8001c308,800d1cf0,32,15,高速ビーグルで、パイロットが,High-Speed Beagle:,18,no,draft,table-driven; use pointer redirection
-TXT-1742,ui,P0,inplace,00cb28,0x8001c328,800d1d3c,20,9,に乗り移りました。,Transfer complete.,18,no,draft,table-driven; use pointer redirection
-TXT-1743,ui,P0,inplace,00cb3c,0x8001c33c,800d1d34,12,5,『α』が,Pilot α,7,no,draft,table-driven; use pointer redirection
+TXT-1742,ui,P0,inplace,00cb28,0x8001c328,800d1d3c,20,9,に乗り移りました。,Transfer done.,14,no,draft,table-driven; use pointer redirection
+TXT-1743,ui,P0,inplace,00cb3c,0x8001c33c,800d1d34,12,5,『α』が,α pilots,8,no,draft,table-driven; use pointer redirection
 TXT-1744,ui,P0,inplace,00cb48,0x8001c348,800d1df4,28,13,乗機ゾイドからＨＰを与える,to an adjacent,14,no,draft,table-driven; use pointer redirection
 TXT-1745,ui,P0,inplace,00cb64,0x8001c364,800d1df0,28,13,隣接しているゾイド１機に、,Give your HP,12,yes,draft,table-driven; use pointer redirection
 TXT-1746,ui,P0,inplace,00cb80,0x8001c380,800d1e7c,28,13,命中判定を＋１できます。,in the next Battle Phase.,25,no,draft,table-driven; use pointer redirection

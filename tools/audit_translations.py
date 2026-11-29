@@ -60,9 +60,11 @@ slot_text = {slot: (int(row["ram_addr"], 16), english)
 errors = bool(empty or jp_left or remaining or len(ids) != len(set(ids)))
 for row in translated:
     source_tokens = Counter(token_re.findall(row["japanese"].replace("＠", "@")))
-    if source_tokens and source_tokens != Counter(token_re.findall(row["english"])):
-        print(f"  {row['id']} dropped or changed a dialogue token")
-        errors = True
+    variants = {row["english"], *SLOT_TRANSLATIONS.get(row["id"], {}).values()}
+    for english in variants:
+        if source_tokens != Counter(token_re.findall(english)):
+            print(f"  {row['id']} dialogue tokens differ in {english!r}")
+            errors = True
 for f in ("translations/zoids.master.toml", *live_files):
     with open(f, "rb") as table:
         d = tomllib.load(table)["entry"]
