@@ -8214,11 +8214,24 @@ src_jp = "そこでだ、"
 src_addr = 0x800157c4
 record_addr = 0x800157c4
 ptr_addr = 0x800c9920
-ptr_addrs = ["0x800c9920", "0x800ca944"]
+ptr_addrs = ["0x800c9920"]
 term = "nul"
 pad = "none"
 orig_w = 5
 en = "So, then,"
+note = "story inplace max=5"
+
+[[entry]]
+src_hex = "82bb82b182c582be8141"
+src_jp = "そこでだ、"
+src_addr = 0x800157c4
+record_addr = 0x800157c4
+ptr_addr = 0x800ca944
+ptr_addrs = ["0x800ca944"]
+term = "nul"
+pad = "none"
+orig_w = 5
+en = "As for you..."
 note = "story inplace max=5"
 
 [[entry]]
@@ -10389,7 +10402,7 @@ ptr_addrs = ["0x800ca824"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "I have high expectations."
+en = "I'm counting on you."
 note = "story inplace max=9"
 
 [[entry]]
@@ -10402,7 +10415,7 @@ ptr_addrs = ["0x800ca80c"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "The landing route will be lost."
+en = "loses its landing route."
 note = "story inplace max=11"
 
 [[entry]]
@@ -10415,7 +10428,7 @@ ptr_addrs = ["0x800ca808"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "If we take this, the Republic's"
+en = "Take it, and the Republic"
 note = "story inplace max=13"
 
 [[entry]]
@@ -10428,7 +10441,7 @@ ptr_addrs = ["0x800ca7dc"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "The defense is quite strong."
+en = "and is heavily fortified."
 note = "story inplace max=13"
 
 [[entry]]
@@ -10441,7 +10454,7 @@ ptr_addrs = ["0x800ca7d8"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "It was built atop ruins."
+en = "It stands on ruins"
 note = "story inplace max=13"
 
 [[entry]]
@@ -10454,7 +10467,7 @@ ptr_addrs = ["0x800ca7ac"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "It's the final base."
+en = "base on the Rob Plain."
 note = "story inplace max=7"
 
 [[entry]]
@@ -10467,7 +10480,7 @@ ptr_addrs = ["0x800ca7a8"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "That's the Republic's base on the Rob Plain."
+en = "That's the Republic's last"
 note = "story inplace max=13"
 
 [[entry]]
@@ -10636,7 +10649,7 @@ ptr_addrs = ["0x800ca9f0"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "I am honored to join."
+en = "in Lt. Col. Schwarz's unit."
 note = "story inplace max=13"
 
 [[entry]]
@@ -10649,7 +10662,7 @@ ptr_addrs = ["0x800ca9ec"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Same unit as Lt. Col. Schwarz"
+en = "It's an honor to serve"
 note = "story inplace max=13"
 
 [[entry]]
@@ -10688,7 +10701,7 @@ ptr_addrs = ["0x800ca9a4"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "You will handle West Europa."
+en = "I'm in charge of the West Europa campaign."
 note = "story inplace max=13"
 
 [[entry]]
@@ -10701,7 +10714,7 @@ ptr_addrs = ["0x800ca990"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "My rank is Lieutenant Colonel."
+en = "lieutenant colonel."
 note = "story inplace max=7"
 
 [[entry]]
@@ -10714,7 +10727,7 @@ ptr_addrs = ["0x800ca98c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Karl L. Schwarz."
+en = "Karl L. Schwarz,"
 note = "story inplace max=13"
 
 [[entry]]
@@ -10727,7 +10740,7 @@ ptr_addrs = ["0x800ca960"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "From now on, we act together."
+en = "You'll work with them from now on."
 note = "story inplace max=13"
 
 [[entry]]
@@ -10740,7 +10753,7 @@ ptr_addrs = ["0x800ca95c"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "I called for capable people."
+en = "for the West Europa campaign."
 note = "story inplace max=11"
 
 [[entry]]
@@ -10753,7 +10766,7 @@ ptr_addrs = ["0x800ca958"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Suitable for the capture of West Europa"
+en = "I've called in reinforcements"
 note = "story inplace max=15"
 
 [[entry]]
@@ -10766,7 +10779,7 @@ ptr_addrs = ["0x800ca940"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "We head for South Europa."
+en = "go ahead to South Europa."
 note = "story inplace max=11"
 
 [[entry]]
@@ -10779,7 +10792,7 @@ ptr_addrs = ["0x800ca93c"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "I will go ahead with Major Hanna."
+en = "Major Hanna and I will"
 note = "story inplace max=15"
 
 [[entry]]
@@ -10818,7 +10831,7 @@ ptr_addrs = ["0x800ca8cc"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "We'll have to think about it."
+en = "for deploying Zoids, too."
 note = "story inplace max=15"
 
 [[entry]]
@@ -10831,7 +10844,7 @@ ptr_addrs = ["0x800ca8c8"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "The points needed to deploy Zoids"
+en = "We'll have to budget points"
 note = "story inplace max=15"
 
 [[entry]]
@@ -10870,7 +10883,7 @@ ptr_addrs = ["0x800ca898"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "It will become fierce."
+en = "will only get fiercer."
 note = "story inplace max=13"
 
 [[entry]]
@@ -10883,7 +10896,7 @@ ptr_addrs = ["0x800ca894"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "The battle for West Europa will be even more"
+en = "The fighting in West Europa"
 note = "story inplace max=13"
 
 [[entry]]
@@ -10896,7 +10909,7 @@ ptr_addrs = ["0x800ca880"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "They will attack."
+en = "but stronger ones."
 note = "story inplace max=7"
 
 [[entry]]
@@ -10909,7 +10922,7 @@ ptr_addrs = ["0x800ca87c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "The enemy relies on quality over quantity."
+en = "Expect fewer attackers,"
 note = "story inplace max=13"
 
 [[entry]]
@@ -14575,7 +14588,7 @@ ptr_addrs = ["0x800cc89c"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "We're going in."
+en = "begins now."
 note = "story inplace max=5"
 
 [[entry]]
@@ -14588,7 +14601,7 @@ ptr_addrs = ["0x800cc898"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Now, we begin the final mission."
+en = "Our final mission"
 note = "story inplace max=13"
 
 [[entry]]
@@ -14653,7 +14666,7 @@ ptr_addrs = ["0x800cc9dc"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "It seems we have no choice but to go."
+en = "We'll have to see for ourselves."
 note = "story inplace max=15"
 
 [[entry]]
@@ -14692,7 +14705,7 @@ ptr_addrs = ["0x800cc944"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "It's been cut off."
+en = "with Gaigalus."
 note = "story inplace max=7"
 
 [[entry]]
@@ -14705,7 +14718,7 @@ ptr_addrs = ["0x800cc940"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Contact with Gaigalus"
+en = "We've lost contact"
 note = "story inplace max=11"
 
 [[entry]]
@@ -14718,7 +14731,7 @@ ptr_addrs = ["0x800cc910"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "We'll pincer them from behind."
+en = "from behind."
 note = "story inplace max=15"
 
 [[entry]]
@@ -14731,7 +14744,7 @@ ptr_addrs = ["0x800cc90c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "So our unit"
+en = "We'll catch the enemy"
 note = "story inplace max=13"
 
 [[entry]]
@@ -14757,7 +14770,7 @@ ptr_addrs = ["0x800cc8f4"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "The Gaigalus unit has already"
+en = "The troops from Gaigalus"
 note = "story inplace max=13"
 
 [[entry]]
@@ -14770,7 +14783,7 @@ ptr_addrs = ["0x800cc8dc"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "we'll invade New Helic City."
+en = "and invade New Helic City."
 note = "story inplace max=13"
 
 [[entry]]
@@ -14783,7 +14796,7 @@ ptr_addrs = ["0x800cc8d8"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Now, in cooperation with Gaigalus,"
+en = "We'll join forces with Gaigalus"
 note = "story inplace max=15"
 
 [[entry]]
@@ -14796,7 +14809,7 @@ ptr_addrs = ["0x800ccc78"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "If it is normal..."
+en = "is of sound mind..."
 note = "story inplace max=11"
 
 [[entry]]
@@ -14809,7 +14822,7 @@ ptr_addrs = ["0x800ccc74"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "However, whoever stands at the top"
+en = "Provided the one who leads us"
 note = "story inplace max=13"
 
 [[entry]]
@@ -14822,7 +14835,7 @@ ptr_addrs = ["0x800ccc60"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "is the right one."
+en = "ours are sound."
 note = "story inplace max=7"
 
 [[entry]]
@@ -14835,7 +14848,7 @@ ptr_addrs = ["0x800ccc5c"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "The ideology of the nation"
+en = "hold different ideals, but"
 note = "story inplace max=9"
 
 [[entry]]
@@ -14848,7 +14861,7 @@ ptr_addrs = ["0x800ccc58"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "differs from the Republic, but"
+en = "The Empire and the Republic"
 note = "story inplace max=11"
 
 [[entry]]
@@ -14874,7 +14887,7 @@ ptr_addrs = ["0x800ccc24"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "We just follow it...)"
+en = "my duty is to serve it...)"
 note = "story inplace max=11"
 
 [[entry]]
@@ -14887,7 +14900,7 @@ ptr_addrs = ["0x800ccc20"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "I am a soldier. As long as the nation exists"
+en = "I'm a soldier. As long as my country stands,"
 note = "story inplace max=15"
 
 [[entry]]
@@ -14900,7 +14913,7 @@ ptr_addrs = ["0x800ccc1c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "(No, let's not think strange thoughts."
+en = "(No. Enough of that."
 note = "story inplace max=13"
 
 [[entry]]
@@ -14913,7 +14926,7 @@ ptr_addrs = ["0x800ccc08"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "It's fine, but...)"
+en = "nothing comes of it...)"
 note = "story inplace max=9"
 
 [[entry]]
@@ -14926,7 +14939,7 @@ ptr_addrs = ["0x800ccc04"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "(If nothing happens like this"
+en = "(Let's hope"
 note = "story inplace max=13"
 
 [[entry]]
@@ -14939,7 +14952,7 @@ ptr_addrs = ["0x800ccbf0"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "He has gathered the people's trust...)"
+en = "the people's trust...)"
 note = "story inplace max=15"
 
 [[entry]]
@@ -14952,7 +14965,7 @@ ptr_addrs = ["0x800ccbec"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "(Prozen steadily"
+en = "(Prozen is steadily winning"
 note = "story inplace max=11"
 
 [[entry]]
@@ -14965,7 +14978,7 @@ ptr_addrs = ["0x800ccbc4"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "What did he gain...?)"
+en = "most from this war...?)"
 note = "story inplace max=9"
 
 [[entry]]
@@ -14978,7 +14991,7 @@ ptr_addrs = ["0x800ccbc0"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "(In this war, the greatest profit"
+en = "(Who gained"
 note = "story inplace max=15"
 
 [[entry]]
@@ -14991,7 +15004,7 @@ ptr_addrs = ["0x800ccb80"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Take a long vacation."
+en = "Take some time off. Get some rest."
 note = "story inplace max=15"
 
 [[entry]]
@@ -15004,7 +15017,7 @@ ptr_addrs = ["0x800ccb6c"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "It wouldn't have been possible."
+en = "failed."
 note = "story inplace max=11"
 
 [[entry]]
@@ -15017,7 +15030,7 @@ ptr_addrs = ["0x800ccb68"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "We could not have done it without you."
+en = "we'd have"
 note = "story inplace max=9"
 
 [[entry]]
@@ -15030,7 +15043,7 @@ ptr_addrs = ["0x800ccb64"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "This operation"
+en = "Without you,"
 note = "story inplace max=13"
 
 [[entry]]
@@ -15043,7 +15056,7 @@ ptr_addrs = ["0x800ccb08"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "I think I will go."
+en = "as his adviser."
 note = "story inplace max=7"
 
 [[entry]]
@@ -15052,7 +15065,20 @@ src_jp = "ルドルフ皇帝を補佐して"
 src_addr = 0x80018808
 record_addr = 0x80018808
 ptr_addr = 0x800ccb04
-ptr_addrs = ["0x800ccb04", "0x800e85e8"]
+ptr_addrs = ["0x800ccb04"]
+term = "nul"
+pad = "none"
+orig_w = 11
+en = "at Emperor Rudolf's side"
+note = "story inplace max=11"
+
+[[entry]]
+src_hex = "838b8368838b83748d6392e982f095e28db282b582c4"
+src_jp = "ルドルフ皇帝を補佐して"
+src_addr = 0x80018808
+record_addr = 0x80018808
+ptr_addr = 0x800e85e8
+ptr_addrs = ["0x800e85e8"]
 term = "nul"
 pad = "none"
 orig_w = 11
@@ -15069,7 +15095,7 @@ ptr_addrs = ["0x800ccb00"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "I will continue to"
+en = "I intend to stay"
 note = "story inplace max=9"
 
 [[entry]]
@@ -15082,7 +15108,7 @@ ptr_addrs = ["0x800ccaec"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Emperor Rudolf is still young."
+en = "and Emperor Rudolf is still young."
 note = "story inplace max=13"
 
 [[entry]]
@@ -15095,7 +15121,7 @@ ptr_addrs = ["0x800ccae8"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Emperor Guylos has passed away,"
+en = "Emperor Guylos is dead,"
 note = "story inplace max=13"
 
 [[entry]]
@@ -15108,7 +15134,7 @@ ptr_addrs = ["0x800ccad4"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "This is not victory!"
+en = "we cannot claim true victory!"
 note = "story inplace max=9"
 
 [[entry]]
@@ -15121,7 +15147,7 @@ ptr_addrs = ["0x800ccad0"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Unless we crush this, true"
+en = "Until we crush it there,"
 note = "story inplace max=13"
 
 [[entry]]
@@ -15134,7 +15160,7 @@ ptr_addrs = ["0x800ccabc"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "The Republic remains."
+en = "remains on Delphi."
 note = "story inplace max=11"
 
 [[entry]]
@@ -15147,7 +15173,7 @@ ptr_addrs = ["0x800ccab8"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "In the Delphi continent, there is still"
+en = "The Republic"
 note = "story inplace max=11"
 
 [[entry]]
@@ -15160,7 +15186,7 @@ ptr_addrs = ["0x800ccaa4"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "It is not."
+en = "isn't final."
 note = "story inplace max=5"
 
 [[entry]]
@@ -15173,7 +15199,7 @@ ptr_addrs = ["0x800ccaa0"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "However, it is not yet a complete victory."
+en = "But victory"
 note = "story inplace max=11"
 
 [[entry]]
@@ -15199,7 +15225,7 @@ ptr_addrs = ["0x800cca48"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "It has become the Empire's."
+en = "to the Empire."
 note = "story inplace max=13"
 
 [[entry]]
@@ -15212,7 +15238,7 @@ ptr_addrs = ["0x800cca44"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "The Europa continent is"
+en = "Europa now belongs"
 note = "story inplace max=9"
 
 [[entry]]
@@ -15225,7 +15251,7 @@ ptr_addrs = ["0x800cca24"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "At last, the Republic has retreated."
+en = "The Republic has finally withdrawn."
 note = "story inplace max=13"
 
 [[entry]]

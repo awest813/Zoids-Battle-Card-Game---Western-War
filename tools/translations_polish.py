@@ -11,9 +11,7 @@ POLISH = {
     "TXT-0701": "That place is key to Europa.",
     "TXT-0740": "Enemy base activity has stopped.",
     "TXT-0770": "A Twin Rapid-Fire Gun? We'll take it.",
-    "TXT-0795": "Same unit as Lt. Col. Schwarz",
     "TXT-0807": "Your Excellency, reinforcements are here.",
-    "TXT-0815": "The enemy relies on quality over quantity.",
     "TXT-0849": "There is still time before the operation.",
     "TXT-0855": "Reports say Grey Last has weapons",
     "TXT-0856": "According to the captured pilot",
@@ -26,7 +24,6 @@ POLISH = {
     "TXT-1000": "Nothing should trouble Your Excellency.",
     "TXT-1038": "There's still time before the operation.",
     "TXT-1089": "The search found the Zoid and the girl",
-    "TXT-1118": "We could not have done it without you.",
     "TXT-1137": "Sorry, but I need you to run a drill.",
     "TXT-1142": "But there truly isn't much time.",
     "TXT-1281": "I am Lt. Col. Schwarz of the Imperial Army.",
@@ -44,6 +41,14 @@ POLISH = {
 
 # Some Japanese endings complete different English sentences at each script pointer.
 STORY_SLOT_ENDINGS = {
+    "TXT-0609": {
+        0x800C9920: "So, then,",
+        0x800CA944: "As for you...",
+    },
+    "TXT-1121": {
+        0x800CCB04: "at Emperor Rudolf's side",
+        0x800E85E8: "Supporting Emperor Rudolf",
+    },
     "TXT-0478": {
         0x800C5BF4: "around a leader.",
         0x800CB2D4: "from home.",

@@ -632,7 +632,8 @@ TXT-0605,story,がんばってくれたまえ。,0x80015760,1,800c9940,24,11,Do 
 TXT-0606,story,演習の準備は整っている。,0x80015778,1,800c993c,28,13,The exercise is ready.
 TXT-0607,story,見せてやってほしい。,0x80015794,1,800c9928,24,11,Show me what you can do.
 TXT-0608,story,演習を行い、君の実力を,0x800157ac,1,800c9924,24,11,"Through the exercise, your ability"
-TXT-0609,story,そこでだ、,0x800157c4,2,800c9920;800ca944,12,5,"So, then,"
+TXT-0609,story,そこでだ、,0x800157c4,1,800c9920,12,5,"So, then,"
+TXT-0609,story,そこでだ、,0x800157c4,1,800ca944,12,5,As for you...
 TXT-0610,story,疑う者もいる。,0x800157d0,1,800c990c,16,7,Some doubt you.
 TXT-0611,story,部隊の中には、君の実力を,0x800157e0,1,800c9908,28,13,"Within the unit, there are those"
 TXT-0612,story,選ばれたわけだが、,0x800157fc,1,800c98f4,20,9,"You were chosen, but"
@@ -799,13 +800,13 @@ TXT-0771,story,奪いとってあります。,0x80016690,1,800ca6e8,24,11,We've 
 TXT-0772,story,敵ゾイドから、新しい兵器を,0x800166a8,1,800ca6e4,28,13,"From the enemy Zoid, a new weapon"
 TXT-0773,story,気づかれなかったようだな。,0x800166c4,1,800ca6b8,28,13,It seems we weren't noticed.
 TXT-0774,story,なんとか、やつらの基地には,0x800166e0,1,800ca6b4,28,13,We somehow reached their base.
-TXT-0775,story,期待しているぞ。,0x800166fc,1,800ca824,20,9,I have high expectations.
-TXT-0776,story,上陸ルートは失われる。,0x80016710,1,800ca80c,24,11,The landing route will be lost.
-TXT-0777,story,ここを落とせば、共和国の,0x80016728,1,800ca808,28,13,"If we take this, the Republic's"
-TXT-0778,story,かなり、守備が強固です。,0x80016744,1,800ca7dc,28,13,The defense is quite strong.
-TXT-0779,story,遺跡の上に建設されたもので,0x80016760,1,800ca7d8,28,13,It was built atop ruins.
-TXT-0780,story,最終基地だ。,0x8001677c,1,800ca7ac,16,7,It's the final base.
-TXT-0781,story,あれが、ロブ平野の共和国の,0x8001678c,1,800ca7a8,28,13,That's the Republic's base on the Rob Plain.
+TXT-0775,story,期待しているぞ。,0x800166fc,1,800ca824,20,9,I'm counting on you.
+TXT-0776,story,上陸ルートは失われる。,0x80016710,1,800ca80c,24,11,loses its landing route.
+TXT-0777,story,ここを落とせば、共和国の,0x80016728,1,800ca808,28,13,"Take it, and the Republic"
+TXT-0778,story,かなり、守備が強固です。,0x80016744,1,800ca7dc,28,13,and is heavily fortified.
+TXT-0779,story,遺跡の上に建設されたもので,0x80016760,1,800ca7d8,28,13,It stands on ruins
+TXT-0780,story,最終基地だ。,0x8001677c,1,800ca7ac,16,7,base on the Rob Plain.
+TXT-0781,story,あれが、ロブ平野の共和国の,0x8001678c,1,800ca7a8,28,13,That's the Republic's last
 TXT-0782,story,後でよってよねっ！,0x800167a8,1,800cab60,20,9,Come by later!
 TXT-0783,story,新しいパックが入荷したよ！,0x800167bc,1,800cab5c,28,13,New packs are in stock!
 TXT-0784,story,いたいた！,0x800167d8,1,800cab48,12,5,There you are!
@@ -818,28 +819,28 @@ TXT-0790,story,『配備ポイント制』,0x80016874,2,800caae0;800ce200,20,9,D
 TXT-0791,story,『キルシェ・ハルトリーゲル』,0x80016888,1,800caab4,32,15,Kirsche Hartriegel
 TXT-0792,story,『カール・Ｌ・シュバルツ』,0x800168a8,1,800caa78,28,13,Karl L. Schwarz
 TXT-0793,story,『セイバータイガー・ＳＳ』,0x800168c4,1,800caa3c,28,13,Saber Tiger SS
-TXT-0794,story,入ることができ、光栄です。,0x800168e0,1,800ca9f0,28,13,I am honored to join.
-TXT-0795,story,シュバルツ中佐と同じ部隊に,0x800168fc,1,800ca9ec,28,13,Same unit as Lt. Col. Schwarz
+TXT-0794,story,入ることができ、光栄です。,0x800168e0,1,800ca9f0,28,13,in Lt. Col. Schwarz's unit.
+TXT-0795,story,シュバルツ中佐と同じ部隊に,0x800168fc,1,800ca9ec,28,13,It's an honor to serve
 TXT-0796,story,キルシェ・ハルトリーゲル大尉,0x80016918,1,800ca9d4,32,15,Captain Kirsche Hartriegel
 TXT-0797,story,よろしく。,0x80016938,4,800ca9a8;800cdc54;800cdfc4;800cf098,12,5,Pleased to meet you.
-TXT-0798,story,西エウロペ攻略を担当する。,0x80016944,1,800ca9a4,28,13,You will handle West Europa.
-TXT-0799,story,階級は中佐だ。,0x80016960,1,800ca990,16,7,My rank is Lieutenant Colonel.
-TXT-0800,story,カール・Ｌ・シュバルツ。,0x80016970,1,800ca98c,28,13,Karl L. Schwarz.
-TXT-0801,story,以後、ともに行動してくれ。,0x8001698c,1,800ca960,28,13,"From now on, we act together."
-TXT-0802,story,人材を呼んでおいた。,0x800169a8,1,800ca95c,24,11,I called for capable people.
-TXT-0803,story,西エウロペの攻略にふさわしい,0x800169c0,1,800ca958,32,15,Suitable for the capture of West Europa
-TXT-0804,story,南エウロペに向かう。,0x800169e0,1,800ca940,24,11,We head for South Europa.
-TXT-0805,story,私はハンナ少佐と、ひと足先に,0x800169f8,1,800ca93c,32,15,I will go ahead with Major Hanna.
+TXT-0798,story,西エウロペ攻略を担当する。,0x80016944,1,800ca9a4,28,13,I'm in charge of the West Europa campaign.
+TXT-0799,story,階級は中佐だ。,0x80016960,1,800ca990,16,7,lieutenant colonel.
+TXT-0800,story,カール・Ｌ・シュバルツ。,0x80016970,1,800ca98c,28,13,"Karl L. Schwarz,"
+TXT-0801,story,以後、ともに行動してくれ。,0x8001698c,1,800ca960,28,13,You'll work with them from now on.
+TXT-0802,story,人材を呼んでおいた。,0x800169a8,1,800ca95c,24,11,for the West Europa campaign.
+TXT-0803,story,西エウロペの攻略にふさわしい,0x800169c0,1,800ca958,32,15,I've called in reinforcements
+TXT-0804,story,南エウロペに向かう。,0x800169e0,1,800ca940,24,11,go ahead to South Europa.
+TXT-0805,story,私はハンナ少佐と、ひと足先に,0x800169f8,1,800ca93c,32,15,Major Hanna and I will
 TXT-0806,story,移動の用意もできています。,0x80016a18,1,800ca8fc,28,13,We're ready to move.
 TXT-0807,story,閣下、増援が到着しました。,0x80016a34,1,800ca8f8,28,13,"Your Excellency, reinforcements are here."
-TXT-0808,story,考えないといけないだろうな。,0x80016a50,1,800ca8cc,32,15,We'll have to think about it.
-TXT-0809,story,ゾイド配備にかかるポイントも,0x80016a70,1,800ca8c8,32,15,The points needed to deploy Zoids
+TXT-0808,story,考えないといけないだろうな。,0x80016a50,1,800ca8cc,32,15,"for deploying Zoids, too."
+TXT-0809,story,ゾイド配備にかかるポイントも,0x80016a70,1,800ca8c8,32,15,We'll have to budget points
 TXT-0810,story,使っていくことが必要に,0x80016a90,1,800ca8b0,24,11,use supplies
 TXT-0811,story,また、今後は資材をうまく,0x80016aa8,1,800ca8ac,28,13,We'll have to
-TXT-0812,story,激しいものになるはずだ。,0x80016ac4,1,800ca898,28,13,It will become fierce.
-TXT-0813,story,西エウロペの戦いはいっそう,0x80016ae0,1,800ca894,28,13,The battle for West Europa will be even more
-TXT-0814,story,攻めてくる。,0x80016afc,1,800ca880,16,7,They will attack.
-TXT-0815,story,その分、相手は量より質で,0x80016b0c,1,800ca87c,28,13,The enemy relies on quality over quantity.
+TXT-0812,story,激しいものになるはずだ。,0x80016ac4,1,800ca898,28,13,will only get fiercer.
+TXT-0813,story,西エウロペの戦いはいっそう,0x80016ae0,1,800ca894,28,13,The fighting in West Europa
+TXT-0814,story,攻めてくる。,0x80016afc,1,800ca880,16,7,but stronger ones.
+TXT-0815,story,その分、相手は量より質で,0x80016b0c,1,800ca87c,28,13,"Expect fewer attackers,"
 TXT-0816,story,なるだろう。,0x80016b28,1,800ca868,16,7,Landing again will be hard.
 TXT-0816,story,なるだろう。,0x80016b28,1,800ca8b4,16,7,wisely now.
 TXT-0816,story,なるだろう。,0x80016b28,1,800cd90c,16,7,for now.
@@ -1121,57 +1122,58 @@ TXT-1080,story,となります。,0x80018410,1,800cc788,16,7,It will be.
 TXT-1081,story,調査部隊はＳ型ゾイドのみ,0x80018420,1,800cc784,28,13,The survey team will use only S-type Zoids.
 TXT-1082,story,なお、遺跡内が狭いため、,0x8001843c,1,800cc780,28,13,"Also, since the ruins are narrow,"
 TXT-1083,story,これより、遺跡を調査します。,0x80018458,1,800cc76c,32,15,We will now investigate the ruins.
-TXT-1084,story,突入する。,0x80018478,1,800cc89c,12,5,We're going in.
-TXT-1085,story,これより、最終ミッションに,0x80018484,1,800cc898,28,13,"Now, we begin the final mission."
+TXT-1084,story,突入する。,0x80018478,1,800cc89c,12,5,begins now.
+TXT-1085,story,これより、最終ミッションに,0x80018484,1,800cc898,28,13,Our final mission
 TXT-1086,story,時間は大丈夫だな？,0x800184a0,1,800cc884,20,9,Is there enough time?
 TXT-1087,story,『ジェノブレイカー・ＲＳ』,0x800184b4,1,800cc814,28,13,Geno Breaker RS
 TXT-1088,story,捕獲しました。,0x800184d0,1,800cc7c8,16,7,Captured.
 TXT-1089,story,調査の結果、ゾイドと少女を,0x800184e0,1,800cc7c4,28,13,The search found the Zoid and the girl
-TXT-1090,story,行ってみるしかないようだな。,0x800184fc,1,800cc9dc,32,15,It seems we have no choice but to go.
+TXT-1090,story,行ってみるしかないようだな。,0x800184fc,1,800cc9dc,32,15,We'll have to see for ourselves.
 TXT-1091,story,わかりません。,0x8001851c,1,800cc99c,16,7,I don't know.
 TXT-1092,story,どういうことだ？,0x8001852c,2,800cc970;800cf794,20,9,What do you mean?
-TXT-1093,story,途絶えました。,0x80018540,1,800cc944,16,7,It's been cut off.
-TXT-1094,story,ガイガロスとの連絡が,0x80018550,1,800cc940,24,11,Contact with Gaigalus
-TXT-1095,story,後方よりはさみうちをかける。,0x80018568,1,800cc910,32,15,We'll pincer them from behind.
-TXT-1096,story,そこで、われわれの部隊が,0x80018588,1,800cc90c,28,13,So our unit
+TXT-1093,story,途絶えました。,0x80018540,1,800cc944,16,7,with Gaigalus.
+TXT-1094,story,ガイガロスとの連絡が,0x80018550,1,800cc940,24,11,We've lost contact
+TXT-1095,story,後方よりはさみうちをかける。,0x80018568,1,800cc910,32,15,from behind.
+TXT-1096,story,そこで、われわれの部隊が,0x80018588,1,800cc90c,28,13,We'll catch the enemy
 TXT-1097,story,攻撃をしかけているはずだ。,0x800185a4,1,800cc8f8,28,13,should be attacking by now.
-TXT-1098,story,すでに、ガイガロスの部隊は,0x800185c0,1,800cc8f4,28,13,The Gaigalus unit has already
-TXT-1099,story,ニューヘリックシティに侵攻,0x800185dc,1,800cc8dc,28,13,we'll invade New Helic City.
-TXT-1100,story,これより、ガイガロスと協力し,0x800185f8,1,800cc8d8,32,15,"Now, in cooperation with Gaigalus,"
-TXT-1101,story,正常であるならば…。,0x80018618,1,800ccc78,24,11,If it is normal...
-TXT-1102,story,ただ、その頂点にたつものが,0x80018630,1,800ccc74,28,13,"However, whoever stands at the top"
-TXT-1103,story,正しいものだ。,0x8001864c,1,800ccc60,16,7,is the right one.
-TXT-1104,story,国家としての思想は,0x8001865c,1,800ccc5c,20,9,The ideology of the nation
-TXT-1105,story,共和国とは異なるが、,0x80018670,1,800ccc58,24,11,"differs from the Republic, but"
+TXT-1098,story,すでに、ガイガロスの部隊は,0x800185c0,1,800cc8f4,28,13,The troops from Gaigalus
+TXT-1099,story,ニューヘリックシティに侵攻,0x800185dc,1,800cc8dc,28,13,and invade New Helic City.
+TXT-1100,story,これより、ガイガロスと協力し,0x800185f8,1,800cc8d8,32,15,We'll join forces with Gaigalus
+TXT-1101,story,正常であるならば…。,0x80018618,1,800ccc78,24,11,is of sound mind...
+TXT-1102,story,ただ、その頂点にたつものが,0x80018630,1,800ccc74,28,13,Provided the one who leads us
+TXT-1103,story,正しいものだ。,0x8001864c,1,800ccc60,16,7,ours are sound.
+TXT-1104,story,国家としての思想は,0x8001865c,1,800ccc5c,20,9,"hold different ideals, but"
+TXT-1105,story,共和国とは異なるが、,0x80018670,1,800ccc58,24,11,The Empire and the Republic
 TXT-1106,story,帝国は勝利をおさめた。,0x80018688,1,800ccc44,24,11,The Empire has won.
-TXT-1107,story,　それに従うまでだ…）,0x800186a0,1,800ccc24,24,11,We just follow it...)
-TXT-1108,story,　私は軍人だ、国家がある限り,0x800186b8,1,800ccc20,32,15,I am a soldier. As long as the nation exists
-TXT-1109,story,（いや、変な考えはよそう。,0x800186d8,1,800ccc1c,28,13,"(No, let's not think strange thoughts."
-TXT-1110,story,　良いのだが…。）,0x800186f4,1,800ccc08,20,9,"It's fine, but...)"
-TXT-1111,story,（このまま、何もなければ,0x80018708,1,800ccc04,28,13,(If nothing happens like this
-TXT-1112,story,　国民の信頼を集めている…）,0x80018724,1,800ccbf0,32,15,He has gathered the people's trust...)
-TXT-1113,story,（プロイツェンは着実に,0x80018744,1,800ccbec,24,11,(Prozen steadily
-TXT-1114,story,　得たのは…？）,0x8001875c,1,800ccbc4,20,9,What did he gain...?)
-TXT-1115,story,（今度の戦争で、一番の利益を,0x80018770,1,800ccbc0,32,15,"(In this war, the greatest profit"
-TXT-1116,story,ゆっくりと休暇を取ってくれ。,0x80018790,1,800ccb80,32,15,Take a long vacation.
-TXT-1117,story,できなかっただろう。,0x800187b0,1,800ccb6c,24,11,It wouldn't have been possible.
-TXT-1118,story,君の力無しには達成,0x800187c8,1,800ccb68,20,9,We could not have done it without you.
-TXT-1119,story,今回のオペレーションは、,0x800187dc,1,800ccb64,28,13,This operation
-TXT-1120,story,いこうと思う。,0x800187f8,1,800ccb08,16,7,I think I will go.
-TXT-1121,story,ルドルフ皇帝を補佐して,0x80018808,2,800ccb04;800e85e8,24,11,Supporting Emperor Rudolf
-TXT-1122,story,私は、これからも,0x80018820,1,800ccb00,20,9,I will continue to
-TXT-1123,story,ルドルフ皇帝はまだ若い。,0x80018834,1,800ccaec,28,13,Emperor Rudolf is still young.
-TXT-1124,story,ガイロス皇帝が亡くなられ、,0x80018850,1,800ccae8,28,13,"Emperor Guylos has passed away,"
-TXT-1125,story,勝利ではないのだ！,0x8001886c,1,800ccad4,20,9,This is not victory!
-TXT-1126,story,これをつぶさない限り、真の,0x80018880,1,800ccad0,28,13,"Unless we crush this, true"
-TXT-1127,story,共和国が残っている。,0x8001889c,1,800ccabc,24,11,The Republic remains.
-TXT-1128,story,デルポイ大陸にはまだ、,0x800188b4,1,800ccab8,24,11,"In the Delphi continent, there is still"
-TXT-1129,story,ではない。,0x800188cc,1,800ccaa4,12,5,It is not.
-TXT-1130,story,しかし、まだ完全な勝利,0x800188d8,1,800ccaa0,24,11,"However, it is not yet a complete victory."
+TXT-1107,story,　それに従うまでだ…）,0x800186a0,1,800ccc24,24,11,my duty is to serve it...)
+TXT-1108,story,　私は軍人だ、国家がある限り,0x800186b8,1,800ccc20,32,15,"I'm a soldier. As long as my country stands,"
+TXT-1109,story,（いや、変な考えはよそう。,0x800186d8,1,800ccc1c,28,13,(No. Enough of that.
+TXT-1110,story,　良いのだが…。）,0x800186f4,1,800ccc08,20,9,nothing comes of it...)
+TXT-1111,story,（このまま、何もなければ,0x80018708,1,800ccc04,28,13,(Let's hope
+TXT-1112,story,　国民の信頼を集めている…）,0x80018724,1,800ccbf0,32,15,the people's trust...)
+TXT-1113,story,（プロイツェンは着実に,0x80018744,1,800ccbec,24,11,(Prozen is steadily winning
+TXT-1114,story,　得たのは…？）,0x8001875c,1,800ccbc4,20,9,most from this war...?)
+TXT-1115,story,（今度の戦争で、一番の利益を,0x80018770,1,800ccbc0,32,15,(Who gained
+TXT-1116,story,ゆっくりと休暇を取ってくれ。,0x80018790,1,800ccb80,32,15,Take some time off. Get some rest.
+TXT-1117,story,できなかっただろう。,0x800187b0,1,800ccb6c,24,11,failed.
+TXT-1118,story,君の力無しには達成,0x800187c8,1,800ccb68,20,9,we'd have
+TXT-1119,story,今回のオペレーションは、,0x800187dc,1,800ccb64,28,13,"Without you,"
+TXT-1120,story,いこうと思う。,0x800187f8,1,800ccb08,16,7,as his adviser.
+TXT-1121,story,ルドルフ皇帝を補佐して,0x80018808,1,800ccb04,24,11,at Emperor Rudolf's side
+TXT-1121,story,ルドルフ皇帝を補佐して,0x80018808,1,800e85e8,24,11,Supporting Emperor Rudolf
+TXT-1122,story,私は、これからも,0x80018820,1,800ccb00,20,9,I intend to stay
+TXT-1123,story,ルドルフ皇帝はまだ若い。,0x80018834,1,800ccaec,28,13,and Emperor Rudolf is still young.
+TXT-1124,story,ガイロス皇帝が亡くなられ、,0x80018850,1,800ccae8,28,13,"Emperor Guylos is dead,"
+TXT-1125,story,勝利ではないのだ！,0x8001886c,1,800ccad4,20,9,we cannot claim true victory!
+TXT-1126,story,これをつぶさない限り、真の,0x80018880,1,800ccad0,28,13,"Until we crush it there,"
+TXT-1127,story,共和国が残っている。,0x8001889c,1,800ccabc,24,11,remains on Delphi.
+TXT-1128,story,デルポイ大陸にはまだ、,0x800188b4,1,800ccab8,24,11,The Republic
+TXT-1129,story,ではない。,0x800188cc,1,800ccaa4,12,5,isn't final.
+TXT-1130,story,しかし、まだ完全な勝利,0x800188d8,1,800ccaa0,24,11,But victory
 TXT-1131,story,われわれは、勝利したのだ。,0x800188f0,1,800cca5c,28,13,We have won.
-TXT-1132,story,帝国のものとなったのだ。,0x8001890c,1,800cca48,28,13,It has become the Empire's.
-TXT-1133,story,エウロペ大陸は、,0x80018928,1,800cca44,20,9,The Europa continent is
-TXT-1134,story,ついに共和国は撤退した。,0x8001893c,1,800cca24,28,13,"At last, the Republic has retreated."
+TXT-1132,story,帝国のものとなったのだ。,0x8001890c,1,800cca48,28,13,to the Empire.
+TXT-1133,story,エウロペ大陸は、,0x80018928,1,800cca44,20,9,Europa now belongs
+TXT-1134,story,ついに共和国は撤退した。,0x8001893c,1,800cca24,28,13,The Republic has finally withdrawn.
 TXT-1135,story,よろしく頼む。,0x80018958,2,800ccfa0;800cdcec,16,7,I'm counting on you.
 TXT-1136,story,おこなっておいてもらいたい。,0x80018968,1,800ccf8c,32,15,before you take command.
 TXT-1137,story,君には悪いが、少し演習を,0x80018988,1,800ccf88,28,13,"Sorry, but I need you to run a drill."
