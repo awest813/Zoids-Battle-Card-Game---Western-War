@@ -303,6 +303,18 @@ def battle_phase_header(image, ratio, font):
     return image
 
 
+def combat_badges(image, _ratio, font):
+    # Both plaques have straight horizontal borders beneath the lettering.
+    ink = image.getpixel((48, 175))
+    for x, label in ((0, "GUARD"), (96, "SUPPORT ATTACK")):
+        strip = image.crop((x + 10, 168, x + 11, 184))
+        image.paste(strip.resize((76, 16), Image.Resampling.NEAREST), (x + 10, 168))
+        # Several CLUTs show the letters as holes through the plaque.
+        glyph = text_layer(label, (81, 12), font, 11, (255, 255, 255, 255), (0, 0, 0, 0))
+        image.paste(ink, (x + 7, 171, x + 88, 183), glyph.getchannel("A"))
+    return image
+
+
 def battle_phase_plaques(image, _ratio, font):
     labels = ("DRAW PHASE", "CUSTOM PHASE", "MOVE PHASE", "BATTLE PHASE",
               "END PHASE", "ENEMY TURN", "PLAYER TURN", "PLAY CARD")
@@ -427,6 +439,10 @@ def briefing_map_labels(image, _ratio, font):
 def battle_phase_textures(output, tim_dir, font):
     targets = (
         (1, "0D4796B6C01E2BF8", ("AADDEBE587988EE9",), battle_phase_header),
+        (5, "83FEE933EAF48547",
+         ("7B82580ADB4F03C0", "C101D2812C0B1481", "BA8B365863690CF3", "4A5E93FAC6BA31C3",
+          "8A9B99C041372C2D", "A21590D6AB4FA890", "935983AE081D2179", "0A7E5760F6AB8BA6",
+          "02243CAB21C796C0", "F7A685902E18624C"), combat_badges),
         (7, "65BB4E37AD741CAB",
          ("ADA57F44DA5C7B41", "F59956196F338B81", "70B9F1A3F3400002"), battle_phase_plaques),
     )
