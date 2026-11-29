@@ -730,7 +730,8 @@ TXT-0698,story,ので、本国からのユニットが,0x80015ff8,1,800c9e68,28,
 TXT-0699,story,まわりが湖にかこまれている,0x80016014,1,800c9e64,28,13,A lake surrounds the mountain.
 TXT-0700,story,見わたす重要なポイントだ。,0x80016030,1,800c9e50,28,13,overlooking Europa.
 TXT-0701,story,あそこは、エウロペ大陸を,0x8001604c,1,800c9e4c,28,13,It's a key position
-TXT-0702,story,しよう。,0x80016068,2,800c9e38;800cae18,12,5,to Mount Olympus.
+TXT-0702,story,しよう。,0x80016068,1,800c9e38,12,5,to Mount Olympus.
+TXT-0702,story,しよう。,0x80016068,1,800cae18,12,5,the Grey Last lab.
 TXT-0703,story,ならば、オリンポス山に急ぐと,0x80016074,1,800c9e34,32,15,Then let's hurry
 TXT-0704,story,×３を入手しました。,0x80016094,1,800c9e00,24,11,Obtained x3.
 TXT-0705,story,どうやら、ダミーのようです。,0x800160ac,1,800c9d98,32,15,seems to be a decoy.
@@ -876,42 +877,42 @@ TXT-0839,story,進むかが問題だ。,0x80016d78,1,800cacec,20,9,through West 
 TXT-0840,story,まずは、西エウロペをどう,0x80016d8c,1,800cace8,28,13,which way should we go
 TXT-0841,story,さてと、,0x80016da8,1,800cace4,12,5,"Now then,"
 TXT-0842,story,『ライトニングサイクス・Ｋ』,0x80016db4,2,800cae64;800cafa4,32,15,Lightning Saix K
-TXT-0843,story,実戦をかねてテストを,0x80016dd4,1,800cae14,24,11,Test it in actual combat
-TXT-0844,story,グレイラストの研究施設で,0x80016dec,1,800cae10,28,13,At the Grey Last research facility
-TXT-0845,story,受け取っておいてほしい。,0x80016e08,2,800cadfc;800caf58,28,13,Please accept it.
-TXT-0846,story,新しく開発されたゾイドを、,0x80016e24,1,800cadf8,28,13,"The newly developed Zoid,"
-TXT-0847,story,かねて、そちらに進もう。,0x80016e40,1,800cade0,28,13,Let's proceed there.
-TXT-0848,story,先日、届いたゾイドのテストを,0x80016e5c,1,800caddc,32,15,Test the Zoid that arrived the other day
+TXT-0843,story,実戦をかねてテストを,0x80016dd4,1,800cae14,24,11,in combat at
+TXT-0844,story,グレイラストの研究施設で,0x80016dec,1,800cae10,28,13,Let's test it
+TXT-0845,story,受け取っておいてほしい。,0x80016e08,2,800cadfc;800caf58,28,13,this new Zoid.
+TXT-0846,story,新しく開発されたゾイドを、,0x80016e24,1,800cadf8,28,13,I want you to take
+TXT-0847,story,かねて、そちらに進もう。,0x80016e40,1,800cade0,28,13,and test the Zoid that just arrived.
+TXT-0848,story,先日、届いたゾイドのテストを,0x80016e5c,1,800caddc,32,15,Let's head there
 TXT-0849,story,作戦の開始には、まだ時間が,0x80016e7c,1,800cadc4,28,13,There is still time before the operation.
 TXT-0850,story,グレイラストか。,0x80016e98,1,800cadc0,20,9,"Grey Last, huh."
-TXT-0851,story,いるそうです。,0x80016eac,1,800cad94,16,7,I hear there is.
-TXT-0852,story,新しいシステムが開発されて,0x80016ebc,1,800cad90,28,13,A new system has been developed.
-TXT-0853,story,そこで、戦闘用ゾイドの,0x80016ed8,1,800cad8c,24,11,"So, the combat Zoid"
-TXT-0854,story,研究施設があるそうです。,0x80016ef0,1,800cad78,28,13,"There is a research facility, I hear."
-TXT-0855,story,よると、グレイラストに兵器の,0x80016f0c,1,800cad74,32,15,Reports say Grey Last has weapons
-TXT-0856,story,捕らえた敵パイロットの証言に,0x80016f2c,1,800cad70,32,15,According to the captured pilot
+TXT-0851,story,いるそうです。,0x80016eac,1,800cad94,16,7,for combat Zoids.
+TXT-0852,story,新しいシステムが開発されて,0x80016ebc,1,800cad90,28,13,a new system
+TXT-0853,story,そこで、戦闘用ゾイドの,0x80016ed8,1,800cad8c,24,11,They're developing
+TXT-0854,story,研究施設があるそうです。,0x80016ef0,1,800cad78,28,13,at Grey Last.
+TXT-0855,story,よると、グレイラストに兵器の,0x80016f0c,1,800cad74,32,15,there's a weapons lab
+TXT-0856,story,捕らえた敵パイロットの証言に,0x80016f2c,1,800cad70,32,15,The captured pilot says
 TXT-0857,story,敵部隊、撤退しました。,0x80016f4c,2,800cad5c;800caea8,24,11,The enemy unit has retreated.
-TXT-0858,story,新しく開発されたゾイドを,0x80016f64,1,800caf54,28,13,The newly developed Zoid
-TXT-0859,story,実戦に出せます。,0x80016f80,1,800caf24,20,9,can be sent into combat.
-TXT-0860,story,順調です。,0x80016f94,1,800caf20,12,5,It's going well.
-TXT-0861,story,どうなっている？,0x80016fa0,1,800caef4,20,9,How is it?
-TXT-0862,story,先日、届いたゾイドの調整は,0x80016fb4,1,800caef0,28,13,The Zoid that arrived needs adjustment
-TXT-0863,story,南エウロペへの進行を急ごう。,0x80016fd0,1,800caed8,32,15,Let's hurry our advance to South Europa.
-TXT-0864,story,事は急いだ方がいいようだな。,0x80016ff0,1,800caed4,32,15,It seems we should hurry.
-TXT-0865,story,いったところか…。,0x80017010,1,800cb0fc,20,9,That's about it...
-TXT-0866,story,おたがい立場上しかたがないと,0x80017024,1,800cb0f8,32,15,"Given our positions, it can't be helped."
-TXT-0867,story,オレを倒していくんだな。,0x80017044,1,800cb0cc,28,13,You'll have to defeat me.
-TXT-0868,story,まぁ、ここを通りたかったら,0x80017060,1,800cb0c8,28,13,"Well, if you want to pass through here"
+TXT-0858,story,新しく開発されたゾイドを,0x80016f64,1,800caf54,28,13,I want you to take
+TXT-0859,story,実戦に出せます。,0x80016f80,1,800caf24,20,9,It's ready for combat.
+TXT-0860,story,順調です。,0x80016f94,1,800caf20,12,5,Right on schedule.
+TXT-0861,story,どうなっている？,0x80016fa0,1,800caef4,20,9,to the new Zoid coming along?
+TXT-0862,story,先日、届いたゾイドの調整は,0x80016fb4,1,800caef0,28,13,how are the adjustments
+TXT-0863,story,南エウロペへの進行を急ごう。,0x80016fd0,1,800caed8,32,15,Let's push on to South Europa.
+TXT-0864,story,事は急いだ方がいいようだな。,0x80016ff0,1,800caed4,32,15,We'd better hurry.
+TXT-0865,story,いったところか…。,0x80017010,1,800cb0fc,20,9,has a choice...
+TXT-0866,story,おたがい立場上しかたがないと,0x80017024,1,800cb0f8,32,15,Then neither of us
+TXT-0867,story,オレを倒していくんだな。,0x80017044,1,800cb0cc,28,13,you'll have to beat me.
+TXT-0868,story,まぁ、ここを通りたかったら,0x80017060,1,800cb0c8,28,13,"If you want to pass,"
 TXT-0869,story,通すワケにゃいかないのさ。,0x8001707c,1,800cb0b4,28,13,I can't let you through.
-TXT-0870,story,世話になっているんでね。,0x80017098,1,800cb0b0,28,13,I owe them a debt.
-TXT-0871,story,残念だが、こっちも共和国には,0x800170b4,1,800cb0ac,32,15,"Sorry, but I'm with the Republic."
-TXT-0872,story,通してもらえないか？,0x800170d4,1,800cb080,24,11,Can't you let us through?
-TXT-0873,story,こちらも無用な戦いは好まない,0x800170ec,1,800cb07c,32,15,We also dislike unnecessary fighting.
-TXT-0874,story,見たところ、民間人のようだ。,0x8001710c,1,800cb078,32,15,"From the look of you, you're civilians."
-TXT-0875,story,任務なのでな。,0x8001712c,1,800cb064,16,7,It's my duty.
-TXT-0876,story,すまないが、われわれも,0x8001713c,1,800cb060,24,11,"Sorry, but we also"
-TXT-0877,story,通せないんでね。,0x80017154,1,800cb034,20,9,can't let you through.
-TXT-0878,story,悪いが、ここから先は、,0x80017168,1,800cb030,24,11,"Sorry, but from here on,"
+TXT-0870,story,世話になっているんでね。,0x80017098,1,800cb0b0,28,13,the Republic a favor.
+TXT-0871,story,残念だが、こっちも共和国には,0x800170b4,1,800cb0ac,32,15,Sorry. I owe
+TXT-0872,story,通してもらえないか？,0x800170d4,1,800cb080,24,11,Will you let us pass?
+TXT-0873,story,こちらも無用な戦いは好まない,0x800170ec,1,800cb07c,32,15,We'd rather avoid a fight.
+TXT-0874,story,見たところ、民間人のようだ。,0x8001710c,1,800cb078,32,15,You look like a civilian.
+TXT-0875,story,任務なのでな。,0x8001712c,1,800cb064,16,7,we have our orders too.
+TXT-0876,story,すまないが、われわれも,0x8001713c,1,800cb060,24,11,"I understand, but"
+TXT-0877,story,通せないんでね。,0x80017154,1,800cb034,20,9,can't let you pass.
+TXT-0878,story,悪いが、ここから先は、,0x80017168,1,800cb030,24,11,"Sorry, but I"
 TXT-0879,story,通信が入っています。,0x80017180,1,800caff8,24,11,We have a transmission.
 TXT-0880,story,敵部隊接近。,0x80017198,1,800caff4,16,7,Enemy unit approaching.
 TXT-0881,story,先を急ごう！,0x800171a8,1,800cb1e0,16,7,Let's hurry!
@@ -1736,9 +1737,9 @@ TXT-1659,ui,のカードを,0x8001bb44,1,800d0b84,12,5,was
 TXT-1659,ui,のカードを,0x8001bb44,1,800d0d1c,12,5,was
 TXT-1659,ui,のカードを,0x8001bb44,1,800d11a0,12,5,returned to
 TXT-1659,ui,のカードを,0x8001bb44,1,800d1944,12,5,was
-TXT-1660,ui,効果は１回のみ有効です。,0x8001bb50,1,800d0a2c,28,13,The effect works only once.
-TXT-1661,ui,攻撃力が＋２００されます。,0x8001bb6c,1,800d0a28,28,13,Attack power +200.
-TXT-1662,ui,味方ゾイドが攻撃する際,0x8001bb88,1,800d0a24,24,11,"When an allied Zoid attacks,"
+TXT-1660,ui,効果は１回のみ有効です。,0x8001bb50,1,800d0a2c,28,13,one attack.
+TXT-1661,ui,攻撃力が＋２００されます。,0x8001bb6c,1,800d0a28,28,13,+200 power for
+TXT-1662,ui,味方ゾイドが攻撃する際,0x8001bb88,1,800d0a24,24,11,One ally gets
 TXT-1663,ui,効果を使用しますか？,0x8001bba0,1,800d0a6c,24,11,Unit's effect?
 TXT-1664,ui,支援部隊の,0x8001bbb8,1,800d0a68,12,5,Use Support
 TXT-1665,ui,自爆させる味方ゾイドを,0x8001bbc4,1,800d0ad0,24,11,Self-destruct:

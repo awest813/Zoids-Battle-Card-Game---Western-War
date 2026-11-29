@@ -841,42 +841,42 @@ TXT-0839,story,P1,inplace,007578,0x80016d78,800cacec,20,9,進むかが問題だ�
 TXT-0840,story,P1,inplace,00758c,0x80016d8c,800cace8,28,13,まずは、西エウロペをどう,which way should we go,22,no,draft,table-driven; use pointer redirection
 TXT-0841,story,P1,inplace,0075a8,0x80016da8,800cace4,12,5,さてと、,"Now then,",9,no,draft,table-driven; use pointer redirection
 TXT-0842,story,P1,inplace,0075b4,0x80016db4,800cae64,32,15,『ライトニングサイクス・Ｋ』,Lightning Saix K,16,no,draft,table-driven; use pointer redirection
-TXT-0843,story,P1,inplace,0075d4,0x80016dd4,800cae14,24,11,実戦をかねてテストを,Test it in actual combat,24,no,draft,table-driven; use pointer redirection
-TXT-0844,story,P1,inplace,0075ec,0x80016dec,800cae10,28,13,グレイラストの研究施設で,At the Grey Last research facility,34,no,draft,table-driven; use pointer redirection
-TXT-0845,story,P1,inplace,007608,0x80016e08,800cadfc,28,13,受け取っておいてほしい。,Please accept it.,17,no,draft,table-driven; use pointer redirection
-TXT-0846,story,P1,inplace,007624,0x80016e24,800cadf8,28,13,新しく開発されたゾイドを、,"The newly developed Zoid,",25,no,draft,table-driven; use pointer redirection
-TXT-0847,story,P1,inplace,007640,0x80016e40,800cade0,28,13,かねて、そちらに進もう。,Let's proceed there.,20,no,draft,table-driven; use pointer redirection
-TXT-0848,story,P1,inplace,00765c,0x80016e5c,800caddc,32,15,先日、届いたゾイドのテストを,Test the Zoid that arrived the other day,40,no,draft,table-driven; use pointer redirection
+TXT-0843,story,P1,inplace,0075d4,0x80016dd4,800cae14,24,11,実戦をかねてテストを,in combat at,12,no,draft,table-driven; use pointer redirection
+TXT-0844,story,P1,inplace,0075ec,0x80016dec,800cae10,28,13,グレイラストの研究施設で,Let's test it,13,yes,draft,table-driven; use pointer redirection
+TXT-0845,story,P1,inplace,007608,0x80016e08,800cadfc,28,13,受け取っておいてほしい。,this new Zoid.,14,no,draft,table-driven; use pointer redirection
+TXT-0846,story,P1,inplace,007624,0x80016e24,800cadf8,28,13,新しく開発されたゾイドを、,I want you to take,18,no,draft,table-driven; use pointer redirection
+TXT-0847,story,P1,inplace,007640,0x80016e40,800cade0,28,13,かねて、そちらに進もう。,and test the Zoid that just arrived.,36,no,draft,table-driven; use pointer redirection
+TXT-0848,story,P1,inplace,00765c,0x80016e5c,800caddc,32,15,先日、届いたゾイドのテストを,Let's head there,16,no,draft,table-driven; use pointer redirection
 TXT-0849,story,P1,inplace,00767c,0x80016e7c,800cadc4,28,13,作戦の開始には、まだ時間が,There is still time before the operation.,41,no,draft,table-driven; use pointer redirection
 TXT-0850,story,P1,inplace,007698,0x80016e98,800cadc0,20,9,グレイラストか。,"Grey Last, huh.",15,no,draft,table-driven; use pointer redirection
-TXT-0851,story,P1,inplace,0076ac,0x80016eac,800cad94,16,7,いるそうです。,I hear there is.,16,no,draft,table-driven; use pointer redirection
-TXT-0852,story,P1,inplace,0076bc,0x80016ebc,800cad90,28,13,新しいシステムが開発されて,A new system has been developed.,32,no,draft,table-driven; use pointer redirection
-TXT-0853,story,P1,inplace,0076d8,0x80016ed8,800cad8c,24,11,そこで、戦闘用ゾイドの,"So, the combat Zoid",19,no,draft,table-driven; use pointer redirection
-TXT-0854,story,P1,inplace,0076f0,0x80016ef0,800cad78,28,13,研究施設があるそうです。,"There is a research facility, I hear.",37,no,draft,table-driven; use pointer redirection
-TXT-0855,story,P1,inplace,00770c,0x80016f0c,800cad74,32,15,よると、グレイラストに兵器の,Reports say Grey Last has weapons,33,no,draft,table-driven; use pointer redirection
-TXT-0856,story,P1,inplace,00772c,0x80016f2c,800cad70,32,15,捕らえた敵パイロットの証言に,According to the captured pilot,31,no,draft,table-driven; use pointer redirection
+TXT-0851,story,P1,inplace,0076ac,0x80016eac,800cad94,16,7,いるそうです。,for combat Zoids.,17,no,draft,table-driven; use pointer redirection
+TXT-0852,story,P1,inplace,0076bc,0x80016ebc,800cad90,28,13,新しいシステムが開発されて,a new system,12,yes,draft,table-driven; use pointer redirection
+TXT-0853,story,P1,inplace,0076d8,0x80016ed8,800cad8c,24,11,そこで、戦闘用ゾイドの,They're developing,18,no,draft,table-driven; use pointer redirection
+TXT-0854,story,P1,inplace,0076f0,0x80016ef0,800cad78,28,13,研究施設があるそうです。,at Grey Last.,13,yes,draft,table-driven; use pointer redirection
+TXT-0855,story,P1,inplace,00770c,0x80016f0c,800cad74,32,15,よると、グレイラストに兵器の,there's a weapons lab,21,no,draft,table-driven; use pointer redirection
+TXT-0856,story,P1,inplace,00772c,0x80016f2c,800cad70,32,15,捕らえた敵パイロットの証言に,The captured pilot says,23,no,draft,table-driven; use pointer redirection
 TXT-0857,story,P1,inplace,00774c,0x80016f4c,800cad5c,24,11,敵部隊、撤退しました。,The enemy unit has retreated.,29,no,draft,table-driven; use pointer redirection
-TXT-0858,story,P1,inplace,007764,0x80016f64,800caf54,28,13,新しく開発されたゾイドを,The newly developed Zoid,24,no,draft,table-driven; use pointer redirection
-TXT-0859,story,P1,inplace,007780,0x80016f80,800caf24,20,9,実戦に出せます。,can be sent into combat.,24,no,draft,table-driven; use pointer redirection
-TXT-0860,story,P1,inplace,007794,0x80016f94,800caf20,12,5,順調です。,It's going well.,16,no,draft,table-driven; use pointer redirection
-TXT-0861,story,P1,inplace,0077a0,0x80016fa0,800caef4,20,9,どうなっている？,How is it?,10,no,draft,table-driven; use pointer redirection
-TXT-0862,story,P1,inplace,0077b4,0x80016fb4,800caef0,28,13,先日、届いたゾイドの調整は,The Zoid that arrived needs adjustment,38,no,draft,table-driven; use pointer redirection
-TXT-0863,story,P1,inplace,0077d0,0x80016fd0,800caed8,32,15,南エウロペへの進行を急ごう。,Let's hurry our advance to South Europa.,40,no,draft,table-driven; use pointer redirection
-TXT-0864,story,P1,inplace,0077f0,0x80016ff0,800caed4,32,15,事は急いだ方がいいようだな。,It seems we should hurry.,25,no,draft,table-driven; use pointer redirection
-TXT-0865,story,P1,inplace,007810,0x80017010,800cb0fc,20,9,いったところか…。,That's about it...,18,no,draft,table-driven; use pointer redirection
-TXT-0866,story,P1,inplace,007824,0x80017024,800cb0f8,32,15,おたがい立場上しかたがないと,"Given our positions, it can't be helped.",40,no,draft,table-driven; use pointer redirection
-TXT-0867,story,P1,inplace,007844,0x80017044,800cb0cc,28,13,オレを倒していくんだな。,You'll have to defeat me.,25,no,draft,table-driven; use pointer redirection
-TXT-0868,story,P1,inplace,007860,0x80017060,800cb0c8,28,13,まぁ、ここを通りたかったら,"Well, if you want to pass through here",38,no,draft,table-driven; use pointer redirection
+TXT-0858,story,P1,inplace,007764,0x80016f64,800caf54,28,13,新しく開発されたゾイドを,I want you to take,18,no,draft,table-driven; use pointer redirection
+TXT-0859,story,P1,inplace,007780,0x80016f80,800caf24,20,9,実戦に出せます。,It's ready for combat.,22,no,draft,table-driven; use pointer redirection
+TXT-0860,story,P1,inplace,007794,0x80016f94,800caf20,12,5,順調です。,Right on schedule.,18,no,draft,table-driven; use pointer redirection
+TXT-0861,story,P1,inplace,0077a0,0x80016fa0,800caef4,20,9,どうなっている？,to the new Zoid coming along?,29,no,draft,table-driven; use pointer redirection
+TXT-0862,story,P1,inplace,0077b4,0x80016fb4,800caef0,28,13,先日、届いたゾイドの調整は,how are the adjustments,23,no,draft,table-driven; use pointer redirection
+TXT-0863,story,P1,inplace,0077d0,0x80016fd0,800caed8,32,15,南エウロペへの進行を急ごう。,Let's push on to South Europa.,30,no,draft,table-driven; use pointer redirection
+TXT-0864,story,P1,inplace,0077f0,0x80016ff0,800caed4,32,15,事は急いだ方がいいようだな。,We'd better hurry.,18,no,draft,table-driven; use pointer redirection
+TXT-0865,story,P1,inplace,007810,0x80017010,800cb0fc,20,9,いったところか…。,has a choice...,15,no,draft,table-driven; use pointer redirection
+TXT-0866,story,P1,inplace,007824,0x80017024,800cb0f8,32,15,おたがい立場上しかたがないと,Then neither of us,18,no,draft,table-driven; use pointer redirection
+TXT-0867,story,P1,inplace,007844,0x80017044,800cb0cc,28,13,オレを倒していくんだな。,you'll have to beat me.,23,no,draft,table-driven; use pointer redirection
+TXT-0868,story,P1,inplace,007860,0x80017060,800cb0c8,28,13,まぁ、ここを通りたかったら,"If you want to pass,",20,no,draft,table-driven; use pointer redirection
 TXT-0869,story,P1,inplace,00787c,0x8001707c,800cb0b4,28,13,通すワケにゃいかないのさ。,I can't let you through.,24,no,draft,table-driven; use pointer redirection
-TXT-0870,story,P1,inplace,007898,0x80017098,800cb0b0,28,13,世話になっているんでね。,I owe them a debt.,18,no,draft,table-driven; use pointer redirection
-TXT-0871,story,P1,inplace,0078b4,0x800170b4,800cb0ac,32,15,残念だが、こっちも共和国には,"Sorry, but I'm with the Republic.",33,no,draft,table-driven; use pointer redirection
-TXT-0872,story,P1,inplace,0078d4,0x800170d4,800cb080,24,11,通してもらえないか？,Can't you let us through?,25,no,draft,table-driven; use pointer redirection
-TXT-0873,story,P1,inplace,0078ec,0x800170ec,800cb07c,32,15,こちらも無用な戦いは好まない,We also dislike unnecessary fighting.,37,no,draft,table-driven; use pointer redirection
-TXT-0874,story,P1,inplace,00790c,0x8001710c,800cb078,32,15,見たところ、民間人のようだ。,"From the look of you, you're civilians.",39,no,draft,table-driven; use pointer redirection
-TXT-0875,story,P1,inplace,00792c,0x8001712c,800cb064,16,7,任務なのでな。,It's my duty.,13,no,draft,table-driven; use pointer redirection
-TXT-0876,story,P1,inplace,00793c,0x8001713c,800cb060,24,11,すまないが、われわれも,"Sorry, but we also",18,no,draft,table-driven; use pointer redirection
-TXT-0877,story,P1,inplace,007954,0x80017154,800cb034,20,9,通せないんでね。,can't let you through.,22,no,draft,table-driven; use pointer redirection
-TXT-0878,story,P1,inplace,007968,0x80017168,800cb030,24,11,悪いが、ここから先は、,"Sorry, but from here on,",24,no,draft,table-driven; use pointer redirection
+TXT-0870,story,P1,inplace,007898,0x80017098,800cb0b0,28,13,世話になっているんでね。,the Republic a favor.,21,no,draft,table-driven; use pointer redirection
+TXT-0871,story,P1,inplace,0078b4,0x800170b4,800cb0ac,32,15,残念だが、こっちも共和国には,Sorry. I owe,12,yes,draft,table-driven; use pointer redirection
+TXT-0872,story,P1,inplace,0078d4,0x800170d4,800cb080,24,11,通してもらえないか？,Will you let us pass?,21,no,draft,table-driven; use pointer redirection
+TXT-0873,story,P1,inplace,0078ec,0x800170ec,800cb07c,32,15,こちらも無用な戦いは好まない,We'd rather avoid a fight.,26,no,draft,table-driven; use pointer redirection
+TXT-0874,story,P1,inplace,00790c,0x8001710c,800cb078,32,15,見たところ、民間人のようだ。,You look like a civilian.,25,no,draft,table-driven; use pointer redirection
+TXT-0875,story,P1,inplace,00792c,0x8001712c,800cb064,16,7,任務なのでな。,we have our orders too.,23,no,draft,table-driven; use pointer redirection
+TXT-0876,story,P1,inplace,00793c,0x8001713c,800cb060,24,11,すまないが、われわれも,"I understand, but",17,no,draft,table-driven; use pointer redirection
+TXT-0877,story,P1,inplace,007954,0x80017154,800cb034,20,9,通せないんでね。,can't let you pass.,19,no,draft,table-driven; use pointer redirection
+TXT-0878,story,P1,inplace,007968,0x80017168,800cb030,24,11,悪いが、ここから先は、,"Sorry, but I",12,no,draft,table-driven; use pointer redirection
 TXT-0879,story,P1,inplace,007980,0x80017180,800caff8,24,11,通信が入っています。,We have a transmission.,23,no,draft,table-driven; use pointer redirection
 TXT-0880,story,P1,inplace,007998,0x80017198,800caff4,16,7,敵部隊接近。,Enemy unit approaching.,23,no,draft,table-driven; use pointer redirection
 TXT-0881,story,P1,inplace,0079a8,0x800171a8,800cb1e0,16,7,先を急ごう！,Let's hurry!,12,no,draft,table-driven; use pointer redirection
@@ -1658,9 +1658,9 @@ TXT-1656,ui,P0,inplace,00c2fc,0x8001bafc,800d08d0,20,9,移動させるゾイド�
 TXT-1657,ui,P0,inplace,00c310,0x8001bb10,800d0978,28,13,手札に戻すカスタムカードを,Return a,8,yes,draft,table-driven; use pointer redirection
 TXT-1658,ui,P0,inplace,00c32c,0x8001bb2c,800d09c0,24,11,手札に１枚戻しました。,your hand.,10,yes,draft,table-driven; use pointer redirection
 TXT-1659,ui,P0,inplace,00c344,0x8001bb44,800d09bc,12,5,のカードを,returned to,11,no,draft,table-driven; use pointer redirection
-TXT-1660,ui,P0,inplace,00c350,0x8001bb50,800d0a2c,28,13,効果は１回のみ有効です。,The effect works only once.,27,no,draft,table-driven; use pointer redirection
-TXT-1661,ui,P0,inplace,00c36c,0x8001bb6c,800d0a28,28,13,攻撃力が＋２００されます。,Attack power +200.,18,no,draft,table-driven; use pointer redirection
-TXT-1662,ui,P0,inplace,00c388,0x8001bb88,800d0a24,24,11,味方ゾイドが攻撃する際,"When an allied Zoid attacks,",28,no,draft,table-driven; use pointer redirection
+TXT-1660,ui,P0,inplace,00c350,0x8001bb50,800d0a2c,28,13,効果は１回のみ有効です。,one attack.,11,yes,draft,table-driven; use pointer redirection
+TXT-1661,ui,P0,inplace,00c36c,0x8001bb6c,800d0a28,28,13,攻撃力が＋２００されます。,+200 power for,14,no,draft,table-driven; use pointer redirection
+TXT-1662,ui,P0,inplace,00c388,0x8001bb88,800d0a24,24,11,味方ゾイドが攻撃する際,One ally gets,13,no,draft,table-driven; use pointer redirection
 TXT-1663,ui,P0,inplace,00c3a0,0x8001bba0,800d0a6c,24,11,効果を使用しますか？,Unit's effect?,14,no,draft,table-driven; use pointer redirection
 TXT-1664,ui,P0,inplace,00c3b8,0x8001bbb8,800d0a68,12,5,支援部隊の,Use Support,11,no,draft,table-driven; use pointer redirection
 TXT-1665,ui,P0,inplace,00c3c4,0x8001bbc4,800d0ad0,24,11,自爆させる味方ゾイドを,Self-destruct:,14,no,draft,table-driven; use pointer redirection

@@ -8,9 +8,6 @@ POLISH = {
     "TXT-0677": "Only the Command Wolf is a threat.",
     "TXT-0807": "Your Excellency, reinforcements are here.",
     "TXT-0849": "There is still time before the operation.",
-    "TXT-0855": "Reports say Grey Last has weapons",
-    "TXT-0856": "According to the captured pilot",
-    "TXT-0862": "The Zoid that arrived needs adjustment",
     "TXT-0903": "Now's our chance while it's being serviced.",
     "TXT-0920": "Assemble in South Europa by sea.",
     "TXT-0942": "Used well, it could be a fine weapon.",
@@ -57,6 +54,10 @@ STORY_SLOT_ENDINGS = {
     "TXT-0695": {
         0x800C9C2C: "in the desert they fled to.",
         0x800CE868: "on Mount Olympus.",
+    },
+    "TXT-0702": {
+        0x800C9E38: "to Mount Olympus.",
+        0x800CAE18: "the Grey Last lab.",
     },
     "TXT-0819": {
         0x800CAC50: "on that base.",

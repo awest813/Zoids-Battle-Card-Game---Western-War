@@ -326,6 +326,8 @@ The repair, Final Blow, Double Agent and missile prompts now ask “Repair anoth
 
 The checkpoint also exercised 31 instructions for choosing cards, allies, tiles and firing directions. Thirty fit on one page. The High-Speed Beagle instruction uses two. The script-width audit resolves the English at each pointer slot so it measures the wording used by that particular effect.
 
+During Empire Stage 2 at Midas Estuary, ending the turn with eight cards opened the discard picker. Selecting Core Booster and declining confirmation returned to the same eight cards. Confirming the discard advanced to the enemy turn. On turn three, Saber Tiger attacked a Godos at 1,100 HP. From the same combat checkpoint, declining Support Unit left the Godos at 600 HP after a hit. Accepting it left the Godos at 400 HP. On the branch that declined, the game offered the effect again on the next player turn. The English effect description fits on one page.
+
 During ordinary Republic Stage 2 play, Barricade placed an obstacle on the chosen tile and reduced the hand from seven cards to six. Discarding this Event card alone left Junk Dealer unavailable. Equipping and then removing Core Booster supplied an eligible Custom card. Junk Dealer offered Core Booster in the discard picker and returned it to the hand after confirmation.
 
 After a fresh English boot, restoring the Junk Dealer checkpoint displayed `DISCARDS` above Core Booster and the receipt “CORE BOOSTER returned to your hand.” Five related instructions each fit on one dialogue page in a battle checkpoint. They explain the seven-card hand limit, sharing damage with Guard, removing Long Cannon to use another attack, discarding Long Cannon, and discarding a single-use Custom card.
@@ -366,6 +368,10 @@ In the Empire drill, the lead Zoid moved through the highlighted tiles on turn o
 On turn three of the Empire drill, Gear equipped Missile Pod on Saber Tiger. The English receipt appeared and its weapon load rose from 0/4 to 1/4. On turn four Saber Tiger attacked the adjacent Godos at 500/1,100 HP. The Godos left the map and the Event card lesson began.
 
 The Empire base and radar-base scripts share Burgan’s recruitment scene. All 29 dialogue groups from the first base sighting through the alternate recruitment were read back from a running English game. Eight groups were also displayed at a checkpoint. Both versions of “Commander, Burgan will report to you.” fit on one page. The Pilot lesson explains when to play the card, the one-pilot limit per Zoid, and the one-copy limit for each named pilot in a deck.
+
+The Grey Last route and its alternate branch were checked in retail order at a battle checkpoint. The captured pilot reports a weapons lab developing a new combat Zoid system. The order to test Lightning Saix K names Grey Last, while the earlier order sharing its Japanese ending still names Mount Olympus. Both branches award Lightning Saix K. The civilian blocking the road explains his debt to the Republic.
+
+Twelve campaign passages contain a translated Japanese fragment represented by a space because the preceding English text already supplies its meaning. Each passage was displayed at a checkpoint. In the Grey Last briefing, confirming the last visible sentence now opens the order to test the new Zoid without an intervening blank page.
 
 Both factions' deployment lessons now show three pages. The first explains that each Zoid has a point cost, the second asks the player to add the costs, and the third says deployment is unavailable above the stage limit. The retail counterattack lesson shares a Japanese sentence ending with this lesson. Check both factions at a checkpoint to verify that only the counterattack lesson mentions enemy range.
 

@@ -209,6 +209,13 @@ void paginate_battle_text(uint8_t* ram, CPUState* cpu, uint32_t target) {
               (source >= kPtrScratchBase && source < kPtrScratchLimit)))
             return;
         if (!read_battle_line(ram, source, lines[i])) return;
+        // Some translated sentence endings are a single space because their
+        // meaning is already in the preceding English fragment.
+        if (count > 1 && source >= kPtrScratchBase && source < kPtrScratchLimit &&
+            lines[i].size() == 1 && lines[i][0] == 0x8140u) {
+            lines[i].clear();
+            needs_rewrite = true;
+        }
         expand_dialogue_values(ram, lines[i], needs_rewrite);
         needs_rewrite |= lines[i].size() > kBattleLineCells ||
                          (final_wait && i == 2 && lines[i].size() == kBattleLineCells);
@@ -216,8 +223,12 @@ void paginate_battle_text(uint8_t* ram, CPUState* cpu, uint32_t target) {
     if (!needs_rewrite) return;
 
     std::vector<BattleLine> wrapped;
-    for (uint32_t i = 0; i < count; ++i)
-        wrap_battle_line(lines[i], wrapped, i + 1 == count && !final_wait);
+    uint32_t line_count = count;
+    while (line_count && lines[line_count - 1].empty()) --line_count;
+    if (!line_count) return;
+    for (uint32_t i = 0; i < line_count; ++i) {
+        if (!lines[i].empty()) wrap_battle_line(lines[i], wrapped, i + 1 == line_count && !final_wait);
+    }
     constexpr uint32_t stride = 32;
     const size_t pages = (wrapped.size() + 2) / 3;
     const size_t waits = pages - (final_wait ? 0 : 1);

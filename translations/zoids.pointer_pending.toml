@@ -9488,11 +9488,24 @@ src_jp = "しよう。"
 src_addr = 0x80016068
 record_addr = 0x80016068
 ptr_addr = 0x800c9e38
-ptr_addrs = ["0x800c9e38", "0x800cae18"]
+ptr_addrs = ["0x800c9e38"]
 term = "nul"
 pad = "none"
 orig_w = 4
 en = "to Mount Olympus."
+note = "story inplace max=5"
+
+[[entry]]
+src_hex = "82b582e682a48142"
+src_jp = "しよう。"
+src_addr = 0x80016068
+record_addr = 0x80016068
+ptr_addr = 0x800cae18
+ptr_addrs = ["0x800cae18"]
+term = "nul"
+pad = "none"
+orig_w = 4
+en = "the Grey Last lab."
 note = "story inplace max=5"
 
 [[entry]]
@@ -11390,7 +11403,7 @@ ptr_addrs = ["0x800cae14"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Test it in actual combat"
+en = "in combat at"
 note = "story inplace max=11"
 
 [[entry]]
@@ -11403,7 +11416,7 @@ ptr_addrs = ["0x800cae10"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "At the Grey Last research facility"
+en = "Let's test it"
 note = "story inplace max=13"
 
 [[entry]]
@@ -11416,7 +11429,7 @@ ptr_addrs = ["0x800cadfc", "0x800caf58"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Please accept it."
+en = "this new Zoid."
 note = "story inplace max=13"
 
 [[entry]]
@@ -11429,7 +11442,7 @@ ptr_addrs = ["0x800cadf8"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "The newly developed Zoid,"
+en = "I want you to take"
 note = "story inplace max=13"
 
 [[entry]]
@@ -11442,7 +11455,7 @@ ptr_addrs = ["0x800cade0"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Let's proceed there."
+en = "and test the Zoid that just arrived."
 note = "story inplace max=13"
 
 [[entry]]
@@ -11455,7 +11468,7 @@ ptr_addrs = ["0x800caddc"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Test the Zoid that arrived the other day"
+en = "Let's head there"
 note = "story inplace max=15"
 
 [[entry]]
@@ -11494,7 +11507,7 @@ ptr_addrs = ["0x800cad94"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "I hear there is."
+en = "for combat Zoids."
 note = "story inplace max=7"
 
 [[entry]]
@@ -11507,7 +11520,7 @@ ptr_addrs = ["0x800cad90"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "A new system has been developed."
+en = "a new system"
 note = "story inplace max=13"
 
 [[entry]]
@@ -11520,7 +11533,7 @@ ptr_addrs = ["0x800cad8c"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "So, the combat Zoid"
+en = "They're developing"
 note = "story inplace max=11"
 
 [[entry]]
@@ -11533,7 +11546,7 @@ ptr_addrs = ["0x800cad78"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "There is a research facility, I hear."
+en = "at Grey Last."
 note = "story inplace max=13"
 
 [[entry]]
@@ -11546,7 +11559,7 @@ ptr_addrs = ["0x800cad74"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Reports say Grey Last has weapons"
+en = "there's a weapons lab"
 note = "story inplace max=15"
 
 [[entry]]
@@ -11559,7 +11572,7 @@ ptr_addrs = ["0x800cad70"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "According to the captured pilot"
+en = "The captured pilot says"
 note = "story inplace max=15"
 
 [[entry]]
@@ -11585,7 +11598,7 @@ ptr_addrs = ["0x800caf54"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "The newly developed Zoid"
+en = "I want you to take"
 note = "story inplace max=13"
 
 [[entry]]
@@ -11598,7 +11611,7 @@ ptr_addrs = ["0x800caf24"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "can be sent into combat."
+en = "It's ready for combat."
 note = "story inplace max=9"
 
 [[entry]]
@@ -11611,7 +11624,7 @@ ptr_addrs = ["0x800caf20"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "It's going well."
+en = "Right on schedule."
 note = "story inplace max=5"
 
 [[entry]]
@@ -11624,7 +11637,7 @@ ptr_addrs = ["0x800caef4"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "How is it?"
+en = "to the new Zoid coming along?"
 note = "story inplace max=9"
 
 [[entry]]
@@ -11637,7 +11650,7 @@ ptr_addrs = ["0x800caef0"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "The Zoid that arrived needs adjustment"
+en = "how are the adjustments"
 note = "story inplace max=13"
 
 [[entry]]
@@ -11650,7 +11663,7 @@ ptr_addrs = ["0x800caed8"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Let's hurry our advance to South Europa."
+en = "Let's push on to South Europa."
 note = "story inplace max=15"
 
 [[entry]]
@@ -11663,7 +11676,7 @@ ptr_addrs = ["0x800caed4"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "It seems we should hurry."
+en = "We'd better hurry."
 note = "story inplace max=15"
 
 [[entry]]
@@ -11676,7 +11689,7 @@ ptr_addrs = ["0x800cb0fc"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "That's about it..."
+en = "has a choice..."
 note = "story inplace max=9"
 
 [[entry]]
@@ -11689,7 +11702,7 @@ ptr_addrs = ["0x800cb0f8"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Given our positions, it can't be helped."
+en = "Then neither of us"
 note = "story inplace max=15"
 
 [[entry]]
@@ -11702,7 +11715,7 @@ ptr_addrs = ["0x800cb0cc"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "You'll have to defeat me."
+en = "you'll have to beat me."
 note = "story inplace max=13"
 
 [[entry]]
@@ -11715,7 +11728,7 @@ ptr_addrs = ["0x800cb0c8"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Well, if you want to pass through here"
+en = "If you want to pass,"
 note = "story inplace max=13"
 
 [[entry]]
@@ -11741,7 +11754,7 @@ ptr_addrs = ["0x800cb0b0"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "I owe them a debt."
+en = "the Republic a favor."
 note = "story inplace max=13"
 
 [[entry]]
@@ -11754,7 +11767,7 @@ ptr_addrs = ["0x800cb0ac"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Sorry, but I'm with the Republic."
+en = "Sorry. I owe"
 note = "story inplace max=15"
 
 [[entry]]
@@ -11767,7 +11780,7 @@ ptr_addrs = ["0x800cb080"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Can't you let us through?"
+en = "Will you let us pass?"
 note = "story inplace max=11"
 
 [[entry]]
@@ -11780,7 +11793,7 @@ ptr_addrs = ["0x800cb07c"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "We also dislike unnecessary fighting."
+en = "We'd rather avoid a fight."
 note = "story inplace max=15"
 
 [[entry]]
@@ -11793,7 +11806,7 @@ ptr_addrs = ["0x800cb078"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "From the look of you, you're civilians."
+en = "You look like a civilian."
 note = "story inplace max=15"
 
 [[entry]]
@@ -11806,7 +11819,7 @@ ptr_addrs = ["0x800cb064"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "It's my duty."
+en = "we have our orders too."
 note = "story inplace max=7"
 
 [[entry]]
@@ -11819,7 +11832,7 @@ ptr_addrs = ["0x800cb060"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Sorry, but we also"
+en = "I understand, but"
 note = "story inplace max=11"
 
 [[entry]]
@@ -11832,7 +11845,7 @@ ptr_addrs = ["0x800cb034"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "can't let you through."
+en = "can't let you pass."
 note = "story inplace max=9"
 
 [[entry]]
@@ -11845,7 +11858,7 @@ ptr_addrs = ["0x800cb030"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Sorry, but from here on,"
+en = "Sorry, but I"
 note = "story inplace max=11"
 
 [[entry]]
@@ -22570,7 +22583,7 @@ ptr_addrs = ["0x800d0a2c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "The effect works only once."
+en = "one attack."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22583,7 +22596,7 @@ ptr_addrs = ["0x800d0a28"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Attack power +200."
+en = "+200 power for"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22596,7 +22609,7 @@ ptr_addrs = ["0x800d0a24"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "When an allied Zoid attacks,"
+en = "One ally gets"
 note = "ui inplace max=11"
 
 [[entry]]
