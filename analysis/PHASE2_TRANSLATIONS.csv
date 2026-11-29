@@ -1734,7 +1734,7 @@ TXT-1732,ui,P0,inplace,00ca48,0x8001c248,800d1aec,28,13,攻撃や反撃が行え
 TXT-1733,ui,P0,inplace,00ca64,0x8001c264,800d1ae8,16,7,次ターンまで、,"until next turn,",16,no,draft,table-driven; use pointer redirection
 TXT-1734,ui,P0,inplace,00ca74,0x8001c274,800d1ae4,24,11,ゾイドはマヒしました。,the Zoid is paralyzed.,22,no,draft,table-driven; use pointer redirection
 TXT-1735,ui,P0,inplace,00ca8c,0x8001c28c,800d1b54,16,7,破壊しました。,destroyed.,10,no,draft,table-driven; use pointer redirection
-TXT-1736,ui,P0,inplace,00ca9c,0x8001c29c,800d1bbc,24,11,トラッシュしました。,trashed.,8,yes,draft,table-driven; use pointer redirection
+TXT-1736,ui,P0,inplace,00ca9c,0x8001c29c,800d1bbc,24,11,トラッシュしました。,was discarded.,14,no,draft,table-driven; use pointer redirection
 TXT-1737,ui,P0,inplace,00cab4,0x8001c2b4,800d1c24,24,11,平地へと変えました。,changed to plain.,17,no,draft,table-driven; use pointer redirection
 TXT-1738,ui,P0,inplace,00cacc,0x8001c2cc,800d1c20,16,7,γマス分の森を,γ forest tiles,14,no,draft,table-driven; use pointer redirection
 TXT-1739,ui,P0,inplace,00cadc,0x8001c2dc,800d1c88,16,7,γマス分の水を,γ water tiles,13,no,draft,table-driven; use pointer redirection
@@ -1765,19 +1765,19 @@ TXT-1763,ui,P0,inplace,00cd38,0x8001c538,800d20c4,28,13,敵山札のカードを
 TXT-1764,ui,P0,inplace,00cd54,0x8001c554,800d2104,28,13,敵の山札を並び替えました。,Reordered the enemy deck.,25,no,draft,table-driven; use pointer redirection
 TXT-1765,ui,P0,inplace,00cd70,0x8001c570,800d2144,28,13,山札の中からカードを２枚,two cards from the deck,23,no,draft,table-driven; use pointer redirection
 TXT-1766,ui,P0,inplace,00cd8c,0x8001c58c,800d2184,32,15,カードを２枚手に入れました。,Obtained 2 cards.,17,no,draft,table-driven; use pointer redirection
-TXT-1767,ui,P0,inplace,00cdac,0x8001c5ac,800d21c8,16,7,分散できます。,can be distributed.,19,no,draft,table-driven; use pointer redirection
-TXT-1768,ui,P0,inplace,00cdbc,0x8001c5bc,800d21c4,28,13,味方ゾイドの「ガード」で,"with an allied Zoid's Guard,",28,no,draft,table-driven; use pointer redirection
-TXT-1769,ui,P0,inplace,00cdd8,0x8001c5d8,800d21c0,24,11,敵から受けるダメージを,damage from the enemy,21,no,draft,table-driven; use pointer redirection
+TXT-1767,ui,P0,inplace,00cdac,0x8001c5ac,800d21c8,16,7,分散できます。,with Guard.,11,no,draft,table-driven; use pointer redirection
+TXT-1768,ui,P0,inplace,00cdbc,0x8001c5bc,800d21c4,28,13,味方ゾイドの「ガード」で,share damage,12,yes,draft,table-driven; use pointer redirection
+TXT-1769,ui,P0,inplace,00cdd8,0x8001c5d8,800d21c0,24,11,敵から受けるダメージを,An ally can,11,yes,draft,table-driven; use pointer redirection
 TXT-1770,ui,P0,inplace,00cdf0,0x8001c5f0,800d2204,24,11,ガードさせるゾイドを,Choose a Zoid,13,no,draft,table-driven; use pointer redirection
-TXT-1771,ui,P0,inplace,00ce08,0x8001c608,800d224c,20,9,必要があります。,is required.,12,no,draft,table-driven; use pointer redirection
-TXT-1772,ui,P0,inplace,00ce1c,0x8001c61c,800d2248,28,13,ロングキャノンを取り外す,remove Long Cannon,18,no,draft,table-driven; use pointer redirection
-TXT-1773,ui,P0,inplace,00ce38,0x8001c638,800d2244,28,13,他の攻撃を使用する場合は,"to use another attack,",22,no,draft,table-driven; use pointer redirection
+TXT-1771,ui,P0,inplace,00ce08,0x8001c608,800d224c,20,9,必要があります。,Long Cannon.,12,no,draft,table-driven; use pointer redirection
+TXT-1772,ui,P0,inplace,00ce1c,0x8001c61c,800d2248,28,13,ロングキャノンを取り外す,"attack, remove",14,no,draft,table-driven; use pointer redirection
+TXT-1773,ui,P0,inplace,00ce38,0x8001c638,800d2244,28,13,他の攻撃を使用する場合は,To use another,14,no,draft,table-driven; use pointer redirection
 TXT-1774,ui,P0,inplace,00ce54,0x8001c654,800d2288,24,11,『ロングキャノン』を,Long Cannon,11,yes,draft,table-driven; use pointer redirection
-TXT-1775,ui,P0,inplace,00ce6c,0x8001c66c,800d22cc,32,15,使用後にトラッシュされます。,is trashed after use.,21,no,draft,table-driven; use pointer redirection
-TXT-1776,ui,P0,inplace,00ce8c,0x8001c68c,800d22c8,28,13,このカスタムは決定すると,"once this Custom is confirmed,",30,no,draft,table-driven; use pointer redirection
-TXT-1777,ui,P0,inplace,00cea8,0x8001c6a8,800d2350,28,13,７枚に調整してください。,adjust to 7 cards.,18,no,draft,table-driven; use pointer redirection
-TXT-1778,ui,P0,inplace,00cec4,0x8001c6c4,800d234c,32,15,トラッシュするカードを選択し,select cards to trash,21,no,draft,table-driven; use pointer redirection
-TXT-1779,ui,P0,inplace,00cee4,0x8001c6e4,800d2348,28,13,手札が８枚以上あります。,You have 8 or more cards.,25,no,draft,table-driven; use pointer redirection
+TXT-1775,ui,P0,inplace,00ce6c,0x8001c66c,800d22cc,32,15,使用後にトラッシュされます。,this Custom is discarded.,25,no,draft,table-driven; use pointer redirection
+TXT-1776,ui,P0,inplace,00ce8c,0x8001c68c,800d22c8,28,13,このカスタムは決定すると,"Once used,",10,yes,draft,table-driven; use pointer redirection
+TXT-1777,ui,P0,inplace,00cea8,0x8001c6a8,800d2350,28,13,７枚に調整してください。,to 7 cards.,11,yes,draft,table-driven; use pointer redirection
+TXT-1778,ui,P0,inplace,00cec4,0x8001c6c4,800d234c,32,15,トラッシュするカードを選択し,Discard down,12,yes,draft,table-driven; use pointer redirection
+TXT-1779,ui,P0,inplace,00cee4,0x8001c6e4,800d2348,28,13,手札が８枚以上あります。,Hand: 8+ cards,14,no,draft,table-driven; use pointer redirection
 TXT-1780,ui,P0,inplace,00cf00,0x8001c700,800d2394,28,13,味方への攻撃を開始します。,Attack on allies begins.,24,no,draft,table-driven; use pointer redirection
 TXT-1781,ui,P0,inplace,00cf1c,0x8001c71c,800d2390,28,13,突如、暴走を始めました！,"Suddenly, it went berserk!",26,no,draft,table-driven; use pointer redirection
 TXT-1782,ui,P0,inplace,00cf38,0x8001c738,800d238c,24,11,『デススティンガー』が,Death Stinger,13,no,draft,table-driven; use pointer redirection

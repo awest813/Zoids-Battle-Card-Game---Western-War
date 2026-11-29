@@ -1,0 +1,22 @@
+format_version = 5
+id = "zoids.localization.battle-labels"
+version = "1.0.0"
+name = "English battle labels"
+description = "Use the discard terminology from the English card rules in the battle picker."
+resolver = "declarative"
+save_compatibility = "shared"
+
+[[target]]
+game_id = "SLPS-03255"
+
+[[feature]]
+id = "battle-labels"
+name = "English battle labels"
+default_enabled = false
+
+[[patch]]
+feature = "battle-labels"
+target = "main_exe"
+address = 0x800209c0
+expected = "54 52 41 53 48 20 43 41 52 44 00"
+replace = "44 49 53 43 41 52 44 53 00 00 00"

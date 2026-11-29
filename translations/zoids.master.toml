@@ -23399,7 +23399,7 @@ ptr_addrs = ["0x800d1bbc", "0x800d228c", "0x800d230c"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "trashed."
+en = "was discarded."
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23802,7 +23802,7 @@ ptr_addrs = ["0x800d21c8"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "can be distributed."
+en = "with Guard."
 note = "ui inplace max=7"
 
 [[entry]]
@@ -23815,7 +23815,7 @@ ptr_addrs = ["0x800d21c4"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "with an allied Zoid's Guard,"
+en = "share damage"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23828,7 +23828,7 @@ ptr_addrs = ["0x800d21c0"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "damage from the enemy"
+en = "An ally can"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23854,7 +23854,7 @@ ptr_addrs = ["0x800d224c"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "is required."
+en = "Long Cannon."
 note = "ui inplace max=9"
 
 [[entry]]
@@ -23867,7 +23867,7 @@ ptr_addrs = ["0x800d2248"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "remove Long Cannon"
+en = "attack, remove"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23880,7 +23880,7 @@ ptr_addrs = ["0x800d2244"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "to use another attack,"
+en = "To use another"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23906,7 +23906,7 @@ ptr_addrs = ["0x800d22cc"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "is trashed after use."
+en = "this Custom is discarded."
 note = "ui inplace max=15"
 
 [[entry]]
@@ -23919,7 +23919,7 @@ ptr_addrs = ["0x800d22c8"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "once this Custom is confirmed,"
+en = "Once used,"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23932,7 +23932,7 @@ ptr_addrs = ["0x800d2350"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "adjust to 7 cards."
+en = "to 7 cards."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23945,7 +23945,7 @@ ptr_addrs = ["0x800d234c"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "select cards to trash"
+en = "Discard down"
 note = "ui inplace max=15"
 
 [[entry]]
@@ -23958,7 +23958,7 @@ ptr_addrs = ["0x800d2348"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "You have 8 or more cards."
+en = "Hand: 8+ cards"
 note = "ui inplace max=13"
 
 [[entry]]

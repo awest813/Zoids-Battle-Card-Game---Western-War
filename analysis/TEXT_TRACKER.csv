@@ -1734,7 +1734,7 @@ TXT-1732,00ca48,8001c248,25,12,ui,inplace,1,800d1aec,28,13,27,P0,translated,攻�
 TXT-1733,00ca64,8001c264,15,7,ui,inplace,1,800d1ae8,16,7,15,P0,translated,次ターンまで、,"until next turn,",1 pointer(s); pointer redirection
 TXT-1734,00ca74,8001c274,23,11,ui,inplace,1,800d1ae4,24,11,23,P0,translated,ゾイドはマヒしました。,the Zoid is paralyzed.,1 pointer(s); pointer redirection
 TXT-1735,00ca8c,8001c28c,15,7,ui,inplace,1,800d1b54,16,7,15,P0,translated,破壊しました。,destroyed.,1 pointer(s); pointer redirection
-TXT-1736,00ca9c,8001c29c,21,10,ui,inplace,3,800d1bbc,24,11,23,P0,translated,トラッシュしました。,trashed.,3 pointer(s); pointer redirection
+TXT-1736,00ca9c,8001c29c,21,10,ui,inplace,3,800d1bbc,24,11,23,P0,translated,トラッシュしました。,was discarded.,3 pointer(s); pointer redirection
 TXT-1737,00cab4,8001c2b4,21,10,ui,inplace,2,800d1c24,24,11,23,P0,translated,平地へと変えました。,changed to plain.,2 pointer(s); pointer redirection
 TXT-1738,00cacc,8001c2cc,15,7,ui,inplace,1,800d1c20,16,7,15,P0,translated,γマス分の森を,γ forest tiles,1 pointer(s); pointer redirection
 TXT-1739,00cadc,8001c2dc,15,7,ui,inplace,1,800d1c88,16,7,15,P0,translated,γマス分の水を,γ water tiles,1 pointer(s); pointer redirection
@@ -1765,19 +1765,19 @@ TXT-1763,00cd38,8001c538,27,13,ui,inplace,1,800d20c4,28,13,27,P0,translated,敵�
 TXT-1764,00cd54,8001c554,27,13,ui,inplace,1,800d2104,28,13,27,P0,translated,敵の山札を並び替えました。,Reordered the enemy deck.,1 pointer(s); pointer redirection
 TXT-1765,00cd70,8001c570,25,12,ui,inplace,1,800d2144,28,13,27,P0,translated,山札の中からカードを２枚,two cards from the deck,1 pointer(s); pointer redirection
 TXT-1766,00cd8c,8001c58c,29,14,ui,inplace,1,800d2184,32,15,31,P0,translated,カードを２枚手に入れました。,Obtained 2 cards.,1 pointer(s); pointer redirection
-TXT-1767,00cdac,8001c5ac,15,7,ui,inplace,1,800d21c8,16,7,15,P0,translated,分散できます。,can be distributed.,1 pointer(s); pointer redirection
-TXT-1768,00cdbc,8001c5bc,25,12,ui,inplace,1,800d21c4,28,13,27,P0,translated,味方ゾイドの「ガード」で,"with an allied Zoid's Guard,",1 pointer(s); pointer redirection
-TXT-1769,00cdd8,8001c5d8,23,11,ui,inplace,1,800d21c0,24,11,23,P0,translated,敵から受けるダメージを,damage from the enemy,1 pointer(s); pointer redirection
+TXT-1767,00cdac,8001c5ac,15,7,ui,inplace,1,800d21c8,16,7,15,P0,translated,分散できます。,with Guard.,1 pointer(s); pointer redirection
+TXT-1768,00cdbc,8001c5bc,25,12,ui,inplace,1,800d21c4,28,13,27,P0,translated,味方ゾイドの「ガード」で,share damage,1 pointer(s); pointer redirection
+TXT-1769,00cdd8,8001c5d8,23,11,ui,inplace,1,800d21c0,24,11,23,P0,translated,敵から受けるダメージを,An ally can,1 pointer(s); pointer redirection
 TXT-1770,00cdf0,8001c5f0,21,10,ui,inplace,1,800d2204,24,11,23,P0,translated,ガードさせるゾイドを,Choose a Zoid,1 pointer(s); pointer redirection
-TXT-1771,00ce08,8001c608,17,8,ui,inplace,1,800d224c,20,9,19,P0,translated,必要があります。,is required.,1 pointer(s); pointer redirection
-TXT-1772,00ce1c,8001c61c,25,12,ui,inplace,1,800d2248,28,13,27,P0,translated,ロングキャノンを取り外す,remove Long Cannon,1 pointer(s); pointer redirection
-TXT-1773,00ce38,8001c638,25,12,ui,inplace,1,800d2244,28,13,27,P0,translated,他の攻撃を使用する場合は,"to use another attack,",1 pointer(s); pointer redirection
+TXT-1771,00ce08,8001c608,17,8,ui,inplace,1,800d224c,20,9,19,P0,translated,必要があります。,Long Cannon.,1 pointer(s); pointer redirection
+TXT-1772,00ce1c,8001c61c,25,12,ui,inplace,1,800d2248,28,13,27,P0,translated,ロングキャノンを取り外す,"attack, remove",1 pointer(s); pointer redirection
+TXT-1773,00ce38,8001c638,25,12,ui,inplace,1,800d2244,28,13,27,P0,translated,他の攻撃を使用する場合は,To use another,1 pointer(s); pointer redirection
 TXT-1774,00ce54,8001c654,21,10,ui,inplace,1,800d2288,24,11,23,P0,translated,『ロングキャノン』を,Long Cannon,1 pointer(s); pointer redirection
-TXT-1775,00ce6c,8001c66c,29,14,ui,inplace,1,800d22cc,32,15,31,P0,translated,使用後にトラッシュされます。,is trashed after use.,1 pointer(s); pointer redirection
-TXT-1776,00ce8c,8001c68c,25,12,ui,inplace,1,800d22c8,28,13,27,P0,translated,このカスタムは決定すると,"once this Custom is confirmed,",1 pointer(s); pointer redirection
-TXT-1777,00cea8,8001c6a8,25,12,ui,inplace,1,800d2350,28,13,27,P0,translated,７枚に調整してください。,adjust to 7 cards.,1 pointer(s); pointer redirection
-TXT-1778,00cec4,8001c6c4,29,14,ui,inplace,1,800d234c,32,15,31,P0,translated,トラッシュするカードを選択し,select cards to trash,1 pointer(s); pointer redirection
-TXT-1779,00cee4,8001c6e4,25,12,ui,inplace,1,800d2348,28,13,27,P0,translated,手札が８枚以上あります。,You have 8 or more cards.,1 pointer(s); pointer redirection
+TXT-1775,00ce6c,8001c66c,29,14,ui,inplace,1,800d22cc,32,15,31,P0,translated,使用後にトラッシュされます。,this Custom is discarded.,1 pointer(s); pointer redirection
+TXT-1776,00ce8c,8001c68c,25,12,ui,inplace,1,800d22c8,28,13,27,P0,translated,このカスタムは決定すると,"Once used,",1 pointer(s); pointer redirection
+TXT-1777,00cea8,8001c6a8,25,12,ui,inplace,1,800d2350,28,13,27,P0,translated,７枚に調整してください。,to 7 cards.,1 pointer(s); pointer redirection
+TXT-1778,00cec4,8001c6c4,29,14,ui,inplace,1,800d234c,32,15,31,P0,translated,トラッシュするカードを選択し,Discard down,1 pointer(s); pointer redirection
+TXT-1779,00cee4,8001c6e4,25,12,ui,inplace,1,800d2348,28,13,27,P0,translated,手札が８枚以上あります。,Hand: 8+ cards,1 pointer(s); pointer redirection
 TXT-1780,00cf00,8001c700,27,13,ui,inplace,1,800d2394,28,13,27,P0,translated,味方への攻撃を開始します。,Attack on allies begins.,1 pointer(s); pointer redirection
 TXT-1781,00cf1c,8001c71c,25,12,ui,inplace,1,800d2390,28,13,27,P0,translated,突如、暴走を始めました！,"Suddenly, it went berserk!",1 pointer(s); pointer redirection
 TXT-1782,00cf38,8001c738,23,11,ui,inplace,1,800d238c,24,11,23,P0,translated,『デススティンガー』が,Death Stinger,1 pointer(s); pointer redirection

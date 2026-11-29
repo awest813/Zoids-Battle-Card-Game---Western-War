@@ -1796,7 +1796,7 @@ TXT-1732,ui,攻撃や反撃が行えません。,0x8001c248,1,800d1aec,28,13,can
 TXT-1733,ui,次ターンまで、,0x8001c264,1,800d1ae8,16,7,"until next turn,"
 TXT-1734,ui,ゾイドはマヒしました。,0x8001c274,1,800d1ae4,24,11,the Zoid is paralyzed.
 TXT-1735,ui,破壊しました。,0x8001c28c,1,800d1b54,16,7,destroyed.
-TXT-1736,ui,トラッシュしました。,0x8001c29c,3,800d1bbc;800d228c;800d230c,24,11,trashed.
+TXT-1736,ui,トラッシュしました。,0x8001c29c,3,800d1bbc;800d228c;800d230c,24,11,was discarded.
 TXT-1737,ui,平地へと変えました。,0x8001c2b4,2,800d1c24;800d1c8c,24,11,changed to plain.
 TXT-1738,ui,γマス分の森を,0x8001c2cc,1,800d1c20,16,7,γ forest tiles
 TXT-1739,ui,γマス分の水を,0x8001c2dc,1,800d1c88,16,7,γ water tiles
@@ -1827,19 +1827,19 @@ TXT-1763,ui,敵山札のカードを上から３枚,0x8001c538,1,800d20c4,28,13,
 TXT-1764,ui,敵の山札を並び替えました。,0x8001c554,1,800d2104,28,13,Reordered the enemy deck.
 TXT-1765,ui,山札の中からカードを２枚,0x8001c570,1,800d2144,28,13,two cards from the deck
 TXT-1766,ui,カードを２枚手に入れました。,0x8001c58c,1,800d2184,32,15,Obtained 2 cards.
-TXT-1767,ui,分散できます。,0x8001c5ac,1,800d21c8,16,7,can be distributed.
-TXT-1768,ui,味方ゾイドの「ガード」で,0x8001c5bc,1,800d21c4,28,13,"with an allied Zoid's Guard,"
-TXT-1769,ui,敵から受けるダメージを,0x8001c5d8,1,800d21c0,24,11,damage from the enemy
+TXT-1767,ui,分散できます。,0x8001c5ac,1,800d21c8,16,7,with Guard.
+TXT-1768,ui,味方ゾイドの「ガード」で,0x8001c5bc,1,800d21c4,28,13,share damage
+TXT-1769,ui,敵から受けるダメージを,0x8001c5d8,1,800d21c0,24,11,An ally can
 TXT-1770,ui,ガードさせるゾイドを,0x8001c5f0,1,800d2204,24,11,Choose a Zoid
-TXT-1771,ui,必要があります。,0x8001c608,1,800d224c,20,9,is required.
-TXT-1772,ui,ロングキャノンを取り外す,0x8001c61c,1,800d2248,28,13,remove Long Cannon
-TXT-1773,ui,他の攻撃を使用する場合は,0x8001c638,1,800d2244,28,13,"to use another attack,"
+TXT-1771,ui,必要があります。,0x8001c608,1,800d224c,20,9,Long Cannon.
+TXT-1772,ui,ロングキャノンを取り外す,0x8001c61c,1,800d2248,28,13,"attack, remove"
+TXT-1773,ui,他の攻撃を使用する場合は,0x8001c638,1,800d2244,28,13,To use another
 TXT-1774,ui,『ロングキャノン』を,0x8001c654,1,800d2288,24,11,Long Cannon
-TXT-1775,ui,使用後にトラッシュされます。,0x8001c66c,1,800d22cc,32,15,is trashed after use.
-TXT-1776,ui,このカスタムは決定すると,0x8001c68c,1,800d22c8,28,13,"once this Custom is confirmed,"
-TXT-1777,ui,７枚に調整してください。,0x8001c6a8,1,800d2350,28,13,adjust to 7 cards.
-TXT-1778,ui,トラッシュするカードを選択し,0x8001c6c4,1,800d234c,32,15,select cards to trash
-TXT-1779,ui,手札が８枚以上あります。,0x8001c6e4,1,800d2348,28,13,You have 8 or more cards.
+TXT-1775,ui,使用後にトラッシュされます。,0x8001c66c,1,800d22cc,32,15,this Custom is discarded.
+TXT-1776,ui,このカスタムは決定すると,0x8001c68c,1,800d22c8,28,13,"Once used,"
+TXT-1777,ui,７枚に調整してください。,0x8001c6a8,1,800d2350,28,13,to 7 cards.
+TXT-1778,ui,トラッシュするカードを選択し,0x8001c6c4,1,800d234c,32,15,Discard down
+TXT-1779,ui,手札が８枚以上あります。,0x8001c6e4,1,800d2348,28,13,Hand: 8+ cards
 TXT-1780,ui,味方への攻撃を開始します。,0x8001c700,1,800d2394,28,13,Attack on allies begins.
 TXT-1781,ui,突如、暴走を始めました！,0x8001c71c,1,800d2390,28,13,"Suddenly, it went berserk!"
 TXT-1782,ui,『デススティンガー』が,0x8001c738,1,800d238c,24,11,Death Stinger

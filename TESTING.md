@@ -316,6 +316,8 @@ The checkpoint also exercised 31 instructions for choosing cards, allies, tiles 
 
 During ordinary Republic Stage 2 play, Barricade placed an obstacle on the chosen tile and reduced the hand from seven cards to six. Discarding this Event card alone left Junk Dealer unavailable. Equipping and then removing Core Booster supplied an eligible Custom card. Junk Dealer offered Core Booster in the discard picker and returned it to the hand after confirmation.
 
+After a fresh English boot, restoring the Junk Dealer checkpoint displayed `DISCARDS` above Core Booster and the receipt “CORE BOOSTER returned to your hand.” Five related instructions each fit on one dialogue page in a battle checkpoint. They explain the seven-card hand limit, sharing damage with Guard, removing Long Cannon to use another attack, discarding Long Cannon, and discarding a single-use Custom card.
+
 ### Supply purchases and rewards
 
 At Republic Stage 2, a Starter Pack cost the full 2,000-point balance. The English picker and receipt both displayed `Starter Pack`. A second purchase at zero points displayed Moonbay's insufficient-points message. Cross leaves the reward grid. At Operations Base, choose Save, move the overwrite selection from No to Yes, and confirm.

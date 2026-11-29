@@ -78,6 +78,7 @@ $latinFirst = $english
 $installed = Join-Path $mods "installed"
 New-Item -ItemType Directory -Force -Path $installed | Out-Null
 Copy-Item -LiteralPath (Join-Path $workspace "mods\zoids.localization.latin-keypad") -Destination $installed -Recurse -Force
+Copy-Item -LiteralPath (Join-Path $workspace "mods\zoids.localization.battle-labels") -Destination $installed -Recurse -Force
 $packPath = $pack.Replace('\', '/').Replace('"', '\"')
 $modState = @"
 format_version = 2
@@ -112,6 +113,15 @@ version = "1.0.0"
 package_id = "zoids.localization.latin-keypad"
 id = "latin-first"
 enabled = $("$latinFirst".ToLowerInvariant())
+
+[[package]]
+id = "zoids.localization.battle-labels"
+version = "1.0.0"
+
+[[feature]]
+package_id = "zoids.localization.battle-labels"
+id = "battle-labels"
+enabled = $("$english".ToLowerInvariant())
 "@
 [IO.File]::WriteAllText((Join-Path $mods "state.toml"), $modState)
 

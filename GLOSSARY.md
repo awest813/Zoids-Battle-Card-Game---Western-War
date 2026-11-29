@@ -20,7 +20,7 @@ This is the starting glossary for the English translation. It is intentionally c
 | ターン | Turn | |
 | 山札 | Deck / draw pile | Use "deck" for the player's deck; "draw pile" when distinguishing from the deck as a whole. |
 | 手札 | Hand | |
-| トラッシュ | Trash | The discard pile. |
+| トラッシュ | Discard | The battle picker labels the discard pile `DISCARDS`. |
 | カスタムカード | Custom card | |
 | イベントカード | Event card | |
 | パイロットカード | Pilot card | |
