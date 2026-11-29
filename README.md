@@ -6,16 +6,38 @@ The project includes English text tables, a staged launcher, and an edited OpenG
 
 ## Run the English build
 
-1. Prepare a compatible Windows REFERENCE checkout and Ninja build using the [PSXRecomp project setup guide](https://github.com/mstan/psxrecomp/blob/master/docs/GAME_PROJECT_SETUP.md). The tested setup uses the Zoids project at `~/zoids-recomp/zoids-battle-card-game` and the Retcomm CMake/Clang toolchain. The launcher requires the matching build objects and runtime source alongside the executable to build the localized text and OpenGL caption support.
+1. Prepare the Zoids Windows REFERENCE build using [the runtime setup below](#prepare-the-reference-runtime). If you already have the patched build, continue with your retail disc.
 2. Place your SLPS-03255 CUE/BIN pair in this directory. Keep the CUE's track reference correct and use the base name `Zoids - Battle Card Game - Seihou Tairiku Senki (Japan)` for both files.
 3. Run the following in PowerShell with Python 3.11 or later available.
 
 ```powershell
 python -B -X utf8 tools/extract.py
-& .\tools\run_recomp.ps1 -Lang en
+& .\tools\run_recomp.ps1
 ```
 
-Pass `-ProjectDir`, `-BuildDir`, or `-ToolchainBin` to select a different build location. The launcher stages its own configuration, runtime, and test saves under `work/localization-runtime/<port>/`. Choose `-Lang jp` to launch the Japanese runtime. In-game memory-card saves work across languages. Emulator savestates must match the runtime's RAM size. When copying an English emulator checkpoint, keep its `.pst` and matching `.hdres` together to preserve translated menu and card artwork.
+Pass `-ProjectDir`, `-BuildDir`, or `-ToolchainBin` to select a different build location. The launcher stages its own configuration, runtime, and test saves under `work/localization-runtime/<port>/`. English is the default. Pass `-Lang jp` to play in Japanese. In-game memory-card saves work across languages. Emulator savestates must match the runtime's RAM size. When copying an English emulator checkpoint, keep its `.pst` and matching `.hdres` together to preserve translated menu and card artwork.
+
+### Prepare the REFERENCE runtime
+
+The launcher uses the Zoids game project's generated C, matching Ninja objects and runtime source. Generate the game project for SLPS-03255 with the name `ZoidsBattleCardGame` and the Retcomm Windows CMake/Clang toolchain. The default project directory is `~/zoids-recomp/zoids-battle-card-game`. [PSXRecomp project setup guide](https://github.com/mstan/psxrecomp/blob/3bf9c8659362b106071862d3f9a3daa293d45506/docs/GAME_PROJECT_SETUP.md)
+
+For a fresh project, run these commands from the localization directory before building the game. The patch adds the pointer-table support for English dialogue and the memory-card event stub used by the REFERENCE build.
+
+```powershell
+$project = Join-Path $env:USERPROFILE "zoids-recomp/zoids-battle-card-game"
+$framework = Join-Path $project "psxrecomp"
+$patch = (Resolve-Path tools/psxrecomp-reference.patch).Path
+git -C $framework switch --detach 3bf9c8659362b106071862d3f9a3daa293d45506
+git -C $framework apply --check $patch
+git -C $framework apply $patch
+```
+
+In the Retcomm toolchain shell, configure and build the generated game project. The first English launch then compiles the localization-specific runtime files in this checkout.
+
+```powershell
+cmake -S $project -B "$project/build-reference" -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++ -DPSX_EXECUTION_PROFILE=REFERENCE -DPSX_DEBUG_TOOLS=ON
+cmake --build "$project/build-reference" --target psx-runtime
+```
 
 ## Status
 

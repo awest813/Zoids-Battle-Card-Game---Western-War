@@ -11,6 +11,8 @@ powershell -ExecutionPolicy Bypass -File tools\run_recomp.ps1 `
   -BuildDir build-reference -Port 4371 -Lang en
 ```
 
+A fresh copy of the tracked files extracted 198 game files from the retail image and built the English runtime using the prepared Zoids REFERENCE objects. Launching without `-Lang` loaded 1,580 texture replacements. Mode Select displayed all five options in English and the runtime reported 2,581 redirected pointers with zero pending. A second boot with `-Lang jp` displayed the Japanese labels and applied zero redirects. The framework patch was separately applied to pristine copies of both affected files at the pinned revision. Both resulting sources matched the tested framework checkout.
+
 ### Headless build (automation / screenshots)
 
 ```powershell

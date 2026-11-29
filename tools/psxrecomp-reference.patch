@@ -1,0 +1,298 @@
+diff --git a/runtime/src/native_bios_card.c b/runtime/src/native_bios_card.c
+index 39e0fb97..2ffcc8d7 100644
+--- a/runtime/src/native_bios_card.c
++++ b/runtime/src/native_bios_card.c
+@@ -10,6 +10,19 @@
+ #include <stdlib.h>
+ #include <string.h>
+
++/* REFERENCE builds use the LLE BIOS and do not compile the native kernel
++ * event publisher (bios_hle.c under PSX_NATIVE_KERNEL). The card service is
++ * still linked here, so provide a no-op event publisher for that profile. */
++#if !defined(PSX_NATIVE_KERNEL) || !PSX_NATIVE_KERNEL
++void psx_native_bios_event(struct CPUState *cpu, uint32_t cls, uint32_t spec, int deliver)
++{
++    (void)cpu;
++    (void)cls;
++    (void)spec;
++    (void)deliver;
++}
++#endif
++
+ enum {
+     CARD_EVENT = 0xf0000011u,
+     BACKUP_EVENT = 0xf4000001u,
+diff --git a/runtime/src/text_xlate.cpp b/runtime/src/text_xlate.cpp
+index 4ad00428..5238ef03 100644
+--- a/runtime/src/text_xlate.cpp
++++ b/runtime/src/text_xlate.cpp
+@@ -8,6 +8,7 @@
+ #include <cstdint>
+ #include <cstring>
+ #include <cstdio>
++#include <algorithm>
+ #include <cstdlib>
+ #include <string>
+ #include <vector>
+@@ -396,6 +397,23 @@ struct MsgInplace {
+     bool                 patched = false;
+ };
+
++// Table-driven pointer redirection. Some message records are addressed through a
++// pointer table that the renderer indexes internally; the record bytes must stay
++// untouched (the game rewrites/expects their layout). Instead, write the English
++// body once into a reserved scratch arena and repoint every table slot that names
++// the original record. Verify-before-repoint: only a slot whose current value is
++// exactly `src_addr` is changed, so unrelated pointers are never touched.
++struct PtrRedirect {
++    std::vector<uint32_t> ptr_addrs;    // pointer-table slots naming src_addr
++    uint32_t              src_addr = 0; // expected JP record VA (verify key)
++    std::vector<uint8_t>  src;          // expected JP record bytes (verify key)
++    std::string           target;       // active-language UTF-8
++    std::vector<uint8_t>  body;         // transcoded English body (no terminator)
++    uint32_t              scratch = 0;  // reserved VA for the body
++    bool                  written = false;
++    bool                  redirected = false;
++};
++
+ const EncodingProfile* g_prof = &kShiftJisProfile;
+
+ std::unordered_map<uint64_t, TableEntry> g_table;      // hash -> translation
+@@ -406,6 +424,17 @@ std::vector<VramPatch>                   g_vram_patches; // pre-rendered strip p
+ std::atomic<int>                         g_vram_patch_n{0};  // count (0 => upload hook idle)
+ std::vector<MsgInplace>                  g_msg_inplace; // table-driven message RAM patches
+ std::atomic<int>                         g_msg_inplace_pending{0}; // unpatched count (0 => idle)
++
++// Pointer-redirection arena. The top 128 KiB of main RAM is the game's stack
++// reserve (heap high-water ends at 0x801E0000; SP starts at 0x801FFFF0 and grows
++// down). The bottom 64 KiB of that reserve is untouched at menus and in the
++// early story, so translated message bodies live there and never overwrite the
++// original records or the heap. See analysis/POINTER_REDIRECT_PLAN.csv.
++constexpr uint32_t kPtrScratchBase  = 0x801E0000u;
++constexpr uint32_t kPtrScratchLimit = 0x801FE000u;  // 120 KiB arena; 8 KiB stack headroom
++std::vector<PtrRedirect>                 g_ptr_redirects;
++std::atomic<int>                         g_ptr_pending{0}; // unredirected count (0 => idle)
++uint32_t                                 g_ptr_scratch_next = kPtrScratchBase;
+ // Card-manager messages are packed into NUL-terminated *chunks*; within a chunk,
+ // distinct messages (each with its own pointer-table entry) are separated ONLY by
+ // runs of the fullwidth space (0x8140), with no terminator between them. The
+@@ -477,6 +506,8 @@ std::vector<uint16_t> hex_to_halfwords(const std::string& hex) {
+     return hw;
+ }
+
++void msg_inplace_build(const std::string& utf8, std::vector<uint8_t>& out);
++
+ void load_tables_locked() {
+     g_table.clear();
+     g_glyph_labels.clear();
+@@ -485,12 +516,16 @@ void load_tables_locked() {
+     g_vram_patch_n.store(0, std::memory_order_relaxed);
+     g_msg_inplace.clear();
+     g_msg_inplace_pending.store(0, std::memory_order_relaxed);
++    g_ptr_redirects.clear();
++    g_ptr_pending.store(0, std::memory_order_relaxed);
++    g_ptr_scratch_next = kPtrScratchBase;
+     g_msg_seps.clear();
+     g_msg_sep_pending.store(0, std::memory_order_relaxed);
+     for (auto& kv : g_inv) kv.second.translated = false;
+     if (g_dir.empty() || !fs::exists(g_dir)) { g_apply_armed.store(false); return; }
+     const bool lang_off = g_lang.empty() || g_lang == "jp" || g_lang == "off";
+     size_t files = 0, entries = 0, glyphs = 0, vpatches = 0;
++    std::unordered_map<std::string, uint32_t> ptr_scratch;  // dedupe English bodies
+     std::error_code ec;
+     for (auto& de : fs::directory_iterator(g_dir, ec)) {
+         if (!de.is_regular_file()) continue;
+@@ -525,6 +560,66 @@ void load_tables_locked() {
+                 uint32_t ra = (uint32_t)toml::find_or<int64_t>(e, "ram_addr", 0);
+                 if (ra) g_msg_inplace.push_back(MsgInplace{ ra, bytes, tgt, term, false });
+             }
++            // Pointer-table redirection: repoint every slot that names the JP
++            // record at a reserved scratch body. This is the safe path for
++            // table-driven text (in-place overwrites corrupt Zoids' records).
++            if (!lang_off) {
++                uint32_t sa = (uint32_t)toml::find_or<int64_t>(e, "src_addr", 0);
++                if (!sa) sa = (uint32_t)toml::find_or<int64_t>(e, "record_addr", 0);
++                std::vector<uint32_t> pas;
++                uint32_t pa = (uint32_t)toml::find_or<int64_t>(e, "ptr_addr", 0);
++                if (pa) pas.push_back(pa);
++                if (e.contains("ptr_addrs")) {
++                    const auto& parr = toml::find(e, "ptr_addrs");
++                    if (parr.is_array()) for (const auto& pv : parr.as_array()) {
++                        uint32_t v = 0;
++                        if (pv.is_integer()) v = (uint32_t)pv.as_integer();
++                        else if (pv.is_string()) v = (uint32_t)std::strtoul(std::string(pv.as_string()).c_str(), nullptr, 0);
++                        if (v && std::find(pas.begin(), pas.end(), v) == pas.end())
++                            pas.push_back(v);
++                    }
++                }
++                std::vector<uint8_t> body;
++                // Zoids' table-driven records are standard big-endian SJIS
++                // (the same layout the hash path writes), not the little-endian
++                // message format used by other titles.
++                g_prof->transcode(tgt, body);
++                // Only fixed-width tables (memory-card lines, menu slots) read
++                // the full source slot. Pad those with the fullwidth space so no
++                // stale arena bytes bleed through; story/card/voice text is
++                // NUL-terminated and can share compact bodies.
++                const bool pad_slot =
++                    toml::find_or<std::string>(e, "pad", "none") == "slot";
++                if (pad_slot && body.size() < bytes.size()) {
++                    while (body.size() < bytes.size()) {
++                        body.push_back(0x81);  // fullwidth space, big-endian SJIS
++                        body.push_back(0x40);
++                    }
++                }
++                if (sa && !pas.empty() && !body.empty()) {
++                    std::string key = tgt;
++                    if (pad_slot) key += "\x1f" + std::to_string(bytes.size());
++                    auto sit = ptr_scratch.find(key);
++                    uint32_t scratch = 0;
++                    if (sit != ptr_scratch.end()) {
++                        scratch = sit->second;
++                    } else {
++                        uint32_t need = ((uint32_t)body.size() + 4u) & ~3u;
++                        if (g_ptr_scratch_next + need > kPtrScratchLimit) continue;
++                        scratch = g_ptr_scratch_next;
++                        g_ptr_scratch_next += need;
++                        ptr_scratch[key] = scratch;
++                    }
++                    PtrRedirect pr;
++                    pr.ptr_addrs = std::move(pas);
++                    pr.src_addr  = sa;
++                    pr.src       = bytes;
++                    pr.target    = tgt;
++                    pr.body      = std::move(body);
++                    pr.scratch   = scratch;
++                    g_ptr_redirects.push_back(std::move(pr));
++                }
++            }
+             uint64_t key = fnv1a(bytes.data(), (uint32_t)bytes.size());
+             g_table[key] = TableEntry{ std::move(tgt), term };
+             ++entries;
+@@ -592,17 +687,19 @@ void load_tables_locked() {
+     g_glyph_pending.store((int)g_glyph_labels.size(), std::memory_order_relaxed);
+     g_vram_patch_n.store((int)g_vram_patches.size(), std::memory_order_relaxed);
+     g_msg_inplace_pending.store((int)g_msg_inplace.size(), std::memory_order_relaxed);
++    g_ptr_pending.store((int)g_ptr_redirects.size(), std::memory_order_relaxed);
+     g_msg_sep_pending.store((int)g_msg_seps.size(), std::memory_order_relaxed);
+     g_apply_armed.store(!lang_off && (!g_table.empty() || !g_glyph_labels.empty() ||
+                                       !g_vram_patches.empty() || !g_msg_inplace.empty() ||
+-                                      !g_msg_seps.empty()),
++                                      !g_ptr_redirects.empty() || !g_msg_seps.empty()),
+                         std::memory_order_relaxed);
+     // Mark inventory records that now have a translation.
+     for (auto& kv : g_inv)
+         kv.second.translated = (g_table.find(kv.first) != g_table.end());
+     std::fprintf(stderr,
+-        "[xlate] loaded %zu entries + %zu glyph-labels + %zu vram-patches + %zu msg-inplace from %zu file(s) in %s (lang=%s apply=%s)\n",
+-        entries, glyphs, vpatches, g_msg_inplace.size(), files, g_dir.c_str(), g_lang.c_str(),
++        "[xlate] loaded %zu entries + %zu glyph-labels + %zu vram-patches + %zu msg-inplace + %zu ptr-redirects from %zu file(s) in %s (lang=%s apply=%s)\n",
++        entries, glyphs, vpatches, g_msg_inplace.size(), g_ptr_redirects.size(),
++        files, g_dir.c_str(), g_lang.c_str(),
+         g_apply_armed.load() ? "on" : "off");
+ }
+
+@@ -730,6 +827,61 @@ void msg_inplace_patch_locked(uint8_t* ram) {
+     g_msg_inplace_pending.store(pending, std::memory_order_relaxed);
+ }
+
++// Table-driven pointer redirection. Writes each English body into the reserved
++// arena, then changes every pointer-table slot that currently names the original
++// JP record to name the scratch body instead. The JP record is never modified.
++// Runs under g_mtx.
++void ptr_redirects_patch_locked(uint8_t* ram) {
++    int pending = 0;
++    for (auto& pr : g_ptr_redirects) {
++        if (pr.ptr_addrs.empty() || pr.scratch == 0) continue;
++        // The record's terminator tells the renderer where the message ends.
++        // Preserve it: 0xFFFF for framed dialogue, NUL for fixed-width lines.
++        Term t = Term::Nul;
++        uint32_t after = pr.src_addr + (uint32_t)pr.src.size();
++        if (va_in_ram(after) && va_in_ram(after + 1) &&
++            grb(ram, after) == 0xFF && grb(ram, after + 1) == 0xFF)
++            t = Term::FFFF;
++        // Keep the arena content idempotent: rewrite if a scene reload or a
++        // stray write disturbed it.
++        bool body_ok = pr.written;
++        for (size_t i = 0; body_ok && i < pr.body.size(); ++i)
++            if (grb(ram, pr.scratch + (uint32_t)i) != pr.body[i]) body_ok = false;
++        if (!body_ok) {
++            for (size_t i = 0; i < pr.body.size(); ++i)
++                gwb(ram, pr.scratch + (uint32_t)i, pr.body[i]);
++            uint32_t end = pr.scratch + (uint32_t)pr.body.size();
++            if (t == Term::FFFF) { gwb(ram, end, 0xFF); gwb(ram, end + 1, 0xFF); }
++            else                 { gwb(ram, end, 0x00); }
++            scratch_note(pr.scratch);
++            bless_patch(ram, pr.scratch, (uint32_t)pr.body.size() + 2);
++            pr.written = true;
++        }
++        bool waiting = false;
++        for (uint32_t pa : pr.ptr_addrs) {
++            if (!va_in_ram(pa) || !va_in_ram(pa + 3)) { waiting = true; continue; }
++            uint32_t cur = (uint32_t)grb(ram, pa) |
++                           ((uint32_t)grb(ram, pa + 1) << 8) |
++                           ((uint32_t)grb(ram, pa + 2) << 16) |
++                           ((uint32_t)grb(ram, pa + 3) << 24);
++            if (cur == pr.scratch) continue;       // already redirected
++            // Also repoint a slot left at an older arena address by a reload.
++            if (cur != pr.src_addr &&
++                !(cur >= kPtrScratchBase && cur < kPtrScratchLimit)) {
++                waiting = true; continue;     // not this table slot
++            }
++            gwb(ram, pa,     (uint8_t)(pr.scratch & 0xFF));
++            gwb(ram, pa + 1, (uint8_t)((pr.scratch >> 8) & 0xFF));
++            gwb(ram, pa + 2, (uint8_t)((pr.scratch >> 16) & 0xFF));
++            gwb(ram, pa + 3, (uint8_t)((pr.scratch >> 24) & 0xFF));
++            bless_patch(ram, pa, 4);
++        }
++        if (waiting) ++pending;
++        pr.redirected = !waiting;
++    }
++    g_ptr_pending.store(pending, std::memory_order_relaxed);
++}
++
+ // Drop an end-of-message terminator (0xFFFF) at each inter-message separator VA
+ // once the region is resident. The text renderer (FUN at 0x80058xxx, message
+ // pointer at gp+0x26c) stops a message at the \r prompt-wait (0xFC10) or the
+@@ -847,6 +999,15 @@ extern "C" void text_xlate_on_dispatch(CPUState* cpu, uint32_t target) {
+         std::lock_guard<std::mutex> lk(g_mtx);
+         msg_inplace_patch_locked(ram);
+     }
++    // Table-driven pointer redirection: repoint known pointer slots at the
++    // scratch arena. Keep a slow idle sweep so a sceneload/savestate that
++    // restores the original table is repaired without a restart.
++    if (app &&
++        ((g_ptr_pending.load(std::memory_order_relaxed) > 0 && (call_n & 0xFFu) == 0) ||
++         (call_n & 0x3FFFu) == 0)) {
++        std::lock_guard<std::mutex> lk(g_mtx);
++        ptr_redirects_patch_locked(ram);
++    }
+     // Inter-message NUL separators: same cheap throttle; idle once all placed.
+     if (app && g_msg_sep_pending.load(std::memory_order_relaxed) > 0 &&
+         (call_n & 0x1FFu) == 0) {
+@@ -952,19 +1113,23 @@ extern "C" int text_xlate_debug_json(const char* subcmd, char* out, int cap) {
+         size_t gp = 0; for (auto& gl : g_glyph_labels) if (gl.patched) ++gp;
+         uint64_t va = 0; for (auto& vp : g_vram_patches) va += vp.applied;
+         size_t mp = 0; for (auto& m : g_msg_inplace) if (m.patched) ++mp;
++        size_t prw = 0, prr = 0;
++        for (auto& pr : g_ptr_redirects) { if (pr.written) ++prw; if (pr.redirected) ++prr; }
+         return std::snprintf(out, cap,
+             "{\"lang\":\"%s\",\"apply\":%s,\"capture\":%s,\"table_entries\":%zu,"
+             "\"distinct_captured\":%zu,\"calls\":%llu,\"hits\":%llu,"
+             "\"glyph_labels\":%zu,\"glyph_patched\":%zu,\"glyph_pending\":%d,"
+             "\"vram_patches\":%zu,\"vram_applied\":%llu,"
+-            "\"msg_inplace\":%zu,\"msg_inplace_patched\":%zu,\"msg_inplace_pending\":%d}",
++            "\"msg_inplace\":%zu,\"msg_inplace_patched\":%zu,\"msg_inplace_pending\":%d,"
++            "\"ptr_redirects\":%zu,\"ptr_written\":%zu,\"ptr_redirected\":%zu,\"ptr_pending\":%d}",
+             g_lang.c_str(), g_apply_armed.load() ? "true" : "false",
+             g_capture_on.load() ? "true" : "false",
+             g_table.size(), g_inv.size(),
+             (unsigned long long)g_calls.load(), (unsigned long long)g_hits.load(),
+             g_glyph_labels.size(), gp, g_glyph_pending.load(),
+             g_vram_patches.size(), (unsigned long long)va,
+-            g_msg_inplace.size(), mp, g_msg_inplace_pending.load());
++            g_msg_inplace.size(), mp, g_msg_inplace_pending.load(),
++            g_ptr_redirects.size(), prw, prr, g_ptr_pending.load());
+     }
+
+     // vpatch: force-apply every VRAM-strip patch against current VRAM content

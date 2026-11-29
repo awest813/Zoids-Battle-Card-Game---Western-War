@@ -9,7 +9,7 @@ param(
     [string]$ToolchainBin = (Join-Path $env:USERPROFILE ".local\share\retcomm\toolchains\cmake-clang-v1\latest\bin"),
     [string]$BuildDir = "build-reference",
     [ValidateRange(1, 65535)][int]$Port = 4371,
-    [ValidateSet("jp", "en")][string]$Lang = "jp",
+    [ValidateSet("jp", "en")][string]$Lang = "en",
     [string]$Log = "",
     [string]$SaveDir = ""
 )
