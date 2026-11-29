@@ -604,66 +604,66 @@ TXT-0602,story,P1,inplace,005f18,0x80015718,800c9260,20,9,出撃ゾイド：８�
 TXT-0603,story,P1,inplace,005f2c,0x8001572c,800c9408,28,13,出撃可能ゾイド：４体限定,4 Zoids only,12,yes,draft,table-driven; use pointer redirection
 TXT-0604,story,P1,inplace,005f48,0x80015748,800c9488,24,11,配備ポイント：８０Ｐ,80 deploy pts,13,no,draft,table-driven; use pointer redirection
 TXT-0605,story,P1,inplace,005f60,0x80015760,800c9940,24,11,がんばってくれたまえ。,Do your best.,13,no,draft,table-driven; use pointer redirection
-TXT-0606,story,P1,inplace,005f78,0x80015778,800c993c,28,13,演習の準備は整っている。,The exercise is ready.,22,no,draft,table-driven; use pointer redirection
-TXT-0607,story,P1,inplace,005f94,0x80015794,800c9928,24,11,見せてやってほしい。,Show me what you can do.,24,no,draft,table-driven; use pointer redirection
-TXT-0608,story,P1,inplace,005fac,0x800157ac,800c9924,24,11,演習を行い、君の実力を,"Through the exercise, your ability",34,no,draft,table-driven; use pointer redirection
+TXT-0606,story,P1,inplace,005f78,0x80015778,800c993c,28,13,演習の準備は整っている。,Everything is ready.,20,no,draft,table-driven; use pointer redirection
+TXT-0607,story,P1,inplace,005f94,0x80015794,800c9928,24,11,見せてやってほしい。,in a training exercise.,23,no,draft,table-driven; use pointer redirection
+TXT-0608,story,P1,inplace,005fac,0x800157ac,800c9924,24,11,演習を行い、君の実力を,show them what you can do,25,no,draft,table-driven; use pointer redirection
 TXT-0609,story,P1,inplace,005fc4,0x800157c4,800c9920,12,5,そこでだ、,"So, then,",9,no,draft,table-driven; use pointer redirection
-TXT-0610,story,P1,inplace,005fd0,0x800157d0,800c990c,16,7,疑う者もいる。,Some doubt you.,15,no,draft,table-driven; use pointer redirection
-TXT-0611,story,P1,inplace,005fe0,0x800157e0,800c9908,28,13,部隊の中には、君の実力を,"Within the unit, there are those",32,no,draft,table-driven; use pointer redirection
-TXT-0612,story,P1,inplace,005ffc,0x800157fc,800c98f4,20,9,選ばれたわけだが、,"You were chosen, but",20,no,draft,table-driven; use pointer redirection
-TXT-0613,story,P1,inplace,006010,0x80015810,800c98f0,24,11,コマンダーとして、君が,"As commander, you",17,no,draft,table-driven; use pointer redirection
-TXT-0614,story,P1,inplace,006028,0x80015828,800c98ec,28,13,今回、このオペレーションの,"This time, for this operation",29,no,draft,table-driven; use pointer redirection
+TXT-0610,story,P1,inplace,005fd0,0x800157d0,800c990c,16,7,疑う者もいる。,doubt your ability.,19,no,draft,table-driven; use pointer redirection
+TXT-0611,story,P1,inplace,005fe0,0x800157e0,800c9908,28,13,部隊の中には、君の実力を,But some in your unit,21,no,draft,table-driven; use pointer redirection
+TXT-0612,story,P1,inplace,005ffc,0x800157fc,800c98f4,20,9,選ばれたわけだが、,this operation.,15,no,draft,table-driven; use pointer redirection
+TXT-0613,story,P1,inplace,006010,0x80015810,800c98f0,24,11,コマンダーとして、君が,chosen to lead,14,no,draft,table-driven; use pointer redirection
+TXT-0614,story,P1,inplace,006028,0x80015828,800c98ec,28,13,今回、このオペレーションの,You've been,11,yes,draft,table-driven; use pointer redirection
 TXT-0615,story,P1,inplace,006044,0x80015844,800c98c4,20,9,これは聖戦なのだ。,This is a holy war.,19,no,draft,table-driven; use pointer redirection
 TXT-0616,story,P1,inplace,006058,0x80015858,800c98ac,28,13,規律と秩序をもたらす義務が,order and discipline to Europa.,31,no,draft,table-driven; use pointer redirection
 TXT-0617,story,P1,inplace,006074,0x80015874,800c98a8,28,13,われわれは、エウロペ大陸に,It's our duty to bring,22,no,draft,table-driven; use pointer redirection
-TXT-0618,story,P1,inplace,006090,0x80015890,800c9894,20,9,聞いての通りだ。,As you heard.,13,no,draft,table-driven; use pointer redirection
+TXT-0618,story,P1,inplace,006090,0x80015890,800c9894,20,9,聞いての通りだ。,You've heard the plan.,22,no,draft,table-driven; use pointer redirection
 TXT-0619,story,P1,inplace,0060a4,0x800158a4,800c9880,20,9,ごくろう、少佐。,"Well done, Major.",17,no,draft,table-driven; use pointer redirection
 TXT-0620,story,P1,inplace,0060b8,0x800158b8,800c9854,16,7,わかったな。,Understood?,11,no,draft,table-driven; use pointer redirection
-TXT-0621,story,P1,inplace,0060c8,0x800158c8,800c9850,16,7,説明は以上だ。,That is all for the explanation.,32,no,draft,table-driven; use pointer redirection
-TXT-0622,story,P1,inplace,0060d8,0x800158d8,800c9830,20,9,はさみうちにする。,We will pincer them.,20,no,draft,table-driven; use pointer redirection
-TXT-0623,story,P1,inplace,0060ec,0x800158ec,800c982c,28,13,通り、ガイガロスの部隊とで,and the Gaigalus unit,21,no,draft,table-driven; use pointer redirection
-TXT-0624,story,P1,inplace,006108,0x80015908,800c9828,32,15,最後に、南エウロペ大陸の北を,"Finally, north of the South Europa continent",44,no,draft,table-driven; use pointer redirection
-TXT-0625,story,P1,inplace,006128,0x80015928,800c9808,28,13,ガイガロスをバックアップ。,Back up Gaigalus.,17,no,draft,table-driven; use pointer redirection
-TXT-0626,story,P1,inplace,006144,0x80015944,800c9804,32,15,第二に西エウロペ大陸を攻略。,"Second, take West Europa.",25,no,draft,table-driven; use pointer redirection
+TXT-0621,story,P1,inplace,0060c8,0x800158c8,800c9850,16,7,説明は以上だ。,That concludes the briefing.,28,no,draft,table-driven; use pointer redirection
+TXT-0622,story,P1,inplace,0060d8,0x800158d8,800c9830,20,9,はさみうちにする。,we'll attack from both sides.,29,no,draft,table-driven; use pointer redirection
+TXT-0623,story,P1,inplace,0060ec,0x800158ec,800c982c,28,13,通り、ガイガロスの部隊とで,"With the Gaigalus force,",24,no,draft,table-driven; use pointer redirection
+TXT-0624,story,P1,inplace,006108,0x80015908,800c9828,32,15,最後に、南エウロペ大陸の北を,"Finally, cross the north of South Europa.",41,no,draft,table-driven; use pointer redirection
+TXT-0625,story,P1,inplace,006128,0x80015928,800c9808,28,13,ガイガロスをバックアップ。,to support Gaigalus.,20,no,draft,table-driven; use pointer redirection
+TXT-0626,story,P1,inplace,006144,0x80015944,800c9804,32,15,第二に西エウロペ大陸を攻略。,"Second, take West Europa",24,no,draft,table-driven; use pointer redirection
 TXT-0627,story,P1,inplace,006164,0x80015964,800c97e4,28,13,共和国の補給ルートを絶つ。,Cut off the Republic's supply route.,36,no,draft,table-driven; use pointer redirection
 TXT-0628,story,P1,inplace,006180,0x80015980,800c97dc,28,13,第一に、北エウロペ大陸を,"First, we take",14,no,draft,table-driven; use pointer redirection
-TXT-0629,story,P1,inplace,00619c,0x8001599c,800c97bc,16,7,わかれている。,is divided.,11,no,draft,table-driven; use pointer redirection
-TXT-0630,story,P1,inplace,0061ac,0x800159ac,800c97b8,28,13,オペレーションは３段階に,The operation has three stages.,31,no,draft,table-driven; use pointer redirection
-TXT-0631,story,P1,inplace,0061c8,0x800159c8,800c9790,28,13,協力し、共和国を攻める。,Cooperate and attack the Republic.,34,no,draft,table-driven; use pointer redirection
-TXT-0632,story,P1,inplace,0061e4,0x800159e4,800c978c,32,15,帝国の拠点ガイガロスの部隊と,With the Empire's base force at Gaigalus,40,no,draft,table-driven; use pointer redirection
-TXT-0633,story,P1,inplace,006204,0x80015a04,800c9788,28,13,今回のオペレーションでは、,"In this operation,",18,no,draft,table-driven; use pointer redirection
-TXT-0634,story,P1,inplace,006220,0x80015a20,800c9770,20,9,おくことになった。,we will establish a base.,25,no,draft,table-driven; use pointer redirection
-TXT-0635,story,P1,inplace,006234,0x80015a34,800c976c,24,11,南エウロペ大陸に拠点を,Establish a base in South Europa.,33,no,draft,table-driven; use pointer redirection
-TXT-0636,story,P1,inplace,00624c,0x80015a4c,800c9768,24,11,長い戦闘の結果、双方が,"After a long battle, both sides",31,no,draft,table-driven; use pointer redirection
-TXT-0637,story,P1,inplace,006264,0x80015a64,800c9754,28,13,した共和国が戦っている。,"The Republic, which advanced",28,no,draft,table-driven; use pointer redirection
-TXT-0638,story,P1,inplace,006280,0x80015a80,800c9750,28,13,したわが帝国と、東から進行,"Our Empire advanced, and from the east",38,no,draft,table-driven; use pointer redirection
-TXT-0639,story,P1,inplace,00629c,0x80015a9c,800c974c,32,15,エウロペ大陸では、北から進行,"In Europa, advancing from the north",35,no,draft,table-driven; use pointer redirection
-TXT-0640,story,P1,inplace,0062bc,0x80015abc,800c972c,12,5,良く聞け。,Listen well.,12,no,draft,table-driven; use pointer redirection
-TXT-0641,story,P1,inplace,0062c8,0x80015ac8,800c9728,24,11,一度しか説明しないから,I will explain only once.,25,no,draft,table-driven; use pointer redirection
+TXT-0629,story,P1,inplace,00619c,0x8001599c,800c97bc,16,7,わかれている。,has three stages.,17,no,draft,table-driven; use pointer redirection
+TXT-0630,story,P1,inplace,0061ac,0x800159ac,800c97b8,28,13,オペレーションは３段階に,The operation,13,yes,draft,table-driven; use pointer redirection
+TXT-0631,story,P1,inplace,0061c8,0x800159c8,800c9790,28,13,協力し、共和国を攻める。,our troops at Gaigalus.,23,no,draft,table-driven; use pointer redirection
+TXT-0632,story,P1,inplace,0061e4,0x800159e4,800c978c,32,15,帝国の拠点ガイガロスの部隊と,the Republic alongside,22,no,draft,table-driven; use pointer redirection
+TXT-0633,story,P1,inplace,006204,0x80015a04,800c9788,28,13,今回のオペレーションでは、,We'll attack,12,yes,draft,table-driven; use pointer redirection
+TXT-0634,story,P1,inplace,006220,0x80015a20,800c9770,20,9,おくことになった。,in South Europa.,16,no,draft,table-driven; use pointer redirection
+TXT-0635,story,P1,inplace,006234,0x80015a34,800c976c,24,11,南エウロペ大陸に拠点を,both sides now have bases,25,no,draft,table-driven; use pointer redirection
+TXT-0636,story,P1,inplace,00624c,0x80015a4c,800c9768,24,11,長い戦闘の結果、双方が,"After prolonged fighting,",25,no,draft,table-driven; use pointer redirection
+TXT-0637,story,P1,inplace,006264,0x80015a64,800c9754,28,13,した共和国が戦っている。,Now we fight over Europa.,25,no,draft,table-driven; use pointer redirection
+TXT-0638,story,P1,inplace,006280,0x80015a80,800c9750,28,13,したわが帝国と、東から進行,The Republic came from the east.,32,no,draft,table-driven; use pointer redirection
+TXT-0639,story,P1,inplace,00629c,0x80015a9c,800c974c,32,15,エウロペ大陸では、北から進行,We advanced from the north.,27,no,draft,table-driven; use pointer redirection
+TXT-0640,story,P1,inplace,0062bc,0x80015abc,800c972c,12,5,良く聞け。,I'll only explain this once.,28,no,draft,table-driven; use pointer redirection
+TXT-0641,story,P1,inplace,0062c8,0x80015ac8,800c9728,24,11,一度しか説明しないから,Listen closely.,15,no,draft,table-driven; use pointer redirection
 TXT-0642,story,P1,inplace,0062e0,0x80015ae0,800c9714,12,5,いったな,was it?,7,no,draft,table-driven; use pointer redirection
 TXT-0643,story,P1,inplace,0062ec,0x80015aec,800c96f8,16,7,はい、閣下。,"Yes, Your Excellency.",21,no,draft,table-driven; use pointer redirection
-TXT-0644,story,P1,inplace,0062fc,0x80015afc,800c96cc,16,7,ハンナ少佐。,Major Hanna.,12,no,draft,table-driven; use pointer redirection
-TXT-0645,story,P1,inplace,00630c,0x80015b0c,800c96c8,16,7,説明しよう。,I will explain.,15,no,draft,table-driven; use pointer redirection
-TXT-0646,story,P1,inplace,00631c,0x80015b1c,800c96c4,24,11,オペレーションについて,About the operation,19,no,draft,table-driven; use pointer redirection
-TXT-0647,story,P1,inplace,006334,0x80015b34,800c96b0,32,15,エウロペ攻略を行ってもらう。,You will carry out the capture of Europa.,41,no,draft,table-driven; use pointer redirection
-TXT-0648,story,P1,inplace,006354,0x80015b54,800c96ac,28,13,今回、君にコマンダーとして,"This time, as commander",23,no,draft,table-driven; use pointer redirection
+TXT-0644,story,P1,inplace,0062fc,0x80015afc,800c96cc,16,7,ハンナ少佐。,on the operation.,17,no,draft,table-driven; use pointer redirection
+TXT-0645,story,P1,inplace,00630c,0x80015b0c,800c96c8,16,7,説明しよう。,brief the commander,19,no,draft,table-driven; use pointer redirection
+TXT-0646,story,P1,inplace,00631c,0x80015b1c,800c96c4,24,11,オペレーションについて,"Major Hanna,",12,no,draft,table-driven; use pointer redirection
+TXT-0647,story,P1,inplace,006334,0x80015b34,800c96b0,32,15,エウロペ攻略を行ってもらう。,the campaign to take Europa.,28,no,draft,table-driven; use pointer redirection
+TXT-0648,story,P1,inplace,006354,0x80015b54,800c96ac,28,13,今回、君にコマンダーとして,You will command,16,no,draft,table-driven; use pointer redirection
 TXT-0649,story,P1,inplace,006370,0x80015b70,800c9698,16,7,本題に入ろう。,Let's get to the point.,23,no,draft,table-driven; use pointer redirection
 TXT-0650,story,P1,inplace,006380,0x80015b80,800c9694,28,13,あいさつはこれくらいにして,Enough with the greetings.,26,no,draft,table-driven; use pointer redirection
 TXT-0651,story,P1,inplace,00639c,0x80015b9c,800c9680,24,11,ルドルフ皇帝の代理だ。,I act for Emperor Rudolf.,25,no,draft,table-driven; use pointer redirection
 TXT-0652,story,P1,inplace,0063b4,0x80015bb4,800c967c,20,9,私はプロイツェン。,I am Prozen.,12,no,draft,table-driven; use pointer redirection
 TXT-0653,story,P1,inplace,0063c8,0x80015bc8,800c9664,12,5,よくきた,"Welcome,",8,no,draft,table-driven; use pointer redirection
 TXT-0654,story,P1,inplace,0063d4,0x80015bd4,800c9a48,28,13,良い知らせを待っている。,I await good news.,18,no,draft,table-driven; use pointer redirection
-TXT-0655,story,P1,inplace,0063f0,0x80015bf0,800c9a34,20,9,手段は問わない。,Any means are acceptable.,25,no,draft,table-driven; use pointer redirection
-TXT-0656,story,P1,inplace,006404,0x80015c04,800c9a30,32,15,オペレーションさえ成功すれば,As long as the operation succeeds,33,no,draft,table-driven; use pointer redirection
-TXT-0657,story,P1,inplace,006424,0x80015c24,800c9a1c,28,13,増強していってかまわない。,You may reinforce as you like.,30,no,draft,table-driven; use pointer redirection
-TXT-0658,story,P1,inplace,006440,0x80015c40,800c9a18,32,15,部隊は、補給を受けるなりして,The unit may receive supplies,29,no,draft,table-driven; use pointer redirection
-TXT-0659,story,P1,inplace,006460,0x80015c60,800c99e8,16,7,入手しました。,and Events.,11,no,draft,table-driven; use pointer redirection
-TXT-0660,story,P1,inplace,006470,0x80015c70,800c99e4,20,9,イベントカードを,"Custom cards,",13,no,draft,table-driven; use pointer redirection
-TXT-0661,story,P1,inplace,006484,0x80015c84,800c99e0,28,13,ゾイド、カスタムカード、,"Got Zoids,",10,yes,draft,table-driven; use pointer redirection
-TXT-0662,story,P1,inplace,0064a0,0x80015ca0,800c9998,24,11,君に部隊をまかせよう。,I will entrust the unit to you.,31,no,draft,table-driven; use pointer redirection
-TXT-0663,story,P1,inplace,0064b8,0x80015cb8,800c9994,12,5,では、＠,"Now, @",6,no,draft,table-driven; use pointer redirection
-TXT-0664,story,P1,inplace,0064c4,0x80015cc4,800c9980,32,15,他の者も納得がいっただろう。,The others must be convinced too.,33,no,draft,table-driven; use pointer redirection
-TXT-0665,story,P1,inplace,0064e4,0x80015ce4,800c997c,24,11,満足のいく結果だった。,It was a satisfying result.,27,no,draft,table-driven; use pointer redirection
+TXT-0655,story,P1,inplace,0063f0,0x80015bf0,800c9a34,20,9,手段は問わない。,the means are up to you.,24,no,draft,table-driven; use pointer redirection
+TXT-0656,story,P1,inplace,006404,0x80015c04,800c9a30,32,15,オペレーションさえ成功すれば,"As long as you succeed,",23,no,draft,table-driven; use pointer redirection
+TXT-0657,story,P1,inplace,006424,0x80015c24,800c9a1c,28,13,増強していってかまわない。,to strengthen your unit.,24,no,draft,table-driven; use pointer redirection
+TXT-0658,story,P1,inplace,006440,0x80015c40,800c9a18,32,15,部隊は、補給を受けるなりして,Draw supplies as needed,23,no,draft,table-driven; use pointer redirection
+TXT-0659,story,P1,inplace,006460,0x80015c60,800c99e8,16,7,入手しました。,and Event cards.,16,no,draft,table-driven; use pointer redirection
+TXT-0660,story,P1,inplace,006470,0x80015c70,800c99e4,20,9,イベントカードを,Custom cards,12,no,draft,table-driven; use pointer redirection
+TXT-0661,story,P1,inplace,006484,0x80015c84,800c99e0,28,13,ゾイド、カスタムカード、,"Received Zoids,",15,no,draft,table-driven; use pointer redirection
+TXT-0662,story,P1,inplace,0064a0,0x80015ca0,800c9998,24,11,君に部隊をまかせよう。,the unit is yours.,18,no,draft,table-driven; use pointer redirection
+TXT-0663,story,P1,inplace,0064b8,0x80015cb8,800c9994,12,5,では、＠,"Now, @,",7,no,draft,table-driven; use pointer redirection
+TXT-0664,story,P1,inplace,0064c4,0x80015cc4,800c9980,32,15,他の者も納得がいっただろう。,That should convince the others.,32,no,draft,table-driven; use pointer redirection
+TXT-0665,story,P1,inplace,0064e4,0x80015ce4,800c997c,24,11,満足のいく結果だった。,A fine result.,14,no,draft,table-driven; use pointer redirection
 TXT-0666,story,P1,inplace,0064fc,0x80015cfc,800c9ad4,20,9,けちらしてしまえ。,Crush them.,11,no,draft,table-driven; use pointer redirection
 TXT-0667,story,P1,inplace,006510,0x80015d10,800c9ad0,24,11,たいした数ではない。,It's not a large number.,24,no,draft,table-driven; use pointer redirection
 TXT-0668,story,P1,inplace,006528,0x80015d28,800c9a98,28,13,共和国の部隊のようです。,It appears to be a Republic unit.,33,no,draft,table-driven; use pointer redirection

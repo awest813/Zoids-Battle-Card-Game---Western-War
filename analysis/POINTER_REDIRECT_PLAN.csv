@@ -629,67 +629,67 @@ TXT-0602,story,出撃ゾイド：８体,0x80015718,1,800c9260,20,9,Deploy 8 Zoid
 TXT-0603,story,出撃可能ゾイド：４体限定,0x8001572c,1,800c9408,28,13,4 Zoids only
 TXT-0604,story,配備ポイント：８０Ｐ,0x80015748,1,800c9488,24,11,80 deploy pts
 TXT-0605,story,がんばってくれたまえ。,0x80015760,1,800c9940,24,11,Do your best.
-TXT-0606,story,演習の準備は整っている。,0x80015778,1,800c993c,28,13,The exercise is ready.
-TXT-0607,story,見せてやってほしい。,0x80015794,1,800c9928,24,11,Show me what you can do.
-TXT-0608,story,演習を行い、君の実力を,0x800157ac,1,800c9924,24,11,"Through the exercise, your ability"
+TXT-0606,story,演習の準備は整っている。,0x80015778,1,800c993c,28,13,Everything is ready.
+TXT-0607,story,見せてやってほしい。,0x80015794,1,800c9928,24,11,in a training exercise.
+TXT-0608,story,演習を行い、君の実力を,0x800157ac,1,800c9924,24,11,show them what you can do
 TXT-0609,story,そこでだ、,0x800157c4,1,800c9920,12,5,"So, then,"
 TXT-0609,story,そこでだ、,0x800157c4,1,800ca944,12,5,As for you...
-TXT-0610,story,疑う者もいる。,0x800157d0,1,800c990c,16,7,Some doubt you.
-TXT-0611,story,部隊の中には、君の実力を,0x800157e0,1,800c9908,28,13,"Within the unit, there are those"
-TXT-0612,story,選ばれたわけだが、,0x800157fc,1,800c98f4,20,9,"You were chosen, but"
-TXT-0613,story,コマンダーとして、君が,0x80015810,1,800c98f0,24,11,"As commander, you"
-TXT-0614,story,今回、このオペレーションの,0x80015828,1,800c98ec,28,13,"This time, for this operation"
+TXT-0610,story,疑う者もいる。,0x800157d0,1,800c990c,16,7,doubt your ability.
+TXT-0611,story,部隊の中には、君の実力を,0x800157e0,1,800c9908,28,13,But some in your unit
+TXT-0612,story,選ばれたわけだが、,0x800157fc,1,800c98f4,20,9,this operation.
+TXT-0613,story,コマンダーとして、君が,0x80015810,1,800c98f0,24,11,chosen to lead
+TXT-0614,story,今回、このオペレーションの,0x80015828,1,800c98ec,28,13,You've been
 TXT-0615,story,これは聖戦なのだ。,0x80015844,1,800c98c4,20,9,This is a holy war.
 TXT-0616,story,規律と秩序をもたらす義務が,0x80015858,1,800c98ac,28,13,order and discipline to Europa.
 TXT-0617,story,われわれは、エウロペ大陸に,0x80015874,1,800c98a8,28,13,It's our duty to bring
-TXT-0618,story,聞いての通りだ。,0x80015890,1,800c9894,20,9,As you heard.
+TXT-0618,story,聞いての通りだ。,0x80015890,1,800c9894,20,9,You've heard the plan.
 TXT-0619,story,ごくろう、少佐。,0x800158a4,1,800c9880,20,9,"Well done, Major."
 TXT-0620,story,わかったな。,0x800158b8,1,800c9854,16,7,Understood?
-TXT-0621,story,説明は以上だ。,0x800158c8,1,800c9850,16,7,That is all for the explanation.
-TXT-0622,story,はさみうちにする。,0x800158d8,1,800c9830,20,9,We will pincer them.
-TXT-0623,story,通り、ガイガロスの部隊とで,0x800158ec,1,800c982c,28,13,and the Gaigalus unit
-TXT-0624,story,最後に、南エウロペ大陸の北を,0x80015908,1,800c9828,32,15,"Finally, north of the South Europa continent"
-TXT-0625,story,ガイガロスをバックアップ。,0x80015928,1,800c9808,28,13,Back up Gaigalus.
-TXT-0626,story,第二に西エウロペ大陸を攻略。,0x80015944,1,800c9804,32,15,"Second, take West Europa."
+TXT-0621,story,説明は以上だ。,0x800158c8,1,800c9850,16,7,That concludes the briefing.
+TXT-0622,story,はさみうちにする。,0x800158d8,1,800c9830,20,9,we'll attack from both sides.
+TXT-0623,story,通り、ガイガロスの部隊とで,0x800158ec,1,800c982c,28,13,"With the Gaigalus force,"
+TXT-0624,story,最後に、南エウロペ大陸の北を,0x80015908,1,800c9828,32,15,"Finally, cross the north of South Europa."
+TXT-0625,story,ガイガロスをバックアップ。,0x80015928,1,800c9808,28,13,to support Gaigalus.
+TXT-0626,story,第二に西エウロペ大陸を攻略。,0x80015944,1,800c9804,32,15,"Second, take West Europa"
 TXT-0627,story,共和国の補給ルートを絶つ。,0x80015964,1,800c97e4,28,13,Cut off the Republic's supply route.
 TXT-0628,story,第一に、北エウロペ大陸を,0x80015980,1,800c97dc,28,13,"First, we take"
-TXT-0629,story,わかれている。,0x8001599c,1,800c97bc,16,7,is divided.
-TXT-0630,story,オペレーションは３段階に,0x800159ac,1,800c97b8,28,13,The operation has three stages.
-TXT-0631,story,協力し、共和国を攻める。,0x800159c8,1,800c9790,28,13,Cooperate and attack the Republic.
-TXT-0632,story,帝国の拠点ガイガロスの部隊と,0x800159e4,1,800c978c,32,15,With the Empire's base force at Gaigalus
-TXT-0633,story,今回のオペレーションでは、,0x80015a04,1,800c9788,28,13,"In this operation,"
-TXT-0634,story,おくことになった。,0x80015a20,1,800c9770,20,9,we will establish a base.
-TXT-0635,story,南エウロペ大陸に拠点を,0x80015a34,1,800c976c,24,11,Establish a base in South Europa.
-TXT-0636,story,長い戦闘の結果、双方が,0x80015a4c,1,800c9768,24,11,"After a long battle, both sides"
-TXT-0637,story,した共和国が戦っている。,0x80015a64,1,800c9754,28,13,"The Republic, which advanced"
-TXT-0638,story,したわが帝国と、東から進行,0x80015a80,1,800c9750,28,13,"Our Empire advanced, and from the east"
-TXT-0639,story,エウロペ大陸では、北から進行,0x80015a9c,1,800c974c,32,15,"In Europa, advancing from the north"
-TXT-0640,story,良く聞け。,0x80015abc,1,800c972c,12,5,Listen well.
-TXT-0641,story,一度しか説明しないから,0x80015ac8,1,800c9728,24,11,I will explain only once.
+TXT-0629,story,わかれている。,0x8001599c,1,800c97bc,16,7,has three stages.
+TXT-0630,story,オペレーションは３段階に,0x800159ac,1,800c97b8,28,13,The operation
+TXT-0631,story,協力し、共和国を攻める。,0x800159c8,1,800c9790,28,13,our troops at Gaigalus.
+TXT-0632,story,帝国の拠点ガイガロスの部隊と,0x800159e4,1,800c978c,32,15,the Republic alongside
+TXT-0633,story,今回のオペレーションでは、,0x80015a04,1,800c9788,28,13,We'll attack
+TXT-0634,story,おくことになった。,0x80015a20,1,800c9770,20,9,in South Europa.
+TXT-0635,story,南エウロペ大陸に拠点を,0x80015a34,1,800c976c,24,11,both sides now have bases
+TXT-0636,story,長い戦闘の結果、双方が,0x80015a4c,1,800c9768,24,11,"After prolonged fighting,"
+TXT-0637,story,した共和国が戦っている。,0x80015a64,1,800c9754,28,13,Now we fight over Europa.
+TXT-0638,story,したわが帝国と、東から進行,0x80015a80,1,800c9750,28,13,The Republic came from the east.
+TXT-0639,story,エウロペ大陸では、北から進行,0x80015a9c,1,800c974c,32,15,We advanced from the north.
+TXT-0640,story,良く聞け。,0x80015abc,1,800c972c,12,5,I'll only explain this once.
+TXT-0641,story,一度しか説明しないから,0x80015ac8,1,800c9728,24,11,Listen closely.
 TXT-0642,story,いったな,0x80015ae0,1,800c9714,12,5,was it?
 TXT-0643,story,はい、閣下。,0x80015aec,1,800c96f8,16,7,"Yes, Your Excellency."
-TXT-0644,story,ハンナ少佐。,0x80015afc,1,800c96cc,16,7,Major Hanna.
-TXT-0645,story,説明しよう。,0x80015b0c,1,800c96c8,16,7,I will explain.
-TXT-0646,story,オペレーションについて,0x80015b1c,1,800c96c4,24,11,About the operation
-TXT-0647,story,エウロペ攻略を行ってもらう。,0x80015b34,1,800c96b0,32,15,You will carry out the capture of Europa.
-TXT-0648,story,今回、君にコマンダーとして,0x80015b54,1,800c96ac,28,13,"This time, as commander"
+TXT-0644,story,ハンナ少佐。,0x80015afc,1,800c96cc,16,7,on the operation.
+TXT-0645,story,説明しよう。,0x80015b0c,1,800c96c8,16,7,brief the commander
+TXT-0646,story,オペレーションについて,0x80015b1c,1,800c96c4,24,11,"Major Hanna,"
+TXT-0647,story,エウロペ攻略を行ってもらう。,0x80015b34,1,800c96b0,32,15,the campaign to take Europa.
+TXT-0648,story,今回、君にコマンダーとして,0x80015b54,1,800c96ac,28,13,You will command
 TXT-0649,story,本題に入ろう。,0x80015b70,1,800c9698,16,7,Let's get to the point.
 TXT-0650,story,あいさつはこれくらいにして,0x80015b80,1,800c9694,28,13,Enough with the greetings.
 TXT-0651,story,ルドルフ皇帝の代理だ。,0x80015b9c,1,800c9680,24,11,I act for Emperor Rudolf.
 TXT-0652,story,私はプロイツェン。,0x80015bb4,1,800c967c,20,9,I am Prozen.
 TXT-0653,story,よくきた,0x80015bc8,1,800c9664,12,5,"Welcome,"
 TXT-0654,story,良い知らせを待っている。,0x80015bd4,1,800c9a48,28,13,I await good news.
-TXT-0655,story,手段は問わない。,0x80015bf0,1,800c9a34,20,9,Any means are acceptable.
-TXT-0656,story,オペレーションさえ成功すれば,0x80015c04,1,800c9a30,32,15,As long as the operation succeeds
-TXT-0657,story,増強していってかまわない。,0x80015c24,1,800c9a1c,28,13,You may reinforce as you like.
-TXT-0658,story,部隊は、補給を受けるなりして,0x80015c40,1,800c9a18,32,15,The unit may receive supplies
-TXT-0659,story,入手しました。,0x80015c60,2,800c99e8;800cd050,16,7,and Events.
-TXT-0660,story,イベントカードを,0x80015c70,2,800c99e4;800cd04c,20,9,"Custom cards,"
-TXT-0661,story,ゾイド、カスタムカード、,0x80015c84,2,800c99e0;800cd048,28,13,"Got Zoids,"
-TXT-0662,story,君に部隊をまかせよう。,0x80015ca0,1,800c9998,24,11,I will entrust the unit to you.
-TXT-0663,story,では、＠,0x80015cb8,1,800c9994,12,5,"Now, @"
-TXT-0664,story,他の者も納得がいっただろう。,0x80015cc4,1,800c9980,32,15,The others must be convinced too.
-TXT-0665,story,満足のいく結果だった。,0x80015ce4,1,800c997c,24,11,It was a satisfying result.
+TXT-0655,story,手段は問わない。,0x80015bf0,1,800c9a34,20,9,the means are up to you.
+TXT-0656,story,オペレーションさえ成功すれば,0x80015c04,1,800c9a30,32,15,"As long as you succeed,"
+TXT-0657,story,増強していってかまわない。,0x80015c24,1,800c9a1c,28,13,to strengthen your unit.
+TXT-0658,story,部隊は、補給を受けるなりして,0x80015c40,1,800c9a18,32,15,Draw supplies as needed
+TXT-0659,story,入手しました。,0x80015c60,2,800c99e8;800cd050,16,7,and Event cards.
+TXT-0660,story,イベントカードを,0x80015c70,2,800c99e4;800cd04c,20,9,Custom cards
+TXT-0661,story,ゾイド、カスタムカード、,0x80015c84,2,800c99e0;800cd048,28,13,"Received Zoids,"
+TXT-0662,story,君に部隊をまかせよう。,0x80015ca0,1,800c9998,24,11,the unit is yours.
+TXT-0663,story,では、＠,0x80015cb8,1,800c9994,12,5,"Now, @,"
+TXT-0664,story,他の者も納得がいっただろう。,0x80015cc4,1,800c9980,32,15,That should convince the others.
+TXT-0665,story,満足のいく結果だった。,0x80015ce4,1,800c997c,24,11,A fine result.
 TXT-0666,story,けちらしてしまえ。,0x80015cfc,1,800c9ad4,20,9,Crush them.
 TXT-0667,story,たいした数ではない。,0x80015d10,1,800c9ad0,24,11,It's not a large number.
 TXT-0668,story,共和国の部隊のようです。,0x80015d28,1,800c9a98,28,13,It appears to be a Republic unit.

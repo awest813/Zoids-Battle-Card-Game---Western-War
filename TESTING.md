@@ -351,6 +351,8 @@ A separate checkpoint set the shop visit counter to 19. On the next visit, Moonb
 
 ### Shared campaign dialogue
 
+The Empire opening review covered 44 revised text records. From a name-entry checkpoint, the game accepted the default commander name, played Prozen and Major Hanna’s briefing, and entered the training map with “Now, let’s begin the drill.” A separate dialogue checkpoint displayed the final wording of the two passages about the invasion routes and five post-training passages, including the transfer of command and the receipt for Zoids, Custom cards and Event cards.
+
 The Republic campaign review covered 39 passages from the approach to Grey Last through the ending. The landing orders tell the main force to come ashore under fire, then hurry north off the battlefield. The underground base report identifies four rampaging Death Stingers and explains the restriction on deploying L-types and larger Zoids. The ending follows the Imperial withdrawal to Nix and the Republic officer's doubts about how long the victory will last. Each passage was read back and displayed in the game's dialogue panel at a checkpoint. Six passages were shortened and displayed again. Five fit on one page, and the underground bay report fit on two.
 
 The campaign award scripts name 47 distinct cards across 63 awards. The audit compares each English award name with the Card Album catalog. All 63 names also matched when read back from the running English game. Six award screens were opened at a checkpoint, including both appearances of Burgan Dane, Twin Heavy Cannon, Ceres Ardoise, Marin Bluegar and Shield Liger DCS-J.

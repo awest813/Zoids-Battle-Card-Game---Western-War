@@ -5,7 +5,6 @@ from translations_memory import MEMORY_SLOT_TEXT
 POLISH = {
     "TXT-0616": "order and discipline to Europa.",
     "TXT-0617": "It's our duty to bring",
-    "TXT-0638": "Our Empire advanced, and from the east",
     "TXT-0677": "Only the Command Wolf is a threat.",
     "TXT-0700": "It is a key point overlooking the area.",
     "TXT-0701": "That place is key to Europa.",
