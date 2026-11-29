@@ -10,7 +10,7 @@ OBJECTIVES = {
     "TXT-0409": "Lose: Wipeout",
     "TXT-0410": "Win: Rout foes",
     "TXT-0412": "Beat Cmd Wolf",
-    "TXT-0416": "Rout foes/base",
+    "TXT-0416": "Rout/raze base",
     "TXT-0426": "20 turns pass",
     "TXT-0440": "Our base lost",
     "TXT-0441": "Win: Storm Sw.",

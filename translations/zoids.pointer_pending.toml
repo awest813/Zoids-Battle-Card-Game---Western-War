@@ -5722,7 +5722,7 @@ ptr_addrs = ["0x800c4d80", "0x800c4e40", "0x800c4f30", "0x800c5078", "0x800c513c
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Rout foes/base"
+en = "Rout/raze base"
 note = "story inplace max=15"
 
 [[entry]]
@@ -9882,7 +9882,7 @@ ptr_addrs = ["0x800ca00c", "0x800ca2f0"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "report to you."
+en = "your orders."
 note = "story inplace max=7"
 
 [[entry]]
@@ -9895,7 +9895,7 @@ ptr_addrs = ["0x800ca008", "0x800ca2ec"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Burgan will"
+en = "Burgan takes"
 note = "story inplace max=11"
 
 [[entry]]

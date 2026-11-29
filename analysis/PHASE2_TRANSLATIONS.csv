@@ -414,7 +414,7 @@ TXT-0412,story,P1,inplace,004ddc,0x800145dc,800c4c4c,28,13,勝利：コマンド
 TXT-0413,story,P1,inplace,004df8,0x800145f8,800c4c94,24,11,×１を入手しました。,Obtained x1.,12,no,draft,table-driven; use pointer redirection
 TXT-0414,story,P1,inplace,004e10,0x80014610,800c4c90,24,11,『ゾイドコア強化剤』,Zoid Core Booster,17,no,draft,table-driven; use pointer redirection
 TXT-0415,story,P1,inplace,004e28,0x80014628,800c4c8c,12,5,カスタム,Custom,6,no,draft,table-driven; use pointer redirection
-TXT-0416,story,P1,inplace,004e34,0x80014634,800c4d80,32,15,勝利：敵の全滅・敵基地の破壊,Rout foes/base,14,yes,draft,table-driven; use pointer redirection
+TXT-0416,story,P1,inplace,004e34,0x80014634,800c4d80,32,15,勝利：敵の全滅・敵基地の破壊,Rout/raze base,14,yes,draft,table-driven; use pointer redirection
 TXT-0417,story,P1,inplace,004e54,0x80014654,800c4d54,24,11,こざかしいやつらだ。,Clever little pests.,20,no,draft,table-driven; use pointer redirection
 TXT-0418,story,P1,inplace,004e6c,0x8001466c,800c4d40,20,9,守ろうというのか？,with so few?,12,no,draft,table-driven; use pointer redirection
 TXT-0419,story,P1,inplace,004e80,0x80014680,800c4d3c,28,13,あんな少数のゾイドで基地を,Hold the base,13,yes,draft,table-driven; use pointer redirection
@@ -726,8 +726,8 @@ TXT-0724,story,P1,inplace,006a60,0x80016260,800ca0a4,16,7,『ブラキオス』,
 TXT-0725,story,P1,inplace,006a70,0x80016270,800ca058,24,11,以後、よろしく頼む。,I look forward to serving with you.,35,no,draft,table-driven; use pointer redirection
 TXT-0726,story,P1,inplace,006a88,0x80016288,800ca050,20,9,ということでだ、,"Well then,",10,no,draft,table-driven; use pointer redirection
 TXT-0727,story,P1,inplace,006a9c,0x8001629c,800ca03c,20,9,ご命令とあらば。,As you command.,15,no,draft,table-driven; use pointer redirection
-TXT-0728,story,P1,inplace,006ab0,0x800162b0,800ca00c,16,7,もらいたい。,report to you.,14,no,draft,table-driven; use pointer redirection
-TXT-0729,story,P1,inplace,006ac0,0x800162c0,800ca008,24,11,元で、作戦に参加して,Burgan will,11,yes,draft,table-driven; use pointer redirection
+TXT-0728,story,P1,inplace,006ab0,0x800162b0,800ca00c,16,7,もらいたい。,your orders.,12,no,draft,table-driven; use pointer redirection
+TXT-0729,story,P1,inplace,006ac0,0x800162c0,800ca008,24,11,元で、作戦に参加して,Burgan takes,12,no,draft,table-driven; use pointer redirection
 TXT-0730,story,P1,inplace,006ad8,0x800162d8,800c9ff0,16,7,今後の話だが…,about your next assignment...,29,no,draft,table-driven; use pointer redirection
 TXT-0731,story,P1,inplace,006ae8,0x800162e8,800c9fec,28,13,ところで、バーガン准将。,"General Burgan,",15,no,draft,table-driven; use pointer redirection
 TXT-0732,story,P1,inplace,006b04,0x80016304,800c9fd8,24,11,基地と呼べるかどうか。,I'd hardly call it a base.,26,no,draft,table-driven; use pointer redirection

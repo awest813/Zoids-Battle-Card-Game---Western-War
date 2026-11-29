@@ -414,7 +414,7 @@ TXT-0412,004ddc,800145dc,27,13,story,inplace,1,800c4c4c,28,13,27,P1,translated,�
 TXT-0413,004df8,800145f8,21,10,story,inplace,63,800c4c94,24,11,23,P1,translated,×１を入手しました。,Obtained x1.,63 pointer(s); pointer redirection
 TXT-0414,004e10,80014610,21,10,story,inplace,4,800c4c90,24,11,23,P1,translated,『ゾイドコア強化剤』,Zoid Core Booster,4 pointer(s); pointer redirection
 TXT-0415,004e28,80014628,9,4,story,inplace,32,800c4c8c,12,5,11,P1,translated,カスタム,Custom,32 pointer(s); pointer redirection
-TXT-0416,004e34,80014634,29,14,story,inplace,24,800c4d80,32,15,31,P1,translated,勝利：敵の全滅・敵基地の破壊,Rout foes/base,24 pointer(s); pointer redirection
+TXT-0416,004e34,80014634,29,14,story,inplace,24,800c4d80,32,15,31,P1,translated,勝利：敵の全滅・敵基地の破壊,Rout/raze base,24 pointer(s); pointer redirection
 TXT-0417,004e54,80014654,21,10,story,inplace,1,800c4d54,24,11,23,P1,translated,こざかしいやつらだ。,Clever little pests.,1 pointer(s); pointer redirection
 TXT-0418,004e6c,8001466c,19,9,story,inplace,1,800c4d40,20,9,19,P1,translated,守ろうというのか？,with so few?,1 pointer(s); pointer redirection
 TXT-0419,004e80,80014680,27,13,story,inplace,1,800c4d3c,28,13,27,P1,translated,あんな少数のゾイドで基地を,Hold the base,1 pointer(s); pointer redirection
@@ -726,8 +726,8 @@ TXT-0724,006a60,80016260,15,7,story,inplace,2,800ca0a4,16,7,15,P1,translated,『
 TXT-0725,006a70,80016270,21,10,story,inplace,2,800ca058,24,11,23,P1,translated,以後、よろしく頼む。,I look forward to serving with you.,2 pointer(s); pointer redirection
 TXT-0726,006a88,80016288,17,8,story,inplace,2,800ca050,20,9,19,P1,translated,ということでだ、,"Well then,",2 pointer(s); pointer redirection
 TXT-0727,006a9c,8001629c,17,8,story,inplace,2,800ca03c,20,9,19,P1,translated,ご命令とあらば。,As you command.,2 pointer(s); pointer redirection
-TXT-0728,006ab0,800162b0,13,6,story,inplace,2,800ca00c,16,7,15,P1,translated,もらいたい。,report to you.,2 pointer(s); pointer redirection
-TXT-0729,006ac0,800162c0,21,10,story,inplace,2,800ca008,24,11,23,P1,translated,元で、作戦に参加して,Burgan will,2 pointer(s); pointer redirection
+TXT-0728,006ab0,800162b0,13,6,story,inplace,2,800ca00c,16,7,15,P1,translated,もらいたい。,your orders.,2 pointer(s); pointer redirection
+TXT-0729,006ac0,800162c0,21,10,story,inplace,2,800ca008,24,11,23,P1,translated,元で、作戦に参加して,Burgan takes,2 pointer(s); pointer redirection
 TXT-0730,006ad8,800162d8,15,7,story,inplace,2,800c9ff0,16,7,15,P1,translated,今後の話だが…,about your next assignment...,2 pointer(s); pointer redirection
 TXT-0731,006ae8,800162e8,25,12,story,inplace,2,800c9fec,28,13,27,P1,translated,ところで、バーガン准将。,"General Burgan,",2 pointer(s); pointer redirection
 TXT-0732,006b04,80016304,23,11,story,inplace,2,800c9fd8,24,11,23,P1,translated,基地と呼べるかどうか。,I'd hardly call it a base.,2 pointer(s); pointer redirection
