@@ -322,6 +322,8 @@ After a fresh English boot, restoring the Junk Dealer checkpoint displayed `DISC
 
 Thirteen Pilot and movement messages were checked against their Japanese script groups and displayed in a battle checkpoint. The deck prompts distinguish looking at the top four enemy cards from reordering the top three. The draw prompts and receipts distinguish one card from two. Twelve messages fit on one page. The 300 HP hit bonus uses two pages to state that it applies in the next Battle Phase.
 
+The transport capacity, passenger selection and landing prompts each fit on one page at a battle checkpoint. The capacity message excludes L-types and allows up to two M-types or four S-types. The next prompt identifies Start as the button that finishes passenger selection. Lightning Saix's Ambush and the effect that breaks one equipped Custom card also fit on one page. Death Stinger's berserk attack on an ally uses two pages.
+
 ### Supply purchases and rewards
 
 At Republic Stage 2, a Starter Pack cost the full 2,000-point balance. The English picker and receipt both displayed `Starter Pack`. A second purchase at zero points displayed Moonbay's insufficient-points message. Cross leaves the reward grid. At Operations Base, choose Save, move the overwrite selection from No to Yes, and confirm.

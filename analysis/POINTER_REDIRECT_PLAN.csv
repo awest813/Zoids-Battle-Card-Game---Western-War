@@ -1851,27 +1851,27 @@ TXT-1776,ui,このカスタムは決定すると,0x8001c68c,1,800d22c8,28,13,"On
 TXT-1777,ui,７枚に調整してください。,0x8001c6a8,1,800d2350,28,13,to 7 cards.
 TXT-1778,ui,トラッシュするカードを選択し,0x8001c6c4,1,800d234c,32,15,Discard down
 TXT-1779,ui,手札が８枚以上あります。,0x8001c6e4,1,800d2348,28,13,Hand: 8+ cards
-TXT-1780,ui,味方への攻撃を開始します。,0x8001c700,1,800d2394,28,13,Attack on allies begins.
-TXT-1781,ui,突如、暴走を始めました！,0x8001c71c,1,800d2390,28,13,"Suddenly, it went berserk!"
+TXT-1780,ui,味方への攻撃を開始します。,0x8001c700,1,800d2394,28,13,It attacks an ally!
+TXT-1781,ui,突如、暴走を始めました！,0x8001c71c,1,800d2390,28,13,went berserk!
 TXT-1782,ui,『デススティンガー』が,0x8001c738,1,800d238c,24,11,Death Stinger
-TXT-1783,ui,先に攻撃を開始します。,0x8001c750,1,800d23d8,24,11,attacks first.
-TXT-1784,ui,奇襲が発動しました！,0x8001c768,1,800d23d4,24,11,Ambush activated!
-TXT-1785,ui,『ライトニングサイクス』の,0x8001c780,1,800d23d0,28,13,Lightning Saix's
+TXT-1783,ui,先に攻撃を開始します。,0x8001c750,1,800d23d8,24,11,It goes first.
+TXT-1784,ui,奇襲が発動しました！,0x8001c768,1,800d23d4,24,11,uses Ambush!
+TXT-1785,ui,『ライトニングサイクス』の,0x8001c780,1,800d23d0,28,13,Lightning Saix
 TXT-1786,ui,一緒に移動させることが,0x8001c79c,1,800d2418,24,11,adjacent Zoids
 TXT-1787,ui,隣接しているゾイドを,0x8001c7b4,1,800d2414,24,11,You can move
-TXT-1788,ui,Ｓ型は４機まで輸送可能です。,0x8001c7cc,1,800d245c,32,15,S-type can transport 4.
-TXT-1789,ui,Ｌ型は不可、Ｍ型は２機、,0x8001c7ec,1,800d2458,28,13,"L-type no, M-type 2,"
-TXT-1790,ui,押してください。,0x8001c808,1,800d24a0,20,9,Please press.
-TXT-1791,ui,終了の際はスタートボタンを,0x8001c81c,1,800d249c,28,13,press Start to end
-TXT-1792,ui,輸送させるゾイドを選択し、,0x8001c838,1,800d2498,28,13,"select the Zoid to transport,"
-TXT-1793,ui,輸送到着地点を,0x8001c854,1,800d24dc,16,7,Choose the transport's
+TXT-1788,ui,Ｓ型は４機まで輸送可能です。,0x8001c7cc,1,800d245c,32,15,Carry up to 2 M or 4 S.
+TXT-1789,ui,Ｌ型は不可、Ｍ型は２機、,0x8001c7ec,1,800d2458,28,13,No L-types.
+TXT-1790,ui,押してください。,0x8001c808,1,800d24a0,20,9,press Start.
+TXT-1791,ui,終了の際はスタートボタンを,0x8001c81c,1,800d249c,28,13,"to carry, then"
+TXT-1792,ui,輸送させるゾイドを選択し、,0x8001c838,1,800d2498,28,13,Pick Zoids
+TXT-1793,ui,輸送到着地点を,0x8001c854,1,800d24dc,16,7,Choose the
 TXT-1794,ui,２体まで選択して、スタート,0x8001c864,1,800d2520,28,13,nearby Zoids.
 TXT-1795,ui,周囲の攻撃するゾイドを,0x8001c880,1,800d251c,24,11,Target up to 2
 TXT-1796,ui,前方もしくは後方から,0x8001c898,1,800d2564,24,11,to fire: front
 TXT-1797,ui,射出する方向を,0x8001c8b0,1,800d2560,16,7,Choose where
-TXT-1798,ui,１枚だけ破壊します。,0x8001c8c0,1,800d25ac,24,11,destroy only 1.
-TXT-1799,ui,装備中のカスタムカードを,0x8001c8d8,1,800d25a8,28,13,equipped Custom card
-TXT-1800,ui,ダメージを与える代わりに,0x8001c8f4,1,800d25a4,28,13,"instead of dealing damage,"
+TXT-1798,ui,１枚だけ破壊します。,0x8001c8c0,1,800d25ac,24,11,on the target.
+TXT-1799,ui,装備中のカスタムカードを,0x8001c8d8,1,800d25a8,28,13,Break 1 Custom
+TXT-1800,ui,ダメージを与える代わりに,0x8001c8f4,1,800d25a4,28,13,No HP damage.
 TXT-1801,ui,カード補給エリアへようこそ！,0x8001c910,1,800d27bc,32,15,Moonbay's shop
 TXT-1802,ui,ムンベイの,0x8001c930,1,800d27b8,12,5,Welcome to
 TXT-1803,ui,入手できるのよ。,0x8001c93c,1,800d27e0,20,9,and cards.

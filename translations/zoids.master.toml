@@ -24114,7 +24114,7 @@ ptr_addrs = ["0x800d2394"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Attack on allies begins."
+en = "It attacks an ally!"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -24127,7 +24127,7 @@ ptr_addrs = ["0x800d2390"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Suddenly, it went berserk!"
+en = "went berserk!"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -24153,7 +24153,7 @@ ptr_addrs = ["0x800d23d8"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "attacks first."
+en = "It goes first."
 note = "ui inplace max=11"
 
 [[entry]]
@@ -24166,7 +24166,7 @@ ptr_addrs = ["0x800d23d4"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Ambush activated!"
+en = "uses Ambush!"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -24179,7 +24179,7 @@ ptr_addrs = ["0x800d23d0"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Lightning Saix's"
+en = "Lightning Saix"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -24218,7 +24218,7 @@ ptr_addrs = ["0x800d245c"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "S-type can transport 4."
+en = "Carry up to 2 M or 4 S."
 note = "ui inplace max=15"
 
 [[entry]]
@@ -24231,7 +24231,7 @@ ptr_addrs = ["0x800d2458"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "L-type no, M-type 2,"
+en = "No L-types."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -24244,7 +24244,7 @@ ptr_addrs = ["0x800d24a0"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "Please press."
+en = "press Start."
 note = "ui inplace max=9"
 
 [[entry]]
@@ -24257,7 +24257,7 @@ ptr_addrs = ["0x800d249c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "press Start to end"
+en = "to carry, then"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -24270,7 +24270,7 @@ ptr_addrs = ["0x800d2498"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "select the Zoid to transport,"
+en = "Pick Zoids"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -24283,7 +24283,7 @@ ptr_addrs = ["0x800d24dc"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "Choose the transport's"
+en = "Choose the"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -24348,7 +24348,7 @@ ptr_addrs = ["0x800d25ac"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "destroy only 1."
+en = "on the target."
 note = "ui inplace max=11"
 
 [[entry]]
@@ -24361,7 +24361,7 @@ ptr_addrs = ["0x800d25a8"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "equipped Custom card"
+en = "Break 1 Custom"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -24374,7 +24374,7 @@ ptr_addrs = ["0x800d25a4"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "instead of dealing damage,"
+en = "No HP damage."
 note = "ui inplace max=13"
 
 [[entry]]

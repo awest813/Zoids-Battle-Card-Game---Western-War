@@ -1778,27 +1778,27 @@ TXT-1776,ui,P0,inplace,00ce8c,0x8001c68c,800d22c8,28,13,このカスタムは決
 TXT-1777,ui,P0,inplace,00cea8,0x8001c6a8,800d2350,28,13,７枚に調整してください。,to 7 cards.,11,yes,draft,table-driven; use pointer redirection
 TXT-1778,ui,P0,inplace,00cec4,0x8001c6c4,800d234c,32,15,トラッシュするカードを選択し,Discard down,12,yes,draft,table-driven; use pointer redirection
 TXT-1779,ui,P0,inplace,00cee4,0x8001c6e4,800d2348,28,13,手札が８枚以上あります。,Hand: 8+ cards,14,no,draft,table-driven; use pointer redirection
-TXT-1780,ui,P0,inplace,00cf00,0x8001c700,800d2394,28,13,味方への攻撃を開始します。,Attack on allies begins.,24,no,draft,table-driven; use pointer redirection
-TXT-1781,ui,P0,inplace,00cf1c,0x8001c71c,800d2390,28,13,突如、暴走を始めました！,"Suddenly, it went berserk!",26,no,draft,table-driven; use pointer redirection
+TXT-1780,ui,P0,inplace,00cf00,0x8001c700,800d2394,28,13,味方への攻撃を開始します。,It attacks an ally!,19,no,draft,table-driven; use pointer redirection
+TXT-1781,ui,P0,inplace,00cf1c,0x8001c71c,800d2390,28,13,突如、暴走を始めました！,went berserk!,13,yes,draft,table-driven; use pointer redirection
 TXT-1782,ui,P0,inplace,00cf38,0x8001c738,800d238c,24,11,『デススティンガー』が,Death Stinger,13,no,draft,table-driven; use pointer redirection
-TXT-1783,ui,P0,inplace,00cf50,0x8001c750,800d23d8,24,11,先に攻撃を開始します。,attacks first.,14,no,draft,table-driven; use pointer redirection
-TXT-1784,ui,P0,inplace,00cf68,0x8001c768,800d23d4,24,11,奇襲が発動しました！,Ambush activated!,17,no,draft,table-driven; use pointer redirection
-TXT-1785,ui,P0,inplace,00cf80,0x8001c780,800d23d0,28,13,『ライトニングサイクス』の,Lightning Saix's,16,no,draft,table-driven; use pointer redirection
+TXT-1783,ui,P0,inplace,00cf50,0x8001c750,800d23d8,24,11,先に攻撃を開始します。,It goes first.,14,no,draft,table-driven; use pointer redirection
+TXT-1784,ui,P0,inplace,00cf68,0x8001c768,800d23d4,24,11,奇襲が発動しました！,uses Ambush!,12,no,draft,table-driven; use pointer redirection
+TXT-1785,ui,P0,inplace,00cf80,0x8001c780,800d23d0,28,13,『ライトニングサイクス』の,Lightning Saix,14,no,draft,table-driven; use pointer redirection
 TXT-1786,ui,P0,inplace,00cf9c,0x8001c79c,800d2418,24,11,一緒に移動させることが,adjacent Zoids,14,no,draft,table-driven; use pointer redirection
 TXT-1787,ui,P0,inplace,00cfb4,0x8001c7b4,800d2414,24,11,隣接しているゾイドを,You can move,12,no,draft,table-driven; use pointer redirection
-TXT-1788,ui,P0,inplace,00cfcc,0x8001c7cc,800d245c,32,15,Ｓ型は４機まで輸送可能です。,S-type can transport 4.,23,no,draft,table-driven; use pointer redirection
-TXT-1789,ui,P0,inplace,00cfec,0x8001c7ec,800d2458,28,13,Ｌ型は不可、Ｍ型は２機、,"L-type no, M-type 2,",20,no,draft,table-driven; use pointer redirection
-TXT-1790,ui,P0,inplace,00d008,0x8001c808,800d24a0,20,9,押してください。,Please press.,13,no,draft,table-driven; use pointer redirection
-TXT-1791,ui,P0,inplace,00d01c,0x8001c81c,800d249c,28,13,終了の際はスタートボタンを,press Start to end,18,no,draft,table-driven; use pointer redirection
-TXT-1792,ui,P0,inplace,00d038,0x8001c838,800d2498,28,13,輸送させるゾイドを選択し、,"select the Zoid to transport,",29,no,draft,table-driven; use pointer redirection
-TXT-1793,ui,P0,inplace,00d054,0x8001c854,800d24dc,16,7,輸送到着地点を,Choose the transport's,22,no,draft,table-driven; use pointer redirection
+TXT-1788,ui,P0,inplace,00cfcc,0x8001c7cc,800d245c,32,15,Ｓ型は４機まで輸送可能です。,Carry up to 2 M or 4 S.,23,no,draft,table-driven; use pointer redirection
+TXT-1789,ui,P0,inplace,00cfec,0x8001c7ec,800d2458,28,13,Ｌ型は不可、Ｍ型は２機、,No L-types.,11,yes,draft,table-driven; use pointer redirection
+TXT-1790,ui,P0,inplace,00d008,0x8001c808,800d24a0,20,9,押してください。,press Start.,12,no,draft,table-driven; use pointer redirection
+TXT-1791,ui,P0,inplace,00d01c,0x8001c81c,800d249c,28,13,終了の際はスタートボタンを,"to carry, then",14,no,draft,table-driven; use pointer redirection
+TXT-1792,ui,P0,inplace,00d038,0x8001c838,800d2498,28,13,輸送させるゾイドを選択し、,Pick Zoids,10,yes,draft,table-driven; use pointer redirection
+TXT-1793,ui,P0,inplace,00d054,0x8001c854,800d24dc,16,7,輸送到着地点を,Choose the,10,no,draft,table-driven; use pointer redirection
 TXT-1794,ui,P0,inplace,00d064,0x8001c864,800d2520,28,13,２体まで選択して、スタート,nearby Zoids.,13,yes,draft,table-driven; use pointer redirection
 TXT-1795,ui,P0,inplace,00d080,0x8001c880,800d251c,24,11,周囲の攻撃するゾイドを,Target up to 2,14,no,draft,table-driven; use pointer redirection
 TXT-1796,ui,P0,inplace,00d098,0x8001c898,800d2564,24,11,前方もしくは後方から,to fire: front,14,no,draft,table-driven; use pointer redirection
 TXT-1797,ui,P0,inplace,00d0b0,0x8001c8b0,800d2560,16,7,射出する方向を,Choose where,12,no,draft,table-driven; use pointer redirection
-TXT-1798,ui,P0,inplace,00d0c0,0x8001c8c0,800d25ac,24,11,１枚だけ破壊します。,destroy only 1.,15,no,draft,table-driven; use pointer redirection
-TXT-1799,ui,P0,inplace,00d0d8,0x8001c8d8,800d25a8,28,13,装備中のカスタムカードを,equipped Custom card,20,no,draft,table-driven; use pointer redirection
-TXT-1800,ui,P0,inplace,00d0f4,0x8001c8f4,800d25a4,28,13,ダメージを与える代わりに,"instead of dealing damage,",26,no,draft,table-driven; use pointer redirection
+TXT-1798,ui,P0,inplace,00d0c0,0x8001c8c0,800d25ac,24,11,１枚だけ破壊します。,on the target.,14,no,draft,table-driven; use pointer redirection
+TXT-1799,ui,P0,inplace,00d0d8,0x8001c8d8,800d25a8,28,13,装備中のカスタムカードを,Break 1 Custom,14,no,draft,table-driven; use pointer redirection
+TXT-1800,ui,P0,inplace,00d0f4,0x8001c8f4,800d25a4,28,13,ダメージを与える代わりに,No HP damage.,13,yes,draft,table-driven; use pointer redirection
 TXT-1801,ui,P0,inplace,00d110,0x8001c910,800d27bc,32,15,カード補給エリアへようこそ！,Moonbay's shop,14,yes,draft,table-driven; use pointer redirection
 TXT-1802,ui,P0,inplace,00d130,0x8001c930,800d27b8,12,5,ムンベイの,Welcome to,10,no,draft,table-driven; use pointer redirection
 TXT-1803,ui,P0,inplace,00d13c,0x8001c93c,800d27e0,20,9,入手できるのよ。,and cards.,10,no,draft,table-driven; use pointer redirection
