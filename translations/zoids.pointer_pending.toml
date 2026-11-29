@@ -21985,7 +21985,7 @@ ptr_addrs = ["0x800d0a6c"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Use the effect?"
+en = "Unit's effect?"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -21998,7 +21998,7 @@ ptr_addrs = ["0x800d0a68"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "Support unit's"
+en = "Use Support"
 note = "ui inplace max=5"
 
 [[entry]]
@@ -22154,7 +22154,7 @@ ptr_addrs = ["0x800d0e28"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "can restore one more Zoid."
+en = "One more Zoid can recover."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22310,7 +22310,7 @@ ptr_addrs = ["0x800d10b4"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Use Security Force?"
+en = "Use Security Unit?"
 note = "ui inplace max=15"
 
 [[entry]]
@@ -22349,7 +22349,7 @@ ptr_addrs = ["0x800d10f0"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "with Security Force"
+en = "with Security Unit"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -22375,7 +22375,7 @@ ptr_addrs = ["0x800d120c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "the Last Strike card"
+en = "Final Blow."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22388,7 +22388,7 @@ ptr_addrs = ["0x800d1208"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "An allied Zoid was destroyed."
+en = "Ally defeated."
 note = "ui inplace max=15"
 
 [[entry]]
@@ -22791,7 +22791,7 @@ ptr_addrs = ["0x800d187c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "the Double Spy card"
+en = "Double Agent."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22817,7 +22817,7 @@ ptr_addrs = ["0x800d18bc"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Double Spy's effect"
+en = "Double Agent's effect"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -22843,7 +22843,7 @@ ptr_addrs = ["0x800d19ec"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "the missile impact point is"
+en = "Missile target"
 note = "ui inplace max=11"
 
 [[entry]]

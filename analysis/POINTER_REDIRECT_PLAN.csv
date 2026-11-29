@@ -1691,8 +1691,8 @@ TXT-1659,ui,のカードを,0x8001bb44,5,800d09bc;800d0b84;800d0d1c;800d11a0;800
 TXT-1660,ui,効果は１回のみ有効です。,0x8001bb50,1,800d0a2c,28,13,The effect works only once.
 TXT-1661,ui,攻撃力が＋２００されます。,0x8001bb6c,1,800d0a28,28,13,Attack power +200.
 TXT-1662,ui,味方ゾイドが攻撃する際,0x8001bb88,1,800d0a24,24,11,"When an allied Zoid attacks,"
-TXT-1663,ui,効果を使用しますか？,0x8001bba0,1,800d0a6c,24,11,Use the effect?
-TXT-1664,ui,支援部隊の,0x8001bbb8,1,800d0a68,12,5,Support unit's
+TXT-1663,ui,効果を使用しますか？,0x8001bba0,1,800d0a6c,24,11,Unit's effect?
+TXT-1664,ui,支援部隊の,0x8001bbb8,1,800d0a68,12,5,Use Support
 TXT-1665,ui,自爆させる味方ゾイドを,0x8001bbc4,1,800d0ad0,24,11,the allied Zoid to self-destruct
 TXT-1666,ui,トラッシュするカードを,0x8001bbdc,2,800d0b40;800d1900,24,11,the card to trash
 TXT-1667,ui,相手の手札内から,0x8001bbf4,2,800d0b3c;800d18fc,20,9,from the opponent's hand
@@ -1704,7 +1704,7 @@ TXT-1672,ui,敵ゾイドを選択してください。,0x8001bc78,1,800d0c9c,32,
 TXT-1673,ui,カスタムカードを取り外す,0x8001bc98,2,800d0c98;800d1548,28,13,remove a Custom card
 TXT-1674,ui,カードが３枚配布されます。,0x8001bcb4,1,800d0d84,28,13,3 cards are dealt.
 TXT-1675,ui,修復させる味方ゾイドを,0x8001bcd0,2,800d0de8;800d1e34,24,11,the allied Zoid to repair
-TXT-1676,ui,もう１機分回復できます。,0x8001bce8,1,800d0e28,28,13,can restore one more Zoid.
+TXT-1676,ui,もう１機分回復できます。,0x8001bce8,1,800d0e28,28,13,One more Zoid can recover.
 TXT-1677,ui,バリケードを設置するマスを,0x8001bd04,1,800d0e90,28,13,the square to place a barricade
 TXT-1678,ui,除去するバリケードを,0x8001bd20,1,800d0ef8,24,11,the barricade to remove
 TXT-1679,ui,＋１されました。,0x8001bd38,1,800d0f68,20,9,+1.
@@ -1716,13 +1716,13 @@ TXT-1684,ui,を終了させます。,0x8001bdb0,1,800d1010,20,9,ends.
 TXT-1685,ui,『強襲上陸カプセル』,0x8001bdc4,1,800d100c,24,11,Assault Landing Capsule
 TXT-1686,ui,使用されました。,0x8001bddc,2,800d1078;800d1840,20,9,was used.
 TXT-1687,ui,『α』のカードを,0x8001bdf0,1,800d1074,20,9,α
-TXT-1688,ui,『保安部隊』を使用しますか？,0x8001be04,1,800d10b4,32,15,Use Security Force?
+TXT-1688,ui,『保安部隊』を使用しますか？,0x8001be04,1,800d10b4,32,15,Use Security Unit?
 TXT-1689,ui,無効化しました。,0x8001be24,1,800d10f8,20,9,Nullified.
 TXT-1690,ui,『α』を,0x8001be38,5,800d10f4;800d1b50;800d1bb8;800d2080;800d2308,12,5,α
-TXT-1691,ui,『保安部隊』で,0x8001be44,1,800d10f0,16,7,with Security Force
+TXT-1691,ui,『保安部隊』で,0x8001be44,1,800d10f0,16,7,with Security Unit
 TXT-1692,ui,手札に戻すイベントカードを,0x8001be54,1,800d115c,28,13,the Event card to return to hand
-TXT-1693,ui,『最後の一撃』のカードを,0x8001be70,1,800d120c,28,13,the Last Strike card
-TXT-1694,ui,味方ゾイドが撃破されました。,0x8001be8c,1,800d1208,32,15,An allied Zoid was destroyed.
+TXT-1693,ui,『最後の一撃』のカードを,0x8001be70,1,800d120c,28,13,Final Blow.
+TXT-1694,ui,味方ゾイドが撃破されました。,0x8001be8c,1,800d1208,32,15,Ally defeated.
 TXT-1695,ui,ください。,0x8001beac,2,800d127c;800d1f40,12,5,please.
 TXT-1696,ui,味方ゾイドを選択して,0x8001beb8,1,800d1278,24,11,Select an allied Zoid
 TXT-1697,ui,基地防衛に当たらせる,0x8001bed0,1,800d1274,24,11,to defend the base
@@ -1753,11 +1753,11 @@ TXT-1721,ui,選択してください,0x8001c13c,1,800d1798,20,9,Please select
 TXT-1722,ui,向きを変更する味方ゾイドを,0x8001c150,1,800d1794,28,13,the allied Zoid to turn
 TXT-1723,ui,の向きが変更されました。,0x8001c16c,1,800d17d8,28,13,facing changed.
 TXT-1724,ui,敵に『スパイ』のカードを,0x8001c188,1,800d183c,28,13,the Spy card to the enemy
-TXT-1725,ui,『二重スパイ』のカードを,0x8001c1a4,1,800d187c,28,13,the Double Spy card
+TXT-1725,ui,『二重スパイ』のカードを,0x8001c1a4,1,800d187c,28,13,Double Agent.
 TXT-1726,ui,発動しました。,0x8001c1c0,1,800d18c0,16,7,activated.
-TXT-1727,ui,『二重スパイ』の効果が,0x8001c1d0,1,800d18bc,24,11,Double Spy's effect
+TXT-1727,ui,『二重スパイ』の効果が,0x8001c1d0,1,800d18bc,24,11,Double Agent's effect
 TXT-1728,ui,ミサイルの着弾地点を,0x8001c1e8,1,800d19ac,24,11,the missile impact point
-TXT-1729,ui,ミサイルの着弾地点は,0x8001c200,1,800d19ec,24,11,the missile impact point is
+TXT-1729,ui,ミサイルの着弾地点は,0x8001c200,1,800d19ec,24,11,Missile target
 TXT-1730,ui,ＨＰが回復します。,0x8001c218,1,800d1a80,20,9,HP is restored.
 TXT-1731,ui,ダイス目×１００ポイントの,0x8001c22c,1,800d1a7c,28,13,die roll x 100 points of
 TXT-1732,ui,攻撃や反撃が行えません。,0x8001c248,1,800d1aec,28,13,cannot attack or counter.

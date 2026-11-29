@@ -278,7 +278,7 @@ The capture comparison aligned each portrait and checked the nameplate. It also 
 | Trade | Exchanged Iguan for Shield Liger between two populated memory cards. Checked both offer lists, overwrite prompts and saved inventories. | Cancellation during a proposed exchange |
 | Album | Opened the English album selector. Card detail, Zoid Album and Movie Album have in-game captures. All 153 Movie Album clips returned to their selected tiles. | Unlock progression through normal campaigns |
 | Options | Changed sound, button mapping and battle animations in a battle, saved to a native card and checked all three after a cold restart. | Other button layouts |
-| Deployment, deck and gameplay | Checked deck creation and editing, card targeting, turn banners, all four battle phases and the empty-tile command menu. | Deck deletion and the remaining scripted choices |
+| Deployment, deck and gameplay | Checked deck creation and editing, the registered-slot controls, card targeting, turn banners and all four battle phases. See the scripted choice checks below. | Triggering the situational card effects in ordinary battles |
 | Operations Base, Supply, Save | Checked all five Operations Base commands, both shops' stage requirements and the battle save overwrite prompt. | Playing the late unlock missions through victory and testing save errors |
 | Battle Results | Both factions displayed English headings and points using deployment fixtures. A regular Republic training victory awarded 2,000 points and advanced to the next briefing. | Empire campaign completion |
 
@@ -292,6 +292,8 @@ From Operations Base, select Hand and open an existing deck. Confirm the name to
 
 An empty slot reads `New Deck`. Its former label clipped to `Register N`. Select the slot, confirm the default name and check that OK is disabled at zero cards. Adding 20 Custom and 20 Event cards enabled OK. Confirming it registered `Deck 2` in slot 2 alongside the original deck.
 
+**Registered deck deletion.** The retail Deck Select input handler at `0x8006B340` checks Confirm, Back, Up and Down. With a second registered deck highlighted, Circle opened Name Entry. Square, Triangle, Select, Start, Left, Right and all four shoulder buttons each left the selector pixel-identical to the starting screen. Repeated backspaces on the default deck name left its first character, and confirming entered Deck Making. Removing all 40 cards disabled OK. Confirming at zero left both registered flags set. The packed text includes a `Del` label, but the tested selector offers no command to delete an occupied slot. Players can reuse the slot by renaming and editing the deck.
+
 On the Free Mode stage selector, cycle through all eight maps with Right, then reverse with Left. Check Forest Lake → Title Logo → Ancient and Ocean World → Octagon in particular. The selector reuses one texture row. Each English label writes all eleven cells to clear the previous name. After entering Free Mode with the rebuilt table, all eight name strips matched pixel for pixel between the two directions.
 
 ### Battle settings and save
@@ -301,6 +303,12 @@ On the Republic Stage 2 map with Type A controls, close the Move command list wi
 Two fresh boots used copies of that same memory card. Scenario Mode → Load Game opened Operations Base. Scenario Mode → Continue restored the battle map with the deployed Zoids. Opening Opts there showed all three saved settings, including Square for Back and Cross for Info.
 
 In the resumed battle, Pass displayed “End your turn and let the enemy act?” across three lines with both answers on screen. Square declined and returned to the same map. From the same checkpoint, Circle accepted and the enemy's Custom Phase began.
+
+### Scripted Yes/No choices
+
+The retail script scan found 15 text groups immediately followed by the Yes/No command (`0x13`). Eleven cover battle prompts: using a named card, passing the turn, confirming a selection, using a card, the generic effect confirmation, Support Unit, recovery of another Zoid, Security Unit, Final Blow, Double Agent and the missile target. Supply has three purchase confirmations and one exit confirmation. The width audit includes the supplemental card-name token in the named-card prompt.
+
+At a disposable battle checkpoint, each group ran through the English interpreter twice. The test waited for the Yes/No overlay to render, pressed Circle for Yes or Cross for No under Type A controls, and verified that the interpreter left the choice command. All 30 inputs advanced. Every final prompt fit in the visible three-line panel. The situational card tests exercised the prompts directly. Testing their downstream effects in ordinary battles requires the relevant cards, targets and board state.
 ### Supply purchases and rewards
 
 At Republic Stage 2, a Starter Pack cost the full 2,000-point balance. The English picker and receipt both displayed `Starter Pack`. A second purchase at zero points displayed Moonbay's insufficient-points message. Cross leaves the reward grid. At Operations Base, choose Save, move the overwrite selection from No to Yes, and confirm.

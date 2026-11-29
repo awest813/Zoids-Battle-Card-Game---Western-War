@@ -6,8 +6,9 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-from battle_script import dialogue_groups
-from card_text_table import EXE
+from battle_script import dialogue_groups, short_dialogue_slots
+from card_text_table import EXE, RAM_BASE
+from translations_dialogue_short import SHORT_DIALOGUE
 from translations_objectives import OBJECTIVE_CELLS
 
 
@@ -30,7 +31,13 @@ def main():
     args = parser.parse_args()
     with Path("analysis/TEXT_TRACKER.csv").open(encoding="utf-8", newline="") as inventory:
         tracker = {int(row["ram_addr"], 16): row for row in csv.DictReader(inventory)}
-    lines = list(script_rows(EXE.read_bytes(), tracker, 0x13 if args.choices else 6))
+    executable = EXE.read_bytes()
+    for address in {source for _, source in short_dialogue_slots(executable, tracker)}:
+        offset = address - RAM_BASE
+        japanese = executable[offset:executable.index(b"\0", offset)].decode("shift_jis")
+        tracker[address] = {"id": f"{address:#010x}", "category": "supplemental",
+                            "english": SHORT_DIALOGUE[japanese]}
+    lines = list(script_rows(executable, tracker, 0x13 if args.choices else 6))
     oversize = [(row, group) for row, group in lines if len(row["english"]) > OBJECTIVE_CELLS]
     if args.csv:
         writer = csv.writer(sys.stdout)
