@@ -311,6 +311,11 @@ The retail script scan found 15 text groups immediately followed by the Yes/No c
 Eight related effect messages were checked in retail script order using a battle checkpoint. The hit bonus, shoreline movement, base HP transfer, four-card ordering instruction and its confirmation, territory damage, drawing after discards, and territory healing each fit on one page. The damage and healing reports say “All Zoids in your territory” because the affected area can also contain enemy Zoids.
 
 At a disposable battle checkpoint, each group ran through the English interpreter twice. The test waited for the Yes/No overlay to render, pressed Circle for Yes or Cross for No under Type A controls, and verified that the interpreter left the choice command. All 30 inputs advanced. Every final prompt fit in the visible three-line panel. The situational card tests exercised the prompts directly. Testing their downstream effects in ordinary battles requires the relevant cards, targets and board state.
+
+The checkpoint also exercised 31 instructions for choosing cards, allies, tiles and firing directions. Thirty fit on one page. The High-Speed Beagle instruction uses two. The script-width audit resolves the English at each pointer slot so it measures the wording used by that particular effect.
+
+During ordinary Republic Stage 2 play, Barricade placed an obstacle on the chosen tile and reduced the hand from seven cards to six. Discarding this Event card alone left Junk Dealer unavailable. Equipping and then removing Core Booster supplied an eligible Custom card. Junk Dealer offered Core Booster in the discard picker and returned it to the hand after confirmation.
+
 ### Supply purchases and rewards
 
 At Republic Stage 2, a Starter Pack cost the full 2,000-point balance. The English picker and receipt both displayed `Starter Pack`. A second purchase at zero points displayed Moonbay's insufficient-points message. Cross leaves the reward grid. At Operations Base, choose Save, move the overwrite selection from No to Yes, and confirm.

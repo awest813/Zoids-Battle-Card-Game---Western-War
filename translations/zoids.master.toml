@@ -21887,11 +21887,271 @@ src_jp = "選択してください。"
 src_addr = 0x8001baac
 record_addr = 0x8001baac
 ptr_addr = 0x800d0804
-ptr_addrs = ["0x800d0804", "0x800d08d4", "0x800d097c", "0x800d0ad4", "0x800d0b44", "0x800d0bf4", "0x800d0c34", "0x800d0cdc", "0x800d0dec", "0x800d0efc", "0x800d1160", "0x800d1550", "0x800d1590", "0x800d15d4", "0x800d16ec", "0x800d1730", "0x800d1904", "0x800d1cf8", "0x800d1e38", "0x800d2208", "0x800d2568"]
+ptr_addrs = ["0x800d0804"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Please select."
+en = "to move."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d08d4
+ptr_addrs = ["0x800d08d4"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "to move."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d097c
+ptr_addrs = ["0x800d097c"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "Custom card to your hand."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d0ad4
+ptr_addrs = ["0x800d0ad4"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "pick an ally."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d0b44
+ptr_addrs = ["0x800d0b44"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "enemy's hand."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d0bf4
+ptr_addrs = ["0x800d0bf4"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "Custom card."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d0c34
+ptr_addrs = ["0x800d0c34"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "to remove."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d0cdc
+ptr_addrs = ["0x800d0cdc"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "to remove."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d0dec
+ptr_addrs = ["0x800d0dec"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "to repair."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d0efc
+ptr_addrs = ["0x800d0efc"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "barricade?"
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d1160
+ptr_addrs = ["0x800d1160"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "Event card to your hand."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d1550
+ptr_addrs = ["0x800d1550"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "Pick an ally."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d1590
+ptr_addrs = ["0x800d1590"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "to remove."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d15d4
+ptr_addrs = ["0x800d15d4"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "a Custom card."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d16ec
+ptr_addrs = ["0x800d16ec"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "turn order."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d1730
+ptr_addrs = ["0x800d1730"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "second ally."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d1904
+ptr_addrs = ["0x800d1904"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "enemy's hand."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d1cf8
+ptr_addrs = ["0x800d1cf8"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "for the pilot."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d1e38
+ptr_addrs = ["0x800d1e38"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "to repair."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d2208
+ptr_addrs = ["0x800d2208"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "to guard."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "914991f082b582c482ad82be82b382a28142"
+src_jp = "選択してください。"
+src_addr = 0x8001baac
+record_addr = 0x8001baac
+ptr_addr = 0x800d2568
+ptr_addrs = ["0x800d2568"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "or rear."
 note = "ui inplace max=9"
 
 [[entry]]
@@ -21904,7 +22164,7 @@ ptr_addrs = ["0x800d0800"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Select the allied Zoid to move"
+en = "Choose an ally"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -21913,11 +22173,63 @@ src_jp = "指定してください。"
 src_addr = 0x8001bad8
 record_addr = 0x8001bad8
 ptr_addr = 0x800d0844
-ptr_addrs = ["0x800d0844", "0x800d0914", "0x800d0e94", "0x800d19b0", "0x800d24e0"]
+ptr_addrs = ["0x800d0844"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Please specify."
+en = "destination."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "8e7792e882b582c482ad82be82b382a28142"
+src_jp = "指定してください。"
+src_addr = 0x8001bad8
+record_addr = 0x8001bad8
+ptr_addr = 0x800d0914
+ptr_addrs = ["0x800d0914"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "destination."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "8e7792e882b582c482ad82be82b382a28142"
+src_jp = "指定してください。"
+src_addr = 0x8001bad8
+record_addr = 0x8001bad8
+ptr_addr = 0x800d0e94
+ptr_addrs = ["0x800d0e94"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "for a barricade."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "8e7792e882b582c482ad82be82b382a28142"
+src_jp = "指定してください。"
+src_addr = 0x8001bad8
+record_addr = 0x8001bad8
+ptr_addr = 0x800d19b0
+ptr_addrs = ["0x800d19b0"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "missile target."
+note = "ui inplace max=9"
+
+[[entry]]
+src_hex = "8e7792e882b582c482ad82be82b382a28142"
+src_jp = "指定してください。"
+src_addr = 0x8001bad8
+record_addr = 0x8001bad8
+ptr_addr = 0x800d24e0
+ptr_addrs = ["0x800d24e0"]
+term = "nul"
+pad = "none"
+orig_w = 9
+en = "landing tile."
 note = "ui inplace max=9"
 
 [[entry]]
@@ -21930,7 +22242,7 @@ ptr_addrs = ["0x800d0840", "0x800d0910"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "the destination square"
+en = "Choose the"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -21943,7 +22255,7 @@ ptr_addrs = ["0x800d08d0"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "the Zoid to move"
+en = "Choose a Zoid"
 note = "ui inplace max=9"
 
 [[entry]]
@@ -21956,7 +22268,7 @@ ptr_addrs = ["0x800d0978"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "the Custom card to return to hand"
+en = "Return a"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -21969,7 +22281,7 @@ ptr_addrs = ["0x800d09c0", "0x800d11a4"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Returned 1 card to hand."
+en = "your hand."
 note = "ui inplace max=11"
 
 [[entry]]
@@ -21978,11 +22290,63 @@ src_jp = "のカードを"
 src_addr = 0x8001bb44
 record_addr = 0x8001bb44
 ptr_addr = 0x800d09bc
-ptr_addrs = ["0x800d09bc", "0x800d0b84", "0x800d0d1c", "0x800d11a0", "0x800d1944"]
+ptr_addrs = ["0x800d09bc"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "the card"
+en = "returned to"
+note = "ui inplace max=5"
+
+[[entry]]
+src_hex = "82cc834a815b836882f0"
+src_jp = "のカードを"
+src_addr = 0x8001bb44
+record_addr = 0x8001bb44
+ptr_addr = 0x800d0b84
+ptr_addrs = ["0x800d0b84"]
+term = "nul"
+pad = "none"
+orig_w = 5
+en = "was"
+note = "ui inplace max=5"
+
+[[entry]]
+src_hex = "82cc834a815b836882f0"
+src_jp = "のカードを"
+src_addr = 0x8001bb44
+record_addr = 0x8001bb44
+ptr_addr = 0x800d0d1c
+ptr_addrs = ["0x800d0d1c"]
+term = "nul"
+pad = "none"
+orig_w = 5
+en = "was"
+note = "ui inplace max=5"
+
+[[entry]]
+src_hex = "82cc834a815b836882f0"
+src_jp = "のカードを"
+src_addr = 0x8001bb44
+record_addr = 0x8001bb44
+ptr_addr = 0x800d11a0
+ptr_addrs = ["0x800d11a0"]
+term = "nul"
+pad = "none"
+orig_w = 5
+en = "returned to"
+note = "ui inplace max=5"
+
+[[entry]]
+src_hex = "82cc834a815b836882f0"
+src_jp = "のカードを"
+src_addr = 0x8001bb44
+record_addr = 0x8001bb44
+ptr_addr = 0x800d1944
+ptr_addrs = ["0x800d1944"]
+term = "nul"
+pad = "none"
+orig_w = 5
+en = "was"
 note = "ui inplace max=5"
 
 [[entry]]
@@ -22060,7 +22424,7 @@ ptr_addrs = ["0x800d0ad0"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "the allied Zoid to self-destruct"
+en = "Self-destruct:"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -22073,7 +22437,7 @@ ptr_addrs = ["0x800d0b40", "0x800d1900"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "the card to trash"
+en = "from the"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -22086,7 +22450,7 @@ ptr_addrs = ["0x800d0b3c", "0x800d18fc"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "from the opponent's hand"
+en = "Discard a card"
 note = "ui inplace max=9"
 
 [[entry]]
@@ -22099,7 +22463,7 @@ ptr_addrs = ["0x800d0b88", "0x800d0d20", "0x800d1948"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Trashed 1 card."
+en = "discarded."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22112,7 +22476,7 @@ ptr_addrs = ["0x800d0bf0"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "the allied Zoid to heal"
+en = "by removing a"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22125,7 +22489,7 @@ ptr_addrs = ["0x800d0bec"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "remove the Custom card and"
+en = "Heal an ally"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22138,7 +22502,7 @@ ptr_addrs = ["0x800d0c30", "0x800d0cd8", "0x800d158c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "the Custom card to remove"
+en = "Choose a Custom card"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22151,7 +22515,7 @@ ptr_addrs = ["0x800d0c9c"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Select an enemy Zoid."
+en = "Zoid to unequip."
 note = "ui inplace max=15"
 
 [[entry]]
@@ -22160,11 +22524,24 @@ src_jp = "カスタムカードを取り外す"
 src_addr = 0x8001bc98
 record_addr = 0x8001bc98
 ptr_addr = 0x800d0c98
-ptr_addrs = ["0x800d0c98", "0x800d1548"]
+ptr_addrs = ["0x800d0c98"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "remove a Custom card"
+en = "Pick an enemy"
+note = "ui inplace max=13"
+
+[[entry]]
+src_hex = "834a8358835e8380834a815b836882f08ee682e88a4f82b7"
+src_jp = "カスタムカードを取り外す"
+src_addr = 0x8001bc98
+record_addr = 0x8001bc98
+ptr_addr = 0x800d1548
+ptr_addrs = ["0x800d1548"]
+term = "nul"
+pad = "none"
+orig_w = 12
+en = "Remove a"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22190,7 +22567,7 @@ ptr_addrs = ["0x800d0de8", "0x800d1e34"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "the allied Zoid to repair"
+en = "Choose an ally"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -22216,7 +22593,7 @@ ptr_addrs = ["0x800d0e90"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "the square to place a barricade"
+en = "Pick a tile"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22229,7 +22606,7 @@ ptr_addrs = ["0x800d0ef8"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "the barricade to remove"
+en = "Remove which"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -22411,7 +22788,7 @@ ptr_addrs = ["0x800d115c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "the Event card to return to hand"
+en = "Return an"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22446,11 +22823,24 @@ src_jp = "ください。"
 src_addr = 0x8001beac
 record_addr = 0x8001beac
 ptr_addr = 0x800d127c
-ptr_addrs = ["0x800d127c", "0x800d1f40"]
+ptr_addrs = ["0x800d127c"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "please."
+en = "your base."
+note = "ui inplace max=5"
+
+[[entry]]
+src_hex = "82ad82be82b382a28142"
+src_jp = "ください。"
+src_addr = 0x8001beac
+record_addr = 0x8001beac
+ptr_addr = 0x800d1f40
+ptr_addrs = ["0x800d1f40"]
+term = "nul"
+pad = "none"
+orig_w = 5
+en = "press Start."
 note = "ui inplace max=5"
 
 [[entry]]
@@ -22463,7 +22853,7 @@ ptr_addrs = ["0x800d1278"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Select an allied Zoid"
+en = "to defend"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -22476,7 +22866,7 @@ ptr_addrs = ["0x800d1274"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "to defend the base"
+en = "Choose an ally"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -22619,7 +23009,7 @@ ptr_addrs = ["0x800d14a4", "0x800d2524"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Please press the button."
+en = "Press Start."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22632,7 +23022,7 @@ ptr_addrs = ["0x800d14a0"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Select a card and press Start"
+en = "to discard."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22645,7 +23035,7 @@ ptr_addrs = ["0x800d149c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "trash from your hand"
+en = "Select cards"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22680,11 +23070,37 @@ src_jp = "味方ゾイドを"
 src_addr = 0x8001c070
 record_addr = 0x8001c070
 ptr_addr = 0x800d154c
-ptr_addrs = ["0x800d154c", "0x800d15d0", "0x800d16e8"]
+ptr_addrs = ["0x800d154c"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "an allied Zoid"
+en = "Custom card."
+note = "ui inplace max=7"
+
+[[entry]]
+src_hex = "96a195fb835d8343836882f0"
+src_jp = "味方ゾイドを"
+src_addr = 0x8001c070
+record_addr = 0x8001c070
+ptr_addr = 0x800d15d0
+ptr_addrs = ["0x800d15d0"]
+term = "nul"
+pad = "none"
+orig_w = 6
+en = "to equip with"
+note = "ui inplace max=7"
+
+[[entry]]
+src_hex = "96a195fb835d8343836882f0"
+src_jp = "味方ゾイドを"
+src_addr = 0x8001c070
+record_addr = 0x8001c070
+ptr_addr = 0x800d16e8
+ptr_addrs = ["0x800d16e8"]
+term = "nul"
+pad = "none"
+orig_w = 6
+en = "to change its"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -22697,7 +23113,7 @@ ptr_addrs = ["0x800d15cc"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "attach a Custom card"
+en = "Choose an ally"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22749,7 +23165,7 @@ ptr_addrs = ["0x800d16e4"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "swap action order"
+en = "Choose an ally"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -22762,7 +23178,7 @@ ptr_addrs = ["0x800d172c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "the allied Zoid to swap"
+en = "pick the"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22775,7 +23191,7 @@ ptr_addrs = ["0x800d1728"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "with the Zoid selected earlier"
+en = "Swap order:"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22879,7 +23295,7 @@ ptr_addrs = ["0x800d19ac"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "the missile impact point"
+en = "Choose the"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23035,7 +23451,7 @@ ptr_addrs = ["0x800d1cf4"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "the allied Zoid to transfer to"
+en = "Choose an ally"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23048,7 +23464,7 @@ ptr_addrs = ["0x800d1cf0"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "with High-Speed Beagle, the pilot"
+en = "High-Speed Beagle:"
 note = "ui inplace max=15"
 
 [[entry]]
@@ -23191,7 +23607,7 @@ ptr_addrs = ["0x800d1f3c"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "press Start"
+en = "the effect,"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23204,7 +23620,7 @@ ptr_addrs = ["0x800d1f38"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "to end the effect,"
+en = "To end"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23425,7 +23841,7 @@ ptr_addrs = ["0x800d2204"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "the Zoid to guard"
+en = "Choose a Zoid"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23724,7 +24140,7 @@ ptr_addrs = ["0x800d24dc"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "the transport landing point"
+en = "Choose the transport's"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -23737,7 +24153,7 @@ ptr_addrs = ["0x800d2520"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "select up to 2 and press Start"
+en = "nearby Zoids."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23750,7 +24166,7 @@ ptr_addrs = ["0x800d251c"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "surrounding attacking Zoids"
+en = "Target up to 2"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23763,7 +24179,7 @@ ptr_addrs = ["0x800d2564"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "from front or rear"
+en = "to fire: front"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23776,7 +24192,7 @@ ptr_addrs = ["0x800d2560"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "launch direction"
+en = "Choose where"
 note = "ui inplace max=7"
 
 [[entry]]

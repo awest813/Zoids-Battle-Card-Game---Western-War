@@ -9,6 +9,7 @@ from pathlib import Path
 from battle_script import dialogue_groups, short_dialogue_slots
 from card_text_table import EXE, RAM_BASE
 from translations_dialogue_short import SHORT_DIALOGUE
+from translations_polish import SLOT_TRANSLATIONS
 from translations_objectives import OBJECTIVE_CELLS
 
 
@@ -18,10 +19,13 @@ def script_rows(executable, tracker, followup):
     for address, next_opcode, lines in dialogue_groups(executable):
         if next_opcode != followup or any(source not in tracker for source in lines):
             continue
-        for source in lines:
-            sources.setdefault(source, address)
-    for source, group in sources.items():
-        yield tracker[source], group
+        for index, source in enumerate(lines):
+            row = tracker[source]
+            slot = address + 12 + 4 * index
+            english = SLOT_TRANSLATIONS.get(row["id"], {}).get(slot, row["english"])
+            sources.setdefault((source, english), address)
+    for (source, english), group in sources.items():
+        yield dict(tracker[source], english=english), group
 
 
 def main():

@@ -1680,33 +1680,62 @@ TXT-1648,ui,を装備しました。,0x8001ba54,1,800d06e8,20,9, equipped.
 TXT-1649,ui,こちらでよろしいですか？,0x8001ba68,2,800d0724;800d19f0,28,13,Is this okay?
 TXT-1650,ui,カードを使用しますか？,0x8001ba84,1,800d0760,24,11,Use a card?
 TXT-1651,ui,使用しますか？,0x8001ba9c,4,800d079c;800d0e2c;800d1210;800d1880,16,7,Use it?
-TXT-1652,ui,選択してください。,0x8001baac,21,800d0804;800d08d4;800d097c;800d0ad4;800d0b44;800d0bf4;800d0c34;800d0cdc;800d0dec;800d0efc;800d1160;800d1550;800d1590;800d15d4;800d16ec;800d1730;800d1904;800d1cf8;800d1e38;800d2208;800d2568,20,9,Please select.
-TXT-1653,ui,移動させる味方ゾイドを,0x8001bac0,1,800d0800,24,11,Select the allied Zoid to move
-TXT-1654,ui,指定してください。,0x8001bad8,5,800d0844;800d0914;800d0e94;800d19b0;800d24e0,20,9,Please specify.
-TXT-1655,ui,移動後のマスを,0x8001baec,2,800d0840;800d0910,16,7,the destination square
-TXT-1656,ui,移動させるゾイドを,0x8001bafc,1,800d08d0,20,9,the Zoid to move
-TXT-1657,ui,手札に戻すカスタムカードを,0x8001bb10,1,800d0978,28,13,the Custom card to return to hand
-TXT-1658,ui,手札に１枚戻しました。,0x8001bb2c,2,800d09c0;800d11a4,24,11,Returned 1 card to hand.
-TXT-1659,ui,のカードを,0x8001bb44,5,800d09bc;800d0b84;800d0d1c;800d11a0;800d1944,12,5,the card
+TXT-1652,ui,選択してください。,0x8001baac,1,800d0804,20,9,to move.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d08d4,20,9,to move.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d097c,20,9,Custom card to your hand.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d0ad4,20,9,pick an ally.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d0b44,20,9,enemy's hand.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d0bf4,20,9,Custom card.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d0c34,20,9,to remove.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d0cdc,20,9,to remove.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d0dec,20,9,to repair.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d0efc,20,9,barricade?
+TXT-1652,ui,選択してください。,0x8001baac,1,800d1160,20,9,Event card to your hand.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d1550,20,9,Pick an ally.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d1590,20,9,to remove.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d15d4,20,9,a Custom card.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d16ec,20,9,turn order.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d1730,20,9,second ally.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d1904,20,9,enemy's hand.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d1cf8,20,9,for the pilot.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d1e38,20,9,to repair.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d2208,20,9,to guard.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d2568,20,9,or rear.
+TXT-1653,ui,移動させる味方ゾイドを,0x8001bac0,1,800d0800,24,11,Choose an ally
+TXT-1654,ui,指定してください。,0x8001bad8,1,800d0844,20,9,destination.
+TXT-1654,ui,指定してください。,0x8001bad8,1,800d0914,20,9,destination.
+TXT-1654,ui,指定してください。,0x8001bad8,1,800d0e94,20,9,for a barricade.
+TXT-1654,ui,指定してください。,0x8001bad8,1,800d19b0,20,9,missile target.
+TXT-1654,ui,指定してください。,0x8001bad8,1,800d24e0,20,9,landing tile.
+TXT-1655,ui,移動後のマスを,0x8001baec,2,800d0840;800d0910,16,7,Choose the
+TXT-1656,ui,移動させるゾイドを,0x8001bafc,1,800d08d0,20,9,Choose a Zoid
+TXT-1657,ui,手札に戻すカスタムカードを,0x8001bb10,1,800d0978,28,13,Return a
+TXT-1658,ui,手札に１枚戻しました。,0x8001bb2c,2,800d09c0;800d11a4,24,11,your hand.
+TXT-1659,ui,のカードを,0x8001bb44,1,800d09bc,12,5,returned to
+TXT-1659,ui,のカードを,0x8001bb44,1,800d0b84,12,5,was
+TXT-1659,ui,のカードを,0x8001bb44,1,800d0d1c,12,5,was
+TXT-1659,ui,のカードを,0x8001bb44,1,800d11a0,12,5,returned to
+TXT-1659,ui,のカードを,0x8001bb44,1,800d1944,12,5,was
 TXT-1660,ui,効果は１回のみ有効です。,0x8001bb50,1,800d0a2c,28,13,The effect works only once.
 TXT-1661,ui,攻撃力が＋２００されます。,0x8001bb6c,1,800d0a28,28,13,Attack power +200.
 TXT-1662,ui,味方ゾイドが攻撃する際,0x8001bb88,1,800d0a24,24,11,"When an allied Zoid attacks,"
 TXT-1663,ui,効果を使用しますか？,0x8001bba0,1,800d0a6c,24,11,Unit's effect?
 TXT-1664,ui,支援部隊の,0x8001bbb8,1,800d0a68,12,5,Use Support
-TXT-1665,ui,自爆させる味方ゾイドを,0x8001bbc4,1,800d0ad0,24,11,the allied Zoid to self-destruct
-TXT-1666,ui,トラッシュするカードを,0x8001bbdc,2,800d0b40;800d1900,24,11,the card to trash
-TXT-1667,ui,相手の手札内から,0x8001bbf4,2,800d0b3c;800d18fc,20,9,from the opponent's hand
-TXT-1668,ui,１枚トラッシュしました。,0x8001bc08,3,800d0b88;800d0d20;800d1948,28,13,Trashed 1 card.
-TXT-1669,ui,ＨＰを回復する味方ゾイドを,0x8001bc24,1,800d0bf0,28,13,the allied Zoid to heal
-TXT-1670,ui,カスタムカードを取り外し、,0x8001bc40,1,800d0bec,28,13,remove the Custom card and
-TXT-1671,ui,取り外すカスタムカードを,0x8001bc5c,3,800d0c30;800d0cd8;800d158c,28,13,the Custom card to remove
-TXT-1672,ui,敵ゾイドを選択してください。,0x8001bc78,1,800d0c9c,32,15,Select an enemy Zoid.
-TXT-1673,ui,カスタムカードを取り外す,0x8001bc98,2,800d0c98;800d1548,28,13,remove a Custom card
+TXT-1665,ui,自爆させる味方ゾイドを,0x8001bbc4,1,800d0ad0,24,11,Self-destruct:
+TXT-1666,ui,トラッシュするカードを,0x8001bbdc,2,800d0b40;800d1900,24,11,from the
+TXT-1667,ui,相手の手札内から,0x8001bbf4,2,800d0b3c;800d18fc,20,9,Discard a card
+TXT-1668,ui,１枚トラッシュしました。,0x8001bc08,3,800d0b88;800d0d20;800d1948,28,13,discarded.
+TXT-1669,ui,ＨＰを回復する味方ゾイドを,0x8001bc24,1,800d0bf0,28,13,by removing a
+TXT-1670,ui,カスタムカードを取り外し、,0x8001bc40,1,800d0bec,28,13,Heal an ally
+TXT-1671,ui,取り外すカスタムカードを,0x8001bc5c,3,800d0c30;800d0cd8;800d158c,28,13,Choose a Custom card
+TXT-1672,ui,敵ゾイドを選択してください。,0x8001bc78,1,800d0c9c,32,15,Zoid to unequip.
+TXT-1673,ui,カスタムカードを取り外す,0x8001bc98,1,800d0c98,28,13,Pick an enemy
+TXT-1673,ui,カスタムカードを取り外す,0x8001bc98,1,800d1548,28,13,Remove a
 TXT-1674,ui,カードが３枚配布されます。,0x8001bcb4,1,800d0d84,28,13,3 cards are dealt.
-TXT-1675,ui,修復させる味方ゾイドを,0x8001bcd0,2,800d0de8;800d1e34,24,11,the allied Zoid to repair
+TXT-1675,ui,修復させる味方ゾイドを,0x8001bcd0,2,800d0de8;800d1e34,24,11,Choose an ally
 TXT-1676,ui,もう１機分回復できます。,0x8001bce8,1,800d0e28,28,13,One more Zoid can recover.
-TXT-1677,ui,バリケードを設置するマスを,0x8001bd04,1,800d0e90,28,13,the square to place a barricade
-TXT-1678,ui,除去するバリケードを,0x8001bd20,1,800d0ef8,24,11,the barricade to remove
+TXT-1677,ui,バリケードを設置するマスを,0x8001bd04,1,800d0e90,28,13,Pick a tile
+TXT-1678,ui,除去するバリケードを,0x8001bd20,1,800d0ef8,24,11,Remove which
 TXT-1679,ui,＋１されました。,0x8001bd38,1,800d0f68,20,9,this turn.
 TXT-1680,ui,全ゾイドに命中判定が,0x8001bd4c,1,800d0f64,24,11,get +1 to hit
 TXT-1681,ui,このターン中に攻撃する,0x8001bd64,1,800d0f60,24,11,All attackers
@@ -1720,12 +1749,13 @@ TXT-1688,ui,『保安部隊』を使用しますか？,0x8001be04,1,800d10b4,32,
 TXT-1689,ui,無効化しました。,0x8001be24,1,800d10f8,20,9,Nullified.
 TXT-1690,ui,『α』を,0x8001be38,5,800d10f4;800d1b50;800d1bb8;800d2080;800d2308,12,5,α
 TXT-1691,ui,『保安部隊』で,0x8001be44,1,800d10f0,16,7,with Security Unit
-TXT-1692,ui,手札に戻すイベントカードを,0x8001be54,1,800d115c,28,13,the Event card to return to hand
+TXT-1692,ui,手札に戻すイベントカードを,0x8001be54,1,800d115c,28,13,Return an
 TXT-1693,ui,『最後の一撃』のカードを,0x8001be70,1,800d120c,28,13,Final Blow.
 TXT-1694,ui,味方ゾイドが撃破されました。,0x8001be8c,1,800d1208,32,15,Ally defeated.
-TXT-1695,ui,ください。,0x8001beac,2,800d127c;800d1f40,12,5,please.
-TXT-1696,ui,味方ゾイドを選択して,0x8001beb8,1,800d1278,24,11,Select an allied Zoid
-TXT-1697,ui,基地防衛に当たらせる,0x8001bed0,1,800d1274,24,11,to defend the base
+TXT-1695,ui,ください。,0x8001beac,1,800d127c,12,5,your base.
+TXT-1695,ui,ください。,0x8001beac,1,800d1f40,12,5,press Start.
+TXT-1696,ui,味方ゾイドを選択して,0x8001beb8,1,800d1278,24,11,to defend
+TXT-1697,ui,基地防衛に当たらせる,0x8001bed0,1,800d1274,24,11,Choose an ally
 TXT-1698,ui,自軍基地のＨＰに加算します。,0x8001bee8,1,800d12bc,32,15,to your base.
 TXT-1699,ui,ゾイドのＨＰを,0x8001bf08,1,800d12b8,16,7,Add the Zoid's HP
 TXT-1700,ui,『フィーネ』の力で無効化,0x8001bf18,1,800d1324,28,13,canceled out
@@ -1736,19 +1766,21 @@ TXT-1704,ui,４枚のカードに,0x8001bf84,1,800d138c,16,7,Number 4 cards
 TXT-1705,ui,山札の順番を変更しました。,0x8001bf94,1,800d13d0,28,13,Deck reordered.
 TXT-1706,ui,ダメージ５００を与えました。,0x8001bfb0,1,800d1438,32,15,lost 500 HP.
 TXT-1707,ui,自軍の領地内にいる全ゾイドに,0x8001bfd0,1,800d1434,32,15,All Zoids in your territory
-TXT-1708,ui,ボタンを押してください。,0x8001bff0,2,800d14a4;800d2524,28,13,Please press the button.
-TXT-1709,ui,カードを選択して、スタート,0x8001c00c,1,800d14a0,28,13,Select a card and press Start
-TXT-1710,ui,手札内からトラッシュする,0x8001c028,1,800d149c,28,13,trash from your hand
+TXT-1708,ui,ボタンを押してください。,0x8001bff0,2,800d14a4;800d2524,28,13,Press Start.
+TXT-1709,ui,カードを選択して、スタート,0x8001c00c,1,800d14a0,28,13,to discard.
+TXT-1710,ui,手札内からトラッシュする,0x8001c028,1,800d149c,28,13,Select cards
 TXT-1711,ui,ドローされました。,0x8001c044,1,800d14e4,20,9,per discard.
 TXT-1712,ui,トラッシュした枚数分、,0x8001c058,1,800d14e0,24,11,Drew one card
-TXT-1713,ui,味方ゾイドを,0x8001c070,3,800d154c;800d15d0;800d16e8,16,7,an allied Zoid
-TXT-1714,ui,カスタムカードを取りつける,0x8001c080,1,800d15cc,28,13,attach a Custom card
+TXT-1713,ui,味方ゾイドを,0x8001c070,1,800d154c,16,7,Custom card.
+TXT-1713,ui,味方ゾイドを,0x8001c070,1,800d15d0,16,7,to equip with
+TXT-1713,ui,味方ゾイドを,0x8001c070,1,800d16e8,16,7,to change its
+TXT-1714,ui,カスタムカードを取りつける,0x8001c080,1,800d15cc,28,13,Choose an ally
 TXT-1715,ui,に装備されました。,0x8001c09c,1,800d1618,20,9,was equipped.
 TXT-1716,ui,ＨＰが２００回復されました。,0x8001c0b0,1,800d1680,32,15,healed 200 HP.
 TXT-1717,ui,自軍領地内にいる全ゾイドの,0x8001c0d0,1,800d167c,28,13,All Zoids in your territory
-TXT-1718,ui,行動の順番を交代する,0x8001c0ec,1,800d16e4,24,11,swap action order
-TXT-1719,ui,順番を交代する味方ゾイドを,0x8001c104,1,800d172c,28,13,the allied Zoid to swap
-TXT-1720,ui,さきほど選んだ味方ゾイドと,0x8001c120,1,800d1728,28,13,with the Zoid selected earlier
+TXT-1718,ui,行動の順番を交代する,0x8001c0ec,1,800d16e4,24,11,Choose an ally
+TXT-1719,ui,順番を交代する味方ゾイドを,0x8001c104,1,800d172c,28,13,pick the
+TXT-1720,ui,さきほど選んだ味方ゾイドと,0x8001c120,1,800d1728,28,13,Swap order:
 TXT-1721,ui,選択してください,0x8001c13c,1,800d1798,20,9,Please select
 TXT-1722,ui,向きを変更する味方ゾイドを,0x8001c150,1,800d1794,28,13,the allied Zoid to turn
 TXT-1723,ui,の向きが変更されました。,0x8001c16c,1,800d17d8,28,13,facing changed.
@@ -1756,7 +1788,7 @@ TXT-1724,ui,敵に『スパイ』のカードを,0x8001c188,1,800d183c,28,13,the
 TXT-1725,ui,『二重スパイ』のカードを,0x8001c1a4,1,800d187c,28,13,Double Agent.
 TXT-1726,ui,発動しました。,0x8001c1c0,1,800d18c0,16,7,activated.
 TXT-1727,ui,『二重スパイ』の効果が,0x8001c1d0,1,800d18bc,24,11,Double Agent's effect
-TXT-1728,ui,ミサイルの着弾地点を,0x8001c1e8,1,800d19ac,24,11,the missile impact point
+TXT-1728,ui,ミサイルの着弾地点を,0x8001c1e8,1,800d19ac,24,11,Choose the
 TXT-1729,ui,ミサイルの着弾地点は,0x8001c200,1,800d19ec,24,11,Missile target
 TXT-1730,ui,ＨＰが回復します。,0x8001c218,1,800d1a80,20,9,HP is restored.
 TXT-1731,ui,ダイス目×１００ポイントの,0x8001c22c,1,800d1a7c,28,13,die roll x 100 points of
@@ -1768,8 +1800,8 @@ TXT-1736,ui,トラッシュしました。,0x8001c29c,3,800d1bbc;800d228c;800d23
 TXT-1737,ui,平地へと変えました。,0x8001c2b4,2,800d1c24;800d1c8c,24,11,changed to plain.
 TXT-1738,ui,γマス分の森を,0x8001c2cc,1,800d1c20,16,7,γ forest tiles
 TXT-1739,ui,γマス分の水を,0x8001c2dc,1,800d1c88,16,7,γ water tiles
-TXT-1740,ui,乗り移る先の味方ゾイドを,0x8001c2ec,1,800d1cf4,28,13,the allied Zoid to transfer to
-TXT-1741,ui,高速ビーグルで、パイロットが,0x8001c308,1,800d1cf0,32,15,"with High-Speed Beagle, the pilot"
+TXT-1740,ui,乗り移る先の味方ゾイドを,0x8001c2ec,1,800d1cf4,28,13,Choose an ally
+TXT-1741,ui,高速ビーグルで、パイロットが,0x8001c308,1,800d1cf0,32,15,High-Speed Beagle:
 TXT-1742,ui,に乗り移りました。,0x8001c328,1,800d1d3c,20,9,Transfer complete.
 TXT-1743,ui,『α』が,0x8001c33c,1,800d1d34,12,5,Pilot α
 TXT-1744,ui,乗機ゾイドからＨＰを与える,0x8001c348,1,800d1df4,28,13,give HP from the Zoid
@@ -1780,8 +1812,8 @@ TXT-1748,ui,ＨＰ３００を消費し、,0x8001c3b8,1,800d1e74,24,11,"spend 30
 TXT-1749,ui,命中判定に＋１されました。,0x8001c3d0,1,800d1eb8,28,13,hit roll +1.
 TXT-1750,ui,山札のカードを上から４枚見る,0x8001c3ec,1,800d1ef8,32,15,look at the top 4 cards
 TXT-1751,ui,攻撃を行う代わりに、,0x8001c40c,2,800d1ef4;800d20c0,24,11,"instead of attacking,"
-TXT-1752,ui,スタートボタンを押して,0x8001c424,1,800d1f3c,24,11,press Start
-TXT-1753,ui,効果を終了させる際は、,0x8001c43c,1,800d1f38,24,11,"to end the effect,"
+TXT-1752,ui,スタートボタンを押して,0x8001c424,1,800d1f3c,24,11,"the effect,"
+TXT-1753,ui,効果を終了させる際は、,0x8001c43c,1,800d1f38,24,11,To end
 TXT-1754,ui,手に入れることができます。,0x8001c454,2,800d1f84;800d2148,28,13,you can obtain it.
 TXT-1755,ui,山札の中からカードを１枚,0x8001c470,1,800d1f80,28,13,one card from the deck
 TXT-1756,ui,攻撃が命中した場合、,0x8001c48c,3,800d1f7c;800d203c;800d2140,24,11,"if the attack hits,"
@@ -1798,7 +1830,7 @@ TXT-1766,ui,カードを２枚手に入れました。,0x8001c58c,1,800d2184,32,
 TXT-1767,ui,分散できます。,0x8001c5ac,1,800d21c8,16,7,can be distributed.
 TXT-1768,ui,味方ゾイドの「ガード」で,0x8001c5bc,1,800d21c4,28,13,"with an allied Zoid's Guard,"
 TXT-1769,ui,敵から受けるダメージを,0x8001c5d8,1,800d21c0,24,11,damage from the enemy
-TXT-1770,ui,ガードさせるゾイドを,0x8001c5f0,1,800d2204,24,11,the Zoid to guard
+TXT-1770,ui,ガードさせるゾイドを,0x8001c5f0,1,800d2204,24,11,Choose a Zoid
 TXT-1771,ui,必要があります。,0x8001c608,1,800d224c,20,9,is required.
 TXT-1772,ui,ロングキャノンを取り外す,0x8001c61c,1,800d2248,28,13,remove Long Cannon
 TXT-1773,ui,他の攻撃を使用する場合は,0x8001c638,1,800d2244,28,13,"to use another attack,"
@@ -1821,11 +1853,11 @@ TXT-1789,ui,Ｌ型は不可、Ｍ型は２機、,0x8001c7ec,1,800d2458,28,13,"L-
 TXT-1790,ui,押してください。,0x8001c808,1,800d24a0,20,9,Please press.
 TXT-1791,ui,終了の際はスタートボタンを,0x8001c81c,1,800d249c,28,13,press Start to end
 TXT-1792,ui,輸送させるゾイドを選択し、,0x8001c838,1,800d2498,28,13,"select the Zoid to transport,"
-TXT-1793,ui,輸送到着地点を,0x8001c854,1,800d24dc,16,7,the transport landing point
-TXT-1794,ui,２体まで選択して、スタート,0x8001c864,1,800d2520,28,13,select up to 2 and press Start
-TXT-1795,ui,周囲の攻撃するゾイドを,0x8001c880,1,800d251c,24,11,surrounding attacking Zoids
-TXT-1796,ui,前方もしくは後方から,0x8001c898,1,800d2564,24,11,from front or rear
-TXT-1797,ui,射出する方向を,0x8001c8b0,1,800d2560,16,7,launch direction
+TXT-1793,ui,輸送到着地点を,0x8001c854,1,800d24dc,16,7,Choose the transport's
+TXT-1794,ui,２体まで選択して、スタート,0x8001c864,1,800d2520,28,13,nearby Zoids.
+TXT-1795,ui,周囲の攻撃するゾイドを,0x8001c880,1,800d251c,24,11,Target up to 2
+TXT-1796,ui,前方もしくは後方から,0x8001c898,1,800d2564,24,11,to fire: front
+TXT-1797,ui,射出する方向を,0x8001c8b0,1,800d2560,16,7,Choose where
 TXT-1798,ui,１枚だけ破壊します。,0x8001c8c0,1,800d25ac,24,11,destroy only 1.
 TXT-1799,ui,装備中のカスタムカードを,0x8001c8d8,1,800d25a8,28,13,equipped Custom card
 TXT-1800,ui,ダメージを与える代わりに,0x8001c8f4,1,800d25a4,28,13,"instead of dealing damage,"

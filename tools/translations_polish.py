@@ -90,4 +90,58 @@ STORY_SLOT_ENDINGS = {
     },
 }
 
-SLOT_TRANSLATIONS = MEMORY_SLOT_TEXT | STORY_SLOT_ENDINGS
+# Shared Japanese targeting instructions take different endings in English.
+TARGET_SLOT_TEXT = {
+    "TXT-1652": {
+        0x800D0804: "to move.",
+        0x800D08D4: "to move.",
+        0x800D097C: "Custom card to your hand.",
+        0x800D0AD4: "pick an ally.",
+        0x800D0B44: "enemy's hand.",
+        0x800D0BF4: "Custom card.",
+        0x800D0C34: "to remove.",
+        0x800D0CDC: "to remove.",
+        0x800D0DEC: "to repair.",
+        0x800D0EFC: "barricade?",
+        0x800D1160: "Event card to your hand.",
+        0x800D1550: "Pick an ally.",
+        0x800D1590: "to remove.",
+        0x800D15D4: "a Custom card.",
+        0x800D16EC: "turn order.",
+        0x800D1730: "second ally.",
+        0x800D1904: "enemy's hand.",
+        0x800D1CF8: "for the pilot.",
+        0x800D1E38: "to repair.",
+        0x800D2208: "to guard.",
+        0x800D2568: "or rear.",
+    },
+    "TXT-1654": {
+        0x800D0844: "destination.",
+        0x800D0914: "destination.",
+        0x800D0E94: "for a barricade.",
+        0x800D19B0: "missile target.",
+        0x800D24E0: "landing tile.",
+    },
+    "TXT-1659": {
+        0x800D09BC: "returned to",
+        0x800D0B84: "was",
+        0x800D0D1C: "was",
+        0x800D11A0: "returned to",
+        0x800D1944: "was",
+    },
+    "TXT-1673": {
+        0x800D0C98: "Pick an enemy",
+        0x800D1548: "Remove a",
+    },
+    "TXT-1695": {
+        0x800D127C: "your base.",
+        0x800D1F40: "press Start.",
+    },
+    "TXT-1713": {
+        0x800D154C: "Custom card.",
+        0x800D15D0: "to equip with",
+        0x800D16E8: "to change its",
+    },
+}
+
+SLOT_TRANSLATIONS = MEMORY_SLOT_TEXT | STORY_SLOT_ENDINGS | TARGET_SLOT_TEXT
