@@ -1738,8 +1738,8 @@ TXT-1736,ui,P0,inplace,00ca9c,0x8001c29c,800d1bbc,24,11,トラッシュしまし
 TXT-1737,ui,P0,inplace,00cab4,0x8001c2b4,800d1c24,24,11,平地へと変えました。,Now plains.,11,yes,draft,table-driven; use pointer redirection
 TXT-1738,ui,P0,inplace,00cacc,0x8001c2cc,800d1c20,16,7,γマス分の森を,Forest tiles: γ,15,no,draft,table-driven; use pointer redirection
 TXT-1739,ui,P0,inplace,00cadc,0x8001c2dc,800d1c88,16,7,γマス分の水を,Water tiles: γ,14,no,draft,table-driven; use pointer redirection
-TXT-1740,ui,P0,inplace,00caec,0x8001c2ec,800d1cf4,28,13,乗り移る先の味方ゾイドを,Choose an ally,14,no,draft,table-driven; use pointer redirection
-TXT-1741,ui,P0,inplace,00cb08,0x8001c308,800d1cf0,32,15,高速ビーグルで、パイロットが,High-Speed Beagle:,18,no,draft,table-driven; use pointer redirection
+TXT-1740,ui,P0,inplace,00caec,0x8001c2ec,800d1cf4,28,13,乗り移る先の味方ゾイドを,Move pilot to,13,yes,draft,table-driven; use pointer redirection
+TXT-1741,ui,P0,inplace,00cb08,0x8001c308,800d1cf0,32,15,高速ビーグルで、パイロットが,HS Beagle:,10,yes,draft,table-driven; use pointer redirection
 TXT-1742,ui,P0,inplace,00cb28,0x8001c328,800d1d3c,20,9,に乗り移りました。,Transfer done.,14,no,draft,table-driven; use pointer redirection
 TXT-1743,ui,P0,inplace,00cb3c,0x8001c33c,800d1d34,12,5,『α』が,α pilots,8,no,draft,table-driven; use pointer redirection
 TXT-1744,ui,P0,inplace,00cb48,0x8001c348,800d1df4,28,13,乗機ゾイドからＨＰを与える,to an adjacent,14,no,draft,table-driven; use pointer redirection

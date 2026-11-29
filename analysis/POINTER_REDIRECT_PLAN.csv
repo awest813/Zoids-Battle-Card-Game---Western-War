@@ -1723,7 +1723,7 @@ TXT-1652,ui,選択してください。,0x8001baac,1,800d15d4,20,9,a Custom card
 TXT-1652,ui,選択してください。,0x8001baac,1,800d16ec,20,9,turn order.
 TXT-1652,ui,選択してください。,0x8001baac,1,800d1730,20,9,second ally.
 TXT-1652,ui,選択してください。,0x8001baac,1,800d1904,20,9,enemy's hand.
-TXT-1652,ui,選択してください。,0x8001baac,1,800d1cf8,20,9,for the pilot.
+TXT-1652,ui,選択してください。,0x8001baac,1,800d1cf8,20,9,which ally?
 TXT-1652,ui,選択してください。,0x8001baac,1,800d1e38,20,9,to repair.
 TXT-1652,ui,選択してください。,0x8001baac,1,800d2208,20,9,to guard.
 TXT-1652,ui,選択してください。,0x8001baac,1,800d2568,20,9,or rear.
@@ -1827,8 +1827,8 @@ TXT-1736,ui,トラッシュしました。,0x8001c29c,3,800d1bbc;800d228c;800d23
 TXT-1737,ui,平地へと変えました。,0x8001c2b4,2,800d1c24;800d1c8c,24,11,Now plains.
 TXT-1738,ui,γマス分の森を,0x8001c2cc,1,800d1c20,16,7,Forest tiles: γ
 TXT-1739,ui,γマス分の水を,0x8001c2dc,1,800d1c88,16,7,Water tiles: γ
-TXT-1740,ui,乗り移る先の味方ゾイドを,0x8001c2ec,1,800d1cf4,28,13,Choose an ally
-TXT-1741,ui,高速ビーグルで、パイロットが,0x8001c308,1,800d1cf0,32,15,High-Speed Beagle:
+TXT-1740,ui,乗り移る先の味方ゾイドを,0x8001c2ec,1,800d1cf4,28,13,Move pilot to
+TXT-1741,ui,高速ビーグルで、パイロットが,0x8001c308,1,800d1cf0,32,15,HS Beagle:
 TXT-1742,ui,に乗り移りました。,0x8001c328,1,800d1d3c,20,9,Transfer done.
 TXT-1743,ui,『α』が,0x8001c33c,1,800d1d34,12,5,α pilots
 TXT-1744,ui,乗機ゾイドからＨＰを与える,0x8001c348,1,800d1df4,28,13,to an adjacent

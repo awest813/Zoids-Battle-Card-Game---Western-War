@@ -1738,8 +1738,8 @@ TXT-1736,00ca9c,8001c29c,21,10,ui,inplace,3,800d1bbc,24,11,23,P0,translated,ト�
 TXT-1737,00cab4,8001c2b4,21,10,ui,inplace,2,800d1c24,24,11,23,P0,translated,平地へと変えました。,Now plains.,2 pointer(s); pointer redirection
 TXT-1738,00cacc,8001c2cc,15,7,ui,inplace,1,800d1c20,16,7,15,P0,translated,γマス分の森を,Forest tiles: γ,1 pointer(s); pointer redirection
 TXT-1739,00cadc,8001c2dc,15,7,ui,inplace,1,800d1c88,16,7,15,P0,translated,γマス分の水を,Water tiles: γ,1 pointer(s); pointer redirection
-TXT-1740,00caec,8001c2ec,25,12,ui,inplace,1,800d1cf4,28,13,27,P0,translated,乗り移る先の味方ゾイドを,Choose an ally,1 pointer(s); pointer redirection
-TXT-1741,00cb08,8001c308,29,14,ui,inplace,1,800d1cf0,32,15,31,P0,translated,高速ビーグルで、パイロットが,High-Speed Beagle:,1 pointer(s); pointer redirection
+TXT-1740,00caec,8001c2ec,25,12,ui,inplace,1,800d1cf4,28,13,27,P0,translated,乗り移る先の味方ゾイドを,Move pilot to,1 pointer(s); pointer redirection
+TXT-1741,00cb08,8001c308,29,14,ui,inplace,1,800d1cf0,32,15,31,P0,translated,高速ビーグルで、パイロットが,HS Beagle:,1 pointer(s); pointer redirection
 TXT-1742,00cb28,8001c328,19,9,ui,inplace,1,800d1d3c,20,9,19,P0,translated,に乗り移りました。,Transfer done.,1 pointer(s); pointer redirection
 TXT-1743,00cb3c,8001c33c,9,4,ui,inplace,1,800d1d34,12,5,11,P0,translated,『α』が,α pilots,1 pointer(s); pointer redirection
 TXT-1744,00cb48,8001c348,27,13,ui,inplace,1,800d1df4,28,13,27,P0,translated,乗機ゾイドからＨＰを与える,to an adjacent,1 pointer(s); pointer redirection

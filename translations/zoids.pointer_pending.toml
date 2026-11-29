@@ -22401,7 +22401,7 @@ ptr_addrs = ["0x800d1cf8"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "for the pilot."
+en = "which ally?"
 note = "ui inplace max=9"
 
 [[entry]]
@@ -23753,7 +23753,7 @@ ptr_addrs = ["0x800d1cf4"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Choose an ally"
+en = "Move pilot to"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23766,7 +23766,7 @@ ptr_addrs = ["0x800d1cf0"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "High-Speed Beagle:"
+en = "HS Beagle:"
 note = "ui inplace max=15"
 
 [[entry]]

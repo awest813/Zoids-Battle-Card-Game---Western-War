@@ -157,7 +157,7 @@ TARGET_SLOT_TEXT = {
         0x800D16EC: "turn order.",
         0x800D1730: "second ally.",
         0x800D1904: "enemy's hand.",
-        0x800D1CF8: "for the pilot.",
+        0x800D1CF8: "which ally?",
         0x800D1E38: "to repair.",
         0x800D2208: "to guard.",
         0x800D2568: "or rear.",

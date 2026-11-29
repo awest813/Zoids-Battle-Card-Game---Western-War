@@ -328,7 +328,7 @@ At a disposable battle checkpoint, each group ran through the English interprete
 
 The repair, Final Blow, Double Agent and missile prompts now ask “Repair another Zoid?”, “Ally defeated. Play Final Blow?”, “Play Double Agent?” and “Fire a missile at this tile?” Each fit on one page with the Yes/No overlay. Both answers advanced each revised script. The generic selection and use prompts retain their original English wording at their other pointer slots.
 
-The checkpoint also exercised 31 instructions for choosing cards, allies, tiles and firing directions. Thirty fit on one page. The High-Speed Beagle instruction uses two. The script-width audit resolves the English at each pointer slot so it measures the wording used by that particular effect.
+The checkpoint also exercised 31 instructions for choosing cards, allies, tiles and firing directions. All 31 fit on one page. A separate replay of the revised High-Speed Beagle instruction showed the short card name and the complete question about which ally receives the pilot, with the advance marker visible. The script-width audit resolves the English at each pointer slot so it measures the wording used by that particular effect.
 
 For all 15 prompts, a second check read the signed 16-bit answer at `0x80109682` after the overlay closed. With Type A controls, Circle returned +1 for Yes and Cross returned −1 for No in all 30 trials. The retail choice handler writes this field at `0x8004C3C8` and `0x8004C3B0`, respectively.
 
