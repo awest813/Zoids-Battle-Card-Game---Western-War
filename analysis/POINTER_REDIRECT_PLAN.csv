@@ -356,7 +356,10 @@ TXT-0341,tutorial,ひとつの手です。,0x80013e94,2,800c486c;800c632c,20,9,a
 TXT-0342,tutorial,相手をさそいこんで倒すのも,0x80013ea8,2,800c4868;800c6328,28,13,You can also lure the enemy closer
 TXT-0343,tutorial,地形適性などで変わります。,0x80013ec4,2,800c4854;800c6314,28,13,can affect your aim.
 TXT-0344,tutorial,また、命中率は相手ゾイドの,0x80013ee0,2,800c4850;800c6310,28,13,The target's terrain aptitude
-TXT-0345,tutorial,なります。,0x80013efc,4,800c483c;800c62fc;800caae8;800ce208,12,5,if the enemy is in range.
+TXT-0345,tutorial,なります。,0x80013efc,1,800c483c,12,5,if the enemy is in range.
+TXT-0345,tutorial,なります。,0x80013efc,1,800c62fc,12,5,if the enemy is in range.
+TXT-0345,tutorial,なります。,0x80013efc,1,800caae8,12,5,a point cost.
+TXT-0345,tutorial,なります。,0x80013efc,1,800ce208,12,5,a point cost.
 TXT-0346,tutorial,自分側が反撃することに,0x80013f08,2,800c4838;800c62f8,24,11,your Zoid can hit back
 TXT-0347,tutorial,もちろん、攻撃されたときは,0x80013f20,2,800c4834;800c62f4,28,13,"When the enemy attacks,"
 TXT-0348,tutorial,反撃されることはありません。,0x80013f3c,2,800c4820;800c62e0,32,15,the enemy can't hit back.
@@ -810,12 +813,12 @@ TXT-0781,story,あれが、ロブ平野の共和国の,0x8001678c,1,800ca7a8,28,
 TXT-0782,story,後でよってよねっ！,0x800167a8,1,800cab60,20,9,Come by later!
 TXT-0783,story,新しいパックが入荷したよ！,0x800167bc,1,800cab5c,28,13,New packs are in stock!
 TXT-0784,story,いたいた！,0x800167d8,1,800cab48,12,5,There you are!
-TXT-0785,story,出撃はできなくなります。,0x800167e4,2,800cab18;800ce238,28,13,You will be unable to deploy.
-TXT-0786,story,されたポイントをこえると,0x80016800,2,800cab04;800ce224,28,13,If you exceed the specified points
-TXT-0787,story,合計が、そのステージで指定,0x8001681c,2,800cab00;800ce220,28,13,The total specified for that stage
-TXT-0788,story,各ゾイドの配備ポイントの,0x80016838,2,800caafc;800ce21c,28,13,Each Zoid's deployment points
-TXT-0789,story,ゾイドの出撃が、ポイント制に,0x80016854,2,800caae4;800ce204,32,15,Zoid deployment uses a point system.
-TXT-0790,story,『配備ポイント制』,0x80016874,2,800caae0;800ce200,20,9,Deployment Point System
+TXT-0785,story,出撃はできなくなります。,0x800167e4,2,800cab18;800ce238,28,13,Over the stage limit? You can't deploy.
+TXT-0786,story,されたポイントをこえると,0x80016800,2,800cab04;800ce224,28,13,your Zoids.
+TXT-0787,story,合計が、そのステージで指定,0x8001681c,2,800cab00;800ce220,28,13,point costs of
+TXT-0788,story,各ゾイドの配備ポイントの,0x80016838,2,800caafc;800ce21c,28,13,Add up the
+TXT-0789,story,ゾイドの出撃が、ポイント制に,0x80016854,2,800caae4;800ce204,32,15,Each Zoid has
+TXT-0790,story,『配備ポイント制』,0x80016874,2,800caae0;800ce200,20,9,Deployment Cap
 TXT-0791,story,『キルシェ・ハルトリーゲル』,0x80016888,1,800caab4,32,15,Kirsche Hartriegel
 TXT-0792,story,『カール・Ｌ・シュバルツ』,0x800168a8,1,800caa78,28,13,Karl L. Schwarz
 TXT-0793,story,『セイバータイガー・ＳＳ』,0x800168c4,1,800caa3c,28,13,Saber Tiger SS
@@ -848,28 +851,29 @@ TXT-0816,story,なるだろう。,0x80016b28,1,800ce0f8,16,7,Zoids anymore.
 TXT-0816,story,なるだろう。,0x80016b28,1,800cfd98,16,7,our last battle here.
 TXT-0817,story,失われ、新たな上陸も困難に,0x80016b38,1,800ca864,28,13,will lose half its forces.
 TXT-0818,story,これで共和国の戦力の５０％は,0x80016b54,1,800ca860,32,15,The Republic
-TXT-0819,story,いいだろう。,0x80016b74,2,800cac50;800ce52c,16,7,Good.
-TXT-0820,story,ほぼ当たらないと思った方が,0x80016b84,1,800cac4c,28,13,You should assume it will hardly hit.
-TXT-0821,story,基地への攻撃は、,0x80016ba0,1,800cac48,20,9,Attacks on the base
-TXT-0822,story,基地に設置してあるようだ。,0x80016bb4,1,800cac34,28,13,It seems to be installed at the base.
-TXT-0823,story,この電波障害はジャマーだ。,0x80016bd0,1,800cac30,28,13,This radio interference is a jammer.
-TXT-0824,story,しているものと思われます。,0x80016bec,1,800cac04,28,13,It is believed to be doing so.
-TXT-0825,story,なんらかの防衛システムを使用,0x80016c08,1,800cac00,32,15,Some kind of defense system is in use.
-TXT-0826,story,電波障害があります。,0x80016c28,1,800cabfc,24,11,There is radio interference.
-TXT-0827,story,行動がはやくなっているな。,0x80016c40,1,800cabd0,28,13,Their movements have become faster.
-TXT-0828,story,北エウロペが落ちて、共和国の,0x80016c5c,1,800cabcc,32,15,"North Europa has fallen, and the Republic's"
-TXT-0829,story,バリケードの設置を確認。,0x80016c7c,1,800caba0,28,13,Barricade deployment confirmed.
-TXT-0830,story,進行先に共和国基地を確認。,0x80016c98,1,800cab9c,28,13,Republic base confirmed ahead.
-TXT-0831,story,これからの課題だな。,0x80016cb4,1,800caca8,24,11,That's the next challenge.
-TXT-0832,story,中に入って、どう料理するかが,0x80016ccc,1,800caca4,32,15,"Once inside, how to cook them"
-TXT-0833,story,突破できた。,0x80016cec,1,800cac90,16,7,We broke through.
-TXT-0834,story,西エウロペの入り口は、,0x80016cfc,1,800cac8c,24,11,The entrance to West Europa
-TXT-0835,story,くれないだろうか？,0x80016d14,1,800cad20,20,9,Won't you give us
-TXT-0836,story,君は、警戒にあたって,0x80016d28,1,800cad1c,24,11,You take charge of warning
-TXT-0837,story,陣をとり、検討したい。,0x80016d40,1,800cad04,24,11,I want to form a position and consider it.
-TXT-0838,story,そこで、ここマンスター高地に,0x80016d58,1,800cad00,32,15,"So, here at the Manster Highlands"
-TXT-0839,story,進むかが問題だ。,0x80016d78,1,800cacec,20,9,The question is whether to advance.
-TXT-0840,story,まずは、西エウロペをどう,0x80016d8c,1,800cace8,28,13,"First, how to handle West Europa"
+TXT-0819,story,いいだろう。,0x80016b74,1,800cac50,16,7,on that base.
+TXT-0819,story,いいだろう。,0x80016b74,1,800ce52c,16,7,Good.
+TXT-0820,story,ほぼ当たらないと思った方が,0x80016b84,1,800cac4c,28,13,landing a hit
+TXT-0821,story,基地への攻撃は、,0x80016ba0,1,800cac48,20,9,Don't count on
+TXT-0822,story,基地に設置してあるようだ。,0x80016bb4,1,800cac34,28,13,The jammer seems to be at the base.
+TXT-0823,story,この電波障害はジャマーだ。,0x80016bd0,1,800cac30,28,13,They're jamming our signal.
+TXT-0824,story,しているものと思われます。,0x80016bec,1,800cac04,28,13,of their defenses.
+TXT-0825,story,なんらかの防衛システムを使用,0x80016c08,1,800cac00,32,15,It may be part
+TXT-0826,story,電波障害があります。,0x80016c28,1,800cabfc,24,11,There's radio interference.
+TXT-0827,story,行動がはやくなっているな。,0x80016c40,1,800cabd0,28,13,the Republic has been quick to act.
+TXT-0828,story,北エウロペが落ちて、共和国の,0x80016c5c,1,800cabcc,32,15,"Since North Europa fell,"
+TXT-0829,story,バリケードの設置を確認。,0x80016c7c,1,800caba0,28,13,They've put up barricades.
+TXT-0830,story,進行先に共和国基地を確認。,0x80016c98,1,800cab9c,28,13,Republic base ahead.
+TXT-0831,story,これからの課題だな。,0x80016cb4,1,800caca8,24,11,how to take them on.
+TXT-0832,story,中に入って、どう料理するかが,0x80016ccc,1,800caca4,32,15,Now we have to decide
+TXT-0833,story,突破できた。,0x80016cec,1,800cac90,16,7,into West Europa.
+TXT-0834,story,西エウロペの入り口は、,0x80016cfc,1,800cac8c,24,11,We've broken through
+TXT-0835,story,くれないだろうか？,0x80016d14,1,800cad20,20,9,stand watch?
+TXT-0836,story,君は、警戒にあたって,0x80016d28,1,800cad1c,24,11,will you
+TXT-0837,story,陣をとり、検討したい。,0x80016d40,1,800cad04,24,11,in the Manster Highlands and plan.
+TXT-0838,story,そこで、ここマンスター高地に,0x80016d58,1,800cad00,32,15,Let's make camp here
+TXT-0839,story,進むかが問題だ。,0x80016d78,1,800cacec,20,9,through West Europa?
+TXT-0840,story,まずは、西エウロペをどう,0x80016d8c,1,800cace8,28,13,which way should we go
 TXT-0841,story,さてと、,0x80016da8,1,800cace4,12,5,"Now then,"
 TXT-0842,story,『ライトニングサイクス・Ｋ』,0x80016db4,2,800cae64;800cafa4,32,15,Lightning Saix K
 TXT-0843,story,実戦をかねてテストを,0x80016dd4,1,800cae14,24,11,Test it in actual combat

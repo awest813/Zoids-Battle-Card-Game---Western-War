@@ -783,12 +783,12 @@ TXT-0781,story,P1,inplace,006f8c,0x8001678c,800ca7a8,28,13,あれが、ロブ平
 TXT-0782,story,P1,inplace,006fa8,0x800167a8,800cab60,20,9,後でよってよねっ！,Come by later!,14,no,draft,table-driven; use pointer redirection
 TXT-0783,story,P1,inplace,006fbc,0x800167bc,800cab5c,28,13,新しいパックが入荷したよ！,New packs are in stock!,23,no,draft,table-driven; use pointer redirection
 TXT-0784,story,P1,inplace,006fd8,0x800167d8,800cab48,12,5,いたいた！,There you are!,14,no,draft,table-driven; use pointer redirection
-TXT-0785,story,P1,inplace,006fe4,0x800167e4,800cab18,28,13,出撃はできなくなります。,You will be unable to deploy.,29,no,draft,table-driven; use pointer redirection
-TXT-0786,story,P1,inplace,007000,0x80016800,800cab04,28,13,されたポイントをこえると,If you exceed the specified points,34,no,draft,table-driven; use pointer redirection
-TXT-0787,story,P1,inplace,00701c,0x8001681c,800cab00,28,13,合計が、そのステージで指定,The total specified for that stage,34,no,draft,table-driven; use pointer redirection
-TXT-0788,story,P1,inplace,007038,0x80016838,800caafc,28,13,各ゾイドの配備ポイントの,Each Zoid's deployment points,29,no,draft,table-driven; use pointer redirection
-TXT-0789,story,P1,inplace,007054,0x80016854,800caae4,32,15,ゾイドの出撃が、ポイント制に,Zoid deployment uses a point system.,36,no,draft,table-driven; use pointer redirection
-TXT-0790,story,P1,inplace,007074,0x80016874,800caae0,20,9,『配備ポイント制』,Deployment Point System,23,no,draft,table-driven; use pointer redirection
+TXT-0785,story,P1,inplace,006fe4,0x800167e4,800cab18,28,13,出撃はできなくなります。,Over the stage limit? You can't deploy.,39,no,draft,table-driven; use pointer redirection
+TXT-0786,story,P1,inplace,007000,0x80016800,800cab04,28,13,されたポイントをこえると,your Zoids.,11,yes,draft,table-driven; use pointer redirection
+TXT-0787,story,P1,inplace,00701c,0x8001681c,800cab00,28,13,合計が、そのステージで指定,point costs of,14,no,draft,table-driven; use pointer redirection
+TXT-0788,story,P1,inplace,007038,0x80016838,800caafc,28,13,各ゾイドの配備ポイントの,Add up the,10,yes,draft,table-driven; use pointer redirection
+TXT-0789,story,P1,inplace,007054,0x80016854,800caae4,32,15,ゾイドの出撃が、ポイント制に,Each Zoid has,13,yes,draft,table-driven; use pointer redirection
+TXT-0790,story,P1,inplace,007074,0x80016874,800caae0,20,9,『配備ポイント制』,Deployment Cap,14,no,draft,table-driven; use pointer redirection
 TXT-0791,story,P1,inplace,007088,0x80016888,800caab4,32,15,『キルシェ・ハルトリーゲル』,Kirsche Hartriegel,18,no,draft,table-driven; use pointer redirection
 TXT-0792,story,P1,inplace,0070a8,0x800168a8,800caa78,28,13,『カール・Ｌ・シュバルツ』,Karl L. Schwarz,15,no,draft,table-driven; use pointer redirection
 TXT-0793,story,P1,inplace,0070c4,0x800168c4,800caa3c,28,13,『セイバータイガー・ＳＳ』,Saber Tiger SS,14,no,draft,table-driven; use pointer redirection
@@ -817,28 +817,28 @@ TXT-0815,story,P1,inplace,00730c,0x80016b0c,800ca87c,28,13,その分、相手は
 TXT-0816,story,P1,inplace,007328,0x80016b28,800ca868,16,7,なるだろう。,Landing again will be hard.,27,no,draft,table-driven; use pointer redirection
 TXT-0817,story,P1,inplace,007338,0x80016b38,800ca864,28,13,失われ、新たな上陸も困難に,will lose half its forces.,26,no,draft,table-driven; use pointer redirection
 TXT-0818,story,P1,inplace,007354,0x80016b54,800ca860,32,15,これで共和国の戦力の５０％は,The Republic,12,yes,draft,table-driven; use pointer redirection
-TXT-0819,story,P1,inplace,007374,0x80016b74,800cac50,16,7,いいだろう。,Good.,5,yes,draft,table-driven; use pointer redirection
-TXT-0820,story,P1,inplace,007384,0x80016b84,800cac4c,28,13,ほぼ当たらないと思った方が,You should assume it will hardly hit.,37,no,draft,table-driven; use pointer redirection
-TXT-0821,story,P1,inplace,0073a0,0x80016ba0,800cac48,20,9,基地への攻撃は、,Attacks on the base,19,no,draft,table-driven; use pointer redirection
-TXT-0822,story,P1,inplace,0073b4,0x80016bb4,800cac34,28,13,基地に設置してあるようだ。,It seems to be installed at the base.,37,no,draft,table-driven; use pointer redirection
-TXT-0823,story,P1,inplace,0073d0,0x80016bd0,800cac30,28,13,この電波障害はジャマーだ。,This radio interference is a jammer.,36,no,draft,table-driven; use pointer redirection
-TXT-0824,story,P1,inplace,0073ec,0x80016bec,800cac04,28,13,しているものと思われます。,It is believed to be doing so.,30,no,draft,table-driven; use pointer redirection
-TXT-0825,story,P1,inplace,007408,0x80016c08,800cac00,32,15,なんらかの防衛システムを使用,Some kind of defense system is in use.,38,no,draft,table-driven; use pointer redirection
-TXT-0826,story,P1,inplace,007428,0x80016c28,800cabfc,24,11,電波障害があります。,There is radio interference.,28,no,draft,table-driven; use pointer redirection
-TXT-0827,story,P1,inplace,007440,0x80016c40,800cabd0,28,13,行動がはやくなっているな。,Their movements have become faster.,35,no,draft,table-driven; use pointer redirection
-TXT-0828,story,P1,inplace,00745c,0x80016c5c,800cabcc,32,15,北エウロペが落ちて、共和国の,"North Europa has fallen, and the Republic's",43,no,draft,table-driven; use pointer redirection
-TXT-0829,story,P1,inplace,00747c,0x80016c7c,800caba0,28,13,バリケードの設置を確認。,Barricade deployment confirmed.,31,no,draft,table-driven; use pointer redirection
-TXT-0830,story,P1,inplace,007498,0x80016c98,800cab9c,28,13,進行先に共和国基地を確認。,Republic base confirmed ahead.,30,no,draft,table-driven; use pointer redirection
-TXT-0831,story,P1,inplace,0074b4,0x80016cb4,800caca8,24,11,これからの課題だな。,That's the next challenge.,26,no,draft,table-driven; use pointer redirection
-TXT-0832,story,P1,inplace,0074cc,0x80016ccc,800caca4,32,15,中に入って、どう料理するかが,"Once inside, how to cook them",29,no,draft,table-driven; use pointer redirection
-TXT-0833,story,P1,inplace,0074ec,0x80016cec,800cac90,16,7,突破できた。,We broke through.,17,no,draft,table-driven; use pointer redirection
-TXT-0834,story,P1,inplace,0074fc,0x80016cfc,800cac8c,24,11,西エウロペの入り口は、,The entrance to West Europa,27,no,draft,table-driven; use pointer redirection
-TXT-0835,story,P1,inplace,007514,0x80016d14,800cad20,20,9,くれないだろうか？,Won't you give us,17,no,draft,table-driven; use pointer redirection
-TXT-0836,story,P1,inplace,007528,0x80016d28,800cad1c,24,11,君は、警戒にあたって,You take charge of warning,26,no,draft,table-driven; use pointer redirection
-TXT-0837,story,P1,inplace,007540,0x80016d40,800cad04,24,11,陣をとり、検討したい。,I want to form a position and consider it.,42,no,draft,table-driven; use pointer redirection
-TXT-0838,story,P1,inplace,007558,0x80016d58,800cad00,32,15,そこで、ここマンスター高地に,"So, here at the Manster Highlands",33,no,draft,table-driven; use pointer redirection
-TXT-0839,story,P1,inplace,007578,0x80016d78,800cacec,20,9,進むかが問題だ。,The question is whether to advance.,35,no,draft,table-driven; use pointer redirection
-TXT-0840,story,P1,inplace,00758c,0x80016d8c,800cace8,28,13,まずは、西エウロペをどう,"First, how to handle West Europa",32,no,draft,table-driven; use pointer redirection
+TXT-0819,story,P1,inplace,007374,0x80016b74,800cac50,16,7,いいだろう。,on that base.,13,no,draft,table-driven; use pointer redirection
+TXT-0820,story,P1,inplace,007384,0x80016b84,800cac4c,28,13,ほぼ当たらないと思った方が,landing a hit,13,yes,draft,table-driven; use pointer redirection
+TXT-0821,story,P1,inplace,0073a0,0x80016ba0,800cac48,20,9,基地への攻撃は、,Don't count on,14,no,draft,table-driven; use pointer redirection
+TXT-0822,story,P1,inplace,0073b4,0x80016bb4,800cac34,28,13,基地に設置してあるようだ。,The jammer seems to be at the base.,35,no,draft,table-driven; use pointer redirection
+TXT-0823,story,P1,inplace,0073d0,0x80016bd0,800cac30,28,13,この電波障害はジャマーだ。,They're jamming our signal.,27,no,draft,table-driven; use pointer redirection
+TXT-0824,story,P1,inplace,0073ec,0x80016bec,800cac04,28,13,しているものと思われます。,of their defenses.,18,no,draft,table-driven; use pointer redirection
+TXT-0825,story,P1,inplace,007408,0x80016c08,800cac00,32,15,なんらかの防衛システムを使用,It may be part,14,yes,draft,table-driven; use pointer redirection
+TXT-0826,story,P1,inplace,007428,0x80016c28,800cabfc,24,11,電波障害があります。,There's radio interference.,27,no,draft,table-driven; use pointer redirection
+TXT-0827,story,P1,inplace,007440,0x80016c40,800cabd0,28,13,行動がはやくなっているな。,the Republic has been quick to act.,35,no,draft,table-driven; use pointer redirection
+TXT-0828,story,P1,inplace,00745c,0x80016c5c,800cabcc,32,15,北エウロペが落ちて、共和国の,"Since North Europa fell,",24,no,draft,table-driven; use pointer redirection
+TXT-0829,story,P1,inplace,00747c,0x80016c7c,800caba0,28,13,バリケードの設置を確認。,They've put up barricades.,26,no,draft,table-driven; use pointer redirection
+TXT-0830,story,P1,inplace,007498,0x80016c98,800cab9c,28,13,進行先に共和国基地を確認。,Republic base ahead.,20,no,draft,table-driven; use pointer redirection
+TXT-0831,story,P1,inplace,0074b4,0x80016cb4,800caca8,24,11,これからの課題だな。,how to take them on.,20,no,draft,table-driven; use pointer redirection
+TXT-0832,story,P1,inplace,0074cc,0x80016ccc,800caca4,32,15,中に入って、どう料理するかが,Now we have to decide,21,no,draft,table-driven; use pointer redirection
+TXT-0833,story,P1,inplace,0074ec,0x80016cec,800cac90,16,7,突破できた。,into West Europa.,17,no,draft,table-driven; use pointer redirection
+TXT-0834,story,P1,inplace,0074fc,0x80016cfc,800cac8c,24,11,西エウロペの入り口は、,We've broken through,20,no,draft,table-driven; use pointer redirection
+TXT-0835,story,P1,inplace,007514,0x80016d14,800cad20,20,9,くれないだろうか？,stand watch?,12,no,draft,table-driven; use pointer redirection
+TXT-0836,story,P1,inplace,007528,0x80016d28,800cad1c,24,11,君は、警戒にあたって,will you,8,yes,draft,table-driven; use pointer redirection
+TXT-0837,story,P1,inplace,007540,0x80016d40,800cad04,24,11,陣をとり、検討したい。,in the Manster Highlands and plan.,34,no,draft,table-driven; use pointer redirection
+TXT-0838,story,P1,inplace,007558,0x80016d58,800cad00,32,15,そこで、ここマンスター高地に,Let's make camp here,20,no,draft,table-driven; use pointer redirection
+TXT-0839,story,P1,inplace,007578,0x80016d78,800cacec,20,9,進むかが問題だ。,through West Europa?,20,no,draft,table-driven; use pointer redirection
+TXT-0840,story,P1,inplace,00758c,0x80016d8c,800cace8,28,13,まずは、西エウロペをどう,which way should we go,22,no,draft,table-driven; use pointer redirection
 TXT-0841,story,P1,inplace,0075a8,0x80016da8,800cace4,12,5,さてと、,"Now then,",9,no,draft,table-driven; use pointer redirection
 TXT-0842,story,P1,inplace,0075b4,0x80016db4,800cae64,32,15,『ライトニングサイクス・Ｋ』,Lightning Saix K,16,no,draft,table-driven; use pointer redirection
 TXT-0843,story,P1,inplace,0075d4,0x80016dd4,800cae14,24,11,実戦をかねてテストを,Test it in actual combat,24,no,draft,table-driven; use pointer redirection

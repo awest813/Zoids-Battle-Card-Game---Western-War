@@ -128,22 +128,33 @@ void expand_dialogue_values(uint8_t* ram, BattleLine& line, bool& expanded) {
     line = std::move(result);
 }
 
-void wrap_battle_line(const BattleLine& text, std::vector<BattleLine>& wrapped) {
+void wrap_battle_line(const BattleLine& text, std::vector<BattleLine>& wrapped, bool last_without_wait) {
     constexpr uint16_t space = 0x8140u;
-    if (text.size() <= kBattleLineCells) {
+    if (text.empty()) {
         wrapped.push_back(text);
         return;
     }
     auto first = text.begin();
     while (first != text.end()) {
-        const auto width = std::min(kBattleLineCells, size_t(text.end() - first));
+        const size_t remaining = size_t(text.end() - first);
+        // The wait marker occupies the last cell on the bottom row.
+        const bool wait_row = wrapped.size() % 3 == 2 &&
+                              !(last_without_wait && remaining <= kBattleLineCells);
+        const auto width = std::min(kBattleLineCells - size_t(wait_row), remaining);
         auto end = first + width;
         auto next = end;
         if (end != text.end()) {
             if (*end != space) {
                 auto word = end;
                 while (word != first && *word != space) --word;
-                if (word != first) end = word;
+                if (word != first) {
+                    end = word;
+                } else if (wait_row && (remaining == kBattleLineCells || first[kBattleLineCells] == space)) {
+                    // A full-width word fits intact on the next page.
+                    // The retail renderer expects a printable glyph even on a blank row.
+                    wrapped.emplace_back(1, space);
+                    continue;
+                }
             }
             next = end;
             while (next != text.end() && *next == space) ++next;
@@ -199,12 +210,14 @@ void paginate_battle_text(uint8_t* ram, CPUState* cpu, uint32_t target) {
             return;
         if (!read_battle_line(ram, source, lines[i])) return;
         expand_dialogue_values(ram, lines[i], needs_rewrite);
-        needs_rewrite |= lines[i].size() > kBattleLineCells;
+        needs_rewrite |= lines[i].size() > kBattleLineCells ||
+                         (final_wait && i == 2 && lines[i].size() == kBattleLineCells);
     }
     if (!needs_rewrite) return;
 
     std::vector<BattleLine> wrapped;
-    for (uint32_t i = 0; i < count; ++i) wrap_battle_line(lines[i], wrapped);
+    for (uint32_t i = 0; i < count; ++i)
+        wrap_battle_line(lines[i], wrapped, i + 1 == count && !final_wait);
     constexpr uint32_t stride = 32;
     const size_t pages = (wrapped.size() + 2) / 3;
     const size_t waits = pages - (final_wait ? 0 : 1);

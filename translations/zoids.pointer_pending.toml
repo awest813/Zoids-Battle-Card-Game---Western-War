@@ -4626,11 +4626,50 @@ src_jp = "なります。"
 src_addr = 0x80013efc
 record_addr = 0x80013efc
 ptr_addr = 0x800c483c
-ptr_addrs = ["0x800c483c", "0x800c62fc", "0x800caae8", "0x800ce208"]
+ptr_addrs = ["0x800c483c"]
 term = "nul"
 pad = "none"
 orig_w = 5
 en = "if the enemy is in range."
+note = "tutorial inplace max=5"
+
+[[entry]]
+src_hex = "82c882e882dc82b78142"
+src_jp = "なります。"
+src_addr = 0x80013efc
+record_addr = 0x80013efc
+ptr_addr = 0x800c62fc
+ptr_addrs = ["0x800c62fc"]
+term = "nul"
+pad = "none"
+orig_w = 5
+en = "if the enemy is in range."
+note = "tutorial inplace max=5"
+
+[[entry]]
+src_hex = "82c882e882dc82b78142"
+src_jp = "なります。"
+src_addr = 0x80013efc
+record_addr = 0x80013efc
+ptr_addr = 0x800caae8
+ptr_addrs = ["0x800caae8"]
+term = "nul"
+pad = "none"
+orig_w = 5
+en = "a point cost."
+note = "tutorial inplace max=5"
+
+[[entry]]
+src_hex = "82c882e882dc82b78142"
+src_jp = "なります。"
+src_addr = 0x80013efc
+record_addr = 0x80013efc
+ptr_addr = 0x800ce208
+ptr_addrs = ["0x800ce208"]
+term = "nul"
+pad = "none"
+orig_w = 5
+en = "a point cost."
 note = "tutorial inplace max=5"
 
 [[entry]]
@@ -10532,7 +10571,7 @@ ptr_addrs = ["0x800cab18", "0x800ce238"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "You will be unable to deploy."
+en = "Over the stage limit? You can't deploy."
 note = "story inplace max=13"
 
 [[entry]]
@@ -10545,7 +10584,7 @@ ptr_addrs = ["0x800cab04", "0x800ce224"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "If you exceed the specified points"
+en = "your Zoids."
 note = "story inplace max=13"
 
 [[entry]]
@@ -10558,7 +10597,7 @@ ptr_addrs = ["0x800cab00", "0x800ce220"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "The total specified for that stage"
+en = "point costs of"
 note = "story inplace max=13"
 
 [[entry]]
@@ -10571,7 +10610,7 @@ ptr_addrs = ["0x800caafc", "0x800ce21c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Each Zoid's deployment points"
+en = "Add up the"
 note = "story inplace max=13"
 
 [[entry]]
@@ -10584,7 +10623,7 @@ ptr_addrs = ["0x800caae4", "0x800ce204"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Zoid deployment uses a point system."
+en = "Each Zoid has"
 note = "story inplace max=15"
 
 [[entry]]
@@ -10597,7 +10636,7 @@ ptr_addrs = ["0x800caae0", "0x800ce200"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Deployment Point System"
+en = "Deployment Cap"
 note = "story inplace max=9"
 
 [[entry]]
@@ -11022,7 +11061,20 @@ src_jp = "いいだろう。"
 src_addr = 0x80016b74
 record_addr = 0x80016b74
 ptr_addr = 0x800cac50
-ptr_addrs = ["0x800cac50", "0x800ce52c"]
+ptr_addrs = ["0x800cac50"]
+term = "nul"
+pad = "none"
+orig_w = 6
+en = "on that base."
+note = "story inplace max=7"
+
+[[entry]]
+src_hex = "82a282a282be82eb82a48142"
+src_jp = "いいだろう。"
+src_addr = 0x80016b74
+record_addr = 0x80016b74
+ptr_addr = 0x800ce52c
+ptr_addrs = ["0x800ce52c"]
 term = "nul"
 pad = "none"
 orig_w = 6
@@ -11039,7 +11091,7 @@ ptr_addrs = ["0x800cac4c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "You should assume it will hardly hit."
+en = "landing a hit"
 note = "story inplace max=13"
 
 [[entry]]
@@ -11052,7 +11104,7 @@ ptr_addrs = ["0x800cac48"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "Attacks on the base"
+en = "Don't count on"
 note = "story inplace max=9"
 
 [[entry]]
@@ -11065,7 +11117,7 @@ ptr_addrs = ["0x800cac34"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "It seems to be installed at the base."
+en = "The jammer seems to be at the base."
 note = "story inplace max=13"
 
 [[entry]]
@@ -11078,7 +11130,7 @@ ptr_addrs = ["0x800cac30"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "This radio interference is a jammer."
+en = "They're jamming our signal."
 note = "story inplace max=13"
 
 [[entry]]
@@ -11091,7 +11143,7 @@ ptr_addrs = ["0x800cac04"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "It is believed to be doing so."
+en = "of their defenses."
 note = "story inplace max=13"
 
 [[entry]]
@@ -11104,7 +11156,7 @@ ptr_addrs = ["0x800cac00"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Some kind of defense system is in use."
+en = "It may be part"
 note = "story inplace max=15"
 
 [[entry]]
@@ -11117,7 +11169,7 @@ ptr_addrs = ["0x800cabfc"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "There is radio interference."
+en = "There's radio interference."
 note = "story inplace max=11"
 
 [[entry]]
@@ -11130,7 +11182,7 @@ ptr_addrs = ["0x800cabd0"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Their movements have become faster."
+en = "the Republic has been quick to act."
 note = "story inplace max=13"
 
 [[entry]]
@@ -11143,7 +11195,7 @@ ptr_addrs = ["0x800cabcc"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "North Europa has fallen, and the Republic's"
+en = "Since North Europa fell,"
 note = "story inplace max=15"
 
 [[entry]]
@@ -11156,7 +11208,7 @@ ptr_addrs = ["0x800caba0"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Barricade deployment confirmed."
+en = "They've put up barricades."
 note = "story inplace max=13"
 
 [[entry]]
@@ -11169,7 +11221,7 @@ ptr_addrs = ["0x800cab9c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Republic base confirmed ahead."
+en = "Republic base ahead."
 note = "story inplace max=13"
 
 [[entry]]
@@ -11182,7 +11234,7 @@ ptr_addrs = ["0x800caca8"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "That's the next challenge."
+en = "how to take them on."
 note = "story inplace max=11"
 
 [[entry]]
@@ -11195,7 +11247,7 @@ ptr_addrs = ["0x800caca4"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Once inside, how to cook them"
+en = "Now we have to decide"
 note = "story inplace max=15"
 
 [[entry]]
@@ -11208,7 +11260,7 @@ ptr_addrs = ["0x800cac90"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "We broke through."
+en = "into West Europa."
 note = "story inplace max=7"
 
 [[entry]]
@@ -11221,7 +11273,7 @@ ptr_addrs = ["0x800cac8c"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "The entrance to West Europa"
+en = "We've broken through"
 note = "story inplace max=11"
 
 [[entry]]
@@ -11234,7 +11286,7 @@ ptr_addrs = ["0x800cad20"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Won't you give us"
+en = "stand watch?"
 note = "story inplace max=9"
 
 [[entry]]
@@ -11247,7 +11299,7 @@ ptr_addrs = ["0x800cad1c"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "You take charge of warning"
+en = "will you"
 note = "story inplace max=11"
 
 [[entry]]
@@ -11260,7 +11312,7 @@ ptr_addrs = ["0x800cad04"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "I want to form a position and consider it."
+en = "in the Manster Highlands and plan."
 note = "story inplace max=11"
 
 [[entry]]
@@ -11273,7 +11325,7 @@ ptr_addrs = ["0x800cad00"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "So, here at the Manster Highlands"
+en = "Let's make camp here"
 note = "story inplace max=15"
 
 [[entry]]
@@ -11286,7 +11338,7 @@ ptr_addrs = ["0x800cacec"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "The question is whether to advance."
+en = "through West Europa?"
 note = "story inplace max=9"
 
 [[entry]]
@@ -11299,7 +11351,7 @@ ptr_addrs = ["0x800cace8"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "First, how to handle West Europa"
+en = "which way should we go"
 note = "story inplace max=13"
 
 [[entry]]

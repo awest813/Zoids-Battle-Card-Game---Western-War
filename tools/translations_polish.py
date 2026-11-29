@@ -32,6 +32,12 @@ POLISH = {
 
 # Some Japanese endings complete different English sentences at each script pointer.
 STORY_SLOT_ENDINGS = {
+    "TXT-0345": {
+        0x800C483C: "if the enemy is in range.",
+        0x800C62FC: "if the enemy is in range.",
+        0x800CAAE8: "a point cost.",
+        0x800CE208: "a point cost.",
+    },
     "TXT-0609": {
         0x800C9920: "So, then,",
         0x800CA944: "As for you...",
@@ -51,6 +57,10 @@ STORY_SLOT_ENDINGS = {
     "TXT-0695": {
         0x800C9C2C: "in the desert they fled to.",
         0x800CE868: "on Mount Olympus.",
+    },
+    "TXT-0819": {
+        0x800CAC50: "on that base.",
+        0x800CE52C: "Good.",
     },
     "TXT-0816": {
         0x800CA868: "Landing again will be hard.",
