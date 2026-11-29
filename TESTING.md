@@ -135,6 +135,12 @@ After defeating the first Iguan, check the Event Card lesson. It should explain 
 
 The Republic training mission was cleared through regular gameplay on turn eight. The live English Battle Results plate displayed 1,000 Assault Points and 1,000 from two defeated Zoids, for 2,000 Total Points. Confirming the results opened the next Republic briefing.
 
+Empire training ended on turn six after Saber Tiger defeated the second Godos. Battle Results showed 1,000 Assault Points, two Zoids at 500 each, zero base points and 2,000 Total Points. Confirm opened Prozen's debriefing. Operations Base retained the points and Sortie opened the Stage 2 route at Midas Estuary.
+
+The Empire victory run resumed a checkpoint after a card draw stalled. To check the repair separately, replay turn four from before the first Godos falls. The English runtime reads the drawn card's artwork from the mounted disc. With capture logging enabled, the replay recorded page 98 of `TIM/ZOIDCARD.TIM` and reached the turn-five Custom Phase without a reload.
+
+The two route atlases in `W_MES.TIM` contain 14 and 16 engraved place plaques. All 30 English replacements were inspected together. Midas Estuary was also checked on the Empire route. Returning to Operations Base with Save highlighted showed all five command labels in English.
+
 After the post-training briefing, check `Sortie`, `Info`, `Hand`, `Supply`, and `Save` at Operations Base. Supply displays `Buy` and `Cancel`. Choose Sortie and check `New Helic City` on the Stage 2 route map. The OpenGL run verified these labels and the shorter acquisition and supply instructions.
 
 The memory-card regression covers both writing after restoring an Operations Base checkpoint and loading through Scenario Mode after a fresh boot. See the native save checks above for the expected card contents and restored profile.
@@ -282,7 +288,7 @@ The capture comparison aligned each portrait and checked the nameplate. It also 
 | Options | Changed sound, button mapping and battle animations in a battle, saved to a native card and checked all three after a cold restart. | Other button layouts |
 | Deployment, deck and gameplay | Checked deck creation and editing, the registered-slot controls, card targeting, turn banners and all four battle phases. See the scripted choice checks below. | Triggering the situational card effects in ordinary battles |
 | Operations Base, Supply, Save | Checked all five Operations Base commands, both shops' stage requirements and the battle save overwrite prompt. | Playing the late unlock missions through victory and testing save errors |
-| Battle Results | Both factions displayed English headings and points using deployment fixtures. A regular Republic training victory awarded 2,000 points and advanced to the next briefing. | Empire campaign completion |
+| Battle Results | Both training victories displayed English results, awarded 2,000 points and opened the debriefing. | Full campaign playthroughs |
 
 To reproduce the trade check, put a copy of the same campaign save in each slot. Each copy in this test held two Iguan and two Shield Liger cards. Select an empty offer space in each row and press Circle to choose a card. Offer Iguan from slot 1 and Shield Liger from slot 2. Press Start, confirm the exchange, and save to each card. At each overwrite prompt, move up from No to Yes and confirm. The resulting memory-card files held one Iguan and three Shield Ligers in slot 1, and three Iguan and one Shield Liger in slot 2. The other 272 inventory counters on each card matched the starting save.
 
@@ -310,7 +316,7 @@ In the resumed battle, Pass displayed “End your turn and let the enemy act?”
 
 ### Scripted Yes/No choices
 
-The retail script scan found 15 text groups immediately followed by the Yes/No command (`0x13`). Eleven cover battle prompts: using a named card, passing the turn, confirming a selection, using a card, the generic effect confirmation, Support Unit, recovery of another Zoid, Security Unit, Final Blow, Double Agent and the missile target. Supply has three purchase confirmations and one exit confirmation. The width audit includes the supplemental card-name token in the named-card prompt.
+The retail script scan found 15 text groups immediately followed by the Yes/No command (`0x13`). Eleven cover battle prompts: using a named card, passing the turn, confirming a selection, using a card, the generic effect confirmation, Support Unit, recovery of another Zoid, Security Unit, Final Blow, Double Agent and the missile target. Supply has three purchase confirmations and one exit confirmation. The translation audit matches each prompt fragment to its retail pointer slot in the active English tables. The width audit includes the supplemental card-name token in the named-card prompt.
 
 Eight related effect messages were checked in retail script order using a battle checkpoint. The hit bonus, shoreline movement, base HP transfer, four-card ordering instruction and its confirmation, territory damage, drawing after discards, and territory healing each fit on one page. The damage and healing reports say “All Zoids in your territory” because the affected area can also contain enemy Zoids.
 

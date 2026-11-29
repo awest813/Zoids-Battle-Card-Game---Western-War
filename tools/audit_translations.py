@@ -55,7 +55,10 @@ reward_receipt = next(int(row["ram_addr"], 16) for row in rows if row["id"] == "
 catalog_names = english_names()
 reward_aliases = {"シールドライガーＤＣＳＪ": "シールドライガーＤＣＳ−Ｊ", "ニ連大型キャノン": "二連大型キャノン"}
 reward_names = {}
-for group, _, sources in dialogue_groups(executable):
+choice_groups = {}
+for group, followup, sources in dialogue_groups(executable):
+    if followup == 0x13:
+        choice_groups[group] = [(group + 12 + 4 * i, source) for i, source in enumerate(sources)]
     if len(sources) >= 2 and sources[-1] == reward_receipt:
         source = sources[-2]
         offset = source - RAM_BASE
@@ -131,6 +134,14 @@ for f in ("translations/zoids.master.toml", *live_files):
           "ram_addr", len(ram), "bad_ptr", len(bad_addrs))
     if bad_addrs[:3]:
         print("   bad sample", bad_addrs[:3])
+
+print("\n== scripted Yes/No prompts ==")
+missing_choices = [(group, slot) for group, slots in choice_groups.items()
+                   for slot, source in slots if (slot, source) not in covered]
+print("choice groups", len(choice_groups), "uncovered text slots", len(missing_choices))
+for group, slot in missing_choices:
+    print(f"  choice {group:#010x} has no live translation at {slot:#010x}")
+errors |= len(choice_groups) != 15 or bool(missing_choices)
 
 missing_objectives = OBJECTIVES.keys() - objective_entries
 print("\n== battle objectives ==")

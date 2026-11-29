@@ -140,14 +140,11 @@ def free_mode(image, ratio, font):
 
 
 def operations_base_textures(output, dumps, font):
-    # Each display palette uploads the Sortie button and the lower six
-    # buttons separately. Their siblings contain the original English art.
-    labels = {
-        (176, 0, 80, 16): (("SORTIE",),),
-        (0, 24, 240, 32): (("INFO", "HAND", "SUPPLY"), ("SAVE", "BUY", "CANCEL")),
-        (80, 40, 80, 16): (("BUY",),),
-        (160, 40, 80, 16): (("CANCEL",),),
-    }
+    # Crops can contain one button, a row, or a composite with the HUD.
+    buttons = (
+        (176, 0, "SORTIE"), (0, 24, "INFO"), (80, 24, "HAND"), (160, 24, "SUPPLY"),
+        (0, 40, "SAVE"), (80, 40, "BUY"), (160, 40, "CANCEL"),
+    )
     variants = {}
     for name, path in dumps.items():
         fields = name.split("-")
@@ -156,7 +153,9 @@ def operations_base_textures(output, dumps, font):
         with Image.open(path) as source:
             image = source.convert("RGBA")
         key = (*map(int, fields[5:7]), *image.size)
-        if key in labels:
+        left, top, width, height = key
+        if any(left <= x and x + 80 <= left + width and top <= y and y + 16 <= top + height
+               for x, y, _ in buttons):
             variants.setdefault(key, []).append((name, image))
     for key, images in variants.items():
         reference = max(average_light(image) for _, image in images)
@@ -164,31 +163,64 @@ def operations_base_textures(output, dumps, font):
             continue
         for name, image in images:
             ratio = average_light(image) / reference
-            for row, buttons in enumerate(labels[key]):
-                for col, label in enumerate(buttons):
-                    x, y = col * 80, row * 16
+            left, top, width, height = key
+            for x, y, label in buttons:
+                x, y = x - left, y - top
+                if 0 <= x <= width - 80 and 0 <= y <= height - 16:
                     button_label(image, (x, y, x + 80, y + 16), label, ratio, font)
             image.save(output / name)
 
-    city = "texupload-P4-A6F8A51A32F094E4-EA65DF42BAF81E9F-64x248-128-80-128x24-P0-15.png"
-    if city in dumps:
-        with Image.open(dumps[city]) as source:
-            plate = source.convert("RGBA")
-        box = (3, 3, 125, 19)
-        background = plate.crop(box)
-        for y in range(background.height):
-            row = [background.getpixel((x, y)) for x in range(background.width)]
-            wood = Counter(color for color in row if 48 <= color[0] <= 164 and color[2] <= 49)
-            if wood:
-                fill = wood.most_common(1)[0][0]
-                for x, color in enumerate(row):
-                    if color not in wood:
-                        background.putpixel((x, y), fill)
-        plate.paste(background, box[:2])
-        lettering = text_layer("NEW HELIC CITY", background.size, font, 14,
-                               (255, 247, 230, 255), (32, 14, 4, 255))
-        plate.alpha_composite(lettering, box[:2])
-        plate.save(output / city)
+
+def route_map_textures(output, tim_dir, font):
+    # Both retail route atlases use the same wooden plate and second CLUT.
+    atlases = (
+        (16, "A6F8A51A32F094E4", 80, (
+            ("Madagascar Island", "New Helic City"),
+            ("Elemia Desert", "Garil Ruins"),
+            ("Red River", "Gaigalus"),
+            ("Jiorei Plain", "South Europa: Far North"),
+            ("Rob Plain", "Muse Forest"),
+            ("Lake Hesperides", "Red Last"),
+            ("Mount Olympus", "Nizam Highlands"),
+        )),
+        (17, "FE8025466492C965", 0, (
+            ("Bront Plain", "West Europa: Far South"),
+            ("Hillary Basin", "Lake Hippocrene"),
+            ("Manster Highlands", "Dino Island"),
+            ("Tau Plateau", "Grey Last: South Coast"),
+            ("Grey Last", "Inside Grey Last Base"),
+            ("Midas Estuary", "Lake Bruton"),
+            ("Fairy Mountains", "Ubas Mts.: East Coast"),
+            ("Inside Garil Ruins", "Hippocrene: North Shore"),
+        )),
+    )
+    archive = (tim_dir / "W_MES.TIM").read_bytes()
+    plates = []
+    for index, upload, top, rows in atlases:
+        words, height, p8, pixels, palette = packed_texture(archive, index)
+        if (words, height, p8) != (64, top + len(rows) * 24, False):
+            raise ValueError(f"Unexpected route atlas at W_MES.TIM entry {index}")
+        atlas = paletted_image((256, height), pixels, palette[-32:], p8=False)
+        for row, names in enumerate(rows):
+            for col, label in enumerate(names):
+                x, y = 128 * col, top + 24 * row
+                plate = atlas.crop((x, y, x + 128, y + 24))
+                name = f"texupload-P4-{upload}-EA65DF42BAF81E9F-64x{height}-{x}-{y}-128x24-P0-15.png"
+                plates.append((plate, label, name))
+
+    # Restore the wood under the ink using the same pixel on sibling plates.
+    blank = plates[0][0].copy()
+    for y in range(2, 21):
+        for x in range(3, 125):
+            colors = Counter(plate.getpixel((x, y)) for plate, _, _ in plates)
+            wood = [c for c in colors if 48 <= c[0] <= 164 and c[2] <= 49]
+            blank.putpixel((x, y), max(wood, key=colors.get) if wood else blank.getpixel((3, y)))
+    for _, label, name in plates:
+        plate = blank.copy()
+        ink = text_layer(label.upper(), (122, 17), font, 14,
+                         (255, 247, 230, 255), (32, 14, 4, 255))
+        plate.alpha_composite(ink, (3, 2))
+        plate.save(output / name)
 
 
 def title_screen(image, reference, ratio):
@@ -427,6 +459,7 @@ def main():
     roster_icons(output, dumps, font)
     operations_base_textures(output, dumps, font)
     tim_dir = ROOT / "extracted/TIM"
+    route_map_textures(output, tim_dir, font)
     battle_phase_textures(output, tim_dir, font)
     data = (tim_dir / "CARD_T.TIM").read_bytes()
     native_trade = paletted_image((320, 240), data[0x220:], data[20:532], p8=True, semitransparent=True)
