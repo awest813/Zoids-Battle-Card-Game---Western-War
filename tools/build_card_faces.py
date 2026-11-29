@@ -6,7 +6,7 @@ import struct
 from collections import defaultdict
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageColor, ImageDraw, ImageFont
+from PIL import Image, ImageColor, ImageDraw, ImageFont
 
 from build_ui_textures import average_light, faded
 from card_catalog import card_records, cep_rule_indices, english_names, face_data
@@ -20,7 +20,7 @@ THUMB_ARCHIVE_HASH = "b38a63767faf619609cb6888c4cc77a75365c2db14c78ccecee9463666
 PACK = Path("work/localization-textures/SLPS-03255")
 WATER_OR_AIR = "Water aptitude on water tiles. Air aptitude on all other tiles."
 BLADE_LIGER_SPECIAL = "Side melee power 800. Frontal attack damage taken -200."
-LIGER_ZERO_SPECIAL = "Frontal melee power\nMelee power 700 against L-types."
+LIGER_ZERO_SPECIAL = "Frontal melee power +200.\nMelee power 700 against L-types."
 LIGER_ZERO_CARDS = (79, 80)
 FOCUSED_CANNON = "Focused Charged Particle Cannon. Spend 200 HP. Deal 700 piercing damage to 2 Zoids in front range."
 TRANSPORT = "When moving, carry up to 2 adjacent allied M-types or 4 adjacent allied S-types."
@@ -423,22 +423,6 @@ def paint_zoid_modifiers(face, record, stat_offset):
                     "#a6cc99", "#253e2a", max_size=17)
 
 
-def paint_liger_zero_special(face):
-    # The tiny digits cannot reliably distinguish +200 and +300. Retain the
-    # disc's bonus amount and raise its contrast alongside the English rule.
-    amount_box = (42, 138, 55, 144)
-    native_size = (amount_box[2] - amount_box[0], amount_box[3] - amount_box[1])
-    source = face.crop(scaled(amount_box)).resize(native_size, Image.Resampling.NEAREST)
-    red, green, _, _ = source.split()
-    amount = ImageChops.subtract(red, green).point(lambda shade: min(255, max(0, (shade - 9) * 3)))
-    amount = amount.resize(tuple(dimension * SCALE for dimension in native_size), Image.Resampling.BICUBIC)
-    box = (29, 138, 119, 153)
-    font = paint_rule(face, box, LIGER_ZERO_SPECIAL, "#d2d3cd", bold=True)
-    label = LIGER_ZERO_SPECIAL.splitlines()[0]
-    x = box[0] * SCALE + 12 + round(font.getlength(label))
-    face.paste("#252521", (x, box[1] * SCALE), amount)
-
-
 def paint_zoid(face, name, index, record):
     paint_label(face, (31, 5, 96, 13), name, "#484e56", "#fff9e2", fit_title=True)
     compact_stats = index in (77, 78)
@@ -482,9 +466,7 @@ def paint_zoid(face, name, index, record):
                 position -= 11
     special_box = (8, 133, 25, 139) if compact_stats else (8, 138, 29, 145)
     paint_label(face, special_box, "SPECIAL", "#dfdfd6", "#343331", max_size=18)
-    if index in LIGER_ZERO_CARDS:
-        paint_liger_zero_special(face)
-    elif index in ZOID_SPECIAL:
+    if index in ZOID_SPECIAL:
         right = ZOID_SPECIAL_RIGHT_EDGE.get(index, 119)
         bottom = 154 if index in (20, 24, 56, 63, 67, 77, 78) else 153
         if index in ZOID_BUILT_IN_WEAPONS:

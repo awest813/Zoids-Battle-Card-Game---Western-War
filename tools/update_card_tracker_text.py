@@ -32,7 +32,8 @@ for kind, index, face, japanese, _ in card_records():
                    status="face_rendered_pending_review",
                    notes="English stat labels and printed special rendered.")
         if index in LIGER_ZERO_CARDS:
-            row["notes"] = "English special wording rendered. Verify the preserved frontal melee bonus amount."
+            row.update(status="face_rule_reviewed",
+                       notes="Retail effects 0x25 and 0x1C confirm the +200 frontal melee bonus and 700 melee power against L-types.")
     else:
         row.update(text_method="DAT name + baked stat labels",
                    status="face_labels_rendered",
