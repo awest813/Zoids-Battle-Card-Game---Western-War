@@ -85,8 +85,6 @@ if missing:
     print("WARNING missing IDs:", missing)
 
 HASH_SAFE_OVERRIDES = {"TXT-0003", "TXT-0066"}
-# The English launcher rotates the existing Latin page to the front.
-KEYPAD_LABEL_SLOTS = {"TXT-1892": "8001f38c", "TXT-1893": "8001f3ac"}
 # DAT names also appear as standalone rule and roster labels in the EXE.
 # Keep their dispatch spelling consistent when both tables know the same key.
 COMPACT_CARD_NAMES = {name: COMPACT_CARD_LABELS.get(english, english.upper())
@@ -214,7 +212,7 @@ for r, ptrs, en in translation_records():
         visible = r["japanese"]
     raw = (visible if method == "hash" else r["japanese"]).encode("shift_jis")
     max_cells = int(r["max_fullwidth_cells"])
-    ptr = KEYPAD_LABEL_SLOTS.get(r["id"], r["primary_ptr_source"])
+    ptr = r["primary_ptr_source"]
     pad = "slot" if r["category"] in ("system", "menu") else "none"
     # Free Mode redraws every stage name into the same texture row.
     if 0x8001E770 <= int(ptr or "0", 16) <= 0x8001E78C:
@@ -231,8 +229,6 @@ for r, ptrs, en in translation_records():
     if ptr:
         lines.append(f'ptr_addr = 0x{int(ptr, 16):08x}')
     ptr_addrs = sorted({p["ptr_ram_addr"] for p in ptrs})
-    if r["id"] in KEYPAD_LABEL_SLOTS:
-        ptr_addrs = [ptr]
     if ptr_addrs:
         lines.append("ptr_addrs = [" + ", ".join(f'"0x{a}"' for a in ptr_addrs) + "]")
     lines += [
@@ -254,11 +250,11 @@ pending_lines += [
     'src_hex = "82bb82cc91bc"',
     'src_jp = "その他"',
     "src_addr = 0x800f6d98",
-    'ptr_addrs = ["0x8001f36c"]',
+    'ptr_addrs = ["0x8001f3ac"]',
     'term = "nul"',
     'pad = "none"',
-    'en = "ABC"',
-    'note = "English launcher Latin-first page caption"',
+    'en = "Kata"',
+    'note = "English launcher third keypad page caption"',
     "",
 ]
 

@@ -1890,8 +1890,8 @@ TXT-1888,00fafc,8001f2fc,15,7,menu,hash,0,,16,7,15,P0,translated,ヘリック共
 TXT-1889,00fb0c,8001f30c,13,6,menu,hash,0,,16,7,15,P0,translated,ガイロス帝国,Empire,dispatch-arg content hash; fallback static patch
 TXT-1890,00fb1c,8001f31c,19,9,menu,hash,0,,20,9,19,P0,translated,でよろしいですか？,Is this okay?,dispatch-arg content hash; fallback static patch
 TXT-1891,00fb30,8001f330,35,17,menu,hash,0,,36,17,35,P0,translated,あなたの所属する国家を選んで下さい,Choose a Nation,dispatch-arg content hash; fallback static patch
-TXT-1892,00fb54,8001f354,9,4,menu,inplace,1,8001f36c,12,5,11,P0,translated,かな入力,Hira,1 pointer(s); pointer redirection
-TXT-1893,00fb60,8001f360,9,4,menu,inplace,1,8001f38c,108,53,107,P0,translated,カナ入力,Kata,1 pointer(s); pointer redirection
+TXT-1892,00fb54,8001f354,9,4,menu,inplace,1,8001f36c,12,5,11,P0,translated,かな入力,ABC,1 pointer(s); pointer redirection
+TXT-1893,00fb60,8001f360,9,4,menu,inplace,1,8001f38c,108,53,107,P0,translated,カナ入力,Hira,1 pointer(s); pointer redirection
 TXT-1894,00fbcc,8001f3cc,31,15,menu,inplace,1,8001f60c,32,15,31,P0,input_layout,あいうえおまみむめもがぎぐげご,,Original input keys retained. The English launcher opens the Latin page first.
 TXT-1895,00fbec,8001f3ec,31,15,menu,inplace,1,8001f684,32,15,31,P0,input_layout,かきくけこや　ゆ　よざじずぜぞ,,Original input keys retained. The English launcher opens the Latin page first.
 TXT-1896,00fc0c,8001f40c,31,15,menu,inplace,1,8001f6fc,32,15,31,P0,input_layout,さしすせそらりるれろだぢづでど,,Original input keys retained. The English launcher opens the Latin page first.

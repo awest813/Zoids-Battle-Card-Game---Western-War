@@ -1890,8 +1890,8 @@ TXT-1888,menu,P0,hash,00fafc,0x8001f2fc,,16,7,ヘリック共和国,Republic,8,n
 TXT-1889,menu,P0,hash,00fb0c,0x8001f30c,,16,7,ガイロス帝国,Empire,6,yes,draft,hash-safe; no in-place patch
 TXT-1890,menu,P0,hash,00fb1c,0x8001f31c,,20,9,でよろしいですか？,Is this okay?,13,no,draft,hash-safe; no in-place patch
 TXT-1891,menu,P0,hash,00fb30,0x8001f330,,36,17,あなたの所属する国家を選んで下さい,Choose a Nation,15,yes,draft,hash-safe; no in-place patch
-TXT-1892,menu,P0,inplace,00fb54,0x8001f354,8001f36c,12,5,かな入力,Hira,4,yes,draft,table-driven; use pointer redirection
-TXT-1893,menu,P0,inplace,00fb60,0x8001f360,8001f38c,108,53,カナ入力,Kata,4,yes,draft,table-driven; use pointer redirection
+TXT-1892,menu,P0,inplace,00fb54,0x8001f354,8001f36c,12,5,かな入力,ABC,3,yes,draft,table-driven; use pointer redirection
+TXT-1893,menu,P0,inplace,00fb60,0x8001f360,8001f38c,108,53,カナ入力,Hira,4,yes,draft,table-driven; use pointer redirection
 TXT-1907,menu,P0,hash,0106ac,0x8001feac,,104,51,デッキの名前を入力してください,Enter Deck Name,15,yes,draft,hash-safe; no in-place patch
 TXT-1908,menu,P0,hash,010714,0x8001ff14,,28,13,変　更消　去戻　るデッキ数,ChgDelBckDeck,13,yes,draft,hash-safe; no in-place patch
 TXT-1909,menu,P0,hash,010730,0x8001ff30,,32,15,使用するデッキを選んで下さい,Select Deck,11,yes,draft,hash-safe; no in-place patch

@@ -67,6 +67,12 @@ for group, followup, sources in dialogue_groups(executable):
         reward_names[slot, source] = catalog_names[reward_aliases.get(name, name)]
 verified_rewards = set()
 covered = set()
+with open("mods/zoids.localization.latin-keypad/1.0.0/manifest.toml", "rb") as manifest:
+    keypad_bytes = {patch["address"] + index
+                    for patch in tomllib.load(manifest)["patch"] if patch["target"] == "main_exe"
+                    for index in range(len(bytes.fromhex(patch["replace"])))}
+keypad_captions = {0x8001F36C: "ABC", 0x8001F38C: "Hira", 0x8001F3AC: "Kata"}
+verified_captions = set()
 objective_addresses = {int(row["ram_addr"], 16): row["id"] for row in rows
                        if row["id"] in OBJECTIVES}
 objective_entries = set()
@@ -105,6 +111,18 @@ for f in ("translations/zoids.master.toml", *live_files):
                 errors = True
         for a in e.get("ptr_addrs", []):
             slot_address = int(a, 0)
+            if f in live_files:
+                if keypad_bytes.intersection(range(slot_address, slot_address + 4)):
+                    print(f"  keypad mod overlaps translation pointer at {slot_address:#010x}")
+                    errors = True
+                if slot_address in keypad_captions:
+                    offset = slot_address - RAM_BASE
+                    original = int.from_bytes(executable[offset:offset + 4], "little")
+                    if (e["src_addr"], e["en"].rstrip()) == (original, keypad_captions[slot_address]):
+                        verified_captions.add(slot_address)
+                    else:
+                        print(f"  incorrect keypad caption at {slot_address:#010x}")
+                        errors = True
             if slot_address in slot_text:
                 expected_source, expected_text = slot_text[slot_address]
                 slot_offset = slot_address - RAM_BASE
@@ -134,6 +152,10 @@ for f in ("translations/zoids.master.toml", *live_files):
           "ram_addr", len(ram), "bad_ptr", len(bad_addrs))
     if bad_addrs[:3]:
         print("   bad sample", bad_addrs[:3])
+
+missing_captions = keypad_captions.keys() - verified_captions
+print("keypad captions verified", len(verified_captions), "missing", len(missing_captions))
+errors |= bool(missing_captions)
 
 print("\n== scripted Yes/No prompts ==")
 missing_choices = [(group, slot) for group, slots in choice_groups.items()

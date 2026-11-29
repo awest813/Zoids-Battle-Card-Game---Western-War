@@ -68,8 +68,9 @@ MENU = {
     "TXT-1889": "Empire",
     "TXT-1890": "Is this okay?",
     "TXT-1891": "Choose a Nation",
-    "TXT-1892": "Hira",
-    "TXT-1893": "Kata",
+    # The English keypad rotates the input rows to Latin, hiragana, katakana.
+    "TXT-1892": "ABC",
+    "TXT-1893": "Hira",
     "TXT-1907": "Enter Deck Name",
     "TXT-1909": "Select Deck",
     "TXT-1910": "Choose a Deck",

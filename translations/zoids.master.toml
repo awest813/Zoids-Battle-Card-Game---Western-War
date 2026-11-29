@@ -25712,12 +25712,12 @@ src_hex = "82a982c893fc97cd"
 src_jp = "かな入力"
 src_addr = 0x8001f354
 record_addr = 0x8001f354
-ptr_addr = 0x8001f38c
-ptr_addrs = ["0x8001f38c"]
+ptr_addr = 0x8001f36c
+ptr_addrs = ["0x8001f36c"]
 term = "nul"
 pad = "slot"
 orig_w = 4
-en = "Hira"
+en = "ABC"
 note = "menu inplace max=5"
 
 [[entry]]
@@ -25725,12 +25725,12 @@ src_hex = "834a836993fc97cd"
 src_jp = "カナ入力"
 src_addr = 0x8001f360
 record_addr = 0x8001f360
-ptr_addr = 0x8001f3ac
-ptr_addrs = ["0x8001f3ac"]
+ptr_addr = 0x8001f38c
+ptr_addrs = ["0x8001f38c"]
 term = "nul"
 pad = "slot"
 orig_w = 4
-en = "Kata"
+en = "Hira"
 note = "menu inplace max=53"
 
 [[entry]]
