@@ -4925,11 +4925,76 @@ src_jp = "ことができます。"
 src_addr = 0x80014174
 record_addr = 0x80014174
 ptr_addr = 0x800c49dc
-ptr_addrs = ["0x800c49dc", "0x800c4acc", "0x800c649c", "0x800c658c", "0x800d1df8", "0x800d1efc"]
+ptr_addrs = ["0x800c49dc"]
 term = "nul"
 pad = "none"
 orig_w = 8
 en = "are usable."
+note = "tutorial inplace max=9"
+
+[[entry]]
+src_hex = "82b182c682aa82c582ab82dc82b78142"
+src_jp = "ことができます。"
+src_addr = 0x80014174
+record_addr = 0x80014174
+ptr_addr = 0x800c4acc
+ptr_addrs = ["0x800c4acc"]
+term = "nul"
+pad = "none"
+orig_w = 8
+en = "are usable."
+note = "tutorial inplace max=9"
+
+[[entry]]
+src_hex = "82b182c682aa82c582ab82dc82b78142"
+src_jp = "ことができます。"
+src_addr = 0x80014174
+record_addr = 0x80014174
+ptr_addr = 0x800c649c
+ptr_addrs = ["0x800c649c"]
+term = "nul"
+pad = "none"
+orig_w = 8
+en = "are usable."
+note = "tutorial inplace max=9"
+
+[[entry]]
+src_hex = "82b182c682aa82c582ab82dc82b78142"
+src_jp = "ことができます。"
+src_addr = 0x80014174
+record_addr = 0x80014174
+ptr_addr = 0x800c658c
+ptr_addrs = ["0x800c658c"]
+term = "nul"
+pad = "none"
+orig_w = 8
+en = "are usable."
+note = "tutorial inplace max=9"
+
+[[entry]]
+src_hex = "82b182c682aa82c582ab82dc82b78142"
+src_jp = "ことができます。"
+src_addr = 0x80014174
+record_addr = 0x80014174
+ptr_addr = 0x800d1df8
+ptr_addrs = ["0x800d1df8"]
+term = "nul"
+pad = "none"
+orig_w = 8
+en = "Zoid."
+note = "tutorial inplace max=9"
+
+[[entry]]
+src_hex = "82b182c682aa82c582ab82dc82b78142"
+src_jp = "ことができます。"
+src_addr = 0x80014174
+record_addr = 0x80014174
+ptr_addr = 0x800d1efc
+ptr_addrs = ["0x800d1efc"]
+term = "nul"
+pad = "none"
+orig_w = 8
+en = "deck's top 4."
 note = "tutorial inplace max=9"
 
 [[entry]]
@@ -5042,11 +5107,76 @@ src_jp = "できます。"
 src_addr = 0x80014268
 record_addr = 0x80014268
 ptr_addr = 0x800c4974
-ptr_addrs = ["0x800c4974", "0x800c4ae8", "0x800c6434", "0x800c65a8", "0x800d2044", "0x800d241c"]
+ptr_addrs = ["0x800c4974"]
 term = "nul"
 pad = "none"
 orig_w = 5
 en = "can be played."
+note = "tutorial inplace max=5"
+
+[[entry]]
+src_hex = "82c582ab82dc82b78142"
+src_jp = "できます。"
+src_addr = 0x80014268
+record_addr = 0x80014268
+ptr_addr = 0x800c4ae8
+ptr_addrs = ["0x800c4ae8"]
+term = "nul"
+pad = "none"
+orig_w = 5
+en = "can be played."
+note = "tutorial inplace max=5"
+
+[[entry]]
+src_hex = "82c582ab82dc82b78142"
+src_jp = "できます。"
+src_addr = 0x80014268
+record_addr = 0x80014268
+ptr_addr = 0x800c6434
+ptr_addrs = ["0x800c6434"]
+term = "nul"
+pad = "none"
+orig_w = 5
+en = "can be played."
+note = "tutorial inplace max=5"
+
+[[entry]]
+src_hex = "82c582ab82dc82b78142"
+src_jp = "できます。"
+src_addr = 0x80014268
+record_addr = 0x80014268
+ptr_addr = 0x800c65a8
+ptr_addrs = ["0x800c65a8"]
+term = "nul"
+pad = "none"
+orig_w = 5
+en = "can be played."
+note = "tutorial inplace max=5"
+
+[[entry]]
+src_hex = "82c582ab82dc82b78142"
+src_jp = "できます。"
+src_addr = 0x80014268
+record_addr = 0x80014268
+ptr_addr = 0x800d2044
+ptr_addrs = ["0x800d2044"]
+term = "nul"
+pad = "none"
+orig_w = 5
+en = "pilot to deck."
+note = "tutorial inplace max=5"
+
+[[entry]]
+src_hex = "82c582ab82dc82b78142"
+src_jp = "できます。"
+src_addr = 0x80014268
+record_addr = 0x80014268
+ptr_addr = 0x800d241c
+ptr_addrs = ["0x800d241c"]
+term = "nul"
+pad = "none"
+orig_w = 5
+en = "together."
 note = "tutorial inplace max=5"
 
 [[entry]]
@@ -23454,7 +23584,7 @@ ptr_addrs = ["0x800d1df4"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "give HP from the Zoid"
+en = "to an adjacent"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23467,7 +23597,7 @@ ptr_addrs = ["0x800d1df0"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "to one adjacent Zoid,"
+en = "Give your HP"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23480,7 +23610,7 @@ ptr_addrs = ["0x800d1e7c"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "hit roll +1."
+en = "in the next Battle Phase."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23493,7 +23623,7 @@ ptr_addrs = ["0x800d1e78"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "only in the battle phase right after"
+en = "for +1 to hit"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23506,7 +23636,7 @@ ptr_addrs = ["0x800d1e74"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "spend 300 HP,"
+en = "Spend 300 HP"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23519,7 +23649,7 @@ ptr_addrs = ["0x800d1eb8"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "hit roll +1."
+en = "Hit roll +1."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23532,7 +23662,7 @@ ptr_addrs = ["0x800d1ef8"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "look at the top 4 cards"
+en = "peek at enemy"
 note = "ui inplace max=15"
 
 [[entry]]
@@ -23545,7 +23675,7 @@ ptr_addrs = ["0x800d1ef4", "0x800d20c0"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "instead of attacking,"
+en = "Skip attack:"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23580,11 +23710,24 @@ src_jp = "手に入れることができます。"
 src_addr = 0x8001c454
 record_addr = 0x8001c454
 ptr_addr = 0x800d1f84
-ptr_addrs = ["0x800d1f84", "0x800d2148"]
+ptr_addrs = ["0x800d1f84"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "you can obtain it."
+en = "1 card."
+note = "ui inplace max=13"
+
+[[entry]]
+src_hex = "8ee882c993fc82ea82e982b182c682aa82c582ab82dc82b78142"
+src_jp = "手に入れることができます。"
+src_addr = 0x8001c454
+record_addr = 0x8001c454
+ptr_addr = 0x800d2148
+ptr_addrs = ["0x800d2148"]
+term = "nul"
+pad = "none"
+orig_w = 13
+en = "2 cards."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23597,7 +23740,7 @@ ptr_addrs = ["0x800d1f80"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "one card from the deck"
+en = "you may draw"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23610,7 +23753,7 @@ ptr_addrs = ["0x800d1f7c", "0x800d203c", "0x800d2140"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "if the attack hits,"
+en = "On a hit,"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -23623,7 +23766,7 @@ ptr_addrs = ["0x800d1fc0"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Obtained 1 card."
+en = "Drew 1 card."
 note = "ui inplace max=15"
 
 [[entry]]
@@ -23636,7 +23779,7 @@ ptr_addrs = ["0x800d2000"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "reduce."
+en = "just taken."
 note = "ui inplace max=7"
 
 [[entry]]
@@ -23649,7 +23792,7 @@ ptr_addrs = ["0x800d1ffc"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "the damage just received"
+en = "Reduce damage"
 note = "ui inplace max=9"
 
 [[entry]]
@@ -23662,7 +23805,7 @@ ptr_addrs = ["0x800d2040"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "return the pilot to the deck"
+en = "you may send"
 note = "ui inplace max=15"
 
 [[entry]]
@@ -23688,7 +23831,7 @@ ptr_addrs = ["0x800d20c8"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "you can reorder them."
+en = "deck's top 3."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23701,7 +23844,7 @@ ptr_addrs = ["0x800d20c4"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "the top 3 cards of the enemy deck"
+en = "reorder enemy"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23714,7 +23857,7 @@ ptr_addrs = ["0x800d2104"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Reordered the enemy deck."
+en = "Enemy deck reordered."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23727,7 +23870,7 @@ ptr_addrs = ["0x800d2144"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "two cards from the deck"
+en = "you may draw"
 note = "ui inplace max=13"
 
 [[entry]]
@@ -23740,7 +23883,7 @@ ptr_addrs = ["0x800d2184"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Obtained 2 cards."
+en = "Drew 2 cards."
 note = "ui inplace max=15"
 
 [[entry]]
@@ -24000,7 +24143,7 @@ ptr_addrs = ["0x800d2418"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "can move together"
+en = "adjacent Zoids"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -24013,7 +24156,7 @@ ptr_addrs = ["0x800d2414"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "adjacent Zoids"
+en = "You can move"
 note = "ui inplace max=11"
 
 [[entry]]

@@ -275,7 +275,7 @@ The capture comparison aligned each portrait and checked the nameplate. It also 
 | Menu family | Evidence | Coverage still open |
 | --- | --- | --- |
 | Mode Select, Scenario, Free Mode | Opened all five branches from Mode Select. Checked Scenario commands, the empty-card message, nation selection and the names of all eight Free Mode maps. | Playing each Free Mode map |
-| Trade | Exchanged Iguan for Shield Liger between two populated memory cards. Checked both offer lists, overwrite prompts and saved inventories. | Cancellation during a proposed exchange |
+| Trade | Exchanged Iguan for Shield Liger between two populated memory cards. Checked both offer lists, overwrite prompts, saved inventories and cancellation with two offers on the table. | — |
 | Album | Opened the English album selector. Card detail, Zoid Album and Movie Album have in-game captures. All 153 Movie Album clips returned to their selected tiles. | Unlock progression through normal campaigns |
 | Options | Changed sound, button mapping and battle animations in a battle, saved to a native card and checked all three after a cold restart. | Other button layouts |
 | Deployment, deck and gameplay | Checked deck creation and editing, the registered-slot controls, card targeting, turn banners and all four battle phases. See the scripted choice checks below. | Triggering the situational card effects in ordinary battles |
@@ -283,6 +283,8 @@ The capture comparison aligned each portrait and checked the nameplate. It also 
 | Battle Results | Both factions displayed English headings and points using deployment fixtures. A regular Republic training victory awarded 2,000 points and advanced to the next briefing. | Empire campaign completion |
 
 To reproduce the trade check, put a copy of the same campaign save in each slot. Each copy in this test held two Iguan and two Shield Liger cards. Select an empty offer space in each row and press Circle to choose a card. Offer Iguan from slot 1 and Shield Liger from slot 2. Press Start, confirm the exchange, and save to each card. At each overwrite prompt, move up from No to Yes and confirm. The resulting memory-card files held one Iguan and three Shield Ligers in slot 1, and three Iguan and one Shield Liger in slot 2. The other 272 inventory counters on each card matched the starting save.
+
+To check cancellation, propose a trade with one card in each row. With Type A controls, Cross at “Trade cards?” returned to both offers. Start reopened the same confirmation. Declining again and accepting “Exit Trade Mode?” returned to the title screen. SHA-256 checks of both memory-card files matched their respective starting copies.
 
 The text audit checks 59 menu, 228 UI and 67 system records alongside 1,231 story records. Its pointer and coverage checks complement the screen checks above. A translated record alone cannot verify its order or fit in a scene.
 
@@ -317,6 +319,8 @@ The checkpoint also exercised 31 instructions for choosing cards, allies, tiles 
 During ordinary Republic Stage 2 play, Barricade placed an obstacle on the chosen tile and reduced the hand from seven cards to six. Discarding this Event card alone left Junk Dealer unavailable. Equipping and then removing Core Booster supplied an eligible Custom card. Junk Dealer offered Core Booster in the discard picker and returned it to the hand after confirmation.
 
 After a fresh English boot, restoring the Junk Dealer checkpoint displayed `DISCARDS` above Core Booster and the receipt “CORE BOOSTER returned to your hand.” Five related instructions each fit on one dialogue page in a battle checkpoint. They explain the seven-card hand limit, sharing damage with Guard, removing Long Cannon to use another attack, discarding Long Cannon, and discarding a single-use Custom card.
+
+Thirteen Pilot and movement messages were checked against their Japanese script groups and displayed in a battle checkpoint. The deck prompts distinguish looking at the top four enemy cards from reordering the top three. The draw prompts and receipts distinguish one card from two. Twelve messages fit on one page. The 300 HP hit bonus uses two pages to state that it applies in the next Battle Phase.
 
 ### Supply purchases and rewards
 

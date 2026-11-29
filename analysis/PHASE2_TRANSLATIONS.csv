@@ -1742,29 +1742,29 @@ TXT-1740,ui,P0,inplace,00caec,0x8001c2ec,800d1cf4,28,13,乗り移る先の味方
 TXT-1741,ui,P0,inplace,00cb08,0x8001c308,800d1cf0,32,15,高速ビーグルで、パイロットが,High-Speed Beagle:,18,no,draft,table-driven; use pointer redirection
 TXT-1742,ui,P0,inplace,00cb28,0x8001c328,800d1d3c,20,9,に乗り移りました。,Transfer complete.,18,no,draft,table-driven; use pointer redirection
 TXT-1743,ui,P0,inplace,00cb3c,0x8001c33c,800d1d34,12,5,『α』が,Pilot α,7,no,draft,table-driven; use pointer redirection
-TXT-1744,ui,P0,inplace,00cb48,0x8001c348,800d1df4,28,13,乗機ゾイドからＨＰを与える,give HP from the Zoid,21,no,draft,table-driven; use pointer redirection
-TXT-1745,ui,P0,inplace,00cb64,0x8001c364,800d1df0,28,13,隣接しているゾイド１機に、,"to one adjacent Zoid,",21,no,draft,table-driven; use pointer redirection
-TXT-1746,ui,P0,inplace,00cb80,0x8001c380,800d1e7c,28,13,命中判定を＋１できます。,hit roll +1.,12,yes,draft,table-driven; use pointer redirection
-TXT-1747,ui,P0,inplace,00cb9c,0x8001c39c,800d1e78,28,13,その直後の戦闘フェイズのみ,only in the battle phase right after,36,no,draft,table-driven; use pointer redirection
-TXT-1748,ui,P0,inplace,00cbb8,0x8001c3b8,800d1e74,24,11,ＨＰ３００を消費し、,"spend 300 HP,",13,no,draft,table-driven; use pointer redirection
-TXT-1749,ui,P0,inplace,00cbd0,0x8001c3d0,800d1eb8,28,13,命中判定に＋１されました。,hit roll +1.,12,yes,draft,table-driven; use pointer redirection
-TXT-1750,ui,P0,inplace,00cbec,0x8001c3ec,800d1ef8,32,15,山札のカードを上から４枚見る,look at the top 4 cards,23,no,draft,table-driven; use pointer redirection
-TXT-1751,ui,P0,inplace,00cc0c,0x8001c40c,800d1ef4,24,11,攻撃を行う代わりに、,"instead of attacking,",21,no,draft,table-driven; use pointer redirection
+TXT-1744,ui,P0,inplace,00cb48,0x8001c348,800d1df4,28,13,乗機ゾイドからＨＰを与える,to an adjacent,14,no,draft,table-driven; use pointer redirection
+TXT-1745,ui,P0,inplace,00cb64,0x8001c364,800d1df0,28,13,隣接しているゾイド１機に、,Give your HP,12,yes,draft,table-driven; use pointer redirection
+TXT-1746,ui,P0,inplace,00cb80,0x8001c380,800d1e7c,28,13,命中判定を＋１できます。,in the next Battle Phase.,25,no,draft,table-driven; use pointer redirection
+TXT-1747,ui,P0,inplace,00cb9c,0x8001c39c,800d1e78,28,13,その直後の戦闘フェイズのみ,for +1 to hit,13,yes,draft,table-driven; use pointer redirection
+TXT-1748,ui,P0,inplace,00cbb8,0x8001c3b8,800d1e74,24,11,ＨＰ３００を消費し、,Spend 300 HP,12,no,draft,table-driven; use pointer redirection
+TXT-1749,ui,P0,inplace,00cbd0,0x8001c3d0,800d1eb8,28,13,命中判定に＋１されました。,Hit roll +1.,12,yes,draft,table-driven; use pointer redirection
+TXT-1750,ui,P0,inplace,00cbec,0x8001c3ec,800d1ef8,32,15,山札のカードを上から４枚見る,peek at enemy,13,yes,draft,table-driven; use pointer redirection
+TXT-1751,ui,P0,inplace,00cc0c,0x8001c40c,800d1ef4,24,11,攻撃を行う代わりに、,Skip attack:,12,no,draft,table-driven; use pointer redirection
 TXT-1752,ui,P0,inplace,00cc24,0x8001c424,800d1f3c,24,11,スタートボタンを押して,"the effect,",11,yes,draft,table-driven; use pointer redirection
 TXT-1753,ui,P0,inplace,00cc3c,0x8001c43c,800d1f38,24,11,効果を終了させる際は、,To end,6,yes,draft,table-driven; use pointer redirection
-TXT-1754,ui,P0,inplace,00cc54,0x8001c454,800d1f84,28,13,手に入れることができます。,you can obtain it.,18,no,draft,table-driven; use pointer redirection
-TXT-1755,ui,P0,inplace,00cc70,0x8001c470,800d1f80,28,13,山札の中からカードを１枚,one card from the deck,22,no,draft,table-driven; use pointer redirection
-TXT-1756,ui,P0,inplace,00cc8c,0x8001c48c,800d1f7c,24,11,攻撃が命中した場合、,"if the attack hits,",19,no,draft,table-driven; use pointer redirection
-TXT-1757,ui,P0,inplace,00cca4,0x8001c4a4,800d1fc0,32,15,カードを１枚手に入れました。,Obtained 1 card.,16,no,draft,table-driven; use pointer redirection
-TXT-1758,ui,P0,inplace,00ccc4,0x8001c4c4,800d2000,16,7,減らします。,reduce.,7,yes,draft,table-driven; use pointer redirection
-TXT-1759,ui,P0,inplace,00ccd4,0x8001c4d4,800d1ffc,20,9,今受けたダメージを,the damage just received,24,no,draft,table-driven; use pointer redirection
-TXT-1760,ui,P0,inplace,00cce8,0x8001c4e8,800d2040,32,15,パイロットを山札に戻すことが,return the pilot to the deck,28,no,draft,table-driven; use pointer redirection
+TXT-1754,ui,P0,inplace,00cc54,0x8001c454,800d1f84,28,13,手に入れることができます。,1 card.,7,yes,draft,table-driven; use pointer redirection
+TXT-1755,ui,P0,inplace,00cc70,0x8001c470,800d1f80,28,13,山札の中からカードを１枚,you may draw,12,yes,draft,table-driven; use pointer redirection
+TXT-1756,ui,P0,inplace,00cc8c,0x8001c48c,800d1f7c,24,11,攻撃が命中した場合、,"On a hit,",9,yes,draft,table-driven; use pointer redirection
+TXT-1757,ui,P0,inplace,00cca4,0x8001c4a4,800d1fc0,32,15,カードを１枚手に入れました。,Drew 1 card.,12,yes,draft,table-driven; use pointer redirection
+TXT-1758,ui,P0,inplace,00ccc4,0x8001c4c4,800d2000,16,7,減らします。,just taken.,11,no,draft,table-driven; use pointer redirection
+TXT-1759,ui,P0,inplace,00ccd4,0x8001c4d4,800d1ffc,20,9,今受けたダメージを,Reduce damage,13,no,draft,table-driven; use pointer redirection
+TXT-1760,ui,P0,inplace,00cce8,0x8001c4e8,800d2040,32,15,パイロットを山札に戻すことが,you may send,12,yes,draft,table-driven; use pointer redirection
 TXT-1761,ui,P0,inplace,00cd08,0x8001c508,800d2084,20,9,山札に戻しました。,Returned to deck.,17,no,draft,table-driven; use pointer redirection
-TXT-1762,ui,P0,inplace,00cd1c,0x8001c51c,800d20c8,28,13,並べ替えることができます。,you can reorder them.,21,no,draft,table-driven; use pointer redirection
-TXT-1763,ui,P0,inplace,00cd38,0x8001c538,800d20c4,28,13,敵山札のカードを上から３枚,the top 3 cards of the enemy deck,33,no,draft,table-driven; use pointer redirection
-TXT-1764,ui,P0,inplace,00cd54,0x8001c554,800d2104,28,13,敵の山札を並び替えました。,Reordered the enemy deck.,25,no,draft,table-driven; use pointer redirection
-TXT-1765,ui,P0,inplace,00cd70,0x8001c570,800d2144,28,13,山札の中からカードを２枚,two cards from the deck,23,no,draft,table-driven; use pointer redirection
-TXT-1766,ui,P0,inplace,00cd8c,0x8001c58c,800d2184,32,15,カードを２枚手に入れました。,Obtained 2 cards.,17,no,draft,table-driven; use pointer redirection
+TXT-1762,ui,P0,inplace,00cd1c,0x8001c51c,800d20c8,28,13,並べ替えることができます。,deck's top 3.,13,yes,draft,table-driven; use pointer redirection
+TXT-1763,ui,P0,inplace,00cd38,0x8001c538,800d20c4,28,13,敵山札のカードを上から３枚,reorder enemy,13,yes,draft,table-driven; use pointer redirection
+TXT-1764,ui,P0,inplace,00cd54,0x8001c554,800d2104,28,13,敵の山札を並び替えました。,Enemy deck reordered.,21,no,draft,table-driven; use pointer redirection
+TXT-1765,ui,P0,inplace,00cd70,0x8001c570,800d2144,28,13,山札の中からカードを２枚,you may draw,12,yes,draft,table-driven; use pointer redirection
+TXT-1766,ui,P0,inplace,00cd8c,0x8001c58c,800d2184,32,15,カードを２枚手に入れました。,Drew 2 cards.,13,yes,draft,table-driven; use pointer redirection
 TXT-1767,ui,P0,inplace,00cdac,0x8001c5ac,800d21c8,16,7,分散できます。,with Guard.,11,no,draft,table-driven; use pointer redirection
 TXT-1768,ui,P0,inplace,00cdbc,0x8001c5bc,800d21c4,28,13,味方ゾイドの「ガード」で,share damage,12,yes,draft,table-driven; use pointer redirection
 TXT-1769,ui,P0,inplace,00cdd8,0x8001c5d8,800d21c0,24,11,敵から受けるダメージを,An ally can,11,yes,draft,table-driven; use pointer redirection
@@ -1784,8 +1784,8 @@ TXT-1782,ui,P0,inplace,00cf38,0x8001c738,800d238c,24,11,『デススティンガ
 TXT-1783,ui,P0,inplace,00cf50,0x8001c750,800d23d8,24,11,先に攻撃を開始します。,attacks first.,14,no,draft,table-driven; use pointer redirection
 TXT-1784,ui,P0,inplace,00cf68,0x8001c768,800d23d4,24,11,奇襲が発動しました！,Ambush activated!,17,no,draft,table-driven; use pointer redirection
 TXT-1785,ui,P0,inplace,00cf80,0x8001c780,800d23d0,28,13,『ライトニングサイクス』の,Lightning Saix's,16,no,draft,table-driven; use pointer redirection
-TXT-1786,ui,P0,inplace,00cf9c,0x8001c79c,800d2418,24,11,一緒に移動させることが,can move together,17,no,draft,table-driven; use pointer redirection
-TXT-1787,ui,P0,inplace,00cfb4,0x8001c7b4,800d2414,24,11,隣接しているゾイドを,adjacent Zoids,14,no,draft,table-driven; use pointer redirection
+TXT-1786,ui,P0,inplace,00cf9c,0x8001c79c,800d2418,24,11,一緒に移動させることが,adjacent Zoids,14,no,draft,table-driven; use pointer redirection
+TXT-1787,ui,P0,inplace,00cfb4,0x8001c7b4,800d2414,24,11,隣接しているゾイドを,You can move,12,no,draft,table-driven; use pointer redirection
 TXT-1788,ui,P0,inplace,00cfcc,0x8001c7cc,800d245c,32,15,Ｓ型は４機まで輸送可能です。,S-type can transport 4.,23,no,draft,table-driven; use pointer redirection
 TXT-1789,ui,P0,inplace,00cfec,0x8001c7ec,800d2458,28,13,Ｌ型は不可、Ｍ型は２機、,"L-type no, M-type 2,",20,no,draft,table-driven; use pointer redirection
 TXT-1790,ui,P0,inplace,00d008,0x8001c808,800d24a0,20,9,押してください。,Please press.,13,no,draft,table-driven; use pointer redirection

@@ -92,6 +92,26 @@ STORY_SLOT_ENDINGS = {
 
 # Shared Japanese targeting instructions take different endings in English.
 TARGET_SLOT_TEXT = {
+    "TXT-0368": {
+        0x800C49DC: "are usable.",
+        0x800C4ACC: "are usable.",
+        0x800C649C: "are usable.",
+        0x800C658C: "are usable.",
+        0x800D1DF8: "Zoid.",
+        0x800D1EFC: "deck's top 4.",
+    },
+    "TXT-0377": {
+        0x800C4974: "can be played.",
+        0x800C4AE8: "can be played.",
+        0x800C6434: "can be played.",
+        0x800C65A8: "can be played.",
+        0x800D241C: "together.",
+        0x800D2044: "pilot to deck.",
+    },
+    "TXT-1754": {
+        0x800D1F84: "1 card.",
+        0x800D2148: "2 cards.",
+    },
     "TXT-1652": {
         0x800D0804: "to move.",
         0x800D08D4: "to move.",

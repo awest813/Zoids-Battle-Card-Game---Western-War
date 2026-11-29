@@ -1742,29 +1742,29 @@ TXT-1740,00caec,8001c2ec,25,12,ui,inplace,1,800d1cf4,28,13,27,P0,translated,乗�
 TXT-1741,00cb08,8001c308,29,14,ui,inplace,1,800d1cf0,32,15,31,P0,translated,高速ビーグルで、パイロットが,High-Speed Beagle:,1 pointer(s); pointer redirection
 TXT-1742,00cb28,8001c328,19,9,ui,inplace,1,800d1d3c,20,9,19,P0,translated,に乗り移りました。,Transfer complete.,1 pointer(s); pointer redirection
 TXT-1743,00cb3c,8001c33c,9,4,ui,inplace,1,800d1d34,12,5,11,P0,translated,『α』が,Pilot α,1 pointer(s); pointer redirection
-TXT-1744,00cb48,8001c348,27,13,ui,inplace,1,800d1df4,28,13,27,P0,translated,乗機ゾイドからＨＰを与える,give HP from the Zoid,1 pointer(s); pointer redirection
-TXT-1745,00cb64,8001c364,27,13,ui,inplace,1,800d1df0,28,13,27,P0,translated,隣接しているゾイド１機に、,"to one adjacent Zoid,",1 pointer(s); pointer redirection
-TXT-1746,00cb80,8001c380,25,12,ui,inplace,1,800d1e7c,28,13,27,P0,translated,命中判定を＋１できます。,hit roll +1.,1 pointer(s); pointer redirection
-TXT-1747,00cb9c,8001c39c,27,13,ui,inplace,1,800d1e78,28,13,27,P0,translated,その直後の戦闘フェイズのみ,only in the battle phase right after,1 pointer(s); pointer redirection
-TXT-1748,00cbb8,8001c3b8,21,10,ui,inplace,1,800d1e74,24,11,23,P0,translated,ＨＰ３００を消費し、,"spend 300 HP,",1 pointer(s); pointer redirection
-TXT-1749,00cbd0,8001c3d0,27,13,ui,inplace,1,800d1eb8,28,13,27,P0,translated,命中判定に＋１されました。,hit roll +1.,1 pointer(s); pointer redirection
-TXT-1750,00cbec,8001c3ec,29,14,ui,inplace,1,800d1ef8,32,15,31,P0,translated,山札のカードを上から４枚見る,look at the top 4 cards,1 pointer(s); pointer redirection
-TXT-1751,00cc0c,8001c40c,21,10,ui,inplace,2,800d1ef4,24,11,23,P0,translated,攻撃を行う代わりに、,"instead of attacking,",2 pointer(s); pointer redirection
+TXT-1744,00cb48,8001c348,27,13,ui,inplace,1,800d1df4,28,13,27,P0,translated,乗機ゾイドからＨＰを与える,to an adjacent,1 pointer(s); pointer redirection
+TXT-1745,00cb64,8001c364,27,13,ui,inplace,1,800d1df0,28,13,27,P0,translated,隣接しているゾイド１機に、,Give your HP,1 pointer(s); pointer redirection
+TXT-1746,00cb80,8001c380,25,12,ui,inplace,1,800d1e7c,28,13,27,P0,translated,命中判定を＋１できます。,in the next Battle Phase.,1 pointer(s); pointer redirection
+TXT-1747,00cb9c,8001c39c,27,13,ui,inplace,1,800d1e78,28,13,27,P0,translated,その直後の戦闘フェイズのみ,for +1 to hit,1 pointer(s); pointer redirection
+TXT-1748,00cbb8,8001c3b8,21,10,ui,inplace,1,800d1e74,24,11,23,P0,translated,ＨＰ３００を消費し、,Spend 300 HP,1 pointer(s); pointer redirection
+TXT-1749,00cbd0,8001c3d0,27,13,ui,inplace,1,800d1eb8,28,13,27,P0,translated,命中判定に＋１されました。,Hit roll +1.,1 pointer(s); pointer redirection
+TXT-1750,00cbec,8001c3ec,29,14,ui,inplace,1,800d1ef8,32,15,31,P0,translated,山札のカードを上から４枚見る,peek at enemy,1 pointer(s); pointer redirection
+TXT-1751,00cc0c,8001c40c,21,10,ui,inplace,2,800d1ef4,24,11,23,P0,translated,攻撃を行う代わりに、,Skip attack:,2 pointer(s); pointer redirection
 TXT-1752,00cc24,8001c424,23,11,ui,inplace,1,800d1f3c,24,11,23,P0,translated,スタートボタンを押して,"the effect,",1 pointer(s); pointer redirection
 TXT-1753,00cc3c,8001c43c,23,11,ui,inplace,1,800d1f38,24,11,23,P0,translated,効果を終了させる際は、,To end,1 pointer(s); pointer redirection
-TXT-1754,00cc54,8001c454,27,13,ui,inplace,2,800d1f84,28,13,27,P0,translated,手に入れることができます。,you can obtain it.,2 pointer(s); pointer redirection
-TXT-1755,00cc70,8001c470,25,12,ui,inplace,1,800d1f80,28,13,27,P0,translated,山札の中からカードを１枚,one card from the deck,1 pointer(s); pointer redirection
-TXT-1756,00cc8c,8001c48c,21,10,ui,inplace,3,800d1f7c,24,11,23,P0,translated,攻撃が命中した場合、,"if the attack hits,",3 pointer(s); pointer redirection
-TXT-1757,00cca4,8001c4a4,29,14,ui,inplace,1,800d1fc0,32,15,31,P0,translated,カードを１枚手に入れました。,Obtained 1 card.,1 pointer(s); pointer redirection
-TXT-1758,00ccc4,8001c4c4,13,6,ui,inplace,1,800d2000,16,7,15,P0,translated,減らします。,reduce.,1 pointer(s); pointer redirection
-TXT-1759,00ccd4,8001c4d4,19,9,ui,inplace,1,800d1ffc,20,9,19,P0,translated,今受けたダメージを,the damage just received,1 pointer(s); pointer redirection
-TXT-1760,00cce8,8001c4e8,29,14,ui,inplace,1,800d2040,32,15,31,P0,translated,パイロットを山札に戻すことが,return the pilot to the deck,1 pointer(s); pointer redirection
+TXT-1754,00cc54,8001c454,27,13,ui,inplace,2,800d1f84,28,13,27,P0,translated,手に入れることができます。,1 card.,2 pointer(s); pointer redirection
+TXT-1755,00cc70,8001c470,25,12,ui,inplace,1,800d1f80,28,13,27,P0,translated,山札の中からカードを１枚,you may draw,1 pointer(s); pointer redirection
+TXT-1756,00cc8c,8001c48c,21,10,ui,inplace,3,800d1f7c,24,11,23,P0,translated,攻撃が命中した場合、,"On a hit,",3 pointer(s); pointer redirection
+TXT-1757,00cca4,8001c4a4,29,14,ui,inplace,1,800d1fc0,32,15,31,P0,translated,カードを１枚手に入れました。,Drew 1 card.,1 pointer(s); pointer redirection
+TXT-1758,00ccc4,8001c4c4,13,6,ui,inplace,1,800d2000,16,7,15,P0,translated,減らします。,just taken.,1 pointer(s); pointer redirection
+TXT-1759,00ccd4,8001c4d4,19,9,ui,inplace,1,800d1ffc,20,9,19,P0,translated,今受けたダメージを,Reduce damage,1 pointer(s); pointer redirection
+TXT-1760,00cce8,8001c4e8,29,14,ui,inplace,1,800d2040,32,15,31,P0,translated,パイロットを山札に戻すことが,you may send,1 pointer(s); pointer redirection
 TXT-1761,00cd08,8001c508,19,9,ui,inplace,1,800d2084,20,9,19,P0,translated,山札に戻しました。,Returned to deck.,1 pointer(s); pointer redirection
-TXT-1762,00cd1c,8001c51c,27,13,ui,inplace,1,800d20c8,28,13,27,P0,translated,並べ替えることができます。,you can reorder them.,1 pointer(s); pointer redirection
-TXT-1763,00cd38,8001c538,27,13,ui,inplace,1,800d20c4,28,13,27,P0,translated,敵山札のカードを上から３枚,the top 3 cards of the enemy deck,1 pointer(s); pointer redirection
-TXT-1764,00cd54,8001c554,27,13,ui,inplace,1,800d2104,28,13,27,P0,translated,敵の山札を並び替えました。,Reordered the enemy deck.,1 pointer(s); pointer redirection
-TXT-1765,00cd70,8001c570,25,12,ui,inplace,1,800d2144,28,13,27,P0,translated,山札の中からカードを２枚,two cards from the deck,1 pointer(s); pointer redirection
-TXT-1766,00cd8c,8001c58c,29,14,ui,inplace,1,800d2184,32,15,31,P0,translated,カードを２枚手に入れました。,Obtained 2 cards.,1 pointer(s); pointer redirection
+TXT-1762,00cd1c,8001c51c,27,13,ui,inplace,1,800d20c8,28,13,27,P0,translated,並べ替えることができます。,deck's top 3.,1 pointer(s); pointer redirection
+TXT-1763,00cd38,8001c538,27,13,ui,inplace,1,800d20c4,28,13,27,P0,translated,敵山札のカードを上から３枚,reorder enemy,1 pointer(s); pointer redirection
+TXT-1764,00cd54,8001c554,27,13,ui,inplace,1,800d2104,28,13,27,P0,translated,敵の山札を並び替えました。,Enemy deck reordered.,1 pointer(s); pointer redirection
+TXT-1765,00cd70,8001c570,25,12,ui,inplace,1,800d2144,28,13,27,P0,translated,山札の中からカードを２枚,you may draw,1 pointer(s); pointer redirection
+TXT-1766,00cd8c,8001c58c,29,14,ui,inplace,1,800d2184,32,15,31,P0,translated,カードを２枚手に入れました。,Drew 2 cards.,1 pointer(s); pointer redirection
 TXT-1767,00cdac,8001c5ac,15,7,ui,inplace,1,800d21c8,16,7,15,P0,translated,分散できます。,with Guard.,1 pointer(s); pointer redirection
 TXT-1768,00cdbc,8001c5bc,25,12,ui,inplace,1,800d21c4,28,13,27,P0,translated,味方ゾイドの「ガード」で,share damage,1 pointer(s); pointer redirection
 TXT-1769,00cdd8,8001c5d8,23,11,ui,inplace,1,800d21c0,24,11,23,P0,translated,敵から受けるダメージを,An ally can,1 pointer(s); pointer redirection
@@ -1784,8 +1784,8 @@ TXT-1782,00cf38,8001c738,23,11,ui,inplace,1,800d238c,24,11,23,P0,translated,『�
 TXT-1783,00cf50,8001c750,23,11,ui,inplace,1,800d23d8,24,11,23,P0,translated,先に攻撃を開始します。,attacks first.,1 pointer(s); pointer redirection
 TXT-1784,00cf68,8001c768,21,10,ui,inplace,1,800d23d4,24,11,23,P0,translated,奇襲が発動しました！,Ambush activated!,1 pointer(s); pointer redirection
 TXT-1785,00cf80,8001c780,27,13,ui,inplace,1,800d23d0,28,13,27,P0,translated,『ライトニングサイクス』の,Lightning Saix's,1 pointer(s); pointer redirection
-TXT-1786,00cf9c,8001c79c,23,11,ui,inplace,1,800d2418,24,11,23,P0,translated,一緒に移動させることが,can move together,1 pointer(s); pointer redirection
-TXT-1787,00cfb4,8001c7b4,21,10,ui,inplace,1,800d2414,24,11,23,P0,translated,隣接しているゾイドを,adjacent Zoids,1 pointer(s); pointer redirection
+TXT-1786,00cf9c,8001c79c,23,11,ui,inplace,1,800d2418,24,11,23,P0,translated,一緒に移動させることが,adjacent Zoids,1 pointer(s); pointer redirection
+TXT-1787,00cfb4,8001c7b4,21,10,ui,inplace,1,800d2414,24,11,23,P0,translated,隣接しているゾイドを,You can move,1 pointer(s); pointer redirection
 TXT-1788,00cfcc,8001c7cc,29,14,ui,inplace,1,800d245c,32,15,31,P0,translated,Ｓ型は４機まで輸送可能です。,S-type can transport 4.,1 pointer(s); pointer redirection
 TXT-1789,00cfec,8001c7ec,25,12,ui,inplace,1,800d2458,28,13,27,P0,translated,Ｌ型は不可、Ｍ型は２機、,"L-type no, M-type 2,",1 pointer(s); pointer redirection
 TXT-1790,00d008,8001c808,17,8,ui,inplace,1,800d24a0,20,9,19,P0,translated,押してください。,Please press.,1 pointer(s); pointer redirection
