@@ -665,48 +665,48 @@ TXT-0663,0064b8,80015cb8,9,4,story,inplace,1,800c9994,12,5,11,P1,translated,で�
 TXT-0664,0064c4,80015cc4,29,14,story,inplace,1,800c9980,32,15,31,P1,translated,他の者も納得がいっただろう。,That should convince the others.,1 pointer(s); pointer redirection
 TXT-0665,0064e4,80015ce4,23,11,story,inplace,1,800c997c,24,11,23,P1,translated,満足のいく結果だった。,A fine result.,1 pointer(s); pointer redirection
 TXT-0666,0064fc,80015cfc,19,9,story,inplace,1,800c9ad4,20,9,19,P1,translated,けちらしてしまえ。,Crush them.,1 pointer(s); pointer redirection
-TXT-0667,006510,80015d10,21,10,story,inplace,1,800c9ad0,24,11,23,P1,translated,たいした数ではない。,It's not a large number.,1 pointer(s); pointer redirection
-TXT-0668,006528,80015d28,25,12,story,inplace,1,800c9a98,28,13,27,P1,translated,共和国の部隊のようです。,It appears to be a Republic unit.,1 pointer(s); pointer redirection
-TXT-0669,006544,80015d44,9,4,story,inplace,1,800c9a94,12,5,11,P1,translated,数は５。,Five of them.,1 pointer(s); pointer redirection
-TXT-0670,006550,80015d50,25,12,story,inplace,1,800c9a90,28,13,27,P1,translated,河岸にゾイドの反応あり。,Zoid signals at the riverbank.,1 pointer(s); pointer redirection
-TXT-0671,00656c,80015d6c,23,11,story,inplace,1,800c9b28,24,11,23,P1,translated,おこたらないようにな。,Don't let your guard down.,1 pointer(s); pointer redirection
-TXT-0672,006584,80015d84,27,13,story,inplace,1,800c9b24,28,13,27,P1,translated,次の戦闘にそなえて、整備を,Prepare for the next battle.,1 pointer(s); pointer redirection
+TXT-0667,006510,80015d10,21,10,story,inplace,1,800c9ad0,24,11,23,P1,translated,たいした数ではない。,Only five?,1 pointer(s); pointer redirection
+TXT-0668,006528,80015d28,25,12,story,inplace,1,800c9a98,28,13,27,P1,translated,共和国の部隊のようです。,They look like Republic troops.,1 pointer(s); pointer redirection
+TXT-0669,006544,80015d44,9,4,story,inplace,1,800c9a94,12,5,11,P1,translated,数は５。,on the riverbank.,1 pointer(s); pointer redirection
+TXT-0670,006550,80015d50,25,12,story,inplace,1,800c9a90,28,13,27,P1,translated,河岸にゾイドの反応あり。,Five Zoid signals,1 pointer(s); pointer redirection
+TXT-0671,00656c,80015d6c,23,11,story,inplace,1,800c9b28,24,11,23,P1,translated,おこたらないようにな。,Be ready for the next battle.,1 pointer(s); pointer redirection
+TXT-0672,006584,80015d84,27,13,story,inplace,1,800c9b24,28,13,27,P1,translated,次の戦闘にそなえて、整備を,Service your Zoids.,1 pointer(s); pointer redirection
 TXT-0673,0065a0,80015da0,11,5,story,inplace,4,800c9b10,12,5,11,P1,translated,ごくろう。,Good work.,4 pointer(s); pointer redirection
-TXT-0674,0065ac,80015dac,17,8,story,inplace,1,800c9be8,20,9,19,P1,translated,退却するはずだ。,They should retreat.,1 pointer(s); pointer redirection
-TXT-0675,0065c0,80015dc0,25,12,story,inplace,1,800c9be4,28,13,27,P1,translated,リーダーをたたけば、敵も,"If we strike the leader, the enemy",1 pointer(s); pointer redirection
-TXT-0676,0065dc,80015ddc,17,8,story,inplace,1,800c9bd0,20,9,19,P1,translated,問題ないだろう。,There will be no problem.,1 pointer(s); pointer redirection
+TXT-0674,0065ac,80015dac,17,8,story,inplace,1,800c9be8,20,9,19,P1,translated,退却するはずだ。,and they should retreat.,1 pointer(s); pointer redirection
+TXT-0675,0065c0,80015dc0,25,12,story,inplace,1,800c9be4,28,13,27,P1,translated,リーダーをたたけば、敵も,Hit their leader,1 pointer(s); pointer redirection
+TXT-0676,0065dc,80015ddc,17,8,story,inplace,1,800c9bd0,20,9,19,P1,translated,問題ないだろう。,We can handle them.,1 pointer(s); pointer redirection
 TXT-0677,0065f0,80015df0,29,14,story,inplace,1,800c9bcc,32,15,31,P1,translated,コマンドウルフ以外はザコだ。,Only the Command Wolf is a threat.,1 pointer(s); pointer redirection
-TXT-0678,006610,80015e10,25,12,story,inplace,1,800c9b94,28,13,27,P1,translated,Ｌクラスはでられません。,L-class cannot deploy.,1 pointer(s); pointer redirection
-TXT-0679,00662c,80015e2c,27,13,story,inplace,1,800c9b90,28,13,27,P1,translated,現在ゾイドの整備中につき、,"Currently, Zoids are under maintenance,",1 pointer(s); pointer redirection
-TXT-0680,006648,80015e48,25,12,story,inplace,1,800c9b78,28,13,27,P1,translated,する偵察部隊のようです。,It appears to be a scout unit.,1 pointer(s); pointer redirection
-TXT-0681,006664,80015e64,27,13,story,inplace,1,800c9b74,28,13,27,P1,translated,コマンドウルフをリーダーと,With a Command Wolf as leader,1 pointer(s); pointer redirection
+TXT-0678,006610,80015e10,25,12,story,inplace,1,800c9b94,28,13,27,P1,translated,Ｌクラスはでられません。,L-types can't deploy.,1 pointer(s); pointer redirection
+TXT-0679,00662c,80015e2c,27,13,story,inplace,1,800c9b90,28,13,27,P1,translated,現在ゾイドの整備中につき、,our Zoids are being serviced.,1 pointer(s); pointer redirection
+TXT-0680,006648,80015e48,25,12,story,inplace,1,800c9b78,28,13,27,P1,translated,する偵察部隊のようです。,led by a Command Wolf.,1 pointer(s); pointer redirection
+TXT-0681,006664,80015e64,27,13,story,inplace,1,800c9b74,28,13,27,P1,translated,コマンドウルフをリーダーと,Looks like a scout unit,1 pointer(s); pointer redirection
 TXT-0682,006680,80015e80,19,9,story,inplace,1,800c9b70,20,9,19,P1,translated,共和国ゾイド接近。,Republic Zoids approaching.,1 pointer(s); pointer redirection
 TXT-0683,006694,80015e94,21,10,story,inplace,4,800c9d3c,24,11,23,P1,translated,×２を入手しました。,Obtained x2.,4 pointer(s); pointer redirection
 TXT-0684,0066ac,80015eac,21,10,story,inplace,2,800c9d38,24,11,23,P1,translated,『フロートユニット』,Float Unit,2 pointer(s); pointer redirection
-TXT-0685,0066c4,80015ec4,27,13,story,inplace,1,800c9cec,28,13,27,P1,translated,　ユニットも役立たずだな）,the unit is useless too),1 pointer(s); pointer redirection
-TXT-0686,0066e0,80015ee0,21,10,story,inplace,1,800c9ce8,24,11,23,P1,translated,（砂漠では本国からの,"(In the desert, from the homeland",1 pointer(s); pointer redirection
+TXT-0685,0066c4,80015ec4,27,13,story,inplace,1,800c9cec,28,13,27,P1,translated,　ユニットも役立たずだな）,No use in the desert.),1 pointer(s); pointer redirection
+TXT-0686,0066e0,80015ee0,21,10,story,inplace,1,800c9ce8,24,11,23,P1,translated,（砂漠では本国からの,(A Float Unit?,1 pointer(s); pointer redirection
 TXT-0687,0066f8,80015ef8,9,4,story,inplace,1,800c9ce4,12,5,11,P1,translated,ふむ…。,Hmm...,1 pointer(s); pointer redirection
-TXT-0688,006704,80015f04,27,13,story,inplace,1,800c9cb8,28,13,27,P1,translated,『フロートユニット』です。,It's the Float Unit.,1 pointer(s); pointer redirection
-TXT-0689,006720,80015f20,13,6,story,inplace,2,800c9ca4,16,7,15,P1,translated,しています。,is doing.,2 pointer(s); pointer redirection
-TXT-0690,006730,80015f30,29,14,story,inplace,2,800c9ca0,32,15,31,P1,translated,また、本国よりユニットが到着,"Also, units have arrived from the homeland.",2 pointer(s); pointer redirection
-TXT-0691,006750,80015f50,27,13,story,inplace,1,800c9c8c,28,13,27,P1,translated,レッドラストに向かいます。,We head for Red Last.,1 pointer(s); pointer redirection
+TXT-0688,006704,80015f04,27,13,story,inplace,1,800c9cb8,28,13,27,P1,translated,『フロートユニット』です。,It's a Float Unit.,1 pointer(s); pointer redirection
+TXT-0689,006720,80015f20,13,6,story,inplace,2,800c9ca4,16,7,15,P1,translated,しています。,from home.,2 pointer(s); pointer redirection
+TXT-0690,006730,80015f30,29,14,story,inplace,2,800c9ca0,32,15,31,P1,translated,また、本国よりユニットが到着,More equipment has arrived,2 pointer(s); pointer redirection
+TXT-0691,006750,80015f50,27,13,story,inplace,1,800c9c8c,28,13,27,P1,translated,レッドラストに向かいます。,We'll head for Red Last.,1 pointer(s); pointer redirection
 TXT-0692,00676c,80015f6c,15,7,story,inplace,5,800c9c88,16,7,15,P1,translated,わかりました。,Understood.,5 pointer(s); pointer redirection
-TXT-0693,00677c,80015f7c,17,8,story,inplace,1,800c9c5c,20,9,19,P1,translated,つぶしてしまえ。,Crush them.,1 pointer(s); pointer redirection
-TXT-0694,006790,80015f90,27,13,story,inplace,1,800c9c58,28,13,27,P1,translated,ついでだ、その基地とやらも,"While we're at it, that base too",1 pointer(s); pointer redirection
+TXT-0693,00677c,80015f7c,17,8,story,inplace,1,800c9c5c,20,9,19,P1,translated,つぶしてしまえ。,destroy that base too.,1 pointer(s); pointer redirection
+TXT-0694,006790,80015f90,27,13,story,inplace,1,800c9c58,28,13,27,P1,translated,ついでだ、その基地とやらも,"While we're at it,",1 pointer(s); pointer redirection
 TXT-0695,0067ac,80015fac,17,8,story,inplace,2,800c9c2c,20,9,19,P1,translated,あるもようです。,in the desert they fled to.,2 pointer(s); pointer redirection
-TXT-0696,0067c0,80015fc0,29,14,story,inplace,1,800c9c28,32,15,31,P1,translated,敵の逃げこんだ砂漠に、基地が,They seem to have a base,1 pointer(s); pointer redirection
+TXT-0696,0067c0,80015fc0,29,14,story,inplace,1,800c9c28,32,15,31,P1,translated,敵の逃げこんだ砂漠に、基地が,the enemy seems to have a base,1 pointer(s); pointer redirection
 TXT-0697,0067e0,80015fe0,21,10,story,inplace,1,800c9e6c,24,11,23,P1,translated,役に立つかもしれん。,It might be useful.,1 pointer(s); pointer redirection
 TXT-0698,0067f8,80015ff8,27,13,story,inplace,1,800c9e68,28,13,27,P1,translated,ので、本国からのユニットが,"So, the unit from the homeland",1 pointer(s); pointer redirection
 TXT-0699,006814,80016014,27,13,story,inplace,1,800c9e64,28,13,27,P1,translated,まわりが湖にかこまれている,is surrounded by a lake.,1 pointer(s); pointer redirection
-TXT-0700,006830,80016030,27,13,story,inplace,1,800c9e50,28,13,27,P1,translated,見わたす重要なポイントだ。,It is a key point overlooking the area.,1 pointer(s); pointer redirection
-TXT-0701,00684c,8001604c,25,12,story,inplace,1,800c9e4c,28,13,27,P1,translated,あそこは、エウロペ大陸を,That place is key to Europa.,1 pointer(s); pointer redirection
-TXT-0702,006868,80016068,9,4,story,inplace,2,800c9e38,12,5,11,P1,translated,しよう。,Let's do it.,2 pointer(s); pointer redirection
-TXT-0703,006874,80016074,29,14,story,inplace,1,800c9e34,32,15,31,P1,translated,ならば、オリンポス山に急ぐと,Then we hurry to Mount Olympus.,1 pointer(s); pointer redirection
+TXT-0700,006830,80016030,27,13,story,inplace,1,800c9e50,28,13,27,P1,translated,見わたす重要なポイントだ。,overlooking Europa.,1 pointer(s); pointer redirection
+TXT-0701,00684c,8001604c,25,12,story,inplace,1,800c9e4c,28,13,27,P1,translated,あそこは、エウロペ大陸を,It's a key position,1 pointer(s); pointer redirection
+TXT-0702,006868,80016068,9,4,story,inplace,2,800c9e38,12,5,11,P1,translated,しよう。,to Mount Olympus.,2 pointer(s); pointer redirection
+TXT-0703,006874,80016074,29,14,story,inplace,1,800c9e34,32,15,31,P1,translated,ならば、オリンポス山に急ぐと,Then let's hurry,1 pointer(s); pointer redirection
 TXT-0704,006894,80016094,21,10,story,inplace,1,800c9e00,24,11,23,P1,translated,×３を入手しました。,Obtained x3.,1 pointer(s); pointer redirection
-TXT-0705,0068ac,800160ac,29,14,story,inplace,1,800c9d98,32,15,31,P1,translated,どうやら、ダミーのようです。,It seems to be a dummy.,1 pointer(s); pointer redirection
-TXT-0706,0068cc,800160cc,21,10,story,inplace,1,800c9d94,24,11,23,P1,translated,レッドラストの基地は,Red Last's base is,1 pointer(s); pointer redirection
-TXT-0707,0068e4,800160e4,21,10,story,inplace,1,800c9d80,24,11,23,P1,translated,から情報を得ました。,I got the information from.,1 pointer(s); pointer redirection
-TXT-0708,0068fc,800160fc,27,13,story,inplace,1,800c9d7c,28,13,27,P1,translated,閣下、捕らえた敵パイロット,"Your Excellency, the captured enemy pilot",1 pointer(s); pointer redirection
+TXT-0705,0068ac,800160ac,29,14,story,inplace,1,800c9d98,32,15,31,P1,translated,どうやら、ダミーのようです。,seems to be a decoy.,1 pointer(s); pointer redirection
+TXT-0706,0068cc,800160cc,21,10,story,inplace,1,800c9d94,24,11,23,P1,translated,レッドラストの基地は,The base at Red Last,1 pointer(s); pointer redirection
+TXT-0707,0068e4,800160e4,21,10,story,inplace,1,800c9d80,24,11,23,P1,translated,から情報を得ました。,the captured enemy pilot.,1 pointer(s); pointer redirection
+TXT-0708,0068fc,800160fc,27,13,story,inplace,1,800c9d7c,28,13,27,P1,translated,閣下、捕らえた敵パイロット,"Your Excellency, we questioned",1 pointer(s); pointer redirection
 TXT-0709,006918,80016118,9,4,story,inplace,1,800c9eec,12,5,11,P1,translated,つぶせ。,Crush it.,1 pointer(s); pointer redirection
 TXT-0710,006924,80016124,11,5,story,inplace,1,800c9ed8,12,5,11,P1,translated,つまらん。,How boring.,1 pointer(s); pointer redirection
 TXT-0711,006930,80016130,19,9,story,inplace,1,800c9ed4,20,9,19,P1,translated,小さい基地だな…。,A small base...,1 pointer(s); pointer redirection

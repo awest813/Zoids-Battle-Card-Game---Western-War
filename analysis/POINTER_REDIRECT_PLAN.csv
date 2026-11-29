@@ -691,49 +691,49 @@ TXT-0663,story,では、＠,0x80015cb8,1,800c9994,12,5,"Now, @,"
 TXT-0664,story,他の者も納得がいっただろう。,0x80015cc4,1,800c9980,32,15,That should convince the others.
 TXT-0665,story,満足のいく結果だった。,0x80015ce4,1,800c997c,24,11,A fine result.
 TXT-0666,story,けちらしてしまえ。,0x80015cfc,1,800c9ad4,20,9,Crush them.
-TXT-0667,story,たいした数ではない。,0x80015d10,1,800c9ad0,24,11,It's not a large number.
-TXT-0668,story,共和国の部隊のようです。,0x80015d28,1,800c9a98,28,13,It appears to be a Republic unit.
-TXT-0669,story,数は５。,0x80015d44,1,800c9a94,12,5,Five of them.
-TXT-0670,story,河岸にゾイドの反応あり。,0x80015d50,1,800c9a90,28,13,Zoid signals at the riverbank.
-TXT-0671,story,おこたらないようにな。,0x80015d6c,1,800c9b28,24,11,Don't let your guard down.
-TXT-0672,story,次の戦闘にそなえて、整備を,0x80015d84,1,800c9b24,28,13,Prepare for the next battle.
+TXT-0667,story,たいした数ではない。,0x80015d10,1,800c9ad0,24,11,Only five?
+TXT-0668,story,共和国の部隊のようです。,0x80015d28,1,800c9a98,28,13,They look like Republic troops.
+TXT-0669,story,数は５。,0x80015d44,1,800c9a94,12,5,on the riverbank.
+TXT-0670,story,河岸にゾイドの反応あり。,0x80015d50,1,800c9a90,28,13,Five Zoid signals
+TXT-0671,story,おこたらないようにな。,0x80015d6c,1,800c9b28,24,11,Be ready for the next battle.
+TXT-0672,story,次の戦闘にそなえて、整備を,0x80015d84,1,800c9b24,28,13,Service your Zoids.
 TXT-0673,story,ごくろう。,0x80015da0,4,800c9b10;800ca524;800ca6a0;800cbca4,12,5,Good work.
-TXT-0674,story,退却するはずだ。,0x80015dac,1,800c9be8,20,9,They should retreat.
-TXT-0675,story,リーダーをたたけば、敵も,0x80015dc0,1,800c9be4,28,13,"If we strike the leader, the enemy"
-TXT-0676,story,問題ないだろう。,0x80015ddc,1,800c9bd0,20,9,There will be no problem.
+TXT-0674,story,退却するはずだ。,0x80015dac,1,800c9be8,20,9,and they should retreat.
+TXT-0675,story,リーダーをたたけば、敵も,0x80015dc0,1,800c9be4,28,13,Hit their leader
+TXT-0676,story,問題ないだろう。,0x80015ddc,1,800c9bd0,20,9,We can handle them.
 TXT-0677,story,コマンドウルフ以外はザコだ。,0x80015df0,1,800c9bcc,32,15,Only the Command Wolf is a threat.
-TXT-0678,story,Ｌクラスはでられません。,0x80015e10,1,800c9b94,28,13,L-class cannot deploy.
-TXT-0679,story,現在ゾイドの整備中につき、,0x80015e2c,1,800c9b90,28,13,"Currently, Zoids are under maintenance,"
-TXT-0680,story,する偵察部隊のようです。,0x80015e48,1,800c9b78,28,13,It appears to be a scout unit.
-TXT-0681,story,コマンドウルフをリーダーと,0x80015e64,1,800c9b74,28,13,With a Command Wolf as leader
+TXT-0678,story,Ｌクラスはでられません。,0x80015e10,1,800c9b94,28,13,L-types can't deploy.
+TXT-0679,story,現在ゾイドの整備中につき、,0x80015e2c,1,800c9b90,28,13,our Zoids are being serviced.
+TXT-0680,story,する偵察部隊のようです。,0x80015e48,1,800c9b78,28,13,led by a Command Wolf.
+TXT-0681,story,コマンドウルフをリーダーと,0x80015e64,1,800c9b74,28,13,Looks like a scout unit
 TXT-0682,story,共和国ゾイド接近。,0x80015e80,1,800c9b70,20,9,Republic Zoids approaching.
 TXT-0683,story,×２を入手しました。,0x80015e94,4,800c9d3c;800cd4c4;800cd5cc;800cd718,24,11,Obtained x2.
 TXT-0684,story,『フロートユニット』,0x80015eac,2,800c9d38;800c9dfc,24,11,Float Unit
-TXT-0685,story,　ユニットも役立たずだな）,0x80015ec4,1,800c9cec,28,13,the unit is useless too)
-TXT-0686,story,（砂漠では本国からの,0x80015ee0,1,800c9ce8,24,11,"(In the desert, from the homeland"
+TXT-0685,story,　ユニットも役立たずだな）,0x80015ec4,1,800c9cec,28,13,No use in the desert.)
+TXT-0686,story,（砂漠では本国からの,0x80015ee0,1,800c9ce8,24,11,(A Float Unit?
 TXT-0687,story,ふむ…。,0x80015ef8,1,800c9ce4,12,5,Hmm...
-TXT-0688,story,『フロートユニット』です。,0x80015f04,1,800c9cb8,28,13,It's the Float Unit.
-TXT-0689,story,しています。,0x80015f20,2,800c9ca4;800c9db0,16,7,is doing.
-TXT-0690,story,また、本国よりユニットが到着,0x80015f30,2,800c9ca0;800c9dac,32,15,"Also, units have arrived from the homeland."
-TXT-0691,story,レッドラストに向かいます。,0x80015f50,1,800c9c8c,28,13,We head for Red Last.
+TXT-0688,story,『フロートユニット』です。,0x80015f04,1,800c9cb8,28,13,It's a Float Unit.
+TXT-0689,story,しています。,0x80015f20,2,800c9ca4;800c9db0,16,7,from home.
+TXT-0690,story,また、本国よりユニットが到着,0x80015f30,2,800c9ca0;800c9dac,32,15,More equipment has arrived
+TXT-0691,story,レッドラストに向かいます。,0x80015f50,1,800c9c8c,28,13,We'll head for Red Last.
 TXT-0692,story,わかりました。,0x80015f6c,5,800c9c88;800ca038;800ca31c;800cbda8;800ce3ac,16,7,Understood.
-TXT-0693,story,つぶしてしまえ。,0x80015f7c,1,800c9c5c,20,9,Crush them.
-TXT-0694,story,ついでだ、その基地とやらも,0x80015f90,1,800c9c58,28,13,"While we're at it, that base too"
+TXT-0693,story,つぶしてしまえ。,0x80015f7c,1,800c9c5c,20,9,destroy that base too.
+TXT-0694,story,ついでだ、その基地とやらも,0x80015f90,1,800c9c58,28,13,"While we're at it,"
 TXT-0695,story,あるもようです。,0x80015fac,1,800c9c2c,20,9,in the desert they fled to.
 TXT-0695,story,あるもようです。,0x80015fac,1,800ce868,20,9,on Mount Olympus.
-TXT-0696,story,敵の逃げこんだ砂漠に、基地が,0x80015fc0,1,800c9c28,32,15,They seem to have a base
+TXT-0696,story,敵の逃げこんだ砂漠に、基地が,0x80015fc0,1,800c9c28,32,15,the enemy seems to have a base
 TXT-0697,story,役に立つかもしれん。,0x80015fe0,1,800c9e6c,24,11,It might be useful.
 TXT-0698,story,ので、本国からのユニットが,0x80015ff8,1,800c9e68,28,13,"So, the unit from the homeland"
 TXT-0699,story,まわりが湖にかこまれている,0x80016014,1,800c9e64,28,13,is surrounded by a lake.
-TXT-0700,story,見わたす重要なポイントだ。,0x80016030,1,800c9e50,28,13,It is a key point overlooking the area.
-TXT-0701,story,あそこは、エウロペ大陸を,0x8001604c,1,800c9e4c,28,13,That place is key to Europa.
-TXT-0702,story,しよう。,0x80016068,2,800c9e38;800cae18,12,5,Let's do it.
-TXT-0703,story,ならば、オリンポス山に急ぐと,0x80016074,1,800c9e34,32,15,Then we hurry to Mount Olympus.
+TXT-0700,story,見わたす重要なポイントだ。,0x80016030,1,800c9e50,28,13,overlooking Europa.
+TXT-0701,story,あそこは、エウロペ大陸を,0x8001604c,1,800c9e4c,28,13,It's a key position
+TXT-0702,story,しよう。,0x80016068,2,800c9e38;800cae18,12,5,to Mount Olympus.
+TXT-0703,story,ならば、オリンポス山に急ぐと,0x80016074,1,800c9e34,32,15,Then let's hurry
 TXT-0704,story,×３を入手しました。,0x80016094,1,800c9e00,24,11,Obtained x3.
-TXT-0705,story,どうやら、ダミーのようです。,0x800160ac,1,800c9d98,32,15,It seems to be a dummy.
-TXT-0706,story,レッドラストの基地は,0x800160cc,1,800c9d94,24,11,Red Last's base is
-TXT-0707,story,から情報を得ました。,0x800160e4,1,800c9d80,24,11,I got the information from.
-TXT-0708,story,閣下、捕らえた敵パイロット,0x800160fc,1,800c9d7c,28,13,"Your Excellency, the captured enemy pilot"
+TXT-0705,story,どうやら、ダミーのようです。,0x800160ac,1,800c9d98,32,15,seems to be a decoy.
+TXT-0706,story,レッドラストの基地は,0x800160cc,1,800c9d94,24,11,The base at Red Last
+TXT-0707,story,から情報を得ました。,0x800160e4,1,800c9d80,24,11,the captured enemy pilot.
+TXT-0708,story,閣下、捕らえた敵パイロット,0x800160fc,1,800c9d7c,28,13,"Your Excellency, we questioned"
 TXT-0709,story,つぶせ。,0x80016118,1,800c9eec,12,5,Crush it.
 TXT-0710,story,つまらん。,0x80016124,1,800c9ed8,12,5,How boring.
 TXT-0711,story,小さい基地だな…。,0x80016130,1,800c9ed4,20,9,A small base...
