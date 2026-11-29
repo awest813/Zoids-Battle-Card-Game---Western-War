@@ -742,9 +742,12 @@ TXT-0709,story,つぶせ。,0x80016118,1,800c9eec,12,5,Crush it.
 TXT-0710,story,つまらん。,0x80016124,1,800c9ed8,12,5,How boring.
 TXT-0711,story,小さい基地だな…。,0x80016130,1,800c9ed4,20,9,A small base...
 TXT-0712,story,共和国基地を発見。,0x80016144,1,800c9ea8,20,9,We've found a Republic base.
-TXT-0713,story,できません。,0x80016158,4,800ca14c;800ca430;800cba1c;800cde1c,16,7,of each pilot.
-TXT-0714,story,２枚以上いれることも,0x80016168,3,800ca148;800ca42c;800cde18,24,11,only one copy
-TXT-0715,story,デッキに同名のパイロットを,0x80016180,3,800ca144;800ca428;800cde14,28,13,Your deck can hold
+TXT-0713,story,できません。,0x80016158,1,800ca14c,16,7,per deck.
+TXT-0713,story,できません。,0x80016158,1,800ca430,16,7,per deck.
+TXT-0713,story,できません。,0x80016158,1,800cba1c,16,7,L-types can't deploy.
+TXT-0713,story,できません。,0x80016158,1,800cde1c,16,7,per deck.
+TXT-0714,story,２枚以上いれることも,0x80016168,3,800ca148;800ca42c;800cde18,24,11,of each pilot
+TXT-0715,story,デッキに同名のパイロットを,0x80016180,3,800ca144;800ca428;800cde14,28,13,One copy
 TXT-0716,story,つけられません。,0x8001619c,3,800ca130;800ca414;800cde00,20,9,one pilot.
 TXT-0717,story,ゾイド１機につき、１人しか,0x800161b0,3,800ca12c;800ca410;800cddfc,28,13,can have only
 TXT-0718,story,ただし、パイロットは,0x800161cc,3,800ca128;800ca40c;800cddf8,24,11,Each Zoid
@@ -991,37 +994,37 @@ TXT-0953,story,レーダーに反応！,0x80017824,1,800cb800,20,9,Radar contact
 TXT-0954,story,そうだな。,0x80017838,1,800cb7c8,12,5,Right.
 TXT-0955,story,なんとか、時間には間に合い,0x80017844,1,800cb7c4,28,13,We somehow made it in time.
 TXT-0956,story,『外部荷電粒子砲』,0x80017860,2,800cb948;800cbb50,20,9,External Charged Particle Cannon
-TXT-0957,story,聞いていたが…。,0x80017874,2,800cb8fc;800cbb04,20,9,"I had heard, but..."
-TXT-0958,story,開発しているとは,0x80017888,1,800cb8f8,20,9,To think they were developing it.
-TXT-0959,story,外部荷電粒子砲か。,0x8001789c,1,800cb8f4,20,9,"The External Charged Particle Cannon, huh."
+TXT-0957,story,聞いていたが…。,0x80017874,2,800cb8fc;800cbb04,20,9,in the works.
+TXT-0958,story,開発しているとは,0x80017888,1,800cb8f8,20,9,I heard it was
+TXT-0959,story,外部荷電粒子砲か。,0x8001789c,1,800cb8f4,20,9,An External Charged Particle Cannon?
 TXT-0960,story,とどいています。,0x800178b0,1,800cb8c8,20,9,from home.
 TXT-0960,story,とどいています。,0x800178b0,1,800cc17c,20,9,from Gaigalus.
 TXT-0960,story,とどいています。,0x800178b0,1,800cc3ac,20,9,from Gaigalus.
 TXT-0960,story,とどいています。,0x800178b0,1,800cee14,20,9,it just arrived.
-TXT-0961,story,本国のドクトルＦから武器が,0x800178c4,1,800cb8c4,28,13,Dr. F sent weapons
-TXT-0962,story,間に合いそうだ。,0x800178e0,1,800cb898,20,9,We'll make it in time.
-TXT-0963,story,南エウロペ侵攻作戦の時間には,0x800178f4,1,800cb894,32,15,In time for the South Europa operation
+TXT-0961,story,本国のドクトルＦから武器が,0x800178c4,1,800cb8c4,28,13,Dr. F sent a weapon
+TXT-0962,story,間に合いそうだ。,0x800178e0,1,800cb898,20,9,in time for the South Europa invasion.
+TXT-0963,story,南エウロペ侵攻作戦の時間には,0x800178f4,1,800cb894,32,15,We'll make it
 TXT-0964,story,君の腕だけが頼りだ。,0x80017914,1,800cba50,24,11,We're counting on your skill.
 TXT-0965,story,すまない、,0x8001792c,1,800cba48,12,5,"Sorry,"
-TXT-0966,story,破壊され、Ｌ型の出撃が,0x80017938,1,800cba18,24,11,"was destroyed, and L-type deployment"
-TXT-0967,story,先ほどの戦闘で、ハッチが,0x80017950,1,800cba14,28,13,"In the last battle, the hatch was"
-TXT-0968,story,迎撃体制を！,0x8001796c,1,800cb9e8,16,7,Intercept formation!
-TXT-0969,story,と思われます。,0x8001797c,1,800cb9b0,16,7,It is thought.
-TXT-0970,story,先ほどの戦闘で気付かれたもの,0x8001798c,1,800cb9ac,32,15,They probably noticed us in the last battle.
+TXT-0966,story,破壊され、Ｌ型の出撃が,0x80017938,1,800cba18,24,11,in battle.
+TXT-0967,story,先ほどの戦闘で、ハッチが,0x80017950,1,800cba14,28,13,Our hatch was destroyed
+TXT-0968,story,迎撃体制を！,0x8001796c,1,800cb9e8,16,7,Prepare to intercept!
+TXT-0969,story,と思われます。,0x8001797c,1,800cb9b0,16,7,in the last battle.
+TXT-0970,story,先ほどの戦闘で気付かれたもの,0x8001798c,1,800cb9ac,32,15,They must have spotted us
 TXT-0971,story,共和国部隊がこちらに接近中。,0x800179ac,1,800cb998,32,15,Republic forces approaching.
-TXT-0972,story,開発しているのは,0x800179cc,1,800cbb00,20,9,What they're developing is
-TXT-0973,story,外部荷電粒子砲か…,0x800179e0,1,800cbafc,20,9,The External Charged Particle Cannon...
-TXT-0974,story,武器が到着しています。,0x800179f4,1,800cbad0,24,11,The weapons have arrived.
-TXT-0975,story,本国のドクトルＦより、資材と,0x80017a0c,1,800cbacc,32,15,"From Doctor F in the homeland, materials and"
+TXT-0972,story,開発しているのは,0x800179cc,1,800cbb00,20,9,I heard it was
+TXT-0973,story,外部荷電粒子砲か…,0x800179e0,1,800cbafc,20,9,An External Charged Particle Cannon...
+TXT-0974,story,武器が到着しています。,0x800179f4,1,800cbad0,24,11,supplies and weapons from home.
+TXT-0975,story,本国のドクトルＦより、資材と,0x80017a0c,1,800cbacc,32,15,Dr. F has sent us
 TXT-0976,story,修理を急ごう。,0x80017a2c,1,800cbaa0,16,7,Hurry the repairs.
 TXT-0977,story,なんとかなったようだ…。,0x80017a3c,1,800cba8c,28,13,We somehow managed...
 TXT-0978,story,気合をいれてゆくぞ！,0x80017a58,1,800cbbfc,24,11,Let's go with spirit!
 TXT-0979,story,西エウロペの作戦は終了だ。,0x80017a70,2,800cbbf8;800cbc3c,28,13,The West Europa operation is over.
 TXT-0980,story,よし、ここを落とせば、,0x80017a8c,1,800cbbf4,24,11,"Good, if we take this,"
 TXT-0981,story,戦闘の準備はできています。,0x80017aa4,1,800cbbc8,28,13,We're ready for battle.
-TXT-0982,story,こちらも基地を建設し、,0x80017ac0,1,800cbbc4,24,11,"We'll also build a base here,"
-TXT-0983,story,共和国の最後の拠点だな。,0x80017ad8,1,800cbb98,28,13,It's the Republic's last stronghold.
-TXT-0984,story,あれが、西エウロペの,0x80017af4,1,800cbb94,24,11,That's West Europa's
+TXT-0982,story,こちらも基地を建設し、,0x80017ac0,1,800cbbc4,24,11,Our base is up.
+TXT-0983,story,共和国の最後の拠点だな。,0x80017ad8,1,800cbb98,28,13,last stronghold in West Europa.
+TXT-0984,story,あれが、西エウロペの,0x80017af4,1,800cbb94,24,11,That's the Republic's
 TXT-0985,story,お店によってよね！,0x80017b0c,1,800cbec8,20,9,Visit my shop!
 TXT-0986,story,新しいパックが入荷したから,0x80017b20,2,800cbec4;800ce27c,28,13,New packs!
 TXT-0987,story,掘り出し物。,0x80017b3c,1,800cbeb0,16,7,A rare find.

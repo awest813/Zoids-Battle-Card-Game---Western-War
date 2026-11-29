@@ -9693,11 +9693,50 @@ src_jp = "できません。"
 src_addr = 0x80016158
 record_addr = 0x80016158
 ptr_addr = 0x800ca14c
-ptr_addrs = ["0x800ca14c", "0x800ca430", "0x800cba1c", "0x800cde1c"]
+ptr_addrs = ["0x800ca14c"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "of each pilot."
+en = "per deck."
+note = "story inplace max=7"
+
+[[entry]]
+src_hex = "82c582ab82dc82b982f18142"
+src_jp = "できません。"
+src_addr = 0x80016158
+record_addr = 0x80016158
+ptr_addr = 0x800ca430
+ptr_addrs = ["0x800ca430"]
+term = "nul"
+pad = "none"
+orig_w = 6
+en = "per deck."
+note = "story inplace max=7"
+
+[[entry]]
+src_hex = "82c582ab82dc82b982f18142"
+src_jp = "できません。"
+src_addr = 0x80016158
+record_addr = 0x80016158
+ptr_addr = 0x800cba1c
+ptr_addrs = ["0x800cba1c"]
+term = "nul"
+pad = "none"
+orig_w = 6
+en = "L-types can't deploy."
+note = "story inplace max=7"
+
+[[entry]]
+src_hex = "82c582ab82dc82b982f18142"
+src_jp = "できません。"
+src_addr = 0x80016158
+record_addr = 0x80016158
+ptr_addr = 0x800cde1c
+ptr_addrs = ["0x800cde1c"]
+term = "nul"
+pad = "none"
+orig_w = 6
+en = "per deck."
 note = "story inplace max=7"
 
 [[entry]]
@@ -9710,7 +9749,7 @@ ptr_addrs = ["0x800ca148", "0x800ca42c", "0x800cde18"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "only one copy"
+en = "of each pilot"
 note = "story inplace max=11"
 
 [[entry]]
@@ -9723,7 +9762,7 @@ ptr_addrs = ["0x800ca144", "0x800ca428", "0x800cde14"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Your deck can hold"
+en = "One copy"
 note = "story inplace max=13"
 
 [[entry]]
@@ -12934,7 +12973,7 @@ ptr_addrs = ["0x800cb8fc", "0x800cbb04"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "I had heard, but..."
+en = "in the works."
 note = "story inplace max=9"
 
 [[entry]]
@@ -12947,7 +12986,7 @@ ptr_addrs = ["0x800cb8f8"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "To think they were developing it."
+en = "I heard it was"
 note = "story inplace max=9"
 
 [[entry]]
@@ -12960,7 +12999,7 @@ ptr_addrs = ["0x800cb8f4"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "The External Charged Particle Cannon, huh."
+en = "An External Charged Particle Cannon?"
 note = "story inplace max=9"
 
 [[entry]]
@@ -13025,7 +13064,7 @@ ptr_addrs = ["0x800cb8c4"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Dr. F sent weapons"
+en = "Dr. F sent a weapon"
 note = "story inplace max=13"
 
 [[entry]]
@@ -13038,7 +13077,7 @@ ptr_addrs = ["0x800cb898"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "We'll make it in time."
+en = "in time for the South Europa invasion."
 note = "story inplace max=9"
 
 [[entry]]
@@ -13051,7 +13090,7 @@ ptr_addrs = ["0x800cb894"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "In time for the South Europa operation"
+en = "We'll make it"
 note = "story inplace max=15"
 
 [[entry]]
@@ -13090,7 +13129,7 @@ ptr_addrs = ["0x800cba18"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "was destroyed, and L-type deployment"
+en = "in battle."
 note = "story inplace max=11"
 
 [[entry]]
@@ -13103,7 +13142,7 @@ ptr_addrs = ["0x800cba14"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "In the last battle, the hatch was"
+en = "Our hatch was destroyed"
 note = "story inplace max=13"
 
 [[entry]]
@@ -13116,7 +13155,7 @@ ptr_addrs = ["0x800cb9e8"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "Intercept formation!"
+en = "Prepare to intercept!"
 note = "story inplace max=7"
 
 [[entry]]
@@ -13129,7 +13168,7 @@ ptr_addrs = ["0x800cb9b0"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "It is thought."
+en = "in the last battle."
 note = "story inplace max=7"
 
 [[entry]]
@@ -13142,7 +13181,7 @@ ptr_addrs = ["0x800cb9ac"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "They probably noticed us in the last battle."
+en = "They must have spotted us"
 note = "story inplace max=15"
 
 [[entry]]
@@ -13168,7 +13207,7 @@ ptr_addrs = ["0x800cbb00"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "What they're developing is"
+en = "I heard it was"
 note = "story inplace max=9"
 
 [[entry]]
@@ -13181,7 +13220,7 @@ ptr_addrs = ["0x800cbafc"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "The External Charged Particle Cannon..."
+en = "An External Charged Particle Cannon..."
 note = "story inplace max=9"
 
 [[entry]]
@@ -13194,7 +13233,7 @@ ptr_addrs = ["0x800cbad0"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "The weapons have arrived."
+en = "supplies and weapons from home."
 note = "story inplace max=11"
 
 [[entry]]
@@ -13207,7 +13246,7 @@ ptr_addrs = ["0x800cbacc"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "From Doctor F in the homeland, materials and"
+en = "Dr. F has sent us"
 note = "story inplace max=15"
 
 [[entry]]
@@ -13298,7 +13337,7 @@ ptr_addrs = ["0x800cbbc4"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "We'll also build a base here,"
+en = "Our base is up."
 note = "story inplace max=11"
 
 [[entry]]
@@ -13311,7 +13350,7 @@ ptr_addrs = ["0x800cbb98"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "It's the Republic's last stronghold."
+en = "last stronghold in West Europa."
 note = "story inplace max=13"
 
 [[entry]]
@@ -13324,7 +13363,7 @@ ptr_addrs = ["0x800cbb94"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "That's West Europa's"
+en = "That's the Republic's"
 note = "story inplace max=11"
 
 [[entry]]

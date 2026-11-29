@@ -711,9 +711,9 @@ TXT-0709,story,P1,inplace,006918,0x80016118,800c9eec,12,5,つぶせ。,Crush it.
 TXT-0710,story,P1,inplace,006924,0x80016124,800c9ed8,12,5,つまらん。,How boring.,11,no,draft,table-driven; use pointer redirection
 TXT-0711,story,P1,inplace,006930,0x80016130,800c9ed4,20,9,小さい基地だな…。,A small base...,15,no,draft,table-driven; use pointer redirection
 TXT-0712,story,P1,inplace,006944,0x80016144,800c9ea8,20,9,共和国基地を発見。,We've found a Republic base.,28,no,draft,table-driven; use pointer redirection
-TXT-0713,story,P1,inplace,006958,0x80016158,800ca14c,16,7,できません。,of each pilot.,14,no,draft,table-driven; use pointer redirection
-TXT-0714,story,P1,inplace,006968,0x80016168,800ca148,24,11,２枚以上いれることも,only one copy,13,no,draft,table-driven; use pointer redirection
-TXT-0715,story,P1,inplace,006980,0x80016180,800ca144,28,13,デッキに同名のパイロットを,Your deck can hold,18,no,draft,table-driven; use pointer redirection
+TXT-0713,story,P1,inplace,006958,0x80016158,800ca14c,16,7,できません。,per deck.,9,no,draft,table-driven; use pointer redirection
+TXT-0714,story,P1,inplace,006968,0x80016168,800ca148,24,11,２枚以上いれることも,of each pilot,13,no,draft,table-driven; use pointer redirection
+TXT-0715,story,P1,inplace,006980,0x80016180,800ca144,28,13,デッキに同名のパイロットを,One copy,8,yes,draft,table-driven; use pointer redirection
 TXT-0716,story,P1,inplace,00699c,0x8001619c,800ca130,20,9,つけられません。,one pilot.,10,no,draft,table-driven; use pointer redirection
 TXT-0717,story,P1,inplace,0069b0,0x800161b0,800ca12c,28,13,ゾイド１機につき、１人しか,can have only,13,yes,draft,table-driven; use pointer redirection
 TXT-0718,story,P1,inplace,0069cc,0x800161cc,800ca128,24,11,ただし、パイロットは,Each Zoid,9,yes,draft,table-driven; use pointer redirection
@@ -955,34 +955,34 @@ TXT-0953,story,P1,inplace,008024,0x80017824,800cb800,20,9,レーダーに反応�
 TXT-0954,story,P1,inplace,008038,0x80017838,800cb7c8,12,5,そうだな。,Right.,6,no,draft,table-driven; use pointer redirection
 TXT-0955,story,P1,inplace,008044,0x80017844,800cb7c4,28,13,なんとか、時間には間に合い,We somehow made it in time.,27,no,draft,table-driven; use pointer redirection
 TXT-0956,story,P1,inplace,008060,0x80017860,800cb948,20,9,『外部荷電粒子砲』,External Charged Particle Cannon,32,no,draft,table-driven; use pointer redirection
-TXT-0957,story,P1,inplace,008074,0x80017874,800cb8fc,20,9,聞いていたが…。,"I had heard, but...",19,no,draft,table-driven; use pointer redirection
-TXT-0958,story,P1,inplace,008088,0x80017888,800cb8f8,20,9,開発しているとは,To think they were developing it.,33,no,draft,table-driven; use pointer redirection
-TXT-0959,story,P1,inplace,00809c,0x8001789c,800cb8f4,20,9,外部荷電粒子砲か。,"The External Charged Particle Cannon, huh.",42,no,draft,table-driven; use pointer redirection
+TXT-0957,story,P1,inplace,008074,0x80017874,800cb8fc,20,9,聞いていたが…。,in the works.,13,no,draft,table-driven; use pointer redirection
+TXT-0958,story,P1,inplace,008088,0x80017888,800cb8f8,20,9,開発しているとは,I heard it was,14,no,draft,table-driven; use pointer redirection
+TXT-0959,story,P1,inplace,00809c,0x8001789c,800cb8f4,20,9,外部荷電粒子砲か。,An External Charged Particle Cannon?,36,no,draft,table-driven; use pointer redirection
 TXT-0960,story,P1,inplace,0080b0,0x800178b0,800cb8c8,20,9,とどいています。,from home.,10,no,draft,table-driven; use pointer redirection
-TXT-0961,story,P1,inplace,0080c4,0x800178c4,800cb8c4,28,13,本国のドクトルＦから武器が,Dr. F sent weapons,18,no,draft,table-driven; use pointer redirection
-TXT-0962,story,P1,inplace,0080e0,0x800178e0,800cb898,20,9,間に合いそうだ。,We'll make it in time.,22,no,draft,table-driven; use pointer redirection
-TXT-0963,story,P1,inplace,0080f4,0x800178f4,800cb894,32,15,南エウロペ侵攻作戦の時間には,In time for the South Europa operation,38,no,draft,table-driven; use pointer redirection
+TXT-0961,story,P1,inplace,0080c4,0x800178c4,800cb8c4,28,13,本国のドクトルＦから武器が,Dr. F sent a weapon,19,no,draft,table-driven; use pointer redirection
+TXT-0962,story,P1,inplace,0080e0,0x800178e0,800cb898,20,9,間に合いそうだ。,in time for the South Europa invasion.,38,no,draft,table-driven; use pointer redirection
+TXT-0963,story,P1,inplace,0080f4,0x800178f4,800cb894,32,15,南エウロペ侵攻作戦の時間には,We'll make it,13,yes,draft,table-driven; use pointer redirection
 TXT-0964,story,P1,inplace,008114,0x80017914,800cba50,24,11,君の腕だけが頼りだ。,We're counting on your skill.,29,no,draft,table-driven; use pointer redirection
 TXT-0965,story,P1,inplace,00812c,0x8001792c,800cba48,12,5,すまない、,"Sorry,",6,no,draft,table-driven; use pointer redirection
-TXT-0966,story,P1,inplace,008138,0x80017938,800cba18,24,11,破壊され、Ｌ型の出撃が,"was destroyed, and L-type deployment",36,no,draft,table-driven; use pointer redirection
-TXT-0967,story,P1,inplace,008150,0x80017950,800cba14,28,13,先ほどの戦闘で、ハッチが,"In the last battle, the hatch was",33,no,draft,table-driven; use pointer redirection
-TXT-0968,story,P1,inplace,00816c,0x8001796c,800cb9e8,16,7,迎撃体制を！,Intercept formation!,20,no,draft,table-driven; use pointer redirection
-TXT-0969,story,P1,inplace,00817c,0x8001797c,800cb9b0,16,7,と思われます。,It is thought.,14,no,draft,table-driven; use pointer redirection
-TXT-0970,story,P1,inplace,00818c,0x8001798c,800cb9ac,32,15,先ほどの戦闘で気付かれたもの,They probably noticed us in the last battle.,44,no,draft,table-driven; use pointer redirection
+TXT-0966,story,P1,inplace,008138,0x80017938,800cba18,24,11,破壊され、Ｌ型の出撃が,in battle.,10,yes,draft,table-driven; use pointer redirection
+TXT-0967,story,P1,inplace,008150,0x80017950,800cba14,28,13,先ほどの戦闘で、ハッチが,Our hatch was destroyed,23,no,draft,table-driven; use pointer redirection
+TXT-0968,story,P1,inplace,00816c,0x8001796c,800cb9e8,16,7,迎撃体制を！,Prepare to intercept!,21,no,draft,table-driven; use pointer redirection
+TXT-0969,story,P1,inplace,00817c,0x8001797c,800cb9b0,16,7,と思われます。,in the last battle.,19,no,draft,table-driven; use pointer redirection
+TXT-0970,story,P1,inplace,00818c,0x8001798c,800cb9ac,32,15,先ほどの戦闘で気付かれたもの,They must have spotted us,25,no,draft,table-driven; use pointer redirection
 TXT-0971,story,P1,inplace,0081ac,0x800179ac,800cb998,32,15,共和国部隊がこちらに接近中。,Republic forces approaching.,28,no,draft,table-driven; use pointer redirection
-TXT-0972,story,P1,inplace,0081cc,0x800179cc,800cbb00,20,9,開発しているのは,What they're developing is,26,no,draft,table-driven; use pointer redirection
-TXT-0973,story,P1,inplace,0081e0,0x800179e0,800cbafc,20,9,外部荷電粒子砲か…,The External Charged Particle Cannon...,39,no,draft,table-driven; use pointer redirection
-TXT-0974,story,P1,inplace,0081f4,0x800179f4,800cbad0,24,11,武器が到着しています。,The weapons have arrived.,25,no,draft,table-driven; use pointer redirection
-TXT-0975,story,P1,inplace,00820c,0x80017a0c,800cbacc,32,15,本国のドクトルＦより、資材と,"From Doctor F in the homeland, materials and",44,no,draft,table-driven; use pointer redirection
+TXT-0972,story,P1,inplace,0081cc,0x800179cc,800cbb00,20,9,開発しているのは,I heard it was,14,no,draft,table-driven; use pointer redirection
+TXT-0973,story,P1,inplace,0081e0,0x800179e0,800cbafc,20,9,外部荷電粒子砲か…,An External Charged Particle Cannon...,38,no,draft,table-driven; use pointer redirection
+TXT-0974,story,P1,inplace,0081f4,0x800179f4,800cbad0,24,11,武器が到着しています。,supplies and weapons from home.,31,no,draft,table-driven; use pointer redirection
+TXT-0975,story,P1,inplace,00820c,0x80017a0c,800cbacc,32,15,本国のドクトルＦより、資材と,Dr. F has sent us,17,no,draft,table-driven; use pointer redirection
 TXT-0976,story,P1,inplace,00822c,0x80017a2c,800cbaa0,16,7,修理を急ごう。,Hurry the repairs.,18,no,draft,table-driven; use pointer redirection
 TXT-0977,story,P1,inplace,00823c,0x80017a3c,800cba8c,28,13,なんとかなったようだ…。,We somehow managed...,21,no,draft,table-driven; use pointer redirection
 TXT-0978,story,P1,inplace,008258,0x80017a58,800cbbfc,24,11,気合をいれてゆくぞ！,Let's go with spirit!,21,no,draft,table-driven; use pointer redirection
 TXT-0979,story,P1,inplace,008270,0x80017a70,800cbbf8,28,13,西エウロペの作戦は終了だ。,The West Europa operation is over.,34,no,draft,table-driven; use pointer redirection
 TXT-0980,story,P1,inplace,00828c,0x80017a8c,800cbbf4,24,11,よし、ここを落とせば、,"Good, if we take this,",22,no,draft,table-driven; use pointer redirection
 TXT-0981,story,P1,inplace,0082a4,0x80017aa4,800cbbc8,28,13,戦闘の準備はできています。,We're ready for battle.,23,no,draft,table-driven; use pointer redirection
-TXT-0982,story,P1,inplace,0082c0,0x80017ac0,800cbbc4,24,11,こちらも基地を建設し、,"We'll also build a base here,",29,no,draft,table-driven; use pointer redirection
-TXT-0983,story,P1,inplace,0082d8,0x80017ad8,800cbb98,28,13,共和国の最後の拠点だな。,It's the Republic's last stronghold.,36,no,draft,table-driven; use pointer redirection
-TXT-0984,story,P1,inplace,0082f4,0x80017af4,800cbb94,24,11,あれが、西エウロペの,That's West Europa's,20,no,draft,table-driven; use pointer redirection
+TXT-0982,story,P1,inplace,0082c0,0x80017ac0,800cbbc4,24,11,こちらも基地を建設し、,Our base is up.,15,no,draft,table-driven; use pointer redirection
+TXT-0983,story,P1,inplace,0082d8,0x80017ad8,800cbb98,28,13,共和国の最後の拠点だな。,last stronghold in West Europa.,31,no,draft,table-driven; use pointer redirection
+TXT-0984,story,P1,inplace,0082f4,0x80017af4,800cbb94,24,11,あれが、西エウロペの,That's the Republic's,21,no,draft,table-driven; use pointer redirection
 TXT-0985,story,P1,inplace,00830c,0x80017b0c,800cbec8,20,9,お店によってよね！,Visit my shop!,14,no,draft,table-driven; use pointer redirection
 TXT-0986,story,P1,inplace,008320,0x80017b20,800cbec4,28,13,新しいパックが入荷したから,New packs!,10,yes,draft,table-driven; use pointer redirection
 TXT-0987,story,P1,inplace,00833c,0x80017b3c,800cbeb0,16,7,掘り出し物。,A rare find.,12,no,draft,table-driven; use pointer redirection

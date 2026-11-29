@@ -12,7 +12,6 @@ POLISH = {
     "TXT-0920": "Assemble in South Europa by sea.",
     "TXT-0942": "Used well, it could be a fine weapon.",
     "TXT-0950": "They approached underwater, so detection was",
-    "TXT-0963": "In time for the South Europa operation",
     "TXT-1000": "Nothing should trouble Your Excellency.",
     "TXT-1038": "There's still time before the operation.",
     "TXT-1089": "The search found the Zoid and the girl",
@@ -58,6 +57,12 @@ STORY_SLOT_ENDINGS = {
     "TXT-0702": {
         0x800C9E38: "to Mount Olympus.",
         0x800CAE18: "the Grey Last lab.",
+    },
+    "TXT-0713": {
+        0x800CA14C: "per deck.",
+        0x800CA430: "per deck.",
+        0x800CBA1C: "L-types can't deploy.",
+        0x800CDE1C: "per deck.",
     },
     "TXT-0819": {
         0x800CAC50: "on that base.",
