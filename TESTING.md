@@ -308,6 +308,8 @@ In the resumed battle, Pass displayed “End your turn and let the enemy act?”
 
 The retail script scan found 15 text groups immediately followed by the Yes/No command (`0x13`). Eleven cover battle prompts: using a named card, passing the turn, confirming a selection, using a card, the generic effect confirmation, Support Unit, recovery of another Zoid, Security Unit, Final Blow, Double Agent and the missile target. Supply has three purchase confirmations and one exit confirmation. The width audit includes the supplemental card-name token in the named-card prompt.
 
+Eight related effect messages were checked in retail script order using a battle checkpoint. The hit bonus, shoreline movement, base HP transfer, four-card ordering instruction and its confirmation, territory damage, drawing after discards, and territory healing each fit on one page. The damage and healing reports say “All Zoids in your territory” because the affected area can also contain enemy Zoids.
+
 At a disposable battle checkpoint, each group ran through the English interpreter twice. The test waited for the Yes/No overlay to render, pressed Circle for Yes or Cross for No under Type A controls, and verified that the interpreter left the choice command. All 30 inputs advanced. Every final prompt fit in the visible three-line panel. The situational card tests exercised the prompts directly. Testing their downstream effects in ordinary battles requires the relevant cards, targets and board state.
 ### Supply purchases and rewards
 

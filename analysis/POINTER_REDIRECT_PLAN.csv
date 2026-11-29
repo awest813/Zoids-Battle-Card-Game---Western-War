@@ -1707,11 +1707,11 @@ TXT-1675,ui,修復させる味方ゾイドを,0x8001bcd0,2,800d0de8;800d1e34,24,
 TXT-1676,ui,もう１機分回復できます。,0x8001bce8,1,800d0e28,28,13,One more Zoid can recover.
 TXT-1677,ui,バリケードを設置するマスを,0x8001bd04,1,800d0e90,28,13,the square to place a barricade
 TXT-1678,ui,除去するバリケードを,0x8001bd20,1,800d0ef8,24,11,the barricade to remove
-TXT-1679,ui,＋１されました。,0x8001bd38,1,800d0f68,20,9,+1.
-TXT-1680,ui,全ゾイドに命中判定が,0x8001bd4c,1,800d0f64,24,11,All Zoids' hit rolls
-TXT-1681,ui,このターン中に攻撃する,0x8001bd64,1,800d0f60,24,11,attack this turn
-TXT-1682,ui,行動順番に従い移動させます。,0x8001bd7c,1,800d0fd0,32,15,Move in action order.
-TXT-1683,ui,水際にいるゾイドを,0x8001bd9c,1,800d0fcc,20,9,the Zoid at the water's edge
+TXT-1679,ui,＋１されました。,0x8001bd38,1,800d0f68,20,9,this turn.
+TXT-1680,ui,全ゾイドに命中判定が,0x8001bd4c,1,800d0f64,24,11,get +1 to hit
+TXT-1681,ui,このターン中に攻撃する,0x8001bd64,1,800d0f60,24,11,All attackers
+TXT-1682,ui,行動順番に従い移動させます。,0x8001bd7c,1,800d0fd0,32,15,in turn order.
+TXT-1683,ui,水際にいるゾイドを,0x8001bd9c,1,800d0fcc,20,9,Move shoreline Zoids
 TXT-1684,ui,を終了させます。,0x8001bdb0,1,800d1010,20,9,ends.
 TXT-1685,ui,『強襲上陸カプセル』,0x8001bdc4,1,800d100c,24,11,Assault Landing Capsule
 TXT-1686,ui,使用されました。,0x8001bddc,2,800d1078;800d1840,20,9,was used.
@@ -1726,26 +1726,26 @@ TXT-1694,ui,味方ゾイドが撃破されました。,0x8001be8c,1,800d1208,32,
 TXT-1695,ui,ください。,0x8001beac,2,800d127c;800d1f40,12,5,please.
 TXT-1696,ui,味方ゾイドを選択して,0x8001beb8,1,800d1278,24,11,Select an allied Zoid
 TXT-1697,ui,基地防衛に当たらせる,0x8001bed0,1,800d1274,24,11,to defend the base
-TXT-1698,ui,自軍基地のＨＰに加算します。,0x8001bee8,1,800d12bc,32,15,Add to your base's HP.
-TXT-1699,ui,ゾイドのＨＰを,0x8001bf08,1,800d12b8,16,7,the Zoid's HP
+TXT-1698,ui,自軍基地のＨＰに加算します。,0x8001bee8,1,800d12bc,32,15,to your base.
+TXT-1699,ui,ゾイドのＨＰを,0x8001bf08,1,800d12b8,16,7,Add the Zoid's HP
 TXT-1700,ui,『フィーネ』の力で無効化,0x8001bf18,1,800d1324,28,13,canceled out
 TXT-1701,ui,受けたダメージを,0x8001bf34,1,800d1320,20,9,Fine's power
-TXT-1702,ui,その番号順で山に戻ります。,0x8001bf48,1,800d1394,28,13,return to the deck in that order.
-TXT-1703,ui,好きな番号をつけてください。,0x8001bf64,1,800d1390,32,15,Assign any numbers.
-TXT-1704,ui,４枚のカードに,0x8001bf84,1,800d138c,16,7,to 4 cards
-TXT-1705,ui,山札の順番を変更しました。,0x8001bf94,1,800d13d0,28,13,Changed the deck order.
-TXT-1706,ui,ダメージ５００を与えました。,0x8001bfb0,1,800d1438,32,15,Dealt 500 damage.
-TXT-1707,ui,自軍の領地内にいる全ゾイドに,0x8001bfd0,1,800d1434,32,15,all Zoids in your territory
+TXT-1702,ui,その番号順で山に戻ります。,0x8001bf48,1,800d1394,28,13,deck order.
+TXT-1703,ui,好きな番号をつけてください。,0x8001bf64,1,800d1390,32,15,to set their
+TXT-1704,ui,４枚のカードに,0x8001bf84,1,800d138c,16,7,Number 4 cards
+TXT-1705,ui,山札の順番を変更しました。,0x8001bf94,1,800d13d0,28,13,Deck reordered.
+TXT-1706,ui,ダメージ５００を与えました。,0x8001bfb0,1,800d1438,32,15,lost 500 HP.
+TXT-1707,ui,自軍の領地内にいる全ゾイドに,0x8001bfd0,1,800d1434,32,15,All Zoids in your territory
 TXT-1708,ui,ボタンを押してください。,0x8001bff0,2,800d14a4;800d2524,28,13,Please press the button.
 TXT-1709,ui,カードを選択して、スタート,0x8001c00c,1,800d14a0,28,13,Select a card and press Start
 TXT-1710,ui,手札内からトラッシュする,0x8001c028,1,800d149c,28,13,trash from your hand
-TXT-1711,ui,ドローされました。,0x8001c044,1,800d14e4,20,9,was drawn.
-TXT-1712,ui,トラッシュした枚数分、,0x8001c058,1,800d14e0,24,11,"for each card trashed,"
+TXT-1711,ui,ドローされました。,0x8001c044,1,800d14e4,20,9,per discard.
+TXT-1712,ui,トラッシュした枚数分、,0x8001c058,1,800d14e0,24,11,Drew one card
 TXT-1713,ui,味方ゾイドを,0x8001c070,3,800d154c;800d15d0;800d16e8,16,7,an allied Zoid
 TXT-1714,ui,カスタムカードを取りつける,0x8001c080,1,800d15cc,28,13,attach a Custom card
 TXT-1715,ui,に装備されました。,0x8001c09c,1,800d1618,20,9,was equipped.
-TXT-1716,ui,ＨＰが２００回復されました。,0x8001c0b0,1,800d1680,32,15,Recovered 200 HP.
-TXT-1717,ui,自軍領地内にいる全ゾイドの,0x8001c0d0,1,800d167c,28,13,all Zoids in your territory
+TXT-1716,ui,ＨＰが２００回復されました。,0x8001c0b0,1,800d1680,32,15,healed 200 HP.
+TXT-1717,ui,自軍領地内にいる全ゾイドの,0x8001c0d0,1,800d167c,28,13,All Zoids in your territory
 TXT-1718,ui,行動の順番を交代する,0x8001c0ec,1,800d16e4,24,11,swap action order
 TXT-1719,ui,順番を交代する味方ゾイドを,0x8001c104,1,800d172c,28,13,the allied Zoid to swap
 TXT-1720,ui,さきほど選んだ味方ゾイドと,0x8001c120,1,800d1728,28,13,with the Zoid selected earlier

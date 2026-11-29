@@ -1677,11 +1677,11 @@ TXT-1675,ui,P0,inplace,00c4d0,0x8001bcd0,800d0de8,24,11,修復させる味方ゾ
 TXT-1676,ui,P0,inplace,00c4e8,0x8001bce8,800d0e28,28,13,もう１機分回復できます。,One more Zoid can recover.,26,no,draft,table-driven; use pointer redirection
 TXT-1677,ui,P0,inplace,00c504,0x8001bd04,800d0e90,28,13,バリケードを設置するマスを,the square to place a barricade,31,no,draft,table-driven; use pointer redirection
 TXT-1678,ui,P0,inplace,00c520,0x8001bd20,800d0ef8,24,11,除去するバリケードを,the barricade to remove,23,no,draft,table-driven; use pointer redirection
-TXT-1679,ui,P0,inplace,00c538,0x8001bd38,800d0f68,20,9,＋１されました。,+1.,3,yes,draft,table-driven; use pointer redirection
-TXT-1680,ui,P0,inplace,00c54c,0x8001bd4c,800d0f64,24,11,全ゾイドに命中判定が,All Zoids' hit rolls,20,no,draft,table-driven; use pointer redirection
-TXT-1681,ui,P0,inplace,00c564,0x8001bd64,800d0f60,24,11,このターン中に攻撃する,attack this turn,16,no,draft,table-driven; use pointer redirection
-TXT-1682,ui,P0,inplace,00c57c,0x8001bd7c,800d0fd0,32,15,行動順番に従い移動させます。,Move in action order.,21,no,draft,table-driven; use pointer redirection
-TXT-1683,ui,P0,inplace,00c59c,0x8001bd9c,800d0fcc,20,9,水際にいるゾイドを,the Zoid at the water's edge,28,no,draft,table-driven; use pointer redirection
+TXT-1679,ui,P0,inplace,00c538,0x8001bd38,800d0f68,20,9,＋１されました。,this turn.,10,no,draft,table-driven; use pointer redirection
+TXT-1680,ui,P0,inplace,00c54c,0x8001bd4c,800d0f64,24,11,全ゾイドに命中判定が,get +1 to hit,13,no,draft,table-driven; use pointer redirection
+TXT-1681,ui,P0,inplace,00c564,0x8001bd64,800d0f60,24,11,このターン中に攻撃する,All attackers,13,no,draft,table-driven; use pointer redirection
+TXT-1682,ui,P0,inplace,00c57c,0x8001bd7c,800d0fd0,32,15,行動順番に従い移動させます。,in turn order.,14,yes,draft,table-driven; use pointer redirection
+TXT-1683,ui,P0,inplace,00c59c,0x8001bd9c,800d0fcc,20,9,水際にいるゾイドを,Move shoreline Zoids,20,no,draft,table-driven; use pointer redirection
 TXT-1684,ui,P0,inplace,00c5b0,0x8001bdb0,800d1010,20,9,を終了させます。,ends.,5,yes,draft,table-driven; use pointer redirection
 TXT-1685,ui,P0,inplace,00c5c4,0x8001bdc4,800d100c,24,11,『強襲上陸カプセル』,Assault Landing Capsule,23,no,draft,table-driven; use pointer redirection
 TXT-1686,ui,P0,inplace,00c5dc,0x8001bddc,800d1078,20,9,使用されました。,was used.,9,yes,draft,table-driven; use pointer redirection
@@ -1696,26 +1696,26 @@ TXT-1694,ui,P0,inplace,00c68c,0x8001be8c,800d1208,32,15,味方ゾイドが撃破
 TXT-1695,ui,P0,inplace,00c6ac,0x8001beac,800d127c,12,5,ください。,please.,7,no,draft,table-driven; use pointer redirection
 TXT-1696,ui,P0,inplace,00c6b8,0x8001beb8,800d1278,24,11,味方ゾイドを選択して,Select an allied Zoid,21,no,draft,table-driven; use pointer redirection
 TXT-1697,ui,P0,inplace,00c6d0,0x8001bed0,800d1274,24,11,基地防衛に当たらせる,to defend the base,18,no,draft,table-driven; use pointer redirection
-TXT-1698,ui,P0,inplace,00c6e8,0x8001bee8,800d12bc,32,15,自軍基地のＨＰに加算します。,Add to your base's HP.,22,no,draft,table-driven; use pointer redirection
-TXT-1699,ui,P0,inplace,00c708,0x8001bf08,800d12b8,16,7,ゾイドのＨＰを,the Zoid's HP,13,no,draft,table-driven; use pointer redirection
+TXT-1698,ui,P0,inplace,00c6e8,0x8001bee8,800d12bc,32,15,自軍基地のＨＰに加算します。,to your base.,13,yes,draft,table-driven; use pointer redirection
+TXT-1699,ui,P0,inplace,00c708,0x8001bf08,800d12b8,16,7,ゾイドのＨＰを,Add the Zoid's HP,17,no,draft,table-driven; use pointer redirection
 TXT-1700,ui,P0,inplace,00c718,0x8001bf18,800d1324,28,13,『フィーネ』の力で無効化,canceled out,12,yes,draft,table-driven; use pointer redirection
 TXT-1701,ui,P0,inplace,00c734,0x8001bf34,800d1320,20,9,受けたダメージを,Fine's power,12,no,draft,table-driven; use pointer redirection
-TXT-1702,ui,P0,inplace,00c748,0x8001bf48,800d1394,28,13,その番号順で山に戻ります。,return to the deck in that order.,33,no,draft,table-driven; use pointer redirection
-TXT-1703,ui,P0,inplace,00c764,0x8001bf64,800d1390,32,15,好きな番号をつけてください。,Assign any numbers.,19,no,draft,table-driven; use pointer redirection
-TXT-1704,ui,P0,inplace,00c784,0x8001bf84,800d138c,16,7,４枚のカードに,to 4 cards,10,no,draft,table-driven; use pointer redirection
-TXT-1705,ui,P0,inplace,00c794,0x8001bf94,800d13d0,28,13,山札の順番を変更しました。,Changed the deck order.,23,no,draft,table-driven; use pointer redirection
-TXT-1706,ui,P0,inplace,00c7b0,0x8001bfb0,800d1438,32,15,ダメージ５００を与えました。,Dealt 500 damage.,17,no,draft,table-driven; use pointer redirection
-TXT-1707,ui,P0,inplace,00c7d0,0x8001bfd0,800d1434,32,15,自軍の領地内にいる全ゾイドに,all Zoids in your territory,27,no,draft,table-driven; use pointer redirection
+TXT-1702,ui,P0,inplace,00c748,0x8001bf48,800d1394,28,13,その番号順で山に戻ります。,deck order.,11,yes,draft,table-driven; use pointer redirection
+TXT-1703,ui,P0,inplace,00c764,0x8001bf64,800d1390,32,15,好きな番号をつけてください。,to set their,12,yes,draft,table-driven; use pointer redirection
+TXT-1704,ui,P0,inplace,00c784,0x8001bf84,800d138c,16,7,４枚のカードに,Number 4 cards,14,no,draft,table-driven; use pointer redirection
+TXT-1705,ui,P0,inplace,00c794,0x8001bf94,800d13d0,28,13,山札の順番を変更しました。,Deck reordered.,15,no,draft,table-driven; use pointer redirection
+TXT-1706,ui,P0,inplace,00c7b0,0x8001bfb0,800d1438,32,15,ダメージ５００を与えました。,lost 500 HP.,12,yes,draft,table-driven; use pointer redirection
+TXT-1707,ui,P0,inplace,00c7d0,0x8001bfd0,800d1434,32,15,自軍の領地内にいる全ゾイドに,All Zoids in your territory,27,no,draft,table-driven; use pointer redirection
 TXT-1708,ui,P0,inplace,00c7f0,0x8001bff0,800d14a4,28,13,ボタンを押してください。,Please press the button.,24,no,draft,table-driven; use pointer redirection
 TXT-1709,ui,P0,inplace,00c80c,0x8001c00c,800d14a0,28,13,カードを選択して、スタート,Select a card and press Start,29,no,draft,table-driven; use pointer redirection
 TXT-1710,ui,P0,inplace,00c828,0x8001c028,800d149c,28,13,手札内からトラッシュする,trash from your hand,20,no,draft,table-driven; use pointer redirection
-TXT-1711,ui,P0,inplace,00c844,0x8001c044,800d14e4,20,9,ドローされました。,was drawn.,10,no,draft,table-driven; use pointer redirection
-TXT-1712,ui,P0,inplace,00c858,0x8001c058,800d14e0,24,11,トラッシュした枚数分、,"for each card trashed,",22,no,draft,table-driven; use pointer redirection
+TXT-1711,ui,P0,inplace,00c844,0x8001c044,800d14e4,20,9,ドローされました。,per discard.,12,no,draft,table-driven; use pointer redirection
+TXT-1712,ui,P0,inplace,00c858,0x8001c058,800d14e0,24,11,トラッシュした枚数分、,Drew one card,13,no,draft,table-driven; use pointer redirection
 TXT-1713,ui,P0,inplace,00c870,0x8001c070,800d154c,16,7,味方ゾイドを,an allied Zoid,14,no,draft,table-driven; use pointer redirection
 TXT-1714,ui,P0,inplace,00c880,0x8001c080,800d15cc,28,13,カスタムカードを取りつける,attach a Custom card,20,no,draft,table-driven; use pointer redirection
 TXT-1715,ui,P0,inplace,00c89c,0x8001c09c,800d1618,20,9,に装備されました。,was equipped.,13,no,draft,table-driven; use pointer redirection
-TXT-1716,ui,P0,inplace,00c8b0,0x8001c0b0,800d1680,32,15,ＨＰが２００回復されました。,Recovered 200 HP.,17,no,draft,table-driven; use pointer redirection
-TXT-1717,ui,P0,inplace,00c8d0,0x8001c0d0,800d167c,28,13,自軍領地内にいる全ゾイドの,all Zoids in your territory,27,no,draft,table-driven; use pointer redirection
+TXT-1716,ui,P0,inplace,00c8b0,0x8001c0b0,800d1680,32,15,ＨＰが２００回復されました。,healed 200 HP.,14,yes,draft,table-driven; use pointer redirection
+TXT-1717,ui,P0,inplace,00c8d0,0x8001c0d0,800d167c,28,13,自軍領地内にいる全ゾイドの,All Zoids in your territory,27,no,draft,table-driven; use pointer redirection
 TXT-1718,ui,P0,inplace,00c8ec,0x8001c0ec,800d16e4,24,11,行動の順番を交代する,swap action order,17,no,draft,table-driven; use pointer redirection
 TXT-1719,ui,P0,inplace,00c904,0x8001c104,800d172c,28,13,順番を交代する味方ゾイドを,the allied Zoid to swap,23,no,draft,table-driven; use pointer redirection
 TXT-1720,ui,P0,inplace,00c920,0x8001c120,800d1728,28,13,さきほど選んだ味方ゾイドと,with the Zoid selected earlier,30,no,draft,table-driven; use pointer redirection

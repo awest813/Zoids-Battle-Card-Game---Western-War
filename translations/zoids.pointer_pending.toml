@@ -22193,7 +22193,7 @@ ptr_addrs = ["0x800d0f68"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "+1."
+en = "this turn."
 note = "ui inplace max=9"
 
 [[entry]]
@@ -22206,7 +22206,7 @@ ptr_addrs = ["0x800d0f64"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "All Zoids' hit rolls"
+en = "get +1 to hit"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -22219,7 +22219,7 @@ ptr_addrs = ["0x800d0f60"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "attack this turn"
+en = "All attackers"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -22232,7 +22232,7 @@ ptr_addrs = ["0x800d0fd0"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Move in action order."
+en = "in turn order."
 note = "ui inplace max=15"
 
 [[entry]]
@@ -22245,7 +22245,7 @@ ptr_addrs = ["0x800d0fcc"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "the Zoid at the water's edge"
+en = "Move shoreline Zoids"
 note = "ui inplace max=9"
 
 [[entry]]
@@ -22440,7 +22440,7 @@ ptr_addrs = ["0x800d12bc"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Add to your base's HP."
+en = "to your base."
 note = "ui inplace max=15"
 
 [[entry]]
@@ -22453,7 +22453,7 @@ ptr_addrs = ["0x800d12b8"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "the Zoid's HP"
+en = "Add the Zoid's HP"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -22492,7 +22492,7 @@ ptr_addrs = ["0x800d1394"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "return to the deck in that order."
+en = "deck order."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22505,7 +22505,7 @@ ptr_addrs = ["0x800d1390"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Assign any numbers."
+en = "to set their"
 note = "ui inplace max=15"
 
 [[entry]]
@@ -22518,7 +22518,7 @@ ptr_addrs = ["0x800d138c"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "to 4 cards"
+en = "Number 4 cards"
 note = "ui inplace max=7"
 
 [[entry]]
@@ -22531,7 +22531,7 @@ ptr_addrs = ["0x800d13d0"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Changed the deck order."
+en = "Deck reordered."
 note = "ui inplace max=13"
 
 [[entry]]
@@ -22544,7 +22544,7 @@ ptr_addrs = ["0x800d1438"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Dealt 500 damage."
+en = "lost 500 HP."
 note = "ui inplace max=15"
 
 [[entry]]
@@ -22557,7 +22557,7 @@ ptr_addrs = ["0x800d1434"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "all Zoids in your territory"
+en = "All Zoids in your territory"
 note = "ui inplace max=15"
 
 [[entry]]
@@ -22609,7 +22609,7 @@ ptr_addrs = ["0x800d14e4"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "was drawn."
+en = "per discard."
 note = "ui inplace max=9"
 
 [[entry]]
@@ -22622,7 +22622,7 @@ ptr_addrs = ["0x800d14e0"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "for each card trashed,"
+en = "Drew one card"
 note = "ui inplace max=11"
 
 [[entry]]
@@ -22674,7 +22674,7 @@ ptr_addrs = ["0x800d1680"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Recovered 200 HP."
+en = "healed 200 HP."
 note = "ui inplace max=15"
 
 [[entry]]
@@ -22687,7 +22687,7 @@ ptr_addrs = ["0x800d167c"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "all Zoids in your territory"
+en = "All Zoids in your territory"
 note = "ui inplace max=13"
 
 [[entry]]
