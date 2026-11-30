@@ -31,10 +31,10 @@ PACKED_MENU = {
 
 MENU = {
     "TXT-1853": "Add Zoid",
-    "TXT-1854": "Change a Zoid",
-    "TXT-1855": "Swap a Zoid",
-    "TXT-1856": "Move a Zoid",
-    "TXT-1857": "Delete a Zoid",
+    "TXT-1854": "Replace Zoid",
+    "TXT-1855": "Swap Zoids",
+    "TXT-1856": "Move Zoid",
+    "TXT-1857": "Remove Zoid",
     "TXT-1858": "Deploy?",
     "TXT-1859": "Choose Zoids.",
     "TXT-1860": "When ready,",

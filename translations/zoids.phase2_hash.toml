@@ -136,7 +136,7 @@ record_addr = 0x8001e44c
 term = "nul"
 pad = "slot"
 orig_w = 10
-en = "Change a Zoid"
+en = "Replace Zoid"
 note = "menu hash max=11"
 
 [[entry]]
@@ -147,7 +147,7 @@ record_addr = 0x8001e464
 term = "nul"
 pad = "slot"
 orig_w = 10
-en = "Swap a Zoid"
+en = "Swap Zoids"
 note = "menu hash max=11"
 
 [[entry]]
@@ -158,7 +158,7 @@ record_addr = 0x8001e47c
 term = "nul"
 pad = "slot"
 orig_w = 10
-en = "Move a Zoid"
+en = "Move Zoid"
 note = "menu hash max=11"
 
 [[entry]]
@@ -169,7 +169,7 @@ record_addr = 0x8001e494
 term = "nul"
 pad = "slot"
 orig_w = 10
-en = "Delete a Zoid"
+en = "Remove Zoid"
 note = "menu hash max=11"
 
 [[entry]]

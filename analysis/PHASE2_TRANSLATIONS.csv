@@ -1852,10 +1852,10 @@ TXT-1850,ui,P0,hash,00da40,0x8001d240,,40,19,コントローラのボタン配�
 TXT-1851,ui,P0,hash,00da68,0x8001d268,,36,17,戦闘ムービー表示の有無を選択します,Set battle movies,17,yes,draft,hash-safe; no in-place patch
 TXT-1852,ui,P0,hash,00da8c,0x8001d28c,,17,8,設定を終了します,Exit now,8,yes,draft,hash-safe; no in-place patch
 TXT-1853,menu,P0,hash,00ec34,0x8001e434,,24,11,ゾイドを登録できます,Add Zoid,8,yes,draft,hash-safe; no in-place patch
-TXT-1854,menu,P0,hash,00ec4c,0x8001e44c,,24,11,ゾイドを変更できます,Change a Zoid,13,no,draft,hash-safe; no in-place patch
-TXT-1855,menu,P0,hash,00ec64,0x8001e464,,24,11,ゾイドを交代できます,Swap a Zoid,11,yes,draft,hash-safe; no in-place patch
-TXT-1856,menu,P0,hash,00ec7c,0x8001e47c,,24,11,ゾイドを移動できます,Move a Zoid,11,yes,draft,hash-safe; no in-place patch
-TXT-1857,menu,P0,hash,00ec94,0x8001e494,,24,11,ゾイドを削除できます,Delete a Zoid,13,no,draft,hash-safe; no in-place patch
+TXT-1854,menu,P0,hash,00ec4c,0x8001e44c,,24,11,ゾイドを変更できます,Replace Zoid,12,no,draft,hash-safe; no in-place patch
+TXT-1855,menu,P0,hash,00ec64,0x8001e464,,24,11,ゾイドを交代できます,Swap Zoids,10,yes,draft,hash-safe; no in-place patch
+TXT-1856,menu,P0,hash,00ec7c,0x8001e47c,,24,11,ゾイドを移動できます,Move Zoid,9,yes,draft,hash-safe; no in-place patch
+TXT-1857,menu,P0,hash,00ec94,0x8001e494,,24,11,ゾイドを削除できます,Remove Zoid,11,yes,draft,hash-safe; no in-place patch
 TXT-1858,menu,P0,hash,00ecac,0x8001e4ac,,32,15,出撃します。よろしいですか？,Deploy?,7,yes,draft,hash-safe; no in-place patch
 TXT-1859,menu,P0,hash,00eccc,0x8001e4cc,,36,17,出撃させるゾイドを選んでください。,Choose Zoids.,13,yes,draft,hash-safe; no in-place patch
 TXT-1860,menu,P0,hash,00ecf0,0x8001e4f0,,16,7,選び終わったら,"When ready,",11,no,draft,hash-safe; no in-place patch

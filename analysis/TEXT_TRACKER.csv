@@ -1852,10 +1852,10 @@ TXT-1850,00da40,8001d240,37,18,ui,hash,0,,40,19,39,P0,translated,コントロー
 TXT-1851,00da68,8001d268,35,17,ui,hash,0,,36,17,35,P0,translated,戦闘ムービー表示の有無を選択します,Set battle movies,dispatch-arg content hash; fallback static patch
 TXT-1852,00da8c,8001d28c,17,8,ui,hash,0,,17,8,16,P0,translated,設定を終了します,Exit now,dispatch-arg content hash; fallback static patch
 TXT-1853,00ec34,8001e434,21,10,menu,hash,0,,24,11,23,P0,translated,ゾイドを登録できます,Add Zoid,dispatch-arg content hash; fallback static patch
-TXT-1854,00ec4c,8001e44c,21,10,menu,hash,0,,24,11,23,P0,translated,ゾイドを変更できます,Change a Zoid,dispatch-arg content hash; fallback static patch
-TXT-1855,00ec64,8001e464,21,10,menu,hash,0,,24,11,23,P0,translated,ゾイドを交代できます,Swap a Zoid,dispatch-arg content hash; fallback static patch
-TXT-1856,00ec7c,8001e47c,21,10,menu,hash,0,,24,11,23,P0,translated,ゾイドを移動できます,Move a Zoid,dispatch-arg content hash; fallback static patch
-TXT-1857,00ec94,8001e494,21,10,menu,hash,0,,24,11,23,P0,translated,ゾイドを削除できます,Delete a Zoid,dispatch-arg content hash; fallback static patch
+TXT-1854,00ec4c,8001e44c,21,10,menu,hash,0,,24,11,23,P0,translated,ゾイドを変更できます,Replace Zoid,dispatch-arg content hash; fallback static patch
+TXT-1855,00ec64,8001e464,21,10,menu,hash,0,,24,11,23,P0,translated,ゾイドを交代できます,Swap Zoids,dispatch-arg content hash; fallback static patch
+TXT-1856,00ec7c,8001e47c,21,10,menu,hash,0,,24,11,23,P0,translated,ゾイドを移動できます,Move Zoid,dispatch-arg content hash; fallback static patch
+TXT-1857,00ec94,8001e494,21,10,menu,hash,0,,24,11,23,P0,translated,ゾイドを削除できます,Remove Zoid,dispatch-arg content hash; fallback static patch
 TXT-1858,00ecac,8001e4ac,29,14,menu,hash,0,,32,15,31,P0,translated,出撃します。よろしいですか？,Deploy?,dispatch-arg content hash; fallback static patch
 TXT-1859,00eccc,8001e4cc,35,17,menu,hash,0,,36,17,35,P0,translated,出撃させるゾイドを選んでください。,Choose Zoids.,dispatch-arg content hash; fallback static patch
 TXT-1860,00ecf0,8001e4f0,15,7,menu,hash,0,,16,7,15,P0,translated,選び終わったら,"When ready,",dispatch-arg content hash; fallback static patch
