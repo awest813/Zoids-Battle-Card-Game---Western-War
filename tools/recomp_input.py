@@ -4,6 +4,7 @@ import json
 import math
 import socket
 import time
+from pathlib import Path
 
 BUTTONS = {
     "select": 0x0001, "l3": 0x0002, "r3": 0x0004, "start": 0x0008,
@@ -67,8 +68,9 @@ def press(name, hold=0.4, port=DEFAULT_PORT):
     time.sleep(0.3)
 
 
-def shot(path, port=DEFAULT_PORT):
-    return checked_cmd({"id": 3, "cmd": "screenshot_file", "path": path}, port)
+def shot(path, port=DEFAULT_PORT, *, hires=False):
+    command = "screenshot_hires" if hires else "screenshot_file"
+    return checked_cmd({"id": 3, "cmd": command, "path": str(Path(path).resolve())}, port)
 
 
 def main():
@@ -77,7 +79,10 @@ def main():
     ap.add_argument("--press", action="append", default=[], help="button[:hold]")
     ap.add_argument("--shot", default="")
     ap.add_argument("--wait", type=float, default=0)
+    ap.add_argument("--hires", action="store_true", help="capture the rendered surface with --shot")
     args = ap.parse_args()
+    if args.hires and not args.shot:
+        ap.error("--hires requires --shot")
     if args.wait:
         time.sleep(args.wait)
     try:
@@ -88,7 +93,7 @@ def main():
             print("press", name)
             press(name, float(hold) if hold else 0.4, args.port)
         if args.shot:
-            print(shot(args.shot, args.port))
+            print(shot(args.shot, args.port, hires=args.hires))
     except (DebugRequestError, OSError, ValueError) as exc:
         ap.exit(1, f"{exc}\n")
     return 0

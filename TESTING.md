@@ -73,6 +73,8 @@ python -X utf8 tools\ram_probe.py regs --port 4371
 python -X utf8 tools\ram_probe.py read --port 4371 --addr 0x800EAB2C --len 16
 ```
 
+For English texture checks, add `--hires` to `--shot` with the OpenGL renderer. This captures the rendered surface, including translated textures, in hidden OpenGL sessions as well. The default capture reads native VRAM. Relative output paths resolve from the directory where the helper runs.
+
 The input helper sends active-low masks and reports rejected requests with the command and port. Use `sub` to choose an `xlate` action and check for `xlate.reloaded: true` after a reload. Use `op` for `savestate`, choose a slot from `0` through `11`, and check that the reply echoes the requested slot and operation. Wait for a completed file after requesting a save state or `present_shot` capture.
 
 ---
@@ -94,6 +96,8 @@ Wait a few seconds. Expected text:
 - `No scenario.`
 
 The saved state may be from an older table; the runtime's idle sweep repairs the pointers within a few frames.
+
+Two disposable card images exercised failure paths. Changing one byte of the saved Empire point balance made Scenario Load show “Could not load game data.” Retrying produced the same message and Back returned to the title. The fixture still differed from the earned card by that one byte. On a separate formatted card, fifteen single-block files occupied all the space. Choosing Save at Operations Base showed “Not enough free space.” Confirming returned to the same 12,500-point base and the entire card remained byte-identical. An OpenGL capture of the load failure included the English SAVE DATA heading above the message.
 
 To exercise native saves, launch English with the full translation and texture packs and a disposable `-SaveDir`. Clear Republic training and use **Operations Base → Save**. Confirm the first write, then return to **Save** and confirm **Overwrite save?**. Both operations should return to Operations Base. In the regression test, both writes produced the same 128 KiB `card1.mcd` as the control run from the same checkpoint with translations disabled. The card contained one `BISLPS-03255` save block.
 
@@ -291,7 +295,7 @@ The capture comparison aligned each portrait and checked the nameplate. It also 
 | Album | Opened the English album selector. Card detail, Zoid Album and Movie Album have in-game captures. All 153 Movie Album clips returned to their selected tiles. | Unlock progression through normal campaigns |
 | Options | Changed sound, button mapping and battle animations in a battle, saved to a native card and checked all three after a cold restart. | Info actions under alternate layouts |
 | Deployment, deck and gameplay | Checked deck creation and editing, the registered-slot controls, card targeting, turn banners and all four battle phases. See the scripted choice checks below. | Triggering the situational card effects in ordinary battles |
-| Operations Base, Supply, Save | Checked all five Operations Base commands, both shops' stage requirements and the battle save overwrite prompt. | Playing the late unlock missions through victory and testing save errors |
+| Operations Base, Supply, Save | Checked all five Operations Base commands, both shops' stage requirements and the battle save overwrite prompt. | Playing the late unlock missions through victory and checking other card errors |
 | Battle Results | Both training victories displayed English results, awarded 2,000 points and opened the debriefing. | Full campaign playthroughs |
 
 To reproduce the trade check, put a copy of the same campaign save in each slot. Each copy in this test held two Iguan and two Shield Liger cards. Select an empty offer space in each row and press Circle to choose a card. Offer Iguan from slot 1 and Shield Liger from slot 2. Press Start, confirm the exchange, and save to each card. At each overwrite prompt, move up from No to Yes and confirm. The resulting memory-card files held one Iguan and three Shield Ligers in slot 1, and three Iguan and one Shield Liger in slot 2. The other 272 inventory counters on each card matched the starting save.
@@ -350,7 +354,7 @@ At Red Last (Empire Stage 4), the briefing led to Deck Select and a five-Zoid de
 
 During the second enemy turn at Red Last, the “Use it?” prompt appeared during a Stealth Viper attack. Cross declined the optional card and combat resumed with Iguan at 1,100 HP. At the next player turn, Iguan had 700 HP. On turn eleven, selecting Support Unit from the hand displayed its name above the card-use prompt. Confirming displayed the single-attack bonus of +200. A separate "Use a card?" prompt appeared when Saber Tiger attacked the Republic base. From the same checkpoint, Yes opened the Hand/End menu and No returned to the Normal Attack panel with the base still at 1,500 HP.
 
-On turn thirteen at Red Last, Saber Tiger destroyed the Republic base with four enemy Zoids still on the board. Battle Results awarded 1,000 Assault Points, 1,500 for three defeated Zoids and 3,000 for the base. The reward screens showed one Brachios and one Burgan Dane. Operations Base showed 12,500 points. After confirming the native save, the Empire clearance mask was 0x0F and the stored balance was 12,500. Sortie opened Stage 5, Lake Hesperides. A separate script replay displayed both rows of the revised mission objective and the complete Burgan assignment in three rows at each of its two script locations.
+On turn thirteen at Red Last, Saber Tiger destroyed the Republic base with four enemy Zoids still on the board. Battle Results awarded 1,000 Assault Points, 1,500 for three defeated Zoids and 3,000 for the base. The reward screens showed one Brachios and one Burgan Dane. Comparing all 274 inventory counters on the native cards before and after the battle showed three gains of one card each: Brachios, Pile Bunker and Burgan Dane. Operations Base showed 12,500 points. After confirming the native save, the Empire clearance mask was 0x0F and the stored balance was 12,500. Sortie opened Stage 5, Lake Hesperides. A separate script replay displayed both rows of the revised mission objective and the complete Burgan assignment in three rows at each of its two script locations.
 
 Replaying the Red Last victory checkpoint showed the complete Brachios arrival report on one page. A single confirmation advanced to the question about Brigadier General Burgan. At Lake Hesperides, the campaign briefing reached Deck Select and the Across the Lake title card. The 90-point roster of two Saber Tigers, two Red Horns, Brachios and two Saicurtises reached turn two with all seven Zoids on the board.
 
