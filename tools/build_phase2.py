@@ -87,11 +87,16 @@ if missing:
 HASH_SAFE_OVERRIDES = {"TXT-0003", "TXT-0066"}
 # DAT names also appear as standalone rule and roster labels in the EXE.
 # Keep their dispatch spelling consistent when both tables know the same key.
-COMPACT_CARD_NAMES = {name: COMPACT_CARD_LABELS.get(english, english.upper())
-                      for name, english in english_names().items()}
-for name, label in COMPACT_CARD_NAMES.items():
+COMPACT_CARD_NAMES = {}
+label_owners = {}
+for name, english in english_names().items():
+    label = COMPACT_CARD_LABELS.get(english, english.upper())
     if not label.isascii() or len(label) > 13:
         raise ValueError(f"{name} does not fit the compact card name field: {label}")
+    owner = label_owners.setdefault(label, english)
+    if owner != english:
+        raise ValueError(f"Compact card label {label!r} used for both {owner} and {english}")
+    COMPACT_CARD_NAMES[name] = label
 for row in tracker:
     if row["id"] in ALL_TR and row["japanese"] in COMPACT_CARD_NAMES:
         ALL_TR[row["id"]] = COMPACT_CARD_NAMES[row["japanese"]]

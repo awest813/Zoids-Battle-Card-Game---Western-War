@@ -76,7 +76,7 @@ COMPACT_CARD_LABELS = {
     "Blade Liger BS": "BLADE LGR BS",
     "All-Direction Shot": "ALL-DIR SHOT",
     "Long-Range Missile": "LR MISSILE",
-    "Self-Repair Unit": "REPAIR UNIT",
+    "Self-Repair Unit": "SELF-REPAIR",
     "Twin Rapid-Fire Gun": "TWIN R.F. GUN",
     "Zoid Core Booster": "CORE BOOSTER",
     "Rapid-Fire Pod": "R. FIRE POD",

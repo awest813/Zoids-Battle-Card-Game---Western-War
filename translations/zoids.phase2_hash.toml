@@ -1217,7 +1217,7 @@ note = "Exact DAT card name field. The compact font uses uppercase Latin."
 src_hex = "8ea98cc88f43959c8bad89bb8386836a83628367"
 src_jp = "自己修復強化ユニット"
 term = "nul"
-en = "REPAIR UNIT"
+en = "SELF-REPAIR"
 note = "Exact DAT card name field. The compact font uses uppercase Latin."
 
 [[entry]]
