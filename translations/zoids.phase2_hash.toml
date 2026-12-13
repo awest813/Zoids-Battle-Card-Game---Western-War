@@ -608,7 +608,7 @@ note = "UI display string outside static tracker"
 src_hex = "8351815b838082cc8b4c985e82f0838d815b836882b582dc82b7"
 src_jp = "ゲームの記録をロードします"
 term = "nul"
-en = "Load Save"
+en = "Load Game"
 note = "UI display string outside static tracker"
 
 [[entry]]

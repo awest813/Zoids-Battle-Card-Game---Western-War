@@ -75,7 +75,7 @@ MEMORY = {
 MEMORY_DISPLAY = {
     "　『メモリーカード差込口１』　　": " Memory Card 1  ",
     "　『メモリーカード差込口２』　　": " Memory Card 2  ",
-    "ゲームの記録をロードします": "Load Save",
+    "ゲームの記録をロードします": "Load Game",
 }
 
 # Several card messages reuse the same Japanese opening in a question, a
