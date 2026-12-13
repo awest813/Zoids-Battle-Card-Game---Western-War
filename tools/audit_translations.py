@@ -5,8 +5,9 @@ import tomllib
 from collections import Counter
 
 from battle_script import dialogue_groups, short_dialogue_slots
-from card_catalog import english_names, zoid_label_slots
+from card_catalog import card_records, english_names, zoid_label_slots
 from card_text_table import EXE, RAM_BASE, card_text_slots
+from translations_card_labels import COMPACT_CARD_LABELS
 from translations_polish import SLOT_TRANSLATIONS
 from translations_dialogue_short import SHORT_DIALOGUE
 from translations_objectives import OBJECTIVES, fits_objective
@@ -93,6 +94,22 @@ for row in translated:
 for f in ("translations/zoids.master.toml", *live_files):
     with open(f, "rb") as table:
         d = tomllib.load(table)["entry"]
+    if f == "translations/zoids.phase2_hash.toml":
+        # Match the raw DAT field used by the game, including faction variants.
+        labels = {}
+        for entry in d:
+            labels.setdefault(bytes.fromhex(entry["src_hex"]), []).append(entry["en"])
+        checked_cards = 0
+        for kind, index, _, japanese, record in card_records():
+            source = record[:0x26].split(b"\0", 1)[0]
+            english = catalog_names[japanese]
+            expected = COMPACT_CARD_LABELS.get(english, english.upper())
+            actual = labels.get(source, [])
+            if actual != [expected]:
+                print(f"  {kind} {index} expected one label {expected!r}, found {actual!r}")
+                errors = True
+            checked_cards += 1
+        print("compact card labels checked", checked_cards)
     no_ptr = [e for e in d if "ptr_addrs" not in e]
     no_src = [e for e in d if "src_addr" not in e]
     no_pad = [e for e in d if "pad" not in e]
