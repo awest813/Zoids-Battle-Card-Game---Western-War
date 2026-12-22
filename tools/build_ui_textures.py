@@ -100,7 +100,7 @@ def memory_card(image, ratio, font):
 
 
 def name_banner(image, ratio, font):
-    scale = 4
+    scale = 2
     hd = image.resize((image.width * scale, image.height * scale), Image.Resampling.NEAREST)
     captions = (
         (160, 32, 72, "CHOOSE NATION"),
@@ -121,21 +121,9 @@ def name_banner(image, ratio, font):
     for x, y, width, label in captions:
         sx, sy, sw, sh = x * scale, y * scale, width * scale, 16 * scale
         hd.paste((0, 0, 0, 0), (sx, sy, sx + sw, sy + sh))
-        font_obj = ImageFont.truetype(font, 36)
-        text = f"- {label} -"
-        left, top, right, bottom = font_obj.getbbox(text, stroke_width=3)
-        glyphs = Image.new("RGBA", (right - left, bottom - top))
-        ImageDraw.Draw(glyphs).text(
-            (-left, -top), text, font=font_obj, fill=ink, stroke_width=3, stroke_fill=outline
-        )
-        max_w, max_h = sw - 8, sh - 8
-        if glyphs.width > max_w or glyphs.height > max_h:
-            fit = min(max_w / glyphs.width, max_h / glyphs.height)
-            glyphs = glyphs.resize((max(1, round(glyphs.width * fit)), max(1, round(glyphs.height * fit))),
-                                   Image.Resampling.LANCZOS)
-        gx = sx + (sw - glyphs.width) // 2
-        gy = sy + (sh - glyphs.height) // 2
-        hd.alpha_composite(glyphs, (gx, gy))
+        glyphs = hd_text_layer(f"- {label} -", (sw - 4, sh - 4), font, 18,
+                               ink, outline, stroke_width=2)
+        hd.alpha_composite(glyphs, (sx + 2, sy + 2))
     return hd
 
 
@@ -621,6 +609,12 @@ def main():
             "79154A56B51A7D00": generated_master("battle_result_republic_en.png"),
             "9AAE8862C1D40981": generated_master("battle_result_empire_en.png"),
         }.get(upload)
+        if generated_fullscreen is not None:
+            # 2x HD (640x480) stays crisp across dozens of fade variants while
+            # keeping the whole texture pack inside the runtime's 512 MiB preload cap.
+            target_size = (dimensions[0] * 2, dimensions[1] * 2)
+            if generated_fullscreen.size != target_size:
+                generated_fullscreen = generated_fullscreen.resize(target_size, Image.Resampling.LANCZOS)
         output.mkdir(parents=True, exist_ok=True)
         for name, (original, box) in variants.items():
             if original.getchannel("A").getbbox() is None:
