@@ -129,7 +129,7 @@ CARD_TEXT_3 = {
 
     # Card 81 — All-Direction Shot
     "TXT-2116": "Lion-type Zoids only.",
-    "TXT-2115": "Riding Zoid's range +2.",
+    "TXT-2115": "Piloted Zoid's range +2.",
 
     # Card 82 — Long-Range Missile
     "TXT-2114": "Mammoth / Gordos",
@@ -152,7 +152,7 @@ CARD_TEXT_3 = {
     "TXT-2103": "it can be used as a shooting weapon with range 6 and attack 500.",
     "TXT-2102": "It can be used as.",
     "TXT-2101": "If used as a shooting weapon, this card",
-    "TXT-2100": "is trashed.",
+    "TXT-2100": "is discarded.",
 
     # Card 86 — Twin Rapid-Fire Gun
     "TXT-2099": "Declare the use of the large-bore impact cannon.",
@@ -166,8 +166,8 @@ CARD_TEXT_3 = {
     # Card 87 — Chobham Armor
     "TXT-2092": "Cannot be targeted by shooting attacks. However,",
     "TXT-2091": "it still receives counterattacks.",
-    "TXT-2090": "*When it takes damage, trash this card.",
-    "TXT-2089": "Trash this card.",
+    "TXT-2090": "*When it takes damage, discard this card.",
+    "TXT-2089": "Discard this card.",
 
     # Card 88 — Zoid Core Booster
     "TXT-2088": "A Zoid hit by a shooting attack",
@@ -180,7 +180,7 @@ CARD_TEXT_3 = {
     # Card 89 — Rapid-Fire Pod
     "TXT-2082": "Fighting attack +300.",
     "TXT-2081": "Instead of attacking, declare its use.",
-    "TXT-2080": "Crush mountain squares in a straight line up to D6/2",
+    "TXT-2080": "Crush mountain squares straight ahead (die/2, round up)",
     "TXT-2079": "(half a die, rounded up) and turn them into plain.",
     "TXT-2078": "Turn them into plain.",
 

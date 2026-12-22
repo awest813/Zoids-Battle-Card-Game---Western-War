@@ -215,7 +215,7 @@ TXT-0200,voice,その身で味わうがいい！,0x80013270,1,800c42d0,24,11,Fee
 TXT-0201,voice,親衛隊の恐ろしさ、,0x80013288,1,800c42cc,20,9,"The terror of the Imperial Guard,"
 TXT-0202,voice,く、くやしーっ！,0x8001329c,1,800c4368,20,9,F-frustrating!
 TXT-0203,voice,お願い、あたって！,0x800132b0,1,800c4364,20,9,"Please, hit!"
-TXT-0204,voice,ちょっとマズいわね,0x800132c4,1,800c4360,20,9,This is a little bad.
+TXT-0204,voice,ちょっとマズいわね,0x800132c4,1,800c4360,20,9,This doesn't look good.
 TXT-0205,voice,逃がさないわ！,0x800132d8,1,800c435c,16,7,I won't let you escape!
 TXT-0206,voice,そこっ！,0x800132e8,1,800c4358,12,5,There!
 TXT-0207,voice,いっくわよ！,0x800132f4,1,800c4354,16,7,Here I go!
@@ -235,7 +235,7 @@ TXT-0220,voice,フフフフ…,0x80013410,1,800c43a4,12,5,Heh heh heh...
 TXT-0221,voice,ボクもヤキがまわったかな？,0x8001341c,1,800c43a0,28,13,Have I gotten rusty?
 TXT-0222,voice,鬼ゴッコはお終いにしようよ,0x80013438,1,800c4398,28,13,Let's end this game of tag.
 TXT-0223,voice,逃げられないよ…,0x80013454,1,800c4394,20,9,You can't escape...
-TXT-0224,voice,ボクのヘルディガンナーからは,0x80013468,1,800c4390,32,15,From my Hel Digunner
+TXT-0224,voice,ボクのヘルディガンナーからは,0x80013468,1,800c4390,32,15,From my Heldigunner
 TXT-0225,voice,プンスカプンだっ！,0x80013488,1,800c4424,20,9,I'm furious!
 TXT-0226,voice,もう！覚えてなさいよ！,0x8001349c,1,800c4420,24,11,Just you wait!
 TXT-0227,voice,良くもやってくれたわねっ！,0x800134b4,1,800c441c,28,13,You'll pay for that!
@@ -244,7 +244,7 @@ TXT-0229,voice,ちょっとマズイかなー？,0x800134dc,1,800c4414,24,11,Thi
 TXT-0230,voice,ちょっ、,0x800134f4,1,800c4410,12,5,"W-wait,"
 TXT-0231,voice,当たりますよーに！,0x80013500,1,800c440c,20,9,Please hit!
 TXT-0232,voice,まかせてっ！,0x80013514,1,800c4408,16,7,Leave it to me!
-TXT-0233,voice,この傷どーしてくれるのよっ！,0x80013524,1,800c4404,32,15,What are you going to do about this wound!
+TXT-0233,voice,この傷どーしてくれるのよっ！,0x80013524,1,800c4404,32,15,You'll pay for this scratch!
 TXT-0234,voice,許さないんだから！,0x80013544,1,800c43fc,20,9,I won't forgive you!
 TXT-0235,voice,あーん、もうっ！,0x80013558,1,800c43f8,20,9,"Aah, really!"
 TXT-0236,voice,ハンマーヘッド！,0x8001356c,1,800c43f4,20,9,Hammerhead!
@@ -253,7 +253,7 @@ TXT-0238,voice,いっくわよーっ！,0x80013594,1,800c43ec,20,9,Here I go!
 TXT-0239,voice,よーし、そこっ！,0x800135a8,1,800c43e8,20,9,"All right, there!"
 TXT-0240,voice,しかたがねぇなぁ,0x800135bc,1,800c448c,20,9,Can't be helped.
 TXT-0241,voice,やられちゃったものは,0x800135d0,1,800c4488,24,11,"If I've been beaten,"
-TXT-0242,voice,こりゃ、ちょっとヤバイかな？,0x800135e8,1,800c4484,32,15,This might be a little bad?
+TXT-0242,voice,こりゃ、ちょっとヤバイかな？,0x800135e8,1,800c4484,32,15,"Whoa, this might be bad..."
 TXT-0243,voice,オレばっかり狙うなよな！,0x80013608,1,800c4480,28,13,Don't just target me!
 TXT-0244,voice,なんで？,0x80013624,1,800c447c,12,5,Why?
 TXT-0245,voice,っと…これか？,0x80013630,1,800c4478,16,7,Uh... this?
@@ -264,8 +264,8 @@ TXT-0249,voice,このぉ！,0x80013688,1,800c4464,12,5,Why you!
 TXT-0250,voice,だまってらんねーぜ！,0x80013694,1,800c4460,24,11,I can't stay quiet!
 TXT-0251,voice,ここまでやられちゃ、,0x800136ac,1,800c445c,24,11,"If I've been beaten this badly,"
 TXT-0252,voice,わりいな、こっちも仕事でね,0x800136c4,1,800c4458,28,13,"Sorry, but this is my job."
-TXT-0253,voice,やってきやがったぜ！,0x800136e0,1,800c4454,24,11,They've come!
-TXT-0254,voice,カモがネギしょって,0x800136f8,1,800c4450,20,9,Like a duck with leeks
+TXT-0253,voice,やってきやがったぜ！,0x800136e0,1,800c4454,24,11,here they come!
+TXT-0254,voice,カモがネギしょって,0x800136f8,1,800c4450,20,9,"Like lambs to the slaughter,"
 TXT-0255,voice,この私としたことが…,0x8001370c,1,800c44f8,24,11,To think I'd...
 TXT-0256,voice,やはり出力がたりませんか,0x80013724,1,800c44f0,28,13,Output still insufficient?
 TXT-0257,voice,しかし…,0x80013740,1,800c44e8,12,5,However...
@@ -276,15 +276,15 @@ TXT-0261,voice,いきますよ,0x80013780,1,800c44d8,12,5,Here I go.
 TXT-0262,voice,まぁ、いいでしょう,0x8001378c,1,800c44d4,20,9,"Well, fine."
 TXT-0263,voice,少し出力不足ですが、,0x800137a0,1,800c44d0,24,11,"A little short on output, but"
 TXT-0264,voice,私をなめないでいただきたい,0x800137b8,1,800c44cc,28,13,Don't underestimate me.
-TXT-0265,voice,まだ、いけるな？,0x800137d4,1,800c44c8,20,9,"Still good, yes?"
-TXT-0266,voice,ないのでね,0x800137e8,1,800c44c0,12,5,Because I don't have it.
-TXT-0267,voice,シールドライガーでは,0x800137f4,1,800c44bc,24,11,"With a Shield Liger,"
-TXT-0268,voice,こっちは、ただの,0x8001380c,1,800c44b8,20,9,This is just a
+TXT-0265,voice,まだ、いけるな？,0x800137d4,1,800c44c8,20,9,"Still got it, right?"
+TXT-0266,voice,ないのでね,0x800137e8,1,800c44c0,12,5,you know.
+TXT-0267,voice,シールドライガーでは,0x800137f4,1,800c44bc,24,11,"ordinary Shield Liger,"
+TXT-0268,voice,こっちは、ただの,0x8001380c,1,800c44b8,20,9,This isn't just any
 TXT-0269,voice,この私からは逃げられませんよ,0x80013820,1,800c44b4,32,15,You can't escape me.
 TXT-0270,voice,おぼえてなさいよ！,0x80013840,3,800c4554;800c46bc;800c530c,20,9,Remember this!
 TXT-0271,voice,やってやるわよ！,0x80013854,1,800c4550,20,9,I'll do it!
 TXT-0272,voice,こんのー！,0x80013868,1,800c454c,12,5,Why you!
-TXT-0273,voice,ちょっと、きついかしら？,0x80013874,1,800c4548,28,13,Is this a little tough?
+TXT-0273,voice,ちょっと、きついかしら？,0x80013874,1,800c4548,28,13,This might be a bit tough...
 TXT-0274,voice,そこっ！　動かないでよ！,0x80013890,1,800c4544,28,13,There! Don't move!
 TXT-0275,voice,教えてあげるわ！,0x800138ac,1,800c4540,20,9,I'll teach you!
 TXT-0276,voice,レディの扱い方を,0x800138c0,1,800c453c,20,9,How to treat a lady.
@@ -296,20 +296,20 @@ TXT-0281,voice,逃げられないわよ！,0x80013924,1,800c4528,20,9,You can't 
 TXT-0282,voice,レドラーの照準からは,0x80013938,1,800c4524,24,11,From the Redler's sights
 TXT-0283,voice,さぁ、かわいがってあげるわ！,0x80013950,1,800c4520,32,15,"Now, I'll take good care of you!"
 TXT-0284,voice,おぼえてやがれっ！,0x80013970,1,800c45c4,20,9,Remember this!
-TXT-0285,voice,こんのぉぉぉぉぉぉぉっ！,0x80013984,1,800c45c0,28,13,Why youuu!
+TXT-0285,voice,こんのぉぉぉぉぉぉぉっ！,0x80013984,1,800c45c0,28,13,"Why, you...!"
 TXT-0286,voice,しねーぞぉ！,0x800139a0,1,800c45bc,16,7,I won't die!
 TXT-0287,voice,これで終わりになんか,0x800139b0,1,800c45b8,24,11,This won't be the end!
 TXT-0288,voice,今日は、日がわりぃな…,0x800139c8,1,800c45b0,24,11,Today is a bad day...
 TXT-0289,voice,このっ！,0x800139e0,1,800c45ac,12,5,Why you!
-TXT-0290,voice,うまくあたれぇっ！,0x800139ec,1,800c45a8,20,9,Hit well!
+TXT-0290,voice,うまくあたれぇっ！,0x800139ec,1,800c45a8,20,9,Hit your mark!
 TXT-0291,voice,とりゃぁぁぁぁぁっ！,0x80013a00,1,800c45a4,24,11,Take that!
 TXT-0292,voice,ちょこまかするんじゃねぇっ！,0x80013a18,1,800c45a0,32,15,Stop scurrying around!
 TXT-0293,voice,こらぁっ！,0x80013a38,1,800c459c,12,5,Hey!
 TXT-0294,voice,うけとりやがれっ！,0x80013a44,1,800c4598,20,9,Take this!
-TXT-0295,voice,このキズのうらみ、,0x80013a58,1,800c4594,20,9,"This wound's revenge,"
+TXT-0295,voice,このキズのうらみ、,0x80013a58,1,800c4594,20,9,"Payback for that hit,"
 TXT-0296,voice,くらいやがれっ！,0x80013a6c,1,800c4590,20,9,Take this!
 TXT-0297,voice,このっ、このっ、このっ！,0x80013a80,1,800c458c,28,13,"Why, why, why!"
-TXT-0298,voice,でかいのをおみまいするぜっ！,0x80013a9c,1,800c4588,32,15,I'll give you something big!
+TXT-0298,voice,でかいのをおみまいするぜっ！,0x80013a9c,1,800c4588,32,15,Here comes a big one!
 TXT-0299,voice,どうだ？,0x80013abc,3,800c4584;800c6634;800ce4d4,12,5,How's that?
 TXT-0300,voice,これでもくらえっ！,0x80013ac8,1,800c4580,20,9,Take this too!
 TXT-0301,voice,うぉぉぉぉぉりゃあっ！,0x80013adc,1,800c457c,24,11,Whoa!
@@ -678,7 +678,7 @@ TXT-0647,story,エウロペ攻略を行ってもらう。,0x80015b34,1,800c96b0,
 TXT-0648,story,今回、君にコマンダーとして,0x80015b54,1,800c96ac,28,13,You will command
 TXT-0649,story,本題に入ろう。,0x80015b70,1,800c9698,16,7,Let's get to the point.
 TXT-0650,story,あいさつはこれくらいにして,0x80015b80,1,800c9694,28,13,Enough with the greetings.
-TXT-0651,story,ルドルフ皇帝の代理だ。,0x80015b9c,1,800c9680,24,11,I act for Emperor Rudolf.
+TXT-0651,story,ルドルフ皇帝の代理だ。,0x80015b9c,1,800c9680,24,11,I act for Emperor Rudolph.
 TXT-0652,story,私はプロイツェン。,0x80015bb4,1,800c967c,20,9,I am Prozen.
 TXT-0653,story,よくきた,0x80015bc8,1,800c9664,12,5,"Welcome,"
 TXT-0654,story,良い知らせを待っている。,0x80015bd4,1,800c9a48,28,13,I await good news.
@@ -1169,10 +1169,10 @@ TXT-1117,story,できなかっただろう。,0x800187b0,1,800ccb6c,24,11,failed
 TXT-1118,story,君の力無しには達成,0x800187c8,1,800ccb68,20,9,we'd have
 TXT-1119,story,今回のオペレーションは、,0x800187dc,1,800ccb64,28,13,"Without you,"
 TXT-1120,story,いこうと思う。,0x800187f8,1,800ccb08,16,7,as his adviser.
-TXT-1121,story,ルドルフ皇帝を補佐して,0x80018808,1,800ccb04,24,11,at Emperor Rudolf's side
-TXT-1121,story,ルドルフ皇帝を補佐して,0x80018808,1,800e85e8,24,11,Supporting Emperor Rudolf
+TXT-1121,story,ルドルフ皇帝を補佐して,0x80018808,1,800ccb04,24,11,at Emperor Rudolph's side
+TXT-1121,story,ルドルフ皇帝を補佐して,0x80018808,1,800e85e8,24,11,Supporting Emperor Rudolph
 TXT-1122,story,私は、これからも,0x80018820,1,800ccb00,20,9,I intend to stay
-TXT-1123,story,ルドルフ皇帝はまだ若い。,0x80018834,1,800ccaec,28,13,and Emperor Rudolf is still young.
+TXT-1123,story,ルドルフ皇帝はまだ若い。,0x80018834,1,800ccaec,28,13,and Emperor Rudolph is still young.
 TXT-1124,story,ガイロス皇帝が亡くなられ、,0x80018850,1,800ccae8,28,13,"Emperor Guylos is dead,"
 TXT-1125,story,勝利ではないのだ！,0x8001886c,1,800ccad4,20,9,we cannot claim true victory!
 TXT-1126,story,これをつぶさない限り、真の,0x80018880,1,800ccad0,28,13,"Until we crush it there,"
@@ -1987,7 +1987,7 @@ TXT-1944,card,からの攻撃・反撃は命中判定−１、,0x8002460c,1,800e
 TXT-1945,card,「誘惑」男性パイロットが乗るゾイド,0x80024630,1,800ec87c,36,17,"[Temptation] Against this Zoid, attacks and counters"
 TXT-1946,card,レッドホーン,0x80024654,1,800ec870,16,7,RED HORN
 TXT-1947,card,山札を上から１枚トラッシュできる。,0x80024664,1,800ec844,36,17,of the opponent's deck.
-TXT-1948,card,た場合、ダメージを与えた上で相手の,0x80024688,1,800ec840,36,17,"after dealing damage, you may trash the top card"
+TXT-1948,card,た場合、ダメージを与えた上で相手の,0x80024688,1,800ec840,36,17,"after dealing damage, you may discard the top card"
 TXT-1949,card,「かく乱」基地に対する攻撃が命中し,0x800246ac,1,800ec83c,36,17,"[Disruption] When an attack on a base hits,"
 TXT-1950,card,Ｍ型ゾイドのみ,0x800246d0,2,800ec838;800ec878,16,7,M-type Zoids only.
 TXT-1951,card,ダークホーン,0x800246e0,1,800ec830,16,7,DARK HORN
@@ -2119,7 +2119,7 @@ TXT-2076,card,させる。,0x800255a8,1,800ec1b8,12,5,It is moved.
 TXT-2077,card,格闘攻撃が命中した敵ゾイドを,0x800255b4,1,800ec1b0,32,15,An enemy Zoid hit by a fighting attack
 TXT-2078,card,地とする。,0x800255d4,1,800ec17c,12,5,Turn them into plain.
 TXT-2079,card,数切り上げ）分の山のマスを砕いて平,0x800255e0,1,800ec178,36,17,"(half a die, rounded up) and turn them into plain."
-TXT-2080,card,正面からＤ６／２（サイコロ半分、端,0x80025604,1,800ec174,36,17,Crush mountain squares in a straight line up to D6/2
+TXT-2080,card,正面からＤ６／２（サイコロ半分、端,0x80025604,1,800ec174,36,17,"Crush mountain squares straight ahead (die/2, round up)"
 TXT-2081,card,攻撃する代わりに使用宣言する。,0x80025628,1,800ec170,32,15,"Instead of attacking, declare its use."
 TXT-2082,card,格闘攻撃力＋３００,0x80025648,1,800ec16c,20,9,Fighting attack +300.
 TXT-2083,card,※Ｓ型・Ｍ型のみ装備できる。,0x8002565c,1,800ec144,32,15,*Only S/M-types can equip.
@@ -2128,8 +2128,8 @@ TXT-2085,card,って移動できない場合は、移動する代,0x800256a0,1,8
 TXT-2086,card,させる。基地や、バリケードなどがあ,0x800256c4,1,800ec138,36,17,If a base or barricade
 TXT-2087,card,後方に２マス移動,0x800256e8,2,800ec134;800ec1b4,20,9,is moved 2 squares backward.
 TXT-2088,card,射撃攻撃が命中したゾイドを,0x800256fc,1,800ec130,28,13,A Zoid hit by a shooting attack
-TXT-2089,card,　トラッシュする。,0x80025718,1,800ec0f8,20,9,Trash this card.
-TXT-2090,card,※ダメージを受けたらこのカードを,0x8002572c,1,800ec0f4,36,17,"*When it takes damage, trash this card."
+TXT-2089,card,　トラッシュする。,0x80025718,1,800ec0f8,20,9,Discard this card.
+TXT-2090,card,※ダメージを受けたらこのカードを,0x8002572c,1,800ec0f4,36,17,"*When it takes damage, discard this card."
 TXT-2091,card,撃は受ける。,0x80025750,1,800ec0f0,16,7,it still receives counterattacks.
 TXT-2092,card,射撃攻撃の目標にならない。ただし反,0x80025760,1,800ec0ec,36,17,"Cannot be targeted by shooting attacks. However,"
 TXT-2093,card,　自機ゾイドのＨＰを２００減らす。,0x80025784,1,800ec0c4,36,17,reduce your Zoid's HP by 200.
@@ -2139,7 +2139,7 @@ TXT-2096,card,　１マス後方に移動する。基地やバリ,0x800257f0,1,8
 TXT-2097,card,※攻撃すると反動で自機ゾイドは,0x80025814,1,800ec0b4,32,15,"*After attacking, recoil moves your Zoid"
 TXT-2098,card,攻撃力７００,0x80025834,1,800ec0b0,16,7,Attack 700.
 TXT-2099,card,大口径衝撃砲を使用宣言する。,0x80025844,1,800ec0ac,32,15,Declare the use of the large-bore impact cannon.
-TXT-2100,card,ードはトラッシュされる。,0x80025864,1,800ec084,28,13,is trashed.
+TXT-2100,card,ードはトラッシュされる。,0x80025864,1,800ec084,28,13,is discarded.
 TXT-2101,card,射撃武器として使用した場合、このカ,0x80025880,1,800ec080,36,17,"If used as a shooting weapon, this card"
 TXT-2102,card,として使用できる。,0x800258a4,1,800ec07c,20,9,It can be used as.
 TXT-2103,card,射程６　攻撃力５００の射撃武器,0x800258b8,1,800ec078,32,15,it can be used as a shooting weapon with range 6 and attack 500.
@@ -2154,7 +2154,7 @@ TXT-2111,card,、そのゾイドをＨＰ５００の状態で復,0x800259c4,1,8
 TXT-2112,card,らに＋２００される。,0x800259e8,1,800ebfc0,24,11,is increased by +200.
 TXT-2113,card,自己修復する場合、回復するＨＰがさ,0x80025a00,1,800ebfbc,36,17,"When self-repairing, the HP recovered"
 TXT-2114,card,マンモス・ゴルドス,0x80025a24,1,800ebfb0,20,9,Mammoth / Gordos
-TXT-2115,card,乗機ゾイドの射程＋２,0x80025a38,1,800ebf7c,24,11,Riding Zoid's range +2.
+TXT-2115,card,乗機ゾイドの射程＋２,0x80025a38,1,800ebf7c,24,11,Piloted Zoid's range +2.
 TXT-2116,card,ライオン型ゾイドのみ。,0x80025a50,1,800ebf78,24,11,Lion-type Zoids only.
 TXT-2117,card,１枚カードを引くことができる。,0x80025a68,1,800ebf40,32,15,You can draw 1 card.
 TXT-2118,card,攻撃が命中したら、自分の山札から,0x80025a88,1,800ebf3c,36,17,"When an attack hits, you may draw 1 card from your deck."
@@ -2278,9 +2278,9 @@ TXT-2235,card,砂漠地形を,0x80026758,1,800eb7b0,12,5,Desert terrain can be c
 TXT-2236,card,装備したゾイドに砂漠適性が付く。,0x80026764,1,800eb7ac,36,17,The equipped Zoid gains desert aptitude.
 TXT-2237,card,の水のマスを凍らせて平地とする。,0x80026788,1,800eb774,36,17,freeze that many water squares into plains.
 TXT-2238,card,の森のマスを焼いて平地とする。,0x800267ac,1,800eb734,32,15,burn that many forest squares into plains.
-TXT-2239,card,正面からＤ６／２（サイコロ半分）分,0x800267cc,2,800eb730;800eb770,36,17,"Roll a d6 and halve the result. Straight ahead,"
+TXT-2239,card,正面からＤ６／２（サイコロ半分）分,0x800267cc,2,800eb730;800eb770,36,17,"Roll a die and halve the result. Straight ahead,"
 TXT-2240,card,パイロットカードをトラッシュする。,0x800267f0,1,800eb6f4,36,17,that was attacked.
-TXT-2241,card,攻撃した敵ゾイドに付けられた,0x80026814,1,800eb6f0,32,15,Trash the Pilot Card attached to the enemy Zoid
+TXT-2241,card,攻撃した敵ゾイドに付けられた,0x80026814,1,800eb6f0,32,15,Discard the Pilot Card attached to the enemy Zoid
 TXT-2242,card,ダメージ１００,0x80026834,1,800eb6b8,16,7,100 damage.
 TXT-2243,card,るゾイドにも,0x80026844,1,800eb6b4,16,7,for
 TXT-2244,card,バックファイアーで真後ろ１マスにい,0x80026854,1,800eb6b0,36,17,Backfire also hits Zoids one square directly behind
@@ -2302,7 +2302,7 @@ TXT-2259,card,森　射撃・格闘＋１００,0x80026a08,1,800eb5ec,24,11,Fore
 TXT-2260,card,　きる。,0x80026a20,1,800eb5c4,12,5,It can.
 TXT-2261,card,※攻撃は相手が射程内にいなくてもで,0x80026a2c,1,800eb5c0,36,17,*The attack can be made even if the enemy is not in range.
 TXT-2262,card,ッシュする。,0x80026a50,1,800eb5bc,16,7,this card.
-TXT-2263,card,て１度だけ攻撃できる。攻撃後にトラ,0x80026a60,1,800eb5b8,36,17,"After attacking, trash"
+TXT-2263,card,て１度だけ攻撃できる。攻撃後にトラ,0x80026a60,1,800eb5b8,36,17,"After attacking, discard"
 TXT-2264,card,破壊されたゾイドは相手ゾイドに対し,0x80026a84,1,800eb5b4,36,17,The destroyed Zoid can attack an enemy Zoid once.
 TXT-2265,card,味方ゾイドが破壊された直後に使用す,0x80026aa8,1,800eb5ac,36,17,Use immediately after an allied Zoid is destroyed.
 TXT-2266,card,カードを１枚、手札にもどせる。,0x80026acc,1,800eb570,32,15,to your hand.
@@ -2311,10 +2311,10 @@ TXT-2268,card,て使用できる。,0x80026b10,1,800eb538,16,7,the opponent who 
 TXT-2269,card,そのカードの効果を出した相手に対し,0x80026b20,1,800eb534,36,17,Apply Spy's effect against
 TXT-2270,card,ときに使用する。,0x80026b44,1,800eb530,20,9,"""Spy."""
 TXT-2271,card,イベントカード「スパイ」を出された,0x80026b58,1,800eb52c,36,17,Use when the opponent plays the Event Card
-TXT-2272,card,※移動フェイズ終了時にトラッシュす,0x80026b7c,1,800eb500,36,17,*Trash this card at the end of the Movement Phase.
+TXT-2272,card,※移動フェイズ終了時にトラッシュす,0x80026b7c,1,800eb500,36,17,*Discard this card at the end of the Move Phase.
 TXT-2273,card,水を６マス移動できる。,0x80026ba0,1,800eb4fc,24,11,can move 6 spaces through water.
 TXT-2274,card,ら何機でも,0x80026bb8,1,800eb4f8,12,5,any number of them
-TXT-2275,card,合に使用する。その移動フェイズ内な,0x80026bc4,1,800eb4f4,36,17,"During that Movement Phase,"
+TXT-2275,card,合に使用する。その移動フェイズ内な,0x80026bc4,1,800eb4f4,36,17,"During that Move Phase,"
 TXT-2276,card,水適正以外のゾイドが水ぎわにいる場,0x80026be8,1,800eb4f0,36,17,Use when a Zoid without water aptitude is at the water's edge.
 TXT-2277,card,移動の前に使用宣言する。,0x80026c0c,2,800eb4ec;800eb7ec,28,13,Declare before movement.
 TXT-2278,card,このターンに攻撃する全てのゾイドに,0x80026c28,1,800eb4b0,36,17,All Zoids that attack this turn gain
@@ -2328,7 +2328,7 @@ TXT-2285,card,攻撃力３００　命中判定＋１,0x80026cf8,1,800eb438,28,1
 TXT-2286,card,撃する際、,0x80026d14,1,800eb434,12,5,it gains
 TXT-2287,card,飛行タイプのゾイドに対して攻撃、反,0x80026d20,1,800eb430,36,17,"When attacking or counterattacking a flying-type Zoid,"
 TXT-2288,card,攻撃、反撃の前に使用宣言する。,0x80026d44,1,800eb42c,32,15,Declare before attacking or counterattacking.
-TXT-2289,card,　によるトラッシュは受けない。,0x80026d64,1,800eb3f8,32,15,that would trash it.
+TXT-2289,card,　によるトラッシュは受けない。,0x80026d64,1,800eb3f8,32,15,that would discard it.
 TXT-2290,card,※このカードは相手のイベントカード,0x80026d84,1,800eb3f4,36,17,*This card is not affected by the opponent's Event Cards
 TXT-2291,card,さらにカスタムカード＋２できる。,0x80026da8,1,800eb3f0,36,17,it can hold 2 more Custom Cards.
 TXT-2292,card,ゾイドのＷＲにこのカードを付けると,0x80026dcc,1,800eb3ec,36,17,"When this card is attached to a Zoid's WR,"
@@ -2336,7 +2336,7 @@ TXT-2293,card,カードを１枚トラッシュできる。,0x80026df0,1,800eb3b
 TXT-2294,card,ドに付いているアーマー系のカスタム,0x80026e10,1,800eb3b8,36,17,"On a hit, you may discard one Armor Custom Card"
 TXT-2295,card,命中判定が−１されるが命中したゾイ,0x80026e34,1,800eb3b4,36,17,Subtract 1 from the hit roll.
 TXT-2296,card,攻撃力３００,0x80026e58,2,800eb3b0;800ec12c,16,7,Attack 300.
-TXT-2297,card,　グスタフ、モルガ,0x80026e68,1,800eb378,20,9,"Gustav, Morga."
+TXT-2297,card,　グスタフ、モルガ,0x80026e68,1,800eb378,20,9,"Gustav, Molga."
 TXT-2298,card,※以下のゾイドには装備できない。,0x80026e7c,2,800eb374;800ec8b4,36,17,*Cannot be equipped by
 TXT-2299,card,※サイコロで１がでたらＨＰ−２００,0x80026ea0,1,800eb338,36,17,"*If a 1 is rolled on the die, HP -200."
 TXT-2300,card,命中判定＋１,0x80026ec4,2,800eb334;800eb4b4,16,7,Hit +1.
@@ -2416,7 +2416,7 @@ TXT-2373,card,射程＋１,0x80027710,1,800eadb0,12,5,Range +1.
 TXT-2374,card,攻撃力＋１００,0x8002771c,4,800ead6c;800eadac;800eb36c;800ec8ac,16,7,Attack +100.
 TXT-2375,card,攻撃力＋２００,0x8002772c,1,800ead2c,16,7,Attack +200.
 TXT-2376,card,　ＨＰ３００もなくなる。,0x8002773c,1,800eacfc,28,13,300 HP is also lost.
-TXT-2377,card,※このカードがトラッシュされると、,0x80027758,1,800eacf8,36,17,"*When this card is trashed,"
+TXT-2377,card,※このカードがトラッシュされると、,0x80027758,1,800eacf8,36,17,"*When this card is discarded,"
 TXT-2378,card,ＨＰ＋３００　直進＋１,0x8002777c,1,800eacec,24,11,"HP +300, straight movement +1."
 TXT-2379,card,ダメージを−１００,0x80027794,1,800eacb0,20,9,is reduced by 100.
 TXT-2380,card,敵から受けた,0x800277a8,2,800eacac;800eaeec,16,7,Damage from enemy attacks

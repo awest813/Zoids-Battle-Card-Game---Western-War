@@ -18,11 +18,15 @@ bool read_credits_background(CPUState* cpu) {
         return false;
 
     // The ending alternates XA playback with cooked-data reads. Read its
-    // background without changing XA filter, drive position or interrupt state.
-    std::vector<uint8_t> archive(archive_size);
-    uint32_t size;
-    if (!psx_mod_read_disc_file("TIM/W_MES4.TIM", archive.data(), archive_size, &size) ||
-        size != archive_size) return false;
+    // background once and cache it without changing XA filter, drive position or interrupt state.
+    static std::vector<uint8_t> archive;
+    if (archive.size() != archive_size) {
+        std::vector<uint8_t> loaded(archive_size);
+        uint32_t size = 0;
+        if (!psx_mod_read_disc_file("TIM/W_MES4.TIM", loaded.data(), archive_size, &size) ||
+            size != archive_size) return false;
+        archive = std::move(loaded);
+    }
 
     const uint8_t* page = archive.data() + offset;
     const auto word_at = [](const uint8_t* bytes) {

@@ -44,14 +44,14 @@ ZOID_SPECIAL = {
     21: "Frontal melee power +200.",
     22: "Booster Cannon. Ranged power 500, range 5.",
     23: WATER_OR_AIR,
-    24: f"Equipment Destroy. {WEAPON_DESTROY}\n"
+    24: f"Weapon Destroy. {WEAPON_DESTROY}\n"
         "Focused Charged Particle Cannon. Spend 200 HP. Deal 800 piercing damage to 2 Zoids in front range.",
     25: BERSERK_CANNON,
     26: AMBUSH,
     27: WATER_OR_AIR,
     29: "In forest, can attack and counterattack the two rear diagonal tiles.",
     30: FOCUSED_CANNON,
-    32: "Can also make ranged attacks one square diagonally behind, on either side.",
+    32: "Can also make ranged attacks 1 tile diagonally behind, on either side.",
     41: BLADE_LIGER_SPECIAL,
     42: "Side melee power 700.",
     43: "Counterattack hit checks +1.",
@@ -180,7 +180,7 @@ ZOID_VARIANT_CAPTIONS = {
     19: ((71, 91, 116, 98), "Schwarz custom"),
     24: ((71, 91, 116, 98), "Raven custom"),
     45: ((71, 91, 116, 98), "Irvine custom"),
-    46: ((49, 91, 101, 98), "Leomaster unit"),
+    46: ((49, 91, 101, 98), "Leo Master unit"),
     48: ((77, 91, 116, 98), "Moonbay custom"),
     68: ((64, 91, 116, 98), "Upgraded Red Horn"),
     73: ((54, 91, 116, 98), "Modified Command Wolf"),
@@ -189,7 +189,7 @@ ZOID_VARIANT_CAPTIONS = {
 }
 REVIEWED_RULES = {
     0: "All Zoids within one square of the user take 300 damage, including diagonals. Allies and bases are also affected.",
-    1: "Target a square 5–10 spaces straight ahead. Zoids on the target take 300 damage. Zoids on adjacent squares take 200. Allies and bases are also affected.",
+    1: "Target a square 5–10 squares straight ahead. Zoids on the target take 300 damage. Zoids on adjacent squares take 200. Allies and bases are also affected.",
     2: "Jump straight ahead up to 5 squares over Zoids or any terrain except bases. You cannot also move normally this turn.",
     3: "Instead of counterattacking, roll a die and recover 100 HP per point rolled, up to max HP.",
     4: "Range +2. Attack +100 for M-types or +200 for L-types. Attack and counterattack only straight ahead. Discard this card to resume normal attacks and counters. M- and L-types only. Water and Air types cannot equip it.",
@@ -221,7 +221,7 @@ REVIEWED_RULES = {
     30: "Declare before attacking. Subtract 1 from the hit roll. A hit immediately paralyzes the target until the next turn. It cannot attack or counterattack while paralyzed. S- and M-types only.",
     31: "Reduce damage from frontal attacks by 200. S- and M-types only.",
     32: "Declare before attacking. Range 7. Attack 500. Add 1 to the hit roll. On a die roll of 1, lose 200 HP. M- and L-types only.",
-    33: "Attack +100. S- and M-types only. Gustav and Morga cannot equip it.",
+    33: "Attack +100. S- and M-types only. Gustav and Molga cannot equip it.",
     34: "Declare before attacking. Attack 300. Subtract 1 from the hit roll. On a hit, you may discard 1 Armor Custom Card equipped to the target. S- and M-types only.",
     35: "Attach to a Zoid's WR to equip 2 additional Custom Cards. Opposing Event Cards cannot discard this card.",
     36: "Declare before attacking or counterattacking a flying Zoid. Attack 300. Add 1 to the hit roll.",
@@ -236,8 +236,8 @@ REVIEWED_RULES = {
     45: "Melee attack +200. Ignore the target's equipped Custom Card effects when dealing damage.",
     46: "Attack +300. Backfire deals 100 damage one square directly behind you, including allies and bases. S-types only.",
     47: "Declare before attacking. Discard the Pilot Card equipped to the enemy Zoid you attack.",
-    48: "Declare before attacking. Roll a d6 and halve the result. Burn that many forest squares straight ahead, turning them into plains.",
-    49: "Declare before attacking. Roll a d6 and halve the result. Freeze that many water squares straight ahead, turning them into plains.",
+    48: "Declare before attacking. Roll a die and halve the result. Burn that many forest squares straight ahead, turning them into plains.",
+    49: "Declare before attacking. Roll a die and halve the result. Freeze that many water squares straight ahead, turning them into plains.",
     50: "Gain Sand aptitude. Sand costs 1 movement point per square. S-types only.",
     51: "Declare before moving. Instead of moving, transfer this card and its Zoid's pilot to another Zoid without a pilot.",
     52: "Declare before attacking. Target a Zoid in water 5–10 squares straight ahead. Attack +400. Subtract 1 from the hit roll.",
@@ -372,8 +372,11 @@ def paint_label(face, box, label, background, ink, max_size=24, *, fit_title=Fal
     lettering = Image.new("RGBA", (edge - left, base - top))
     ImageDraw.Draw(lettering).text((-left, -top), label, font=font, fill=ink)
     if lettering.width > width - 4 or lettering.height > height - 2:
-        lettering = lettering.resize((min(width - 4, lettering.width), min(height - 2, lettering.height)),
-                                     Image.Resampling.LANCZOS)
+        fit = min((width - 4) / lettering.width, (height - 2) / lettering.height)
+        lettering = lettering.resize(
+            (max(1, round(lettering.width * fit)), max(1, round(lettering.height * fit))),
+            Image.Resampling.LANCZOS
+        )
     face.alpha_composite(lettering, (x + (width - lettering.width) // 2,
                                     y + (height - lettering.height) // 2))
 

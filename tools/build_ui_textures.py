@@ -11,6 +11,7 @@ from packed_ui import packed_texture, paletted_image
 
 ROOT = Path(__file__).resolve().parents[1]
 PACK = ROOT / "work/localization-textures/SLPS-03255"
+GENERATED_UI = ROOT / "assets/generated_ui"
 BUILD_DUMPS = (Path.home() / "zoids-recomp/zoids-battle-card-game/build-reference"
                / "mods/texture-packs/SLPS-03255/dumps")
 ATLAS_ROWS = (
@@ -24,6 +25,28 @@ ATLAS_ROWS = (
     ("CONTINUE", "~ ALBUM MODE ~"),
     ("LOAD DATA", None),
 )
+
+
+def hd_text_layer(text, size, font_name, font_size, color, outline, *,
+                  stroke_width=3, align="center"):
+    font = ImageFont.truetype(font_name, font_size)
+    left, top, right, bottom = font.getbbox(text, stroke_width=stroke_width)
+    glyphs = Image.new("RGBA", (right - left, bottom - top))
+    ImageDraw.Draw(glyphs).text(
+        (-left, -top), text, font=font, fill=color,
+        stroke_width=stroke_width, stroke_fill=outline
+    )
+    width, height = size
+    if glyphs.width > width or glyphs.height > height:
+        fit = min(width / glyphs.width, height / glyphs.height)
+        glyphs = glyphs.resize(
+            (max(1, round(glyphs.width * fit)), max(1, round(glyphs.height * fit))),
+            Image.Resampling.LANCZOS
+        )
+    layer = Image.new("RGBA", size)
+    x = 0 if align == "left" else (width - glyphs.width) // 2
+    layer.paste(glyphs, (x, (height - glyphs.height) // 2))
+    return layer
 
 
 def text_layer(text, size, font_name, font_size, color, outline, *, align="center"):
@@ -77,6 +100,8 @@ def memory_card(image, ratio, font):
 
 
 def name_banner(image, ratio, font):
+    scale = 4
+    hd = image.resize((image.width * scale, image.height * scale), Image.Resampling.NEAREST)
     captions = (
         (160, 32, 72, "CHOOSE NATION"),
         (160, 48, 72, "ENTER NAME"),
@@ -91,9 +116,27 @@ def name_banner(image, ratio, font):
         (72, 112, 72, "ZOID EQUIPMENT"),
         (144, 112, 72, "SELECT CARD"),
     )
+    ink = faded((225, 228, 240, 255), ratio)
+    outline = (0, 0, 0, 255)
     for x, y, width, label in captions:
-        transparent_caption(image, (x, y, x + width, y + 16), f"- {label} -", ratio, font)
-    return image
+        sx, sy, sw, sh = x * scale, y * scale, width * scale, 16 * scale
+        hd.paste((0, 0, 0, 0), (sx, sy, sx + sw, sy + sh))
+        font_obj = ImageFont.truetype(font, 36)
+        text = f"- {label} -"
+        left, top, right, bottom = font_obj.getbbox(text, stroke_width=3)
+        glyphs = Image.new("RGBA", (right - left, bottom - top))
+        ImageDraw.Draw(glyphs).text(
+            (-left, -top), text, font=font_obj, fill=ink, stroke_width=3, stroke_fill=outline
+        )
+        max_w, max_h = sw - 8, sh - 8
+        if glyphs.width > max_w or glyphs.height > max_h:
+            fit = min(max_w / glyphs.width, max_h / glyphs.height)
+            glyphs = glyphs.resize((max(1, round(glyphs.width * fit)), max(1, round(glyphs.height * fit))),
+                                   Image.Resampling.LANCZOS)
+        gx = sx + (sw - glyphs.width) // 2
+        gy = sy + (sh - glyphs.height) // 2
+        hd.alpha_composite(glyphs, (gx, gy))
+    return hd
 
 
 def transparent_caption(image, box, label, ratio, font):
@@ -215,11 +258,13 @@ def route_map_textures(output, tim_dir, font):
             colors = Counter(plate.getpixel((x, y)) for plate, _, _ in plates)
             wood = [c for c in colors if 48 <= c[0] <= 164 and c[2] <= 49]
             blank.putpixel((x, y), max(wood, key=colors.get) if wood else blank.getpixel((3, y)))
+    scale = 4
+    hd_blank = blank.resize((blank.width * scale, blank.height * scale), Image.Resampling.BICUBIC)
     for _, label, name in plates:
-        plate = blank.copy()
-        ink = text_layer(label.upper(), (122, 17), font, 14,
-                         (255, 247, 230, 255), (32, 14, 4, 255))
-        plate.alpha_composite(ink, (3, 2))
+        plate = hd_blank.copy()
+        ink = hd_text_layer(label.upper(), (122 * scale, 17 * scale), font, 14 * scale,
+                            (255, 247, 230, 255), (32, 14, 4, 255), stroke_width=4)
+        plate.alpha_composite(ink, (3 * scale, 2 * scale))
         plate.save(output / name)
 
 
@@ -250,7 +295,7 @@ def card_trade(image, ratio, font):
     image.paste(background.resize((box[2] - box[0], background.height)),
                 box[:2])
     ink = faded((223, 229, 243, 255), ratio)
-    lettering = text_layer("- CARD EXCHANGE -", (72, 12), font, 9, ink, (0, 0, 0, 255))
+    lettering = text_layer("- CARD TRADE -", (72, 12), font, 9, ink, (0, 0, 0, 255))
     image.alpha_composite(lettering, (224, 17))
     return image
 
@@ -286,6 +331,8 @@ def battle_result(image, ratio, font):
 
 
 def battle_phase_header(image, ratio, font):
+    scale = 4
+    hd = image.resize((image.width * scale, image.height * scale), Image.Resampling.NEAREST)
     headings = (
         ((0, 0, 48, 16), "DRAW"),
         ((48, 0, 112, 16), "CUSTOM"),
@@ -296,11 +343,12 @@ def battle_phase_header(image, ratio, font):
     ink = faded((250, 250, 250, 255), ratio)
     edge = faded((28, 28, 34, 255), ratio)
     for box, heading in headings:
-        x, y, right, bottom = box
-        image.paste((0, 0, 0, 0), box)
-        glyph = text_layer(heading, (right - x - 1, bottom - y), font, 15, ink, edge)
-        image.alpha_composite(glyph, (x, y))
-    return image
+        x, y, right, bottom = [v * scale for v in box]
+        hd.paste((0, 0, 0, 0), (x, y, right, bottom))
+        glyph = hd_text_layer(heading, (right - x - scale, bottom - y - 4), font, 14 * scale,
+                              ink, edge, stroke_width=4)
+        hd.alpha_composite(glyph, (x, y + 2))
+    return hd
 
 
 def combat_badges(image, _ratio, font):
@@ -363,6 +411,7 @@ ROSTER_ICONS = {
 
 
 def roster_icons(output, dumps, font):
+    scale = 4
     for name, path in dumps.items():
         fields = name.split("-")
         if fields[2] != "CDD59CCE015C972A":
@@ -370,6 +419,7 @@ def roster_icons(output, dumps, font):
         x, y = map(int, fields[5:7])
         with Image.open(path) as source:
             image = source.convert("RGBA")
+        hd = None
         changed = False
         for (icon_x, icon_y), label in ROSTER_ICONS.items():
             left, top = icon_x - x, icon_y - y
@@ -380,23 +430,31 @@ def roster_icons(output, dumps, font):
             if center.getchannel("A").getbbox() is None:
                 # Some atlas variants use a transparent palette for this tile.
                 continue
+            if hd is None:
+                hd = image.resize((image.width * scale, image.height * scale), Image.Resampling.NEAREST)
+            sbox = tuple(v * scale for v in box)
             edge = center.crop((0, 0, 1, 12))
-            image.paste(edge.resize(center.size, Image.Resampling.NEAREST), box[:2])
+            hd.paste(edge.resize((12 * scale, 12 * scale), Image.Resampling.NEAREST), sbox[:2])
             _, level = center.convert("L").getextrema()
             ink = (level, level, level, 255)
-            glyph = text_layer(label, center.size, font, 10, ink, (0, 0, 0, 255))
-            image.alpha_composite(glyph, box[:2])
+            glyph = hd_text_layer(label, (12 * scale, 12 * scale), font, 9 * scale,
+                                  ink, (0, 0, 0, 255), stroke_width=3)
+            hd.alpha_composite(glyph, sbox[:2])
             changed = True
         if (x, y, image.width, image.height) == (72, 168, 160, 16):
             # The compact Size caption sits immediately after its badge.
+            if hd is None:
+                hd = image.resize((image.width * scale, image.height * scale), Image.Resampling.NEAREST)
             box = (144, 0, 160, 16)
             _, level = image.crop(box).convert("L").getextrema()
-            image.paste((0, 0, 0, 0), box)
-            glyph = text_layer("SIZE", (16, 14), font, 8, (level, level, level, 255), (0, 0, 0, 255))
-            image.alpha_composite(glyph, (144, 1))
+            sbox = tuple(v * scale for v in box)
+            hd.paste((0, 0, 0, 0), sbox)
+            glyph = hd_text_layer("SIZE", (16 * scale, 14 * scale), font, 8 * scale,
+                                  (level, level, level, 255), (0, 0, 0, 255), stroke_width=3)
+            hd.alpha_composite(glyph, (144 * scale, 1 * scale))
             changed = True
         if changed:
-            image.save(output / name)
+            hd.save(output / name)
 
 
 def packed_variants(file, entry, upload, palette_keys, *, semitransparent=True):
@@ -422,18 +480,40 @@ def result_variants(path, entry, upload, palette):
 
 
 def briefing_map_labels(image, _ratio, font):
-    typeface = ImageFont.truetype(font, 8)
-    draw = ImageDraw.Draw(image)
+    scale = 4
+    hd = image.resize((image.width * scale, image.height * scale), Image.Resampling.NEAREST)
+    draw = ImageDraw.Draw(hd)
     for box, label in (((1, 1, 35, 15), "Gaigalus"), ((21, 33, 79, 47), "New Helic City")):
-        left, top, right, bottom = box
-        background = image.getpixel((left, top))
-        _, level = image.crop(box).convert("L").getextrema()
-        image.paste(background, box)
-        x0, y0, x1, y1 = typeface.getbbox(label)
+        left, top, right, bottom = [v * scale for v in box]
+        background = image.getpixel((box[0], box[1]))
+        hd.paste(background, (left, top, right, bottom))
+        max_w, max_h = (right - left) - 8, (bottom - top) - 6
+        for size in range(30, 14, -1):
+            typeface = ImageFont.truetype(font, size)
+            x0, y0, x1, y1 = typeface.getbbox(label, stroke_width=2)
+            if x1 - x0 <= max_w and y1 - y0 <= max_h:
+                break
         x = (left + right - x1 - x0) // 2
         y = (top + bottom - y1 - y0) // 2
-        draw.text((x, y), label, font=typeface, fill=(level, level, level, 255))
-    return image
+        draw.text((x, y), label, font=typeface, fill=(248, 250, 255, 255),
+                  stroke_width=2, stroke_fill=(12, 14, 24, 255))
+    return hd
+
+
+def scale_brightness(image, ratio):
+    if ratio >= 0.999:
+        return image.copy()
+    r, g, b, a = image.split()
+    lut = [min(255, round(i * ratio)) for i in range(256)]
+    return Image.merge("RGBA", (r.point(lut), g.point(lut), b.point(lut), a))
+
+
+def generated_master(filename):
+    path = GENERATED_UI / filename
+    if not path.is_file():
+        return None
+    with Image.open(path) as im:
+        return im.convert("RGBA")
 
 
 def battle_phase_textures(output, tim_dir, font):
@@ -452,11 +532,15 @@ def battle_phase_textures(output, tim_dir, font):
         for semi in (False, True):
             variants.update(packed_variants(archive, entry, upload, palettes, semitransparent=semi))
         for name, original in variants.items():
-            localized = render(original, 1, font)
+            pal_hash = name.split("-")[3]
+            master = generated_master(f"battle_phase_plaques_{pal_hash}.png") if entry == 7 else None
+            localized = master if master is not None else render(original, 1, font)
             localized.save(output / name)
             if entry == 7 and "-ADA57F44DA5C7B41-" in name:
                 # The Player Turn draw requests a separate crop of the atlas.
-                player_turn = localized.crop((0, 192, 128, 224))
+                scale_x = localized.width // 128
+                scale_y = localized.height // 256
+                player_turn = localized.crop((0, 192 * scale_y, 128 * scale_x, 224 * scale_y))
                 crop_name = name.replace("-0-0-128x256-", "-0-192-128x32-")
                 player_turn.save(output / crop_name)
         print(f"{render.__name__}: {len(variants)} full-palette replacements")
@@ -532,6 +616,11 @@ def main():
         reference = max(full_images, key=average_light, default=None)
         if reference is None:
             parser.error(f"Missing the full {dimensions} reference for {upload}")
+        generated_fullscreen = {
+            "F599271AE8C30811": generated_master("title_screen_en.png"),
+            "79154A56B51A7D00": generated_master("battle_result_republic_en.png"),
+            "9AAE8862C1D40981": generated_master("battle_result_empire_en.png"),
+        }.get(upload)
         output.mkdir(parents=True, exist_ok=True)
         for name, (original, box) in variants.items():
             if original.getchannel("A").getbbox() is None:
@@ -539,13 +628,24 @@ def main():
                 continue
             max_light = average_light(reference.crop(box))
             ratio = min(1, average_light(original) / max_light) if max_light else 0
+            if generated_fullscreen is not None:
+                sx = generated_fullscreen.width / dimensions[0]
+                sy = generated_fullscreen.height / dimensions[1]
+                scaled_box = (round(box[0] * sx), round(box[1] * sy),
+                              round(box[2] * sx), round(box[3] * sy))
+                scale_brightness(generated_fullscreen.crop(scaled_box), ratio).save(output / name)
+                continue
             edited = Image.new("RGBA", dimensions)
             edited.paste(original, box[:2])
             if render is title_screen:
-                render(edited, reference, ratio)
+                edited = render(edited, reference, ratio)
             else:
-                render(edited, ratio, font)
-            edited.crop(box).save(output / name)
+                edited = render(edited, ratio, font)
+            sx = edited.width / dimensions[0]
+            sy = edited.height / dimensions[1]
+            scaled_box = (round(box[0] * sx), round(box[1] * sy),
+                          round(box[2] * sx), round(box[3] * sy))
+            edited.crop(scaled_box).save(output / name)
         print(f"{render.__name__}: {count} dumps, {len(variants)} replacements")
     print(f"Replacements: {output}")
 

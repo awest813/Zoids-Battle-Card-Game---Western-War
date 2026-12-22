@@ -54,26 +54,30 @@ COLUMNS = (
 )
 
 
-def paint_column(image, column, index):
-    left = (index % 2) * 128
-    background = image.getpixel((left + 127, 0))
+def paint_column(image, column, index, scale=4):
+    left = (index % 2) * 128 * scale
+    col_w = 128 * scale
+    background = image.getpixel((left + col_w - 1, 0))
     for top, label in column:
         title = index == 0 and top < 32
         heading = title or label.isupper()
         height = 12 if heading else 17
-        bottom = min(top + height, 256)
-        image.paste(background, (left, max(0, top - 1), left + 128, bottom))
+        sy0 = max(0, (top - 1) * scale)
+        sy1 = min((top + height) * scale, 256 * scale)
+        image.paste(background, (left, sy0, left + col_w, sy1))
         color = (239, 33, 49) if title else (255, 166, 46) if heading else (32, 178, 244)
         face = "arialbd.ttf" if heading else "arial.ttf"
-        for size in range(15 if not heading else 11, 7, -1):
+        max_w = 114 * scale
+        max_h = (min(top + height, 256) - top) * scale
+        for size in range((15 if not heading else 11) * scale, 7 * scale, -2):
             font = ImageFont.truetype(face, size)
             bounds = font.getbbox(label)
-            if bounds[2] - bounds[0] <= 118 and bounds[3] - bounds[1] <= bottom - top:
+            if bounds[2] - bounds[0] <= max_w and bounds[3] - bounds[1] <= max_h:
                 break
         else:
             raise ValueError(f"Credit will not fit column {index}: {label}")
-        ImageDraw.Draw(image).text((left + 8 - bounds[0], top - bounds[1]), label, font=font,
-                                   fill=(*color, background[3]))
+        ImageDraw.Draw(image).text((left + 7 * scale - bounds[0], top * scale - bounds[1]),
+                                   label, font=font, fill=(*color, background[3]))
 
 
 def main():
@@ -82,16 +86,18 @@ def main():
         raise ValueError("The credit texture keys were indexed for a different archive")
     output = PACK / "replacements"
     output.mkdir(parents=True, exist_ok=True)
+    scale = 4
     for index, upload in enumerate(UPLOADS):
         words, height, p8, pixels, palette = packed_texture(data, index + 1)
         if (words, height, p8, len(palette)) != (64, 256, False, 32):
             raise ValueError(f"Unexpected credits texture at {index + 1}")
         for mode in ("P4", "STP4"):
             image = paletted_image((256, 256), pixels, palette, p8=p8, semitransparent=mode == "STP4")
+            hd = image.resize((256 * scale, 256 * scale), Image.Resampling.BICUBIC)
             for column in range(2 * index, 2 * index + 2):
-                paint_column(image, COLUMNS[column], column)
-            image.save(output / f"texupload-{mode}-{upload}-{PALETTE}-64x256-0-0-256x256-P0-15.png")
-    print("Rendered English lettering for five ending-credit pages.")
+                paint_column(hd, COLUMNS[column], column, scale=scale)
+            hd.save(output / f"texupload-{mode}-{upload}-{PALETTE}-64x256-0-0-256x256-P0-15.png")
+    print("Rendered 4x HD English lettering for five ending-credit pages.")
 
 
 if __name__ == "__main__":

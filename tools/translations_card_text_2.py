@@ -12,7 +12,7 @@ CARD_TEXT_2 = {
 
     # Card 33 — Shield Liger
     "TXT-2298": "*Cannot be equipped by",
-    "TXT-2297": "Gustav, Morga.",
+    "TXT-2297": "Gustav, Molga.",
 
     # Card 34 — Divison
     "TXT-2296": "Attack 300.",
@@ -24,7 +24,7 @@ CARD_TEXT_2 = {
     "TXT-2292": "When this card is attached to a Zoid's WR,",
     "TXT-2291": "it can hold 2 more Custom Cards.",
     "TXT-2290": "*This card is not affected by the opponent's Event Cards",
-    "TXT-2289": "that would trash it.",
+    "TXT-2289": "that would discard it.",
 
     # Card 36 — Cannon Tortoise
     "TXT-2288": "Declare before attacking or counterattacking.",
@@ -46,10 +46,10 @@ CARD_TEXT_2 = {
     # Card 39 — Pteras
     "TXT-2277": "Declare before movement.",
     "TXT-2276": "Use when a Zoid without water aptitude is at the water's edge.",
-    "TXT-2275": "During that Movement Phase,",
+    "TXT-2275": "During that Move Phase,",
     "TXT-2274": "any number of them",
     "TXT-2273": "can move 6 spaces through water.",
-    "TXT-2272": "*Trash this card at the end of the Movement Phase.",
+    "TXT-2272": "*Discard this card at the end of the Move Phase.",
 
     # Card 40 — Double Sword
     "TXT-2271": "Use when the opponent plays the Event Card",
@@ -64,7 +64,7 @@ CARD_TEXT_2 = {
     # Card 42 — Storm Sworder
     "TXT-2265": "Use immediately after an allied Zoid is destroyed.",
     "TXT-2264": "The destroyed Zoid can attack an enemy Zoid once.",
-    "TXT-2263": "After attacking, trash",
+    "TXT-2263": "After attacking, discard",
     "TXT-2262": "this card.",
     "TXT-2261": "*The attack can be made even if the enemy is not in range.",
     "TXT-2260": "It can.",
@@ -96,11 +96,11 @@ CARD_TEXT_2 = {
     "TXT-2242": "100 damage.",
 
     # Card 47 — Gojulas V1
-    "TXT-2241": "Trash the Pilot Card attached to the enemy Zoid",
+    "TXT-2241": "Discard the Pilot Card attached to the enemy Zoid",
     "TXT-2240": "that was attacked.",
 
     # Card 48 — Gustav MS
-    "TXT-2239": "Roll a d6 and halve the result. Straight ahead,",
+    "TXT-2239": "Roll a die and halve the result. Straight ahead,",
     "TXT-2238": "burn that many forest squares into plains.",
 
     # Card 49 — Gojulas the Ogre

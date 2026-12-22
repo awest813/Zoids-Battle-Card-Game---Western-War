@@ -5,7 +5,7 @@ import hashlib
 
 from PIL import Image
 
-from build_ui_textures import PACK, ROOT, average_light, faded, text_layer
+from build_ui_textures import PACK, ROOT, average_light, faded, hd_text_layer
 from packed_ui import packed_texture, paletted_image
 
 CAMPAIGN = (
@@ -28,15 +28,22 @@ ARCHIVE_SHA256 = "ffee8a8970e831be11d356be5f222e3933383cf3f251141ce61d01359f7247
 
 
 def render(base, title, ratio, training_footer):
+    scale = 4
+    hd = base.resize((base.width * scale, base.height * scale), Image.Resampling.BICUBIC)
     ink = faded((255, 255, 255, 255), ratio)
     edge = (0, 0, 0, 0)
-    base.paste((0, 0, 0, 0), (0, 30, 256, min(72, base.height)))
-    base.alpha_composite(text_layer(title.upper(), (252, 34), "timesbi.ttf", 27, ink, edge), (2, 34))
+    hd.paste((0, 0, 0, 0), (0, 30 * scale, 256 * scale, min(72, base.height) * scale))
+    hd.alpha_composite(
+        hd_text_layer(title.upper(), (252 * scale, 34 * scale), "timesbi.ttf", 27 * scale,
+                      ink, edge, stroke_width=0),
+        (2 * scale, 34 * scale)
+    )
     if training_footer and base.height > 72:
-        base.paste((0, 0, 0, 0), (0, 72, 256, base.height))
-        footer = text_layer("TRAINING", (250, 34), "timesbi.ttf", 26, ink, edge)
-        base.alpha_composite(footer, (3, 74))
-    return base
+        hd.paste((0, 0, 0, 0), (0, 72 * scale, 256 * scale, base.height * scale))
+        footer = hd_text_layer("TRAINING", (250 * scale, 34 * scale), "timesbi.ttf", 26 * scale,
+                               ink, edge, stroke_width=0)
+        hd.alpha_composite(footer, (3 * scale, 74 * scale))
+    return hd
 
 
 def main():

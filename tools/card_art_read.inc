@@ -33,10 +33,16 @@ bool read_combat_art(CPUState* cpu) {
     if (cpu->gpr[7] != page_size || offset % page_size || offset > archive_size - page_size ||
         !psx_ram_resolve(target, page_size, nullptr)) return false;
 
-    std::vector<uint8_t> archive(archive_size);
-    uint32_t size = 0;
-    if (!psx_mod_read_disc_file(path, archive.data(), archive_size, &size) || size != archive_size)
-        return false;
+    static std::vector<uint8_t> card_cache;
+    static std::vector<uint8_t> unit_cache;
+    std::vector<uint8_t>& archive = (page_size == 0x5800u) ? card_cache : unit_cache;
+    if (archive.size() != archive_size) {
+        std::vector<uint8_t> loaded(archive_size);
+        uint32_t size = 0;
+        if (!psx_mod_read_disc_file(path, loaded.data(), archive_size, &size) || size != archive_size)
+            return false;
+        archive = std::move(loaded);
+    }
 
     const uint8_t* page = archive.data() + offset;
     for (uint32_t i = 0; i < page_size; i += 4) {

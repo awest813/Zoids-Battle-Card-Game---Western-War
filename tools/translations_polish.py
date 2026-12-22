@@ -35,8 +35,8 @@ STORY_SLOT_ENDINGS = {
         0x800CA944: "As for you...",
     },
     "TXT-1121": {
-        0x800CCB04: "at Emperor Rudolf's side",
-        0x800E85E8: "Supporting Emperor Rudolf",
+        0x800CCB04: "at Emperor Rudolph's side",
+        0x800E85E8: "Supporting Emperor Rudolph",
     },
     "TXT-0478": {
         0x800C5BF4: "around a leader.",

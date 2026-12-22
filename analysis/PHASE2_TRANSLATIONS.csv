@@ -202,7 +202,7 @@ TXT-0200,voice,P2,inplace,003a70,0x80013270,800c42d0,24,11,その身で味わう
 TXT-0201,voice,P2,inplace,003a88,0x80013288,800c42cc,20,9,親衛隊の恐ろしさ、,"The terror of the Imperial Guard,",33,no,draft,table-driven; use pointer redirection
 TXT-0202,voice,P2,inplace,003a9c,0x8001329c,800c4368,20,9,く、くやしーっ！,F-frustrating!,14,no,draft,table-driven; use pointer redirection
 TXT-0203,voice,P2,inplace,003ab0,0x800132b0,800c4364,20,9,お願い、あたって！,"Please, hit!",12,no,draft,table-driven; use pointer redirection
-TXT-0204,voice,P2,inplace,003ac4,0x800132c4,800c4360,20,9,ちょっとマズいわね,This is a little bad.,21,no,draft,table-driven; use pointer redirection
+TXT-0204,voice,P2,inplace,003ac4,0x800132c4,800c4360,20,9,ちょっとマズいわね,This doesn't look good.,23,no,draft,table-driven; use pointer redirection
 TXT-0205,voice,P2,inplace,003ad8,0x800132d8,800c435c,16,7,逃がさないわ！,I won't let you escape!,23,no,draft,table-driven; use pointer redirection
 TXT-0206,voice,P2,inplace,003ae8,0x800132e8,800c4358,12,5,そこっ！,There!,6,no,draft,table-driven; use pointer redirection
 TXT-0207,voice,P2,inplace,003af4,0x800132f4,800c4354,16,7,いっくわよ！,Here I go!,10,no,draft,table-driven; use pointer redirection
@@ -222,7 +222,7 @@ TXT-0220,voice,P2,inplace,003c10,0x80013410,800c43a4,12,5,フフフフ…,Heh he
 TXT-0221,voice,P2,inplace,003c1c,0x8001341c,800c43a0,28,13,ボクもヤキがまわったかな？,Have I gotten rusty?,20,no,draft,table-driven; use pointer redirection
 TXT-0222,voice,P2,inplace,003c38,0x80013438,800c4398,28,13,鬼ゴッコはお終いにしようよ,Let's end this game of tag.,27,no,draft,table-driven; use pointer redirection
 TXT-0223,voice,P2,inplace,003c54,0x80013454,800c4394,20,9,逃げられないよ…,You can't escape...,19,no,draft,table-driven; use pointer redirection
-TXT-0224,voice,P2,inplace,003c68,0x80013468,800c4390,32,15,ボクのヘルディガンナーからは,From my Hel Digunner,20,no,draft,table-driven; use pointer redirection
+TXT-0224,voice,P2,inplace,003c68,0x80013468,800c4390,32,15,ボクのヘルディガンナーからは,From my Heldigunner,19,no,draft,table-driven; use pointer redirection
 TXT-0225,voice,P2,inplace,003c88,0x80013488,800c4424,20,9,プンスカプンだっ！,I'm furious!,12,no,draft,table-driven; use pointer redirection
 TXT-0226,voice,P2,inplace,003c9c,0x8001349c,800c4420,24,11,もう！覚えてなさいよ！,Just you wait!,14,no,draft,table-driven; use pointer redirection
 TXT-0227,voice,P2,inplace,003cb4,0x800134b4,800c441c,28,13,良くもやってくれたわねっ！,You'll pay for that!,20,no,draft,table-driven; use pointer redirection
@@ -231,7 +231,7 @@ TXT-0229,voice,P2,inplace,003cdc,0x800134dc,800c4414,24,11,ちょっとマズイ
 TXT-0230,voice,P2,inplace,003cf4,0x800134f4,800c4410,12,5,ちょっ、,"W-wait,",7,no,draft,table-driven; use pointer redirection
 TXT-0231,voice,P2,inplace,003d00,0x80013500,800c440c,20,9,当たりますよーに！,Please hit!,11,no,draft,table-driven; use pointer redirection
 TXT-0232,voice,P2,inplace,003d14,0x80013514,800c4408,16,7,まかせてっ！,Leave it to me!,15,no,draft,table-driven; use pointer redirection
-TXT-0233,voice,P2,inplace,003d24,0x80013524,800c4404,32,15,この傷どーしてくれるのよっ！,What are you going to do about this wound!,42,no,draft,table-driven; use pointer redirection
+TXT-0233,voice,P2,inplace,003d24,0x80013524,800c4404,32,15,この傷どーしてくれるのよっ！,You'll pay for this scratch!,28,no,draft,table-driven; use pointer redirection
 TXT-0234,voice,P2,inplace,003d44,0x80013544,800c43fc,20,9,許さないんだから！,I won't forgive you!,20,no,draft,table-driven; use pointer redirection
 TXT-0235,voice,P2,inplace,003d58,0x80013558,800c43f8,20,9,あーん、もうっ！,"Aah, really!",12,no,draft,table-driven; use pointer redirection
 TXT-0236,voice,P2,inplace,003d6c,0x8001356c,800c43f4,20,9,ハンマーヘッド！,Hammerhead!,11,no,draft,table-driven; use pointer redirection
@@ -240,7 +240,7 @@ TXT-0238,voice,P2,inplace,003d94,0x80013594,800c43ec,20,9,いっくわよーっ�
 TXT-0239,voice,P2,inplace,003da8,0x800135a8,800c43e8,20,9,よーし、そこっ！,"All right, there!",17,no,draft,table-driven; use pointer redirection
 TXT-0240,voice,P2,inplace,003dbc,0x800135bc,800c448c,20,9,しかたがねぇなぁ,Can't be helped.,16,no,draft,table-driven; use pointer redirection
 TXT-0241,voice,P2,inplace,003dd0,0x800135d0,800c4488,24,11,やられちゃったものは,"If I've been beaten,",20,no,draft,table-driven; use pointer redirection
-TXT-0242,voice,P2,inplace,003de8,0x800135e8,800c4484,32,15,こりゃ、ちょっとヤバイかな？,This might be a little bad?,27,no,draft,table-driven; use pointer redirection
+TXT-0242,voice,P2,inplace,003de8,0x800135e8,800c4484,32,15,こりゃ、ちょっとヤバイかな？,"Whoa, this might be bad...",26,no,draft,table-driven; use pointer redirection
 TXT-0243,voice,P2,inplace,003e08,0x80013608,800c4480,28,13,オレばっかり狙うなよな！,Don't just target me!,21,no,draft,table-driven; use pointer redirection
 TXT-0244,voice,P2,inplace,003e24,0x80013624,800c447c,12,5,なんで？,Why?,4,yes,draft,table-driven; use pointer redirection
 TXT-0245,voice,P2,inplace,003e30,0x80013630,800c4478,16,7,っと…これか？,Uh... this?,11,no,draft,table-driven; use pointer redirection
@@ -251,8 +251,8 @@ TXT-0249,voice,P2,inplace,003e88,0x80013688,800c4464,12,5,このぉ！,Why you!,
 TXT-0250,voice,P2,inplace,003e94,0x80013694,800c4460,24,11,だまってらんねーぜ！,I can't stay quiet!,19,no,draft,table-driven; use pointer redirection
 TXT-0251,voice,P2,inplace,003eac,0x800136ac,800c445c,24,11,ここまでやられちゃ、,"If I've been beaten this badly,",31,no,draft,table-driven; use pointer redirection
 TXT-0252,voice,P2,inplace,003ec4,0x800136c4,800c4458,28,13,わりいな、こっちも仕事でね,"Sorry, but this is my job.",26,no,draft,table-driven; use pointer redirection
-TXT-0253,voice,P2,inplace,003ee0,0x800136e0,800c4454,24,11,やってきやがったぜ！,They've come!,13,no,draft,table-driven; use pointer redirection
-TXT-0254,voice,P2,inplace,003ef8,0x800136f8,800c4450,20,9,カモがネギしょって,Like a duck with leeks,22,no,draft,table-driven; use pointer redirection
+TXT-0253,voice,P2,inplace,003ee0,0x800136e0,800c4454,24,11,やってきやがったぜ！,here they come!,15,no,draft,table-driven; use pointer redirection
+TXT-0254,voice,P2,inplace,003ef8,0x800136f8,800c4450,20,9,カモがネギしょって,"Like lambs to the slaughter,",28,no,draft,table-driven; use pointer redirection
 TXT-0255,voice,P2,inplace,003f0c,0x8001370c,800c44f8,24,11,この私としたことが…,To think I'd...,15,no,draft,table-driven; use pointer redirection
 TXT-0256,voice,P2,inplace,003f24,0x80013724,800c44f0,28,13,やはり出力がたりませんか,Output still insufficient?,26,no,draft,table-driven; use pointer redirection
 TXT-0257,voice,P2,inplace,003f40,0x80013740,800c44e8,12,5,しかし…,However...,10,no,draft,table-driven; use pointer redirection
@@ -263,15 +263,15 @@ TXT-0261,voice,P2,inplace,003f80,0x80013780,800c44d8,12,5,いきますよ,Here I
 TXT-0262,voice,P2,inplace,003f8c,0x8001378c,800c44d4,20,9,まぁ、いいでしょう,"Well, fine.",11,no,draft,table-driven; use pointer redirection
 TXT-0263,voice,P2,inplace,003fa0,0x800137a0,800c44d0,24,11,少し出力不足ですが、,"A little short on output, but",29,no,draft,table-driven; use pointer redirection
 TXT-0264,voice,P2,inplace,003fb8,0x800137b8,800c44cc,28,13,私をなめないでいただきたい,Don't underestimate me.,23,no,draft,table-driven; use pointer redirection
-TXT-0265,voice,P2,inplace,003fd4,0x800137d4,800c44c8,20,9,まだ、いけるな？,"Still good, yes?",16,no,draft,table-driven; use pointer redirection
-TXT-0266,voice,P2,inplace,003fe8,0x800137e8,800c44c0,12,5,ないのでね,Because I don't have it.,24,no,draft,table-driven; use pointer redirection
-TXT-0267,voice,P2,inplace,003ff4,0x800137f4,800c44bc,24,11,シールドライガーでは,"With a Shield Liger,",20,no,draft,table-driven; use pointer redirection
-TXT-0268,voice,P2,inplace,00400c,0x8001380c,800c44b8,20,9,こっちは、ただの,This is just a,14,no,draft,table-driven; use pointer redirection
+TXT-0265,voice,P2,inplace,003fd4,0x800137d4,800c44c8,20,9,まだ、いけるな？,"Still got it, right?",20,no,draft,table-driven; use pointer redirection
+TXT-0266,voice,P2,inplace,003fe8,0x800137e8,800c44c0,12,5,ないのでね,you know.,9,no,draft,table-driven; use pointer redirection
+TXT-0267,voice,P2,inplace,003ff4,0x800137f4,800c44bc,24,11,シールドライガーでは,"ordinary Shield Liger,",22,no,draft,table-driven; use pointer redirection
+TXT-0268,voice,P2,inplace,00400c,0x8001380c,800c44b8,20,9,こっちは、ただの,This isn't just any,19,no,draft,table-driven; use pointer redirection
 TXT-0269,voice,P2,inplace,004020,0x80013820,800c44b4,32,15,この私からは逃げられませんよ,You can't escape me.,20,no,draft,table-driven; use pointer redirection
 TXT-0270,voice,P2,inplace,004040,0x80013840,800c4554,20,9,おぼえてなさいよ！,Remember this!,14,no,draft,table-driven; use pointer redirection
 TXT-0271,voice,P2,inplace,004054,0x80013854,800c4550,20,9,やってやるわよ！,I'll do it!,11,no,draft,table-driven; use pointer redirection
 TXT-0272,voice,P2,inplace,004068,0x80013868,800c454c,12,5,こんのー！,Why you!,8,no,draft,table-driven; use pointer redirection
-TXT-0273,voice,P2,inplace,004074,0x80013874,800c4548,28,13,ちょっと、きついかしら？,Is this a little tough?,23,no,draft,table-driven; use pointer redirection
+TXT-0273,voice,P2,inplace,004074,0x80013874,800c4548,28,13,ちょっと、きついかしら？,This might be a bit tough...,28,no,draft,table-driven; use pointer redirection
 TXT-0274,voice,P2,inplace,004090,0x80013890,800c4544,28,13,そこっ！　動かないでよ！,There! Don't move!,18,no,draft,table-driven; use pointer redirection
 TXT-0275,voice,P2,inplace,0040ac,0x800138ac,800c4540,20,9,教えてあげるわ！,I'll teach you!,15,no,draft,table-driven; use pointer redirection
 TXT-0276,voice,P2,inplace,0040c0,0x800138c0,800c453c,20,9,レディの扱い方を,How to treat a lady.,20,no,draft,table-driven; use pointer redirection
@@ -283,20 +283,20 @@ TXT-0281,voice,P2,inplace,004124,0x80013924,800c4528,20,9,逃げられないわ�
 TXT-0282,voice,P2,inplace,004138,0x80013938,800c4524,24,11,レドラーの照準からは,From the Redler's sights,24,no,draft,table-driven; use pointer redirection
 TXT-0283,voice,P2,inplace,004150,0x80013950,800c4520,32,15,さぁ、かわいがってあげるわ！,"Now, I'll take good care of you!",32,no,draft,table-driven; use pointer redirection
 TXT-0284,voice,P2,inplace,004170,0x80013970,800c45c4,20,9,おぼえてやがれっ！,Remember this!,14,no,draft,table-driven; use pointer redirection
-TXT-0285,voice,P2,inplace,004184,0x80013984,800c45c0,28,13,こんのぉぉぉぉぉぉぉっ！,Why youuu!,10,yes,draft,table-driven; use pointer redirection
+TXT-0285,voice,P2,inplace,004184,0x80013984,800c45c0,28,13,こんのぉぉぉぉぉぉぉっ！,"Why, you...!",12,yes,draft,table-driven; use pointer redirection
 TXT-0286,voice,P2,inplace,0041a0,0x800139a0,800c45bc,16,7,しねーぞぉ！,I won't die!,12,no,draft,table-driven; use pointer redirection
 TXT-0287,voice,P2,inplace,0041b0,0x800139b0,800c45b8,24,11,これで終わりになんか,This won't be the end!,22,no,draft,table-driven; use pointer redirection
 TXT-0288,voice,P2,inplace,0041c8,0x800139c8,800c45b0,24,11,今日は、日がわりぃな…,Today is a bad day...,21,no,draft,table-driven; use pointer redirection
 TXT-0289,voice,P2,inplace,0041e0,0x800139e0,800c45ac,12,5,このっ！,Why you!,8,no,draft,table-driven; use pointer redirection
-TXT-0290,voice,P2,inplace,0041ec,0x800139ec,800c45a8,20,9,うまくあたれぇっ！,Hit well!,9,yes,draft,table-driven; use pointer redirection
+TXT-0290,voice,P2,inplace,0041ec,0x800139ec,800c45a8,20,9,うまくあたれぇっ！,Hit your mark!,14,no,draft,table-driven; use pointer redirection
 TXT-0291,voice,P2,inplace,004200,0x80013a00,800c45a4,24,11,とりゃぁぁぁぁぁっ！,Take that!,10,yes,draft,table-driven; use pointer redirection
 TXT-0292,voice,P2,inplace,004218,0x80013a18,800c45a0,32,15,ちょこまかするんじゃねぇっ！,Stop scurrying around!,22,no,draft,table-driven; use pointer redirection
 TXT-0293,voice,P2,inplace,004238,0x80013a38,800c459c,12,5,こらぁっ！,Hey!,4,yes,draft,table-driven; use pointer redirection
 TXT-0294,voice,P2,inplace,004244,0x80013a44,800c4598,20,9,うけとりやがれっ！,Take this!,10,no,draft,table-driven; use pointer redirection
-TXT-0295,voice,P2,inplace,004258,0x80013a58,800c4594,20,9,このキズのうらみ、,"This wound's revenge,",21,no,draft,table-driven; use pointer redirection
+TXT-0295,voice,P2,inplace,004258,0x80013a58,800c4594,20,9,このキズのうらみ、,"Payback for that hit,",21,no,draft,table-driven; use pointer redirection
 TXT-0296,voice,P2,inplace,00426c,0x80013a6c,800c4590,20,9,くらいやがれっ！,Take this!,10,no,draft,table-driven; use pointer redirection
 TXT-0297,voice,P2,inplace,004280,0x80013a80,800c458c,28,13,このっ、このっ、このっ！,"Why, why, why!",14,no,draft,table-driven; use pointer redirection
-TXT-0298,voice,P2,inplace,00429c,0x80013a9c,800c4588,32,15,でかいのをおみまいするぜっ！,I'll give you something big!,28,no,draft,table-driven; use pointer redirection
+TXT-0298,voice,P2,inplace,00429c,0x80013a9c,800c4588,32,15,でかいのをおみまいするぜっ！,Here comes a big one!,21,no,draft,table-driven; use pointer redirection
 TXT-0299,voice,P2,inplace,0042bc,0x80013abc,800c4584,12,5,どうだ？,How's that?,11,no,draft,table-driven; use pointer redirection
 TXT-0300,voice,P2,inplace,0042c8,0x80013ac8,800c4580,20,9,これでもくらえっ！,Take this too!,14,no,draft,table-driven; use pointer redirection
 TXT-0301,voice,P2,inplace,0042dc,0x80013adc,800c457c,24,11,うぉぉぉぉぉりゃあっ！,Whoa!,5,yes,draft,table-driven; use pointer redirection
@@ -649,7 +649,7 @@ TXT-0647,story,P1,inplace,006334,0x80015b34,800c96b0,32,15,エウロペ攻略を
 TXT-0648,story,P1,inplace,006354,0x80015b54,800c96ac,28,13,今回、君にコマンダーとして,You will command,16,no,draft,table-driven; use pointer redirection
 TXT-0649,story,P1,inplace,006370,0x80015b70,800c9698,16,7,本題に入ろう。,Let's get to the point.,23,no,draft,table-driven; use pointer redirection
 TXT-0650,story,P1,inplace,006380,0x80015b80,800c9694,28,13,あいさつはこれくらいにして,Enough with the greetings.,26,no,draft,table-driven; use pointer redirection
-TXT-0651,story,P1,inplace,00639c,0x80015b9c,800c9680,24,11,ルドルフ皇帝の代理だ。,I act for Emperor Rudolf.,25,no,draft,table-driven; use pointer redirection
+TXT-0651,story,P1,inplace,00639c,0x80015b9c,800c9680,24,11,ルドルフ皇帝の代理だ。,I act for Emperor Rudolph.,26,no,draft,table-driven; use pointer redirection
 TXT-0652,story,P1,inplace,0063b4,0x80015bb4,800c967c,20,9,私はプロイツェン。,I am Prozen.,12,no,draft,table-driven; use pointer redirection
 TXT-0653,story,P1,inplace,0063c8,0x80015bc8,800c9664,12,5,よくきた,"Welcome,",8,no,draft,table-driven; use pointer redirection
 TXT-0654,story,P1,inplace,0063d4,0x80015bd4,800c9a48,28,13,良い知らせを待っている。,I await good news.,18,no,draft,table-driven; use pointer redirection
@@ -1119,9 +1119,9 @@ TXT-1117,story,P1,inplace,008fb0,0x800187b0,800ccb6c,24,11,できなかっただ
 TXT-1118,story,P1,inplace,008fc8,0x800187c8,800ccb68,20,9,君の力無しには達成,we'd have,9,yes,draft,table-driven; use pointer redirection
 TXT-1119,story,P1,inplace,008fdc,0x800187dc,800ccb64,28,13,今回のオペレーションは、,"Without you,",12,yes,draft,table-driven; use pointer redirection
 TXT-1120,story,P1,inplace,008ff8,0x800187f8,800ccb08,16,7,いこうと思う。,as his adviser.,15,no,draft,table-driven; use pointer redirection
-TXT-1121,story,P1,inplace,009008,0x80018808,800ccb04,24,11,ルドルフ皇帝を補佐して,at Emperor Rudolf's side,24,no,draft,table-driven; use pointer redirection
+TXT-1121,story,P1,inplace,009008,0x80018808,800ccb04,24,11,ルドルフ皇帝を補佐して,at Emperor Rudolph's side,25,no,draft,table-driven; use pointer redirection
 TXT-1122,story,P1,inplace,009020,0x80018820,800ccb00,20,9,私は、これからも,I intend to stay,16,no,draft,table-driven; use pointer redirection
-TXT-1123,story,P1,inplace,009034,0x80018834,800ccaec,28,13,ルドルフ皇帝はまだ若い。,and Emperor Rudolf is still young.,34,no,draft,table-driven; use pointer redirection
+TXT-1123,story,P1,inplace,009034,0x80018834,800ccaec,28,13,ルドルフ皇帝はまだ若い。,and Emperor Rudolph is still young.,35,no,draft,table-driven; use pointer redirection
 TXT-1124,story,P1,inplace,009050,0x80018850,800ccae8,28,13,ガイロス皇帝が亡くなられ、,"Emperor Guylos is dead,",23,no,draft,table-driven; use pointer redirection
 TXT-1125,story,P1,inplace,00906c,0x8001886c,800ccad4,20,9,勝利ではないのだ！,we cannot claim true victory!,29,no,draft,table-driven; use pointer redirection
 TXT-1126,story,P1,inplace,009080,0x80018880,800ccad0,28,13,これをつぶさない限り、真の,"Until we crush it there,",24,no,draft,table-driven; use pointer redirection
@@ -1933,7 +1933,7 @@ TXT-1944,card,P1,inplace,014e0c,0x8002460c,800ec880,36,17,からの攻撃・反�
 TXT-1945,card,P1,inplace,014e30,0x80024630,800ec87c,36,17,「誘惑」男性パイロットが乗るゾイド,"[Temptation] Against this Zoid, attacks and counters",52,no,draft,table-driven; use pointer redirection
 TXT-1946,card,P1,inplace,014e54,0x80024654,800ec870,16,7,レッドホーン,RED HORN,8,no,draft,table-driven; use pointer redirection
 TXT-1947,card,P1,inplace,014e64,0x80024664,800ec844,36,17,山札を上から１枚トラッシュできる。,of the opponent's deck.,23,no,draft,table-driven; use pointer redirection
-TXT-1948,card,P1,inplace,014e88,0x80024688,800ec840,36,17,た場合、ダメージを与えた上で相手の,"after dealing damage, you may trash the top card",48,no,draft,table-driven; use pointer redirection
+TXT-1948,card,P1,inplace,014e88,0x80024688,800ec840,36,17,た場合、ダメージを与えた上で相手の,"after dealing damage, you may discard the top card",50,no,draft,table-driven; use pointer redirection
 TXT-1949,card,P1,inplace,014eac,0x800246ac,800ec83c,36,17,「かく乱」基地に対する攻撃が命中し,"[Disruption] When an attack on a base hits,",43,no,draft,table-driven; use pointer redirection
 TXT-1950,card,P1,inplace,014ed0,0x800246d0,800ec838,16,7,Ｍ型ゾイドのみ,M-type Zoids only.,18,no,draft,table-driven; use pointer redirection
 TXT-1951,card,P1,inplace,014ee0,0x800246e0,800ec830,16,7,ダークホーン,DARK HORN,9,no,draft,table-driven; use pointer redirection
@@ -2065,7 +2065,7 @@ TXT-2076,card,P1,inplace,015da8,0x800255a8,800ec1b8,12,5,させる。,It is move
 TXT-2077,card,P1,inplace,015db4,0x800255b4,800ec1b0,32,15,格闘攻撃が命中した敵ゾイドを,An enemy Zoid hit by a fighting attack,38,no,draft,table-driven; use pointer redirection
 TXT-2078,card,P1,inplace,015dd4,0x800255d4,800ec17c,12,5,地とする。,Turn them into plain.,21,no,draft,table-driven; use pointer redirection
 TXT-2079,card,P1,inplace,015de0,0x800255e0,800ec178,36,17,数切り上げ）分の山のマスを砕いて平,"(half a die, rounded up) and turn them into plain.",50,no,draft,table-driven; use pointer redirection
-TXT-2080,card,P1,inplace,015e04,0x80025604,800ec174,36,17,正面からＤ６／２（サイコロ半分、端,Crush mountain squares in a straight line up to D6/2,52,no,draft,table-driven; use pointer redirection
+TXT-2080,card,P1,inplace,015e04,0x80025604,800ec174,36,17,正面からＤ６／２（サイコロ半分、端,"Crush mountain squares straight ahead (die/2, round up)",55,no,draft,table-driven; use pointer redirection
 TXT-2081,card,P1,inplace,015e28,0x80025628,800ec170,32,15,攻撃する代わりに使用宣言する。,"Instead of attacking, declare its use.",38,no,draft,table-driven; use pointer redirection
 TXT-2082,card,P1,inplace,015e48,0x80025648,800ec16c,20,9,格闘攻撃力＋３００,Fighting attack +300.,21,no,draft,table-driven; use pointer redirection
 TXT-2083,card,P1,inplace,015e5c,0x8002565c,800ec144,32,15,※Ｓ型・Ｍ型のみ装備できる。,*Only S/M-types can equip.,26,no,draft,table-driven; use pointer redirection
@@ -2074,8 +2074,8 @@ TXT-2085,card,P1,inplace,015ea0,0x800256a0,800ec13c,36,17,って移動できな�
 TXT-2086,card,P1,inplace,015ec4,0x800256c4,800ec138,36,17,させる。基地や、バリケードなどがあ,If a base or barricade,22,no,draft,table-driven; use pointer redirection
 TXT-2087,card,P1,inplace,015ee8,0x800256e8,800ec134,20,9,後方に２マス移動,is moved 2 squares backward.,28,no,draft,table-driven; use pointer redirection
 TXT-2088,card,P1,inplace,015efc,0x800256fc,800ec130,28,13,射撃攻撃が命中したゾイドを,A Zoid hit by a shooting attack,31,no,draft,table-driven; use pointer redirection
-TXT-2089,card,P1,inplace,015f18,0x80025718,800ec0f8,20,9,　トラッシュする。,Trash this card.,16,no,draft,table-driven; use pointer redirection
-TXT-2090,card,P1,inplace,015f2c,0x8002572c,800ec0f4,36,17,※ダメージを受けたらこのカードを,"*When it takes damage, trash this card.",39,no,draft,table-driven; use pointer redirection
+TXT-2089,card,P1,inplace,015f18,0x80025718,800ec0f8,20,9,　トラッシュする。,Discard this card.,18,no,draft,table-driven; use pointer redirection
+TXT-2090,card,P1,inplace,015f2c,0x8002572c,800ec0f4,36,17,※ダメージを受けたらこのカードを,"*When it takes damage, discard this card.",41,no,draft,table-driven; use pointer redirection
 TXT-2091,card,P1,inplace,015f50,0x80025750,800ec0f0,16,7,撃は受ける。,it still receives counterattacks.,33,no,draft,table-driven; use pointer redirection
 TXT-2092,card,P1,inplace,015f60,0x80025760,800ec0ec,36,17,射撃攻撃の目標にならない。ただし反,"Cannot be targeted by shooting attacks. However,",48,no,draft,table-driven; use pointer redirection
 TXT-2093,card,P1,inplace,015f84,0x80025784,800ec0c4,36,17,　自機ゾイドのＨＰを２００減らす。,reduce your Zoid's HP by 200.,29,no,draft,table-driven; use pointer redirection
@@ -2085,7 +2085,7 @@ TXT-2096,card,P1,inplace,015ff0,0x800257f0,800ec0b8,36,17,　１マス後方に�
 TXT-2097,card,P1,inplace,016014,0x80025814,800ec0b4,32,15,※攻撃すると反動で自機ゾイドは,"*After attacking, recoil moves your Zoid",40,no,draft,table-driven; use pointer redirection
 TXT-2098,card,P1,inplace,016034,0x80025834,800ec0b0,16,7,攻撃力７００,Attack 700.,11,no,draft,table-driven; use pointer redirection
 TXT-2099,card,P1,inplace,016044,0x80025844,800ec0ac,32,15,大口径衝撃砲を使用宣言する。,Declare the use of the large-bore impact cannon.,48,no,draft,table-driven; use pointer redirection
-TXT-2100,card,P1,inplace,016064,0x80025864,800ec084,28,13,ードはトラッシュされる。,is trashed.,11,yes,draft,table-driven; use pointer redirection
+TXT-2100,card,P1,inplace,016064,0x80025864,800ec084,28,13,ードはトラッシュされる。,is discarded.,13,yes,draft,table-driven; use pointer redirection
 TXT-2101,card,P1,inplace,016080,0x80025880,800ec080,36,17,射撃武器として使用した場合、このカ,"If used as a shooting weapon, this card",39,no,draft,table-driven; use pointer redirection
 TXT-2102,card,P1,inplace,0160a4,0x800258a4,800ec07c,20,9,として使用できる。,It can be used as.,18,no,draft,table-driven; use pointer redirection
 TXT-2103,card,P1,inplace,0160b8,0x800258b8,800ec078,32,15,射程６　攻撃力５００の射撃武器,it can be used as a shooting weapon with range 6 and attack 500.,64,no,draft,table-driven; use pointer redirection
@@ -2100,7 +2100,7 @@ TXT-2111,card,P1,inplace,0161c4,0x800259c4,800ebff0,36,17,、そのゾイドを�
 TXT-2112,card,P1,inplace,0161e8,0x800259e8,800ebfc0,24,11,らに＋２００される。,is increased by +200.,21,no,draft,table-driven; use pointer redirection
 TXT-2113,card,P1,inplace,016200,0x80025a00,800ebfbc,36,17,自己修復する場合、回復するＨＰがさ,"When self-repairing, the HP recovered",37,no,draft,table-driven; use pointer redirection
 TXT-2114,card,P1,inplace,016224,0x80025a24,800ebfb0,20,9,マンモス・ゴルドス,Mammoth / Gordos,16,no,draft,table-driven; use pointer redirection
-TXT-2115,card,P1,inplace,016238,0x80025a38,800ebf7c,24,11,乗機ゾイドの射程＋２,Riding Zoid's range +2.,23,no,draft,table-driven; use pointer redirection
+TXT-2115,card,P1,inplace,016238,0x80025a38,800ebf7c,24,11,乗機ゾイドの射程＋２,Piloted Zoid's range +2.,24,no,draft,table-driven; use pointer redirection
 TXT-2116,card,P1,inplace,016250,0x80025a50,800ebf78,24,11,ライオン型ゾイドのみ。,Lion-type Zoids only.,21,no,draft,table-driven; use pointer redirection
 TXT-2117,card,P1,inplace,016268,0x80025a68,800ebf40,32,15,１枚カードを引くことができる。,You can draw 1 card.,20,no,draft,table-driven; use pointer redirection
 TXT-2118,card,P1,inplace,016288,0x80025a88,800ebf3c,36,17,攻撃が命中したら、自分の山札から,"When an attack hits, you may draw 1 card from your deck.",56,no,draft,table-driven; use pointer redirection
@@ -2224,9 +2224,9 @@ TXT-2235,card,P1,inplace,016f58,0x80026758,800eb7b0,12,5,砂漠地形を,Desert 
 TXT-2236,card,P1,inplace,016f64,0x80026764,800eb7ac,36,17,装備したゾイドに砂漠適性が付く。,The equipped Zoid gains desert aptitude.,40,no,draft,table-driven; use pointer redirection
 TXT-2237,card,P1,inplace,016f88,0x80026788,800eb774,36,17,の水のマスを凍らせて平地とする。,freeze that many water squares into plains.,43,no,draft,table-driven; use pointer redirection
 TXT-2238,card,P1,inplace,016fac,0x800267ac,800eb734,32,15,の森のマスを焼いて平地とする。,burn that many forest squares into plains.,42,no,draft,table-driven; use pointer redirection
-TXT-2239,card,P1,inplace,016fcc,0x800267cc,800eb730,36,17,正面からＤ６／２（サイコロ半分）分,"Roll a d6 and halve the result. Straight ahead,",47,no,draft,table-driven; use pointer redirection
+TXT-2239,card,P1,inplace,016fcc,0x800267cc,800eb730,36,17,正面からＤ６／２（サイコロ半分）分,"Roll a die and halve the result. Straight ahead,",48,no,draft,table-driven; use pointer redirection
 TXT-2240,card,P1,inplace,016ff0,0x800267f0,800eb6f4,36,17,パイロットカードをトラッシュする。,that was attacked.,18,no,draft,table-driven; use pointer redirection
-TXT-2241,card,P1,inplace,017014,0x80026814,800eb6f0,32,15,攻撃した敵ゾイドに付けられた,Trash the Pilot Card attached to the enemy Zoid,47,no,draft,table-driven; use pointer redirection
+TXT-2241,card,P1,inplace,017014,0x80026814,800eb6f0,32,15,攻撃した敵ゾイドに付けられた,Discard the Pilot Card attached to the enemy Zoid,49,no,draft,table-driven; use pointer redirection
 TXT-2242,card,P1,inplace,017034,0x80026834,800eb6b8,16,7,ダメージ１００,100 damage.,11,no,draft,table-driven; use pointer redirection
 TXT-2243,card,P1,inplace,017044,0x80026844,800eb6b4,16,7,るゾイドにも,for,3,yes,draft,table-driven; use pointer redirection
 TXT-2244,card,P1,inplace,017054,0x80026854,800eb6b0,36,17,バックファイアーで真後ろ１マスにい,Backfire also hits Zoids one square directly behind,51,no,draft,table-driven; use pointer redirection
@@ -2248,7 +2248,7 @@ TXT-2259,card,P1,inplace,017208,0x80026a08,800eb5ec,24,11,森　射撃・格闘�
 TXT-2260,card,P1,inplace,017220,0x80026a20,800eb5c4,12,5,　きる。,It can.,7,no,draft,table-driven; use pointer redirection
 TXT-2261,card,P1,inplace,01722c,0x80026a2c,800eb5c0,36,17,※攻撃は相手が射程内にいなくてもで,*The attack can be made even if the enemy is not in range.,58,no,draft,table-driven; use pointer redirection
 TXT-2262,card,P1,inplace,017250,0x80026a50,800eb5bc,16,7,ッシュする。,this card.,10,no,draft,table-driven; use pointer redirection
-TXT-2263,card,P1,inplace,017260,0x80026a60,800eb5b8,36,17,て１度だけ攻撃できる。攻撃後にトラ,"After attacking, trash",22,no,draft,table-driven; use pointer redirection
+TXT-2263,card,P1,inplace,017260,0x80026a60,800eb5b8,36,17,て１度だけ攻撃できる。攻撃後にトラ,"After attacking, discard",24,no,draft,table-driven; use pointer redirection
 TXT-2264,card,P1,inplace,017284,0x80026a84,800eb5b4,36,17,破壊されたゾイドは相手ゾイドに対し,The destroyed Zoid can attack an enemy Zoid once.,49,no,draft,table-driven; use pointer redirection
 TXT-2265,card,P1,inplace,0172a8,0x80026aa8,800eb5ac,36,17,味方ゾイドが破壊された直後に使用す,Use immediately after an allied Zoid is destroyed.,50,no,draft,table-driven; use pointer redirection
 TXT-2266,card,P1,inplace,0172cc,0x80026acc,800eb570,32,15,カードを１枚、手札にもどせる。,to your hand.,13,yes,draft,table-driven; use pointer redirection
@@ -2257,10 +2257,10 @@ TXT-2268,card,P1,inplace,017310,0x80026b10,800eb538,16,7,て使用できる。,t
 TXT-2269,card,P1,inplace,017320,0x80026b20,800eb534,36,17,そのカードの効果を出した相手に対し,Apply Spy's effect against,26,no,draft,table-driven; use pointer redirection
 TXT-2270,card,P1,inplace,017344,0x80026b44,800eb530,20,9,ときに使用する。,"""Spy.""",6,yes,draft,table-driven; use pointer redirection
 TXT-2271,card,P1,inplace,017358,0x80026b58,800eb52c,36,17,イベントカード「スパイ」を出された,Use when the opponent plays the Event Card,42,no,draft,table-driven; use pointer redirection
-TXT-2272,card,P1,inplace,01737c,0x80026b7c,800eb500,36,17,※移動フェイズ終了時にトラッシュす,*Trash this card at the end of the Movement Phase.,50,no,draft,table-driven; use pointer redirection
+TXT-2272,card,P1,inplace,01737c,0x80026b7c,800eb500,36,17,※移動フェイズ終了時にトラッシュす,*Discard this card at the end of the Move Phase.,48,no,draft,table-driven; use pointer redirection
 TXT-2273,card,P1,inplace,0173a0,0x80026ba0,800eb4fc,24,11,水を６マス移動できる。,can move 6 spaces through water.,32,no,draft,table-driven; use pointer redirection
 TXT-2274,card,P1,inplace,0173b8,0x80026bb8,800eb4f8,12,5,ら何機でも,any number of them,18,no,draft,table-driven; use pointer redirection
-TXT-2275,card,P1,inplace,0173c4,0x80026bc4,800eb4f4,36,17,合に使用する。その移動フェイズ内な,"During that Movement Phase,",27,no,draft,table-driven; use pointer redirection
+TXT-2275,card,P1,inplace,0173c4,0x80026bc4,800eb4f4,36,17,合に使用する。その移動フェイズ内な,"During that Move Phase,",23,no,draft,table-driven; use pointer redirection
 TXT-2276,card,P1,inplace,0173e8,0x80026be8,800eb4f0,36,17,水適正以外のゾイドが水ぎわにいる場,Use when a Zoid without water aptitude is at the water's edge.,62,no,draft,table-driven; use pointer redirection
 TXT-2277,card,P1,inplace,01740c,0x80026c0c,800eb4ec,28,13,移動の前に使用宣言する。,Declare before movement.,24,no,draft,table-driven; use pointer redirection
 TXT-2278,card,P1,inplace,017428,0x80026c28,800eb4b0,36,17,このターンに攻撃する全てのゾイドに,All Zoids that attack this turn gain,36,no,draft,table-driven; use pointer redirection
@@ -2274,7 +2274,7 @@ TXT-2285,card,P1,inplace,0174f8,0x80026cf8,800eb438,28,13,攻撃力３００　�
 TXT-2286,card,P1,inplace,017514,0x80026d14,800eb434,12,5,撃する際、,it gains,8,no,draft,table-driven; use pointer redirection
 TXT-2287,card,P1,inplace,017520,0x80026d20,800eb430,36,17,飛行タイプのゾイドに対して攻撃、反,"When attacking or counterattacking a flying-type Zoid,",54,no,draft,table-driven; use pointer redirection
 TXT-2288,card,P1,inplace,017544,0x80026d44,800eb42c,32,15,攻撃、反撃の前に使用宣言する。,Declare before attacking or counterattacking.,45,no,draft,table-driven; use pointer redirection
-TXT-2289,card,P1,inplace,017564,0x80026d64,800eb3f8,32,15,　によるトラッシュは受けない。,that would trash it.,20,no,draft,table-driven; use pointer redirection
+TXT-2289,card,P1,inplace,017564,0x80026d64,800eb3f8,32,15,　によるトラッシュは受けない。,that would discard it.,22,no,draft,table-driven; use pointer redirection
 TXT-2290,card,P1,inplace,017584,0x80026d84,800eb3f4,36,17,※このカードは相手のイベントカード,*This card is not affected by the opponent's Event Cards,56,no,draft,table-driven; use pointer redirection
 TXT-2291,card,P1,inplace,0175a8,0x80026da8,800eb3f0,36,17,さらにカスタムカード＋２できる。,it can hold 2 more Custom Cards.,32,no,draft,table-driven; use pointer redirection
 TXT-2292,card,P1,inplace,0175cc,0x80026dcc,800eb3ec,36,17,ゾイドのＷＲにこのカードを付けると,"When this card is attached to a Zoid's WR,",42,no,draft,table-driven; use pointer redirection
@@ -2282,7 +2282,7 @@ TXT-2293,card,P1,inplace,0175f0,0x80026df0,800eb3bc,32,15,カードを１枚ト�
 TXT-2294,card,P1,inplace,017610,0x80026e10,800eb3b8,36,17,ドに付いているアーマー系のカスタム,"On a hit, you may discard one Armor Custom Card",47,no,draft,table-driven; use pointer redirection
 TXT-2295,card,P1,inplace,017634,0x80026e34,800eb3b4,36,17,命中判定が−１されるが命中したゾイ,Subtract 1 from the hit roll.,29,no,draft,table-driven; use pointer redirection
 TXT-2296,card,P1,inplace,017658,0x80026e58,800eb3b0,16,7,攻撃力３００,Attack 300.,11,no,draft,table-driven; use pointer redirection
-TXT-2297,card,P1,inplace,017668,0x80026e68,800eb378,20,9,　グスタフ、モルガ,"Gustav, Morga.",14,no,draft,table-driven; use pointer redirection
+TXT-2297,card,P1,inplace,017668,0x80026e68,800eb378,20,9,　グスタフ、モルガ,"Gustav, Molga.",14,no,draft,table-driven; use pointer redirection
 TXT-2298,card,P1,inplace,01767c,0x80026e7c,800eb374,36,17,※以下のゾイドには装備できない。,*Cannot be equipped by,22,no,draft,table-driven; use pointer redirection
 TXT-2299,card,P1,inplace,0176a0,0x80026ea0,800eb338,36,17,※サイコロで１がでたらＨＰ−２００,"*If a 1 is rolled on the die, HP -200.",38,no,draft,table-driven; use pointer redirection
 TXT-2300,card,P1,inplace,0176c4,0x80026ec4,800eb334,16,7,命中判定＋１,Hit +1.,7,yes,draft,table-driven; use pointer redirection
@@ -2362,7 +2362,7 @@ TXT-2373,card,P1,inplace,017f10,0x80027710,800eadb0,12,5,射程＋１,Range +1.,
 TXT-2374,card,P1,inplace,017f1c,0x8002771c,800ead6c,16,7,攻撃力＋１００,Attack +100.,12,no,draft,table-driven; use pointer redirection
 TXT-2375,card,P1,inplace,017f2c,0x8002772c,800ead2c,16,7,攻撃力＋２００,Attack +200.,12,no,draft,table-driven; use pointer redirection
 TXT-2376,card,P1,inplace,017f3c,0x8002773c,800eacfc,28,13,　ＨＰ３００もなくなる。,300 HP is also lost.,20,no,draft,table-driven; use pointer redirection
-TXT-2377,card,P1,inplace,017f58,0x80027758,800eacf8,36,17,※このカードがトラッシュされると、,"*When this card is trashed,",27,no,draft,table-driven; use pointer redirection
+TXT-2377,card,P1,inplace,017f58,0x80027758,800eacf8,36,17,※このカードがトラッシュされると、,"*When this card is discarded,",29,no,draft,table-driven; use pointer redirection
 TXT-2378,card,P1,inplace,017f7c,0x8002777c,800eacec,24,11,ＨＰ＋３００　直進＋１,"HP +300, straight movement +1.",30,no,draft,table-driven; use pointer redirection
 TXT-2379,card,P1,inplace,017f94,0x80027794,800eacb0,20,9,ダメージを−１００,is reduced by 100.,18,no,draft,table-driven; use pointer redirection
 TXT-2380,card,P1,inplace,017fa8,0x800277a8,800eacac,16,7,敵から受けた,Damage from enemy attacks,25,no,draft,table-driven; use pointer redirection

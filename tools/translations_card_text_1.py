@@ -50,13 +50,13 @@ CARD_TEXT_1 = {
     "TXT-2382": "*Only S-types can equip.",
     "TXT-2381": "*After two attacks, you receive one counterattack.",
 
-    # Card 6 — Morga
+    # Card 6 — Molga
     "TXT-2380": "Damage from enemy attacks",
     "TXT-2379": "is reduced by 100.",
 
     # Card 7 — Iguan
     "TXT-2378": "HP +300, straight movement +1.",
-    "TXT-2377": "*When this card is trashed,",
+    "TXT-2377": "*When this card is discarded,",
     "TXT-2376": "300 HP is also lost.",
 
     # Cards 8-11

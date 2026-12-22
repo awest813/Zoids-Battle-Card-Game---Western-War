@@ -2846,7 +2846,7 @@ ptr_addrs = ["0x800c4360"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "This is a little bad."
+en = "This doesn't look good."
 note = "voice inplace max=9"
 
 [[entry]]
@@ -3106,7 +3106,7 @@ ptr_addrs = ["0x800c4390"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "From my Hel Digunner"
+en = "From my Heldigunner"
 note = "voice inplace max=15"
 
 [[entry]]
@@ -3223,7 +3223,7 @@ ptr_addrs = ["0x800c4404"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "What are you going to do about this wound!"
+en = "You'll pay for this scratch!"
 note = "voice inplace max=15"
 
 [[entry]]
@@ -3340,7 +3340,7 @@ ptr_addrs = ["0x800c4484"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "This might be a little bad?"
+en = "Whoa, this might be bad..."
 note = "voice inplace max=15"
 
 [[entry]]
@@ -3483,7 +3483,7 @@ ptr_addrs = ["0x800c4454"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "They've come!"
+en = "here they come!"
 note = "voice inplace max=11"
 
 [[entry]]
@@ -3496,7 +3496,7 @@ ptr_addrs = ["0x800c4450"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Like a duck with leeks"
+en = "Like lambs to the slaughter,"
 note = "voice inplace max=9"
 
 [[entry]]
@@ -3639,7 +3639,7 @@ ptr_addrs = ["0x800c44c8"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "Still good, yes?"
+en = "Still got it, right?"
 note = "voice inplace max=9"
 
 [[entry]]
@@ -3652,7 +3652,7 @@ ptr_addrs = ["0x800c44c0"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "Because I don't have it."
+en = "you know."
 note = "voice inplace max=5"
 
 [[entry]]
@@ -3665,7 +3665,7 @@ ptr_addrs = ["0x800c44bc"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "With a Shield Liger,"
+en = "ordinary Shield Liger,"
 note = "voice inplace max=11"
 
 [[entry]]
@@ -3678,7 +3678,7 @@ ptr_addrs = ["0x800c44b8"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "This is just a"
+en = "This isn't just any"
 note = "voice inplace max=9"
 
 [[entry]]
@@ -3743,7 +3743,7 @@ ptr_addrs = ["0x800c4548"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Is this a little tough?"
+en = "This might be a bit tough..."
 note = "voice inplace max=13"
 
 [[entry]]
@@ -3899,7 +3899,7 @@ ptr_addrs = ["0x800c45c0"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Why youuu!"
+en = "Why, you...!"
 note = "voice inplace max=13"
 
 [[entry]]
@@ -3964,7 +3964,7 @@ ptr_addrs = ["0x800c45a8"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Hit well!"
+en = "Hit your mark!"
 note = "voice inplace max=9"
 
 [[entry]]
@@ -4029,7 +4029,7 @@ ptr_addrs = ["0x800c4594"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "This wound's revenge,"
+en = "Payback for that hit,"
 note = "voice inplace max=9"
 
 [[entry]]
@@ -4068,7 +4068,7 @@ ptr_addrs = ["0x800c4588"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "I'll give you something big!"
+en = "Here comes a big one!"
 note = "voice inplace max=15"
 
 [[entry]]
@@ -8865,7 +8865,7 @@ ptr_addrs = ["0x800c9680"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "I act for Emperor Rudolf."
+en = "I act for Emperor Rudolph."
 note = "story inplace max=11"
 
 [[entry]]
@@ -15248,7 +15248,7 @@ ptr_addrs = ["0x800ccb04"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "at Emperor Rudolf's side"
+en = "at Emperor Rudolph's side"
 note = "story inplace max=11"
 
 [[entry]]
@@ -15261,7 +15261,7 @@ ptr_addrs = ["0x800e85e8"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Supporting Emperor Rudolf"
+en = "Supporting Emperor Rudolph"
 note = "story inplace max=11"
 
 [[entry]]
@@ -15287,7 +15287,7 @@ ptr_addrs = ["0x800ccaec"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "and Emperor Rudolf is still young."
+en = "and Emperor Rudolph is still young."
 note = "story inplace max=13"
 
 [[entry]]
@@ -26421,7 +26421,7 @@ ptr_addrs = ["0x800ec840"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "after dealing damage, you may trash the top card"
+en = "after dealing damage, you may discard the top card"
 note = "card inplace max=17"
 
 [[entry]]
@@ -28137,7 +28137,7 @@ ptr_addrs = ["0x800ec174"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "Crush mountain squares in a straight line up to D6/2"
+en = "Crush mountain squares straight ahead (die/2, round up)"
 note = "card inplace max=17"
 
 [[entry]]
@@ -28254,7 +28254,7 @@ ptr_addrs = ["0x800ec0f8"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Trash this card."
+en = "Discard this card."
 note = "card inplace max=9"
 
 [[entry]]
@@ -28267,7 +28267,7 @@ ptr_addrs = ["0x800ec0f4"]
 term = "nul"
 pad = "none"
 orig_w = 16
-en = "*When it takes damage, trash this card."
+en = "*When it takes damage, discard this card."
 note = "card inplace max=17"
 
 [[entry]]
@@ -28397,7 +28397,7 @@ ptr_addrs = ["0x800ec084"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "is trashed."
+en = "is discarded."
 note = "card inplace max=13"
 
 [[entry]]
@@ -28592,7 +28592,7 @@ ptr_addrs = ["0x800ebf7c"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Riding Zoid's range +2."
+en = "Piloted Zoid's range +2."
 note = "card inplace max=11"
 
 [[entry]]
@@ -30204,7 +30204,7 @@ ptr_addrs = ["0x800eb730", "0x800eb770"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "Roll a d6 and halve the result. Straight ahead,"
+en = "Roll a die and halve the result. Straight ahead,"
 note = "card inplace max=17"
 
 [[entry]]
@@ -30230,7 +30230,7 @@ ptr_addrs = ["0x800eb6f0"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "Trash the Pilot Card attached to the enemy Zoid"
+en = "Discard the Pilot Card attached to the enemy Zoid"
 note = "card inplace max=15"
 
 [[entry]]
@@ -30516,7 +30516,7 @@ ptr_addrs = ["0x800eb5b8"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "After attacking, trash"
+en = "After attacking, discard"
 note = "card inplace max=17"
 
 [[entry]]
@@ -30633,7 +30633,7 @@ ptr_addrs = ["0x800eb500"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "*Trash this card at the end of the Movement Phase."
+en = "*Discard this card at the end of the Move Phase."
 note = "card inplace max=17"
 
 [[entry]]
@@ -30672,7 +30672,7 @@ ptr_addrs = ["0x800eb4f4"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "During that Movement Phase,"
+en = "During that Move Phase,"
 note = "card inplace max=17"
 
 [[entry]]
@@ -30854,7 +30854,7 @@ ptr_addrs = ["0x800eb3f8"]
 term = "nul"
 pad = "none"
 orig_w = 15
-en = "that would trash it."
+en = "that would discard it."
 note = "card inplace max=15"
 
 [[entry]]
@@ -30958,7 +30958,7 @@ ptr_addrs = ["0x800eb378"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Gustav, Morga."
+en = "Gustav, Molga."
 note = "card inplace max=9"
 
 [[entry]]
@@ -31998,7 +31998,7 @@ ptr_addrs = ["0x800eacf8"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "*When this card is trashed,"
+en = "*When this card is discarded,"
 note = "card inplace max=17"
 
 [[entry]]

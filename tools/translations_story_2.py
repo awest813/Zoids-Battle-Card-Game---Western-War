@@ -51,7 +51,7 @@ STORY_2 = {
     "TXT-0648": "You will command",
     "TXT-0649": "Let's get to the point.",
     "TXT-0650": "Enough with the greetings.",
-    "TXT-0651": "I act for Emperor Rudolf.",
+    "TXT-0651": "I act for Emperor Rudolph.",
     "TXT-0652": "I am Prozen.",
     "TXT-0653": "Welcome,",
     "TXT-0654": "I await good news.",

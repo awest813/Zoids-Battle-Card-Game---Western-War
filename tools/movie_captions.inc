@@ -28,8 +28,14 @@ static int zoids_sample_movie(uint8_t *luma, int lx, int ly, int lw, int lh) {
     static const int rows[] = {40, 68, 95, 120};
     static const int columns[] = {110, 157, 204, 251, 298};
     if (lw <= 0 || lh <= 0) return 0;
-    uint32_t *line = malloc((size_t)lw * sizeof *line);
-    if (!line) return 0;
+    static uint32_t *line = NULL;
+    static int line_cap = 0;
+    if (lw > line_cap) {
+        uint32_t *grown = realloc(line, (size_t)lw * sizeof *line);
+        if (!grown) return 0;
+        line = grown;
+        line_cap = lw;
+    }
     GLint draw_fbo, read_fbo, pack_buffer;
     glGetIntegerv(0x8CA6 /* DRAW_FRAMEBUFFER_BINDING */, &draw_fbo);
     glGetIntegerv(0x8CAA /* READ_FRAMEBUFFER_BINDING */, &read_fbo);
@@ -46,7 +52,6 @@ static int zoids_sample_movie(uint8_t *luma, int lx, int ly, int lw, int lh) {
     }
     p_glBindBuffer(0x88EB /* PIXEL_PACK_BUFFER */, pack_buffer);
     p_glBindFramebuffer(PSXGL_READ_FRAMEBUFFER, read_fbo);
-    free(line);
     return 1;
 }
 
@@ -95,7 +100,7 @@ static void zoids_caption_line(uint32_t *image, int w, int top, const char *text
         used += 1 + zoids_caption_glyph(FONT8X8[(unsigned char)*c - 32], &shift);
     }
     int left = (w - used) / 2;
-    if (left < 2) return;
+    if (left < 0) left = 0;
     for (const char *c = text; *c; c++) {
         const unsigned char *glyph = FONT8X8[(unsigned char)*c - 32];
         int shift;
@@ -103,7 +108,8 @@ static void zoids_caption_line(uint32_t *image, int w, int top, const char *text
         for (int row = 0; row < 8; row++) {
             const unsigned bits = (unsigned)glyph[row] >> shift;
             for (int col = 0; col < width; col++)
-                if (bits & (1u << col)) image[(top + row) * w + left + col] = color;
+                if ((bits & (1u << col)) && left + col < w)
+                    image[(top + row) * w + left + col] = color;
         }
         left += width + 1;
     }

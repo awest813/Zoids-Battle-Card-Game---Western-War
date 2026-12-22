@@ -134,7 +134,7 @@ CARD_TEXT_4 = {
     "TXT-1971": "and on a 1, your Zoid's HP -200.",
 
     # Card 112 — Energy Shield
-    "TXT-1970": "Hellcat",
+    "TXT-1970": "Helcat",
     "TXT-1969": "Forest-aptitude Zoids only.",
     "TXT-1968": "[Ambush] When attacking from terrain you have aptitude for,",
     "TXT-1967": "you receive no counterattack.",
@@ -164,7 +164,7 @@ CARD_TEXT_4 = {
     "TXT-1951": "Dark Horn",
     "TXT-1950": "M-type Zoids only.",
     "TXT-1949": "[Disruption] When an attack on a base hits,",
-    "TXT-1948": "after dealing damage, you may trash the top card",
+    "TXT-1948": "after dealing damage, you may discard the top card",
     "TXT-1947": "of the opponent's deck.",
 
     # Card 117 — Radar-Linked Anti-Air Gun
