@@ -86,7 +86,7 @@ def main():
         raise ValueError("The credit texture keys were indexed for a different archive")
     output = PACK / "replacements"
     output.mkdir(parents=True, exist_ok=True)
-    scale = 4
+    scale = 2
     for index, upload in enumerate(UPLOADS):
         words, height, p8, pixels, palette = packed_texture(data, index + 1)
         if (words, height, p8, len(palette)) != (64, 256, False, 32):
@@ -97,7 +97,7 @@ def main():
             for column in range(2 * index, 2 * index + 2):
                 paint_column(hd, COLUMNS[column], column, scale=scale)
             hd.save(output / f"texupload-{mode}-{upload}-{PALETTE}-64x256-0-0-256x256-P0-15.png")
-    print("Rendered 4x HD English lettering for five ending-credit pages.")
+    print("Rendered 2x HD English lettering for five ending-credit pages.")
 
 
 if __name__ == "__main__":

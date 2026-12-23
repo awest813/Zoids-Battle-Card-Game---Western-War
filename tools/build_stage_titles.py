@@ -28,7 +28,7 @@ ARCHIVE_SHA256 = "ffee8a8970e831be11d356be5f222e3933383cf3f251141ce61d01359f7247
 
 
 def render(base, title, ratio, training_footer):
-    scale = 4
+    scale = 2 if ratio >= 0.95 else 1
     hd = base.resize((base.width * scale, base.height * scale), Image.Resampling.BICUBIC)
     ink = faded((255, 255, 255, 255), ratio)
     edge = (0, 0, 0, 0)

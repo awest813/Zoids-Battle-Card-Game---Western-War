@@ -614,7 +614,11 @@ def main():
             if category == 2:
                 paint_pilot_terrain(face, record)
         upload, palette = keys[face_index]
-        face.save(output / f"texupload-STP8-{upload}-{palette}-64x160-0-0-128x160-P0-255.png")
+        # Supersample from 4x layout down to 3x HD (384x480) so all 1,847 pack
+        # textures fit inside the runtime's 512 MiB preload cap with zero stutter.
+        face.resize((128 * 3, 160 * 3), Image.Resampling.LANCZOS).save(
+            output / f"texupload-STP8-{upload}-{palette}-64x160-0-0-128x160-P0-255.png"
+        )
         upload, palette = thumb_keys[face_index]
         source = thumbnail_data(thumbs, face_index)
         target = f"texupload-P4-{upload}-{palette}-12x64-0-0-48x64-P0-15.png"
@@ -633,14 +637,16 @@ def main():
             if small_font.getlength(compact) < small_font.getlength(name):
                 thumb_name = compact
         panel_args = (panels, name_box, thumb_name, title_colors)
-        paint_thumbnail(source, *panel_args, 1).save(output / target)
+        paint_thumbnail(source, *panel_args, 1).resize((96, 128), Image.Resampling.LANCZOS).save(output / target)
         reference = average_light(source)
         for path in dumps[upload]:
             if path.name == target:
                 continue
             with Image.open(path) as dump:
                 frame = dump.convert("RGBA")
-            paint_thumbnail(frame, *panel_args, min(1, average_light(frame) / reference)).save(output / path.name)
+            paint_thumbnail(frame, *panel_args, min(1, average_light(frame) / reference)).resize(
+                (96, 128), Image.Resampling.LANCZOS
+            ).save(output / path.name)
     print("Rendered 274 English card faces and their printed thumbnail panels.")
 
 

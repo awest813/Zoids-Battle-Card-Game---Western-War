@@ -100,7 +100,7 @@ def memory_card(image, ratio, font):
 
 
 def name_banner(image, ratio, font):
-    scale = 2
+    scale = 2 if ratio >= 0.95 else 1
     hd = image.resize((image.width * scale, image.height * scale), Image.Resampling.NEAREST)
     captions = (
         (160, 32, 72, "CHOOSE NATION"),
@@ -121,9 +121,9 @@ def name_banner(image, ratio, font):
     for x, y, width, label in captions:
         sx, sy, sw, sh = x * scale, y * scale, width * scale, 16 * scale
         hd.paste((0, 0, 0, 0), (sx, sy, sx + sw, sy + sh))
-        glyphs = hd_text_layer(f"- {label} -", (sw - 4, sh - 4), font, 18,
-                               ink, outline, stroke_width=2)
-        hd.alpha_composite(glyphs, (sx + 2, sy + 2))
+        glyphs = hd_text_layer(f"- {label} -", (sw - 2 * scale, sh - 2 * scale), font, 9 * scale,
+                               ink, outline, stroke_width=scale)
+        hd.alpha_composite(glyphs, (sx + scale, sy + scale))
     return hd
 
 
@@ -623,11 +623,17 @@ def main():
             max_light = average_light(reference.crop(box))
             ratio = min(1, average_light(original) / max_light) if max_light else 0
             if generated_fullscreen is not None:
-                sx = generated_fullscreen.width / dimensions[0]
-                sy = generated_fullscreen.height / dimensions[1]
+                # Keep static/resting screens (full-bright and Mode Select dimmed backdrop)
+                # at 2x HD; render transient fade-in/out frames at 1x to stay under 512 MiB preload.
+                keep_hd = ratio >= 0.95 or (upload == "F599271AE8C30811" and 0.40 <= ratio <= 0.65)
+                src_img = generated_fullscreen if keep_hd else generated_fullscreen.resize(
+                    dimensions, Image.Resampling.LANCZOS
+                )
+                sx = src_img.width / dimensions[0]
+                sy = src_img.height / dimensions[1]
                 scaled_box = (round(box[0] * sx), round(box[1] * sy),
                               round(box[2] * sx), round(box[3] * sy))
-                scale_brightness(generated_fullscreen.crop(scaled_box), ratio).save(output / name)
+                scale_brightness(src_img.crop(scaled_box), ratio).save(output / name)
                 continue
             edited = Image.new("RGBA", dimensions)
             edited.paste(original, box[:2])
