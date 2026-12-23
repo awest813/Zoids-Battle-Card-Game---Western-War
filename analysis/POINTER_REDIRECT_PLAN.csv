@@ -2051,7 +2051,7 @@ TXT-2008,card,イドにしか乗機できず、そのゾイドは,0x80024d34,1,8
 TXT-2009,card,「最前線」敵領地か中立地帯にいるゾ,0x80024d58,1,800ec4fc,36,17,"[Frontline] Can only ride a Zoid in enemy or neutral territory,"
 TXT-2010,card,ゴジュラス,0x80024d7c,1,800ec4f0,12,5,GOJULAS
 TXT-2011,card,した場合、反撃を受けない。,0x80024d88,1,800ec4c0,28,13,you receive no counterattack.
-TXT-2012,card,「抜刀」格闘攻撃の命中判定で６を出,0x80024da4,1,800ec4bc,36,17,"[Draw Sword] When a fighting attack's hit check rolls a 6,"
+TXT-2012,card,「抜刀」格闘攻撃の命中判定で６を出,0x80024da4,1,800ec4bc,36,17,"[Draw Sword] When a melee attack's hit check rolls a 6,"
 TXT-2013,card,Ｍ型ゾイドのみ。,0x80024dc8,2,800ec4b8;800ec6b8,20,9,M-type Zoids only.
 TXT-2014,card,ブレードライガー・ＫＳ,0x80024ddc,1,800ec4b0,24,11,Blade Liger KS
 TXT-2015,card,すべてのプレイヤーは４枚ドローをす,0x80024df4,1,800ec46c,36,17,All players draw 4 cards.
@@ -2064,7 +2064,7 @@ TXT-2021,card,　できる。命中判定は攻撃ゾイドのプ,0x80024eac,1,8
 TXT-2022,card,※攻撃したゾイドを目標にすることも,0x80024ed0,1,800ec3fc,36,17,*You can also target the attacking Zoid.
 TXT-2023,card,ゾイドに攻撃目標を変更する。,0x80024ef4,1,800ec3f8,32,15,Change the attack target.
 TXT-2024,card,攻撃してきた敵ゾイドの射程内にいる,0x80024f14,1,800ec3f4,36,17,Change the target to a Zoid within range of the attacking enemy Zoid.
-TXT-2025,card,射撃攻撃の目標になったときに使用で,0x80024f38,1,800ec3ec,36,17,Use when targeted by a shooting attack.
+TXT-2025,card,射撃攻撃の目標になったときに使用で,0x80024f38,1,800ec3ec,36,17,Use when targeted by a ranged attack.
 TXT-2026,card,　のゾイドにダメージを与える。,0x80024f5c,1,800ec3c8,32,15,take damage.
 TXT-2027,card,　なかった場合は中立領地内のすべて,0x80024f7c,1,800ec3c4,36,17,all Zoids in neutral territory
 TXT-2028,card,※出目よりも少ない数のゾイドしかい,0x80024fa0,1,800ec3c0,36,17,"*If there are fewer Zoids than the die result,"
@@ -2079,7 +2079,7 @@ TXT-2036,card,い。そうでない場合は２機目の攻撃を,0x800250ac,1,8
 TXT-2037,card,の攻撃は２以上で命中し反撃を受けな,0x800250d0,1,800ec378,36,17,attack hits on a roll of 2 or more and receives no counterattack.
 TXT-2038,card,１機目の攻撃が命中した場合、２機目,0x800250f4,1,800ec374,36,17,"If the first Zoid's attack hits, the second Zoid's"
 TXT-2039,card,機に対する格闘攻撃。,0x80025118,1,800ec370,24,11,Against 1 enemy Zoid.
-TXT-2040,card,２機のＭ型ゾイドによる、敵ゾイド１,0x80025130,1,800ec36c,36,17,A fighting attack by 2 M-type Zoids against 1 enemy Zoid.
+TXT-2040,card,２機のＭ型ゾイドによる、敵ゾイド１,0x80025130,1,800ec36c,36,17,A melee attack by 2 M-type Zoids against 1 enemy Zoid.
 TXT-2041,card,を受ける。,0x80025154,1,800ec348,12,5,receives.
 TXT-2042,card,い。そうでない場合は、１機のみ反撃,0x80025160,1,800ec344,36,17,"Otherwise, only 1 Zoid receives a counterattack."
 TXT-2043,card,ダメージ４００を与え、反撃を受けな,0x80025184,1,800ec340,36,17,deal an additional 400 damage and receive no counterattack.
@@ -2093,7 +2093,7 @@ TXT-2050,card,ゾイドの攻撃がすべて命中した場合、,0x80025274,1,8
 TXT-2051,card,せ、移動順に射撃攻撃をして、３機の,0x80025298,1,800ec2f8,36,17,"make shooting attacks in movement order, and if all 3"
 TXT-2052,card,攻撃に参加するゾイドを順番に移動さ,0x800252bc,2,800ec2f4;800ec334,36,17,"Move the participating Zoids in order,"
 TXT-2053,card,機に対しての射撃攻撃。,0x800252e0,1,800ec2f0,24,11,Against 1 enemy Zoid.
-TXT-2054,card,３機までのゾイドによる、敵ゾイド１,0x800252f8,1,800ec2ec,36,17,A shooting attack by up to 3 Zoids against 1 enemy Zoid.
+TXT-2054,card,３機までのゾイドによる、敵ゾイド１,0x800252f8,1,800ec2ec,36,17,A ranged attack by up to 3 Zoids against 1 enemy Zoid.
 TXT-2055,card,　れた後、山札を切り直す。,0x8002531c,1,800ec2bc,28,13,shuffle your deck.
 TXT-2056,card,※パイロットカードを自分の手札に入,0x80025338,1,800ec2b8,36,17,"*After adding the Pilot Card to your hand,"
 TXT-2057,card,手札に入れることができる。,0x8002535c,1,800ec2b4,28,13,You can add it to your hand.
@@ -2110,24 +2110,24 @@ TXT-2067,card,※空適性を持つゾイドには攻撃できな,0x80025494,1,8
 TXT-2068,card,命中回数×１００ダメージを与える。,0x800254b8,1,800ec1fc,36,17,and deal damage equal to hits x100.
 TXT-2069,card,連続で命中判定をし、,0x800254dc,1,800ec1f8,24,11,"against the same target,"
 TXT-2070,card,一度の攻撃で、同一目標に対して４回,0x800254f4,1,800ec1f4,36,17,"In one attack, make 4 consecutive hit checks"
-TXT-2071,card,言する。,0x80025518,1,800ec1f0,12,5,Declare its use.
-TXT-2072,card,４連装地対地ミサイルポッドを使用宣,0x80025524,1,800ec1ec,36,17,Declare the use of the 4-tube surface-to-surface missile pod.
-TXT-2073,card,ＨＰを２００減らす。,0x80025548,1,800ec1c4,24,11,Reduce HP by 200.
-TXT-2074,card,い場合は移動する代わりに、さらに,0x80025560,1,800ec1c0,36,17,"instead of moving, reduce its HP by another 200."
+TXT-2071,card,言する。,0x80025518,1,800ec1f0,12,5,Declare use.
+TXT-2072,card,４連装地対地ミサイルポッドを使用宣,0x80025524,1,800ec1ec,36,17,Declare use of Quad Surface Missile Pod.
+TXT-2073,card,ＨＰを２００減らす。,0x80025548,1,800ec1c4,24,11,(-200 HP.)
+TXT-2074,card,い場合は移動する代わりに、さらに,0x80025560,1,800ec1c0,36,17,"instead of moving, deal 200 extra damage."
 TXT-2075,card,基地やバリケードがあって移動できな,0x80025584,1,800ec1bc,36,17,"If a base or barricade prevents movement,"
-TXT-2076,card,させる。,0x800255a8,1,800ec1b8,12,5,It is moved.
-TXT-2077,card,格闘攻撃が命中した敵ゾイドを,0x800255b4,1,800ec1b0,32,15,An enemy Zoid hit by a fighting attack
-TXT-2078,card,地とする。,0x800255d4,1,800ec17c,12,5,Turn them into plain.
-TXT-2079,card,数切り上げ）分の山のマスを砕いて平,0x800255e0,1,800ec178,36,17,"(half a die, rounded up) and turn them into plain."
-TXT-2080,card,正面からＤ６／２（サイコロ半分、端,0x80025604,1,800ec174,36,17,"Crush mountain squares straight ahead (die/2, round up)"
-TXT-2081,card,攻撃する代わりに使用宣言する。,0x80025628,1,800ec170,32,15,"Instead of attacking, declare its use."
-TXT-2082,card,格闘攻撃力＋３００,0x80025648,1,800ec16c,20,9,Fighting attack +300.
+TXT-2076,card,させる。,0x800255a8,1,800ec1b8,12,5,is pushed back.
+TXT-2077,card,格闘攻撃が命中した敵ゾイドを,0x800255b4,1,800ec1b0,32,15,An enemy Zoid hit by a melee attack
+TXT-2078,card,地とする。,0x800255d4,1,800ec17c,12,5,turning them into plains.
+TXT-2079,card,数切り上げ）分の山のマスを砕いて平,0x800255e0,1,800ec178,36,17,"that many mountain squares straight ahead,"
+TXT-2080,card,正面からＤ６／２（サイコロ半分、端,0x80025604,1,800ec174,36,17,"Roll a die, halve it (round up), and crush"
+TXT-2081,card,攻撃する代わりに使用宣言する。,0x80025628,1,800ec170,32,15,"Instead of attacking, declare use."
+TXT-2082,card,格闘攻撃力＋３００,0x80025648,1,800ec16c,20,9,Melee attack +300.
 TXT-2083,card,※Ｓ型・Ｍ型のみ装備できる。,0x8002565c,1,800ec144,32,15,*Only S/M-types can equip.
 TXT-2084,card,わりに、さらにＨＰを２００減らす。,0x8002567c,1,800ec140,36,17,"instead of moving, reduce its HP by another 200."
 TXT-2085,card,って移動できない場合は、移動する代,0x800256a0,1,800ec13c,36,17,"prevents movement,"
 TXT-2086,card,させる。基地や、バリケードなどがあ,0x800256c4,1,800ec138,36,17,If a base or barricade
 TXT-2087,card,後方に２マス移動,0x800256e8,2,800ec134;800ec1b4,20,9,is moved 2 squares backward.
-TXT-2088,card,射撃攻撃が命中したゾイドを,0x800256fc,1,800ec130,28,13,A Zoid hit by a shooting attack
+TXT-2088,card,射撃攻撃が命中したゾイドを,0x800256fc,1,800ec130,28,13,A Zoid hit by a ranged attack
 TXT-2089,card,　トラッシュする。,0x80025718,1,800ec0f8,20,9,Discard this card.
 TXT-2090,card,※ダメージを受けたらこのカードを,0x8002572c,1,800ec0f4,36,17,"*When it takes damage, discard this card."
 TXT-2091,card,撃は受ける。,0x80025750,1,800ec0f0,16,7,it still receives counterattacks.
@@ -2176,14 +2176,14 @@ TXT-2133,card,乗機ゾイドから与える。,0x80025c08,1,800ebe44,24,11,from
 TXT-2134,card,機に、ダイスの目×１００分のＨＰを,0x80025c20,1,800ebe40,36,17,to one adjacent Zoid
 TXT-2135,card,攻撃の代わりに隣接しているゾイド１,0x80025c44,1,800ebe3c,36,17,"Instead of attacking, give HP equal to die x100"
 TXT-2136,card,るゾイドへは２以上が出たら攻撃成功,0x80025c68,1,800ebe08,36,17,an attack succeeds on a roll of 2 or more.
-TXT-2137,card,空適性ゾイドに乗ったとき、平地にい,0x80025c8c,1,800ebe04,36,17,"When riding a flying-aptitude Zoid, against Zoids on plain,"
-TXT-2138,card,ＨＰ＋２００、射撃攻撃力５００,0x80025cb0,1,800ebe00,32,15,"HP +200, shooting attack 500."
+TXT-2137,card,空適性ゾイドに乗ったとき、平地にい,0x80025c8c,1,800ebe04,36,17,"When piloting an Air-aptitude Zoid, against Zoids on plains,"
+TXT-2138,card,ＨＰ＋２００、射撃攻撃力５００,0x80025cb0,1,800ebe00,32,15,"HP +200, ranged attack 500."
 TXT-2139,card,ストームソーダー,0x80025cd0,1,800ebdf0,20,9,STORM SWORDER
-TXT-2140,card,格闘攻撃力７００,0x80025ce4,1,800ebdc8,20,9,Fighting attack 700.
+TXT-2140,card,格闘攻撃力７００,0x80025ce4,1,800ebdc8,20,9,Melee attack 700.
 TXT-2141,card,ライオン型ゾイドに乗ったとき,0x80025cf8,1,800ebdc4,48,23,"When riding a lion-type Zoid,"
 TXT-2142,card,「レオマスター専用機」に乗ったとき,0x80025d28,1,800ebdbc,36,17,"When riding 'Leo Master Custom,'"
 TXT-2143,card,シールドライガーＤＣＳ−Ｊ,0x80025d4c,2,800ebdb0;800ebf70,28,13,SHIELD DCS-J
-TXT-2144,card,山　周囲への格闘攻撃反撃,0x80025d68,1,800ebdac,28,13,Mountain: fighting attack/counter around
+TXT-2144,card,山　周囲への格闘攻撃反撃,0x80025d68,1,800ebdac,28,13,Mountain: melee attack/counter in all directions
 TXT-2145,card,※Ｌ型のみ装備できる。,0x80025d84,2,800ebd80;800ec180,24,11,*Only L-types can equip.
 TXT-2146,card,［連射］攻撃の前に使用宣言する。,0x80025d9c,1,800ebd6c,36,17,[Rapid Fire] Declare before attacking.
 TXT-2147,card,移動＋２、攻撃力＋３００,0x80025dc0,1,800ebd00,28,13,"movement +2, attack +300."
@@ -2203,7 +2203,7 @@ TXT-2160,card,水　ＨＰ＋２００,0x80025f4c,4,800ebc6c;800ebf2c;800ec56c;8
 TXT-2161,card,引くことができる。,0x80025f60,1,800ebc44,20,9,You can draw 2 cards.
 TXT-2162,card,代わりに自分の山札からカードを２枚,0x80025f74,1,800ebc40,36,17,you may draw 2 cards from your deck.
 TXT-2163,card,攻撃が命中したら、ダメージを与える,0x80025f98,1,800ebc3c,36,17,"When an attack hits, instead of dealing damage,"
-TXT-2164,card,空適性ゾイドのみ。,0x80025fbc,2,800ebc38;800ebef8,20,9,Flying-aptitude Zoids only.
+TXT-2164,card,空適性ゾイドのみ。,0x80025fbc,2,800ebc38;800ebef8,20,9,Air-aptitude Zoids only.
 TXT-2165,card,レドラー・レドラーＢＣ,0x80025fd0,1,800ebc30,24,11,Redler / Redler BC
 TXT-2166,card,空　ＨＰ＋２００,0x80025fe8,2,800ebc2c;800ec76c,20,9,Air: HP +200
 TXT-2167,card,枚を見て好きな順番で元に戻すことが,0x80025ffc,1,800ebc04,36,17,and return them in any order.
@@ -2288,7 +2288,7 @@ TXT-2245,card,攻撃力＋３００,0x80026878,3,800eb6ac;800ebcbc;800ec508,16,7
 TXT-2246,card,与える。,0x80026888,1,800eb678,12,5,you deal damage.
 TXT-2247,card,カードの効果を無効にしてダメージを,0x80026894,1,800eb674,36,17,of the target Zoid when
 TXT-2248,card,攻撃したゾイドに付けられたカスタム,0x800268b8,1,800eb670,36,17,Ignore the equipped Custom Card effects
-TXT-2249,card,格闘攻撃力＋２００,0x800268dc,2,800eb66c;800ec1ac,20,9,Fighting attack +200.
+TXT-2249,card,格闘攻撃力＋２００,0x800268dc,2,800eb66c;800ec1ac,20,9,Melee attack +200.
 TXT-2250,card,命中判定−１（砂・平地にいるとき）,0x800268f0,1,800eb648,36,17,hit -1 (when on sand or plain).
 TXT-2251,card,砂適性ゾイドに乗ったとき、敵からの,0x80026914,1,800eb644,36,17,"When riding a desert-aptitude Zoid, enemy"
 TXT-2252,card,ＨＰ＋２００、移動力５、直進＋１,0x80026938,1,800eb640,36,17,"HP +200, movement 5, straight +1."
@@ -2298,7 +2298,7 @@ TXT-2255,card,がつく。,0x80026988,1,800eb604,12,5,movement aptitude.
 TXT-2256,card,ＨＰ＋２００、森・山・砂の移動適性,0x80026994,1,800eb600,36,17,HP +200 and gains forest/mountain/desert
 TXT-2257,card,「シュバルツ仕様機」に乗ったとき,0x800269b8,1,800eb5fc,36,17,"or 'Schwarz's Custom,'"
 TXT-2258,card,アイアンコングＳＳ・セイバータイガーＳＳ,0x800269dc,1,800eb5f0,44,21,"When riding Iron Kong SS, Saber Tiger SS,"
-TXT-2259,card,森　射撃・格闘＋１００,0x80026a08,1,800eb5ec,24,11,Forest: Shooting/Fighting +100.
+TXT-2259,card,森　射撃・格闘＋１００,0x80026a08,1,800eb5ec,24,11,Forest: Ranged/Melee +100.
 TXT-2260,card,　きる。,0x80026a20,1,800eb5c4,12,5,It can.
 TXT-2261,card,※攻撃は相手が射程内にいなくてもで,0x80026a2c,1,800eb5c0,36,17,*The attack can be made even if the enemy is not in range.
 TXT-2262,card,ッシュする。,0x80026a50,1,800eb5bc,16,7,this card.

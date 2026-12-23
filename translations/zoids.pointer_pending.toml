@@ -26496,7 +26496,7 @@ ptr_addrs = ["0x800ec4bc"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "[Draw Sword] When a fighting attack's hit check rolls a 6,"
+en = "[Draw Sword] When a melee attack's hit check rolls a 6,"
 note = "card inplace max=17"
 
 [[entry]]
@@ -26665,7 +26665,7 @@ ptr_addrs = ["0x800ec3ec"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "Use when targeted by a shooting attack."
+en = "Use when targeted by a ranged attack."
 note = "card inplace max=17"
 
 [[entry]]
@@ -26860,7 +26860,7 @@ ptr_addrs = ["0x800ec36c"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "A fighting attack by 2 M-type Zoids against 1 enemy Zoid."
+en = "A melee attack by 2 M-type Zoids against 1 enemy Zoid."
 note = "card inplace max=17"
 
 [[entry]]
@@ -27042,7 +27042,7 @@ ptr_addrs = ["0x800ec2ec"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "A shooting attack by up to 3 Zoids against 1 enemy Zoid."
+en = "A ranged attack by up to 3 Zoids against 1 enemy Zoid."
 note = "card inplace max=17"
 
 [[entry]]
@@ -27263,7 +27263,7 @@ ptr_addrs = ["0x800ec1f0"]
 term = "nul"
 pad = "none"
 orig_w = 4
-en = "Declare its use."
+en = "Declare use."
 note = "card inplace max=5"
 
 [[entry]]
@@ -27276,7 +27276,7 @@ ptr_addrs = ["0x800ec1ec"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "Declare the use of the 4-tube surface-to-surface missile pod."
+en = "Declare use of Quad Surface Missile Pod."
 note = "card inplace max=17"
 
 [[entry]]
@@ -27289,7 +27289,7 @@ ptr_addrs = ["0x800ec1c4"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Reduce HP by 200."
+en = "(-200 HP.)"
 note = "card inplace max=11"
 
 [[entry]]
@@ -27302,7 +27302,7 @@ ptr_addrs = ["0x800ec1c0"]
 term = "nul"
 pad = "none"
 orig_w = 16
-en = "instead of moving, reduce its HP by another 200."
+en = "instead of moving, deal 200 extra damage."
 note = "card inplace max=17"
 
 [[entry]]
@@ -27328,7 +27328,7 @@ ptr_addrs = ["0x800ec1b8"]
 term = "nul"
 pad = "none"
 orig_w = 4
-en = "It is moved."
+en = "is pushed back."
 note = "card inplace max=5"
 
 [[entry]]
@@ -27341,7 +27341,7 @@ ptr_addrs = ["0x800ec1b0"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "An enemy Zoid hit by a fighting attack"
+en = "An enemy Zoid hit by a melee attack"
 note = "card inplace max=15"
 
 [[entry]]
@@ -27354,7 +27354,7 @@ ptr_addrs = ["0x800ec17c"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "Turn them into plain."
+en = "turning them into plains."
 note = "card inplace max=5"
 
 [[entry]]
@@ -27367,7 +27367,7 @@ ptr_addrs = ["0x800ec178"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "(half a die, rounded up) and turn them into plain."
+en = "that many mountain squares straight ahead,"
 note = "card inplace max=17"
 
 [[entry]]
@@ -27380,7 +27380,7 @@ ptr_addrs = ["0x800ec174"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "Crush mountain squares straight ahead (die/2, round up)"
+en = "Roll a die, halve it (round up), and crush"
 note = "card inplace max=17"
 
 [[entry]]
@@ -27393,7 +27393,7 @@ ptr_addrs = ["0x800ec170"]
 term = "nul"
 pad = "none"
 orig_w = 15
-en = "Instead of attacking, declare its use."
+en = "Instead of attacking, declare use."
 note = "card inplace max=15"
 
 [[entry]]
@@ -27406,7 +27406,7 @@ ptr_addrs = ["0x800ec16c"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Fighting attack +300."
+en = "Melee attack +300."
 note = "card inplace max=9"
 
 [[entry]]
@@ -27484,7 +27484,7 @@ ptr_addrs = ["0x800ec130"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "A Zoid hit by a shooting attack"
+en = "A Zoid hit by a ranged attack"
 note = "card inplace max=13"
 
 [[entry]]
@@ -28121,7 +28121,7 @@ ptr_addrs = ["0x800ebe04"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "When riding a flying-aptitude Zoid, against Zoids on plain,"
+en = "When piloting an Air-aptitude Zoid, against Zoids on plains,"
 note = "card inplace max=17"
 
 [[entry]]
@@ -28134,7 +28134,7 @@ ptr_addrs = ["0x800ebe00"]
 term = "nul"
 pad = "none"
 orig_w = 15
-en = "HP +200, shooting attack 500."
+en = "HP +200, ranged attack 500."
 note = "card inplace max=15"
 
 [[entry]]
@@ -28160,7 +28160,7 @@ ptr_addrs = ["0x800ebdc8"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "Fighting attack 700."
+en = "Melee attack 700."
 note = "card inplace max=9"
 
 [[entry]]
@@ -28212,7 +28212,7 @@ ptr_addrs = ["0x800ebdac"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Mountain: fighting attack/counter around"
+en = "Mountain: melee attack/counter in all directions"
 note = "card inplace max=13"
 
 [[entry]]
@@ -28472,7 +28472,7 @@ ptr_addrs = ["0x800ebc38", "0x800ebef8"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Flying-aptitude Zoids only."
+en = "Air-aptitude Zoids only."
 note = "card inplace max=9"
 
 [[entry]]
@@ -29577,7 +29577,7 @@ ptr_addrs = ["0x800eb66c", "0x800ec1ac"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Fighting attack +200."
+en = "Melee attack +200."
 note = "card inplace max=9"
 
 [[entry]]
@@ -29707,7 +29707,7 @@ ptr_addrs = ["0x800eb5ec"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Forest: Shooting/Fighting +100."
+en = "Forest: Ranged/Melee +100."
 note = "card inplace max=11"
 
 [[entry]]

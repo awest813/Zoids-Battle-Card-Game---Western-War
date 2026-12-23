@@ -15,7 +15,7 @@ CARD_TEXT_4 = {
     "TXT-2055": "shuffle your deck.",
 
     # Card 95 — High-Mobility Thruster
-    "TXT-2054": "A shooting attack by up to 3 Zoids against 1 enemy Zoid.",
+    "TXT-2054": "A ranged attack by up to 3 Zoids against 1 enemy Zoid.",
     "TXT-2053": "Against 1 enemy Zoid.",
     "TXT-2052": "Move the participating Zoids in order,",
     "TXT-2051": "make shooting attacks in movement order, and if all 3",
@@ -33,7 +33,7 @@ CARD_TEXT_4 = {
     "TXT-2041": "receives.",
 
     # Card 97 — Smoke Discharger
-    "TXT-2040": "A fighting attack by 2 M-type Zoids against 1 enemy Zoid.",
+    "TXT-2040": "A melee attack by 2 M-type Zoids against 1 enemy Zoid.",
     "TXT-2039": "Against 1 enemy Zoid.",
     "TXT-2038": "If the first Zoid's attack hits, the second Zoid's",
     "TXT-2037": "attack hits on a roll of 2 or more and receives no counterattack.",
@@ -52,7 +52,7 @@ CARD_TEXT_4 = {
     "TXT-2026": "take damage.",
 
     # Card 99 — Diversion Agent
-    "TXT-2025": "Use when targeted by a shooting attack.",
+    "TXT-2025": "Use when targeted by a ranged attack.",
     "TXT-2024": "Change the target to a Zoid within range of the attacking enemy Zoid.",
     "TXT-2023": "Change the attack target.",
     "TXT-2022": "*You can also target the attacking Zoid.",
@@ -71,7 +71,7 @@ CARD_TEXT_4 = {
     # Card 102 — Self-Destruct
     "TXT-2014": "Blade Liger KS",
     "TXT-2013": "M-type Zoids only.",
-    "TXT-2012": "[Draw Sword] When a fighting attack's hit check rolls a 6,",
+    "TXT-2012": "[Draw Sword] When a melee attack's hit check rolls a 6,",
     "TXT-2011": "you receive no counterattack.",
 
     # Card 103 — Spy

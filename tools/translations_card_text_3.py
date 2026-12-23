@@ -47,7 +47,7 @@ CARD_TEXT_3 = {
     # Card 68 — Dark Horn
     "TXT-2166": "Air: HP +200",
     "TXT-2165": "Redler / Redler BC",
-    "TXT-2164": "Flying-aptitude Zoids only.",
+    "TXT-2164": "Air-aptitude Zoids only.",
     "TXT-2163": "When an attack hits, instead of dealing damage,",
     "TXT-2162": "you may draw 2 cards from your deck.",
     "TXT-2161": "You can draw 2 cards.",
@@ -85,16 +85,16 @@ CARD_TEXT_3 = {
     "TXT-2145": "*Only L-types can equip.",
 
     # Card 74 — Hel Digunner DT
-    "TXT-2144": "Mountain: fighting attack/counter around",
+    "TXT-2144": "Mountain: melee attack/counter in all directions",
     "TXT-2143": "Shield Liger DCS-J",
     "TXT-2142": "When riding 'Leo Master Custom,'",
     "TXT-2141": "When riding a lion-type Zoid,",
-    "TXT-2140": "Fighting attack 700.",
+    "TXT-2140": "Melee attack 700.",
 
     # Card 75 — Gorhecks TP
     "TXT-2139": "Storm Sworder",
-    "TXT-2138": "HP +200, shooting attack 500.",
-    "TXT-2137": "When riding a flying-aptitude Zoid, against Zoids on plain,",
+    "TXT-2138": "HP +200, ranged attack 500.",
+    "TXT-2137": "When piloting an Air-aptitude Zoid, against Zoids on plains,",
     "TXT-2136": "an attack succeeds on a roll of 2 or more.",
     "TXT-2253": "When riding your partner Zoid,",
 
@@ -170,7 +170,7 @@ CARD_TEXT_3 = {
     "TXT-2089": "Discard this card.",
 
     # Card 88 — Zoid Core Booster
-    "TXT-2088": "A Zoid hit by a shooting attack",
+    "TXT-2088": "A Zoid hit by a ranged attack",
     "TXT-2087": "is moved 2 squares backward.",
     "TXT-2086": "If a base or barricade",
     "TXT-2085": "prevents movement,",
@@ -178,22 +178,22 @@ CARD_TEXT_3 = {
     "TXT-2083": "*Only S/M-types can equip.",
 
     # Card 89 — Rapid-Fire Pod
-    "TXT-2082": "Fighting attack +300.",
-    "TXT-2081": "Instead of attacking, declare its use.",
-    "TXT-2080": "Crush mountain squares straight ahead (die/2, round up)",
-    "TXT-2079": "(half a die, rounded up) and turn them into plain.",
-    "TXT-2078": "Turn them into plain.",
+    "TXT-2082": "Melee attack +300.",
+    "TXT-2081": "Instead of attacking, declare use.",
+    "TXT-2080": "Roll a die, halve it (round up), and crush",
+    "TXT-2079": "that many mountain squares straight ahead,",
+    "TXT-2078": "turning them into plains.",
 
     # Card 90 — 20mm Vulcan Pod
-    "TXT-2077": "An enemy Zoid hit by a fighting attack",
-    "TXT-2076": "It is moved.",
+    "TXT-2077": "An enemy Zoid hit by a melee attack",
+    "TXT-2076": "is pushed back.",
     "TXT-2075": "If a base or barricade prevents movement,",
-    "TXT-2074": "instead of moving, reduce its HP by another 200.",
-    "TXT-2073": "Reduce HP by 200.",
+    "TXT-2074": "instead of moving, deal 200 extra damage.",
+    "TXT-2073": "(-200 HP.)",
 
     # Card 91 — Missile Pod
-    "TXT-2072": "Declare the use of the 4-tube surface-to-surface missile pod.",
-    "TXT-2071": "Declare its use.",
+    "TXT-2072": "Declare use of Quad Surface Missile Pod.",
+    "TXT-2071": "Declare use.",
     "TXT-2070": "In one attack, make 4 consecutive hit checks",
     "TXT-2069": "against the same target,",
     "TXT-2068": "and deal damage equal to hits x100.",

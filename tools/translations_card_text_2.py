@@ -70,7 +70,7 @@ CARD_TEXT_2 = {
     "TXT-2260": "It can.",
 
     # Card 43 — Gysack
-    "TXT-2259": "Forest: Shooting/Fighting +100.",
+    "TXT-2259": "Forest: Ranged/Melee +100.",
     "TXT-2258": "When riding Iron Kong SS, Saber Tiger SS,",
     "TXT-2257": "or 'Schwarz's Custom,'",
     "TXT-2256": "HP +200 and gains forest/mountain/desert",
@@ -84,7 +84,7 @@ CARD_TEXT_2 = {
     "TXT-2250": "hit -1 (when on sand or plain).",
 
     # Card 45 — Command Wolf AS
-    "TXT-2249": "Fighting attack +200.",
+    "TXT-2249": "Melee attack +200.",
     "TXT-2248": "Ignore the equipped Custom Card effects",
     "TXT-2247": "of the target Zoid when",
     "TXT-2246": "you deal damage.",

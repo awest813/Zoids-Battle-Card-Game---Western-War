@@ -1997,7 +1997,7 @@ TXT-2008,card,P1,inplace,015534,0x80024d34,800ec500,36,17,イドにしか乗機�
 TXT-2009,card,P1,inplace,015558,0x80024d58,800ec4fc,36,17,「最前線」敵領地か中立地帯にいるゾ,"[Frontline] Can only ride a Zoid in enemy or neutral territory,",63,no,draft,table-driven; use pointer redirection
 TXT-2010,card,P1,inplace,01557c,0x80024d7c,800ec4f0,12,5,ゴジュラス,GOJULAS,7,no,draft,table-driven; use pointer redirection
 TXT-2011,card,P1,inplace,015588,0x80024d88,800ec4c0,28,13,した場合、反撃を受けない。,you receive no counterattack.,29,no,draft,table-driven; use pointer redirection
-TXT-2012,card,P1,inplace,0155a4,0x80024da4,800ec4bc,36,17,「抜刀」格闘攻撃の命中判定で６を出,"[Draw Sword] When a fighting attack's hit check rolls a 6,",58,no,draft,table-driven; use pointer redirection
+TXT-2012,card,P1,inplace,0155a4,0x80024da4,800ec4bc,36,17,「抜刀」格闘攻撃の命中判定で６を出,"[Draw Sword] When a melee attack's hit check rolls a 6,",55,no,draft,table-driven; use pointer redirection
 TXT-2013,card,P1,inplace,0155c8,0x80024dc8,800ec4b8,20,9,Ｍ型ゾイドのみ。,M-type Zoids only.,18,no,draft,table-driven; use pointer redirection
 TXT-2014,card,P1,inplace,0155dc,0x80024ddc,800ec4b0,24,11,ブレードライガー・ＫＳ,Blade Liger KS,14,no,draft,table-driven; use pointer redirection
 TXT-2015,card,P1,inplace,0155f4,0x80024df4,800ec46c,36,17,すべてのプレイヤーは４枚ドローをす,All players draw 4 cards.,25,no,draft,table-driven; use pointer redirection
@@ -2010,7 +2010,7 @@ TXT-2021,card,P1,inplace,0156ac,0x80024eac,800ec400,36,17,　できる。命中�
 TXT-2022,card,P1,inplace,0156d0,0x80024ed0,800ec3fc,36,17,※攻撃したゾイドを目標にすることも,*You can also target the attacking Zoid.,40,no,draft,table-driven; use pointer redirection
 TXT-2023,card,P1,inplace,0156f4,0x80024ef4,800ec3f8,32,15,ゾイドに攻撃目標を変更する。,Change the attack target.,25,no,draft,table-driven; use pointer redirection
 TXT-2024,card,P1,inplace,015714,0x80024f14,800ec3f4,36,17,攻撃してきた敵ゾイドの射程内にいる,Change the target to a Zoid within range of the attacking enemy Zoid.,69,no,draft,table-driven; use pointer redirection
-TXT-2025,card,P1,inplace,015738,0x80024f38,800ec3ec,36,17,射撃攻撃の目標になったときに使用で,Use when targeted by a shooting attack.,39,no,draft,table-driven; use pointer redirection
+TXT-2025,card,P1,inplace,015738,0x80024f38,800ec3ec,36,17,射撃攻撃の目標になったときに使用で,Use when targeted by a ranged attack.,37,no,draft,table-driven; use pointer redirection
 TXT-2026,card,P1,inplace,01575c,0x80024f5c,800ec3c8,32,15,　のゾイドにダメージを与える。,take damage.,12,yes,draft,table-driven; use pointer redirection
 TXT-2027,card,P1,inplace,01577c,0x80024f7c,800ec3c4,36,17,　なかった場合は中立領地内のすべて,all Zoids in neutral territory,30,no,draft,table-driven; use pointer redirection
 TXT-2028,card,P1,inplace,0157a0,0x80024fa0,800ec3c0,36,17,※出目よりも少ない数のゾイドしかい,"*If there are fewer Zoids than the die result,",46,no,draft,table-driven; use pointer redirection
@@ -2025,7 +2025,7 @@ TXT-2036,card,P1,inplace,0158ac,0x800250ac,800ec37c,36,17,い。そうでない�
 TXT-2037,card,P1,inplace,0158d0,0x800250d0,800ec378,36,17,の攻撃は２以上で命中し反撃を受けな,attack hits on a roll of 2 or more and receives no counterattack.,65,no,draft,table-driven; use pointer redirection
 TXT-2038,card,P1,inplace,0158f4,0x800250f4,800ec374,36,17,１機目の攻撃が命中した場合、２機目,"If the first Zoid's attack hits, the second Zoid's",50,no,draft,table-driven; use pointer redirection
 TXT-2039,card,P1,inplace,015918,0x80025118,800ec370,24,11,機に対する格闘攻撃。,Against 1 enemy Zoid.,21,no,draft,table-driven; use pointer redirection
-TXT-2040,card,P1,inplace,015930,0x80025130,800ec36c,36,17,２機のＭ型ゾイドによる、敵ゾイド１,A fighting attack by 2 M-type Zoids against 1 enemy Zoid.,57,no,draft,table-driven; use pointer redirection
+TXT-2040,card,P1,inplace,015930,0x80025130,800ec36c,36,17,２機のＭ型ゾイドによる、敵ゾイド１,A melee attack by 2 M-type Zoids against 1 enemy Zoid.,54,no,draft,table-driven; use pointer redirection
 TXT-2041,card,P1,inplace,015954,0x80025154,800ec348,12,5,を受ける。,receives.,9,no,draft,table-driven; use pointer redirection
 TXT-2042,card,P1,inplace,015960,0x80025160,800ec344,36,17,い。そうでない場合は、１機のみ反撃,"Otherwise, only 1 Zoid receives a counterattack.",48,no,draft,table-driven; use pointer redirection
 TXT-2043,card,P1,inplace,015984,0x80025184,800ec340,36,17,ダメージ４００を与え、反撃を受けな,deal an additional 400 damage and receive no counterattack.,59,no,draft,table-driven; use pointer redirection
@@ -2039,7 +2039,7 @@ TXT-2050,card,P1,inplace,015a74,0x80025274,800ec2fc,36,17,ゾイドの攻撃が�
 TXT-2051,card,P1,inplace,015a98,0x80025298,800ec2f8,36,17,せ、移動順に射撃攻撃をして、３機の,"make shooting attacks in movement order, and if all 3",53,no,draft,table-driven; use pointer redirection
 TXT-2052,card,P1,inplace,015abc,0x800252bc,800ec2f4,36,17,攻撃に参加するゾイドを順番に移動さ,"Move the participating Zoids in order,",38,no,draft,table-driven; use pointer redirection
 TXT-2053,card,P1,inplace,015ae0,0x800252e0,800ec2f0,24,11,機に対しての射撃攻撃。,Against 1 enemy Zoid.,21,no,draft,table-driven; use pointer redirection
-TXT-2054,card,P1,inplace,015af8,0x800252f8,800ec2ec,36,17,３機までのゾイドによる、敵ゾイド１,A shooting attack by up to 3 Zoids against 1 enemy Zoid.,56,no,draft,table-driven; use pointer redirection
+TXT-2054,card,P1,inplace,015af8,0x800252f8,800ec2ec,36,17,３機までのゾイドによる、敵ゾイド１,A ranged attack by up to 3 Zoids against 1 enemy Zoid.,54,no,draft,table-driven; use pointer redirection
 TXT-2055,card,P1,inplace,015b1c,0x8002531c,800ec2bc,28,13,　れた後、山札を切り直す。,shuffle your deck.,18,no,draft,table-driven; use pointer redirection
 TXT-2056,card,P1,inplace,015b38,0x80025338,800ec2b8,36,17,※パイロットカードを自分の手札に入,"*After adding the Pilot Card to your hand,",42,no,draft,table-driven; use pointer redirection
 TXT-2057,card,P1,inplace,015b5c,0x8002535c,800ec2b4,28,13,手札に入れることができる。,You can add it to your hand.,28,no,draft,table-driven; use pointer redirection
@@ -2056,24 +2056,24 @@ TXT-2067,card,P1,inplace,015c94,0x80025494,800ec200,36,17,※空適性を持つ�
 TXT-2068,card,P1,inplace,015cb8,0x800254b8,800ec1fc,36,17,命中回数×１００ダメージを与える。,and deal damage equal to hits x100.,35,no,draft,table-driven; use pointer redirection
 TXT-2069,card,P1,inplace,015cdc,0x800254dc,800ec1f8,24,11,連続で命中判定をし、,"against the same target,",24,no,draft,table-driven; use pointer redirection
 TXT-2070,card,P1,inplace,015cf4,0x800254f4,800ec1f4,36,17,一度の攻撃で、同一目標に対して４回,"In one attack, make 4 consecutive hit checks",44,no,draft,table-driven; use pointer redirection
-TXT-2071,card,P1,inplace,015d18,0x80025518,800ec1f0,12,5,言する。,Declare its use.,16,no,draft,table-driven; use pointer redirection
-TXT-2072,card,P1,inplace,015d24,0x80025524,800ec1ec,36,17,４連装地対地ミサイルポッドを使用宣,Declare the use of the 4-tube surface-to-surface missile pod.,61,no,draft,table-driven; use pointer redirection
-TXT-2073,card,P1,inplace,015d48,0x80025548,800ec1c4,24,11,ＨＰを２００減らす。,Reduce HP by 200.,17,no,draft,table-driven; use pointer redirection
-TXT-2074,card,P1,inplace,015d60,0x80025560,800ec1c0,36,17,い場合は移動する代わりに、さらに,"instead of moving, reduce its HP by another 200.",48,no,draft,table-driven; use pointer redirection
+TXT-2071,card,P1,inplace,015d18,0x80025518,800ec1f0,12,5,言する。,Declare use.,12,no,draft,table-driven; use pointer redirection
+TXT-2072,card,P1,inplace,015d24,0x80025524,800ec1ec,36,17,４連装地対地ミサイルポッドを使用宣,Declare use of Quad Surface Missile Pod.,40,no,draft,table-driven; use pointer redirection
+TXT-2073,card,P1,inplace,015d48,0x80025548,800ec1c4,24,11,ＨＰを２００減らす。,(-200 HP.),10,yes,draft,table-driven; use pointer redirection
+TXT-2074,card,P1,inplace,015d60,0x80025560,800ec1c0,36,17,い場合は移動する代わりに、さらに,"instead of moving, deal 200 extra damage.",41,no,draft,table-driven; use pointer redirection
 TXT-2075,card,P1,inplace,015d84,0x80025584,800ec1bc,36,17,基地やバリケードがあって移動できな,"If a base or barricade prevents movement,",41,no,draft,table-driven; use pointer redirection
-TXT-2076,card,P1,inplace,015da8,0x800255a8,800ec1b8,12,5,させる。,It is moved.,12,no,draft,table-driven; use pointer redirection
-TXT-2077,card,P1,inplace,015db4,0x800255b4,800ec1b0,32,15,格闘攻撃が命中した敵ゾイドを,An enemy Zoid hit by a fighting attack,38,no,draft,table-driven; use pointer redirection
-TXT-2078,card,P1,inplace,015dd4,0x800255d4,800ec17c,12,5,地とする。,Turn them into plain.,21,no,draft,table-driven; use pointer redirection
-TXT-2079,card,P1,inplace,015de0,0x800255e0,800ec178,36,17,数切り上げ）分の山のマスを砕いて平,"(half a die, rounded up) and turn them into plain.",50,no,draft,table-driven; use pointer redirection
-TXT-2080,card,P1,inplace,015e04,0x80025604,800ec174,36,17,正面からＤ６／２（サイコロ半分、端,"Crush mountain squares straight ahead (die/2, round up)",55,no,draft,table-driven; use pointer redirection
-TXT-2081,card,P1,inplace,015e28,0x80025628,800ec170,32,15,攻撃する代わりに使用宣言する。,"Instead of attacking, declare its use.",38,no,draft,table-driven; use pointer redirection
-TXT-2082,card,P1,inplace,015e48,0x80025648,800ec16c,20,9,格闘攻撃力＋３００,Fighting attack +300.,21,no,draft,table-driven; use pointer redirection
+TXT-2076,card,P1,inplace,015da8,0x800255a8,800ec1b8,12,5,させる。,is pushed back.,15,no,draft,table-driven; use pointer redirection
+TXT-2077,card,P1,inplace,015db4,0x800255b4,800ec1b0,32,15,格闘攻撃が命中した敵ゾイドを,An enemy Zoid hit by a melee attack,35,no,draft,table-driven; use pointer redirection
+TXT-2078,card,P1,inplace,015dd4,0x800255d4,800ec17c,12,5,地とする。,turning them into plains.,25,no,draft,table-driven; use pointer redirection
+TXT-2079,card,P1,inplace,015de0,0x800255e0,800ec178,36,17,数切り上げ）分の山のマスを砕いて平,"that many mountain squares straight ahead,",42,no,draft,table-driven; use pointer redirection
+TXT-2080,card,P1,inplace,015e04,0x80025604,800ec174,36,17,正面からＤ６／２（サイコロ半分、端,"Roll a die, halve it (round up), and crush",42,no,draft,table-driven; use pointer redirection
+TXT-2081,card,P1,inplace,015e28,0x80025628,800ec170,32,15,攻撃する代わりに使用宣言する。,"Instead of attacking, declare use.",34,no,draft,table-driven; use pointer redirection
+TXT-2082,card,P1,inplace,015e48,0x80025648,800ec16c,20,9,格闘攻撃力＋３００,Melee attack +300.,18,no,draft,table-driven; use pointer redirection
 TXT-2083,card,P1,inplace,015e5c,0x8002565c,800ec144,32,15,※Ｓ型・Ｍ型のみ装備できる。,*Only S/M-types can equip.,26,no,draft,table-driven; use pointer redirection
 TXT-2084,card,P1,inplace,015e7c,0x8002567c,800ec140,36,17,わりに、さらにＨＰを２００減らす。,"instead of moving, reduce its HP by another 200.",48,no,draft,table-driven; use pointer redirection
 TXT-2085,card,P1,inplace,015ea0,0x800256a0,800ec13c,36,17,って移動できない場合は、移動する代,"prevents movement,",18,no,draft,table-driven; use pointer redirection
 TXT-2086,card,P1,inplace,015ec4,0x800256c4,800ec138,36,17,させる。基地や、バリケードなどがあ,If a base or barricade,22,no,draft,table-driven; use pointer redirection
 TXT-2087,card,P1,inplace,015ee8,0x800256e8,800ec134,20,9,後方に２マス移動,is moved 2 squares backward.,28,no,draft,table-driven; use pointer redirection
-TXT-2088,card,P1,inplace,015efc,0x800256fc,800ec130,28,13,射撃攻撃が命中したゾイドを,A Zoid hit by a shooting attack,31,no,draft,table-driven; use pointer redirection
+TXT-2088,card,P1,inplace,015efc,0x800256fc,800ec130,28,13,射撃攻撃が命中したゾイドを,A Zoid hit by a ranged attack,29,no,draft,table-driven; use pointer redirection
 TXT-2089,card,P1,inplace,015f18,0x80025718,800ec0f8,20,9,　トラッシュする。,Discard this card.,18,no,draft,table-driven; use pointer redirection
 TXT-2090,card,P1,inplace,015f2c,0x8002572c,800ec0f4,36,17,※ダメージを受けたらこのカードを,"*When it takes damage, discard this card.",41,no,draft,table-driven; use pointer redirection
 TXT-2091,card,P1,inplace,015f50,0x80025750,800ec0f0,16,7,撃は受ける。,it still receives counterattacks.,33,no,draft,table-driven; use pointer redirection
@@ -2122,14 +2122,14 @@ TXT-2133,card,P1,inplace,016408,0x80025c08,800ebe44,24,11,乗機ゾイドから�
 TXT-2134,card,P1,inplace,016420,0x80025c20,800ebe40,36,17,機に、ダイスの目×１００分のＨＰを,to one adjacent Zoid,20,no,draft,table-driven; use pointer redirection
 TXT-2135,card,P1,inplace,016444,0x80025c44,800ebe3c,36,17,攻撃の代わりに隣接しているゾイド１,"Instead of attacking, give HP equal to die x100",47,no,draft,table-driven; use pointer redirection
 TXT-2136,card,P1,inplace,016468,0x80025c68,800ebe08,36,17,るゾイドへは２以上が出たら攻撃成功,an attack succeeds on a roll of 2 or more.,42,no,draft,table-driven; use pointer redirection
-TXT-2137,card,P1,inplace,01648c,0x80025c8c,800ebe04,36,17,空適性ゾイドに乗ったとき、平地にい,"When riding a flying-aptitude Zoid, against Zoids on plain,",59,no,draft,table-driven; use pointer redirection
-TXT-2138,card,P1,inplace,0164b0,0x80025cb0,800ebe00,32,15,ＨＰ＋２００、射撃攻撃力５００,"HP +200, shooting attack 500.",29,no,draft,table-driven; use pointer redirection
+TXT-2137,card,P1,inplace,01648c,0x80025c8c,800ebe04,36,17,空適性ゾイドに乗ったとき、平地にい,"When piloting an Air-aptitude Zoid, against Zoids on plains,",60,no,draft,table-driven; use pointer redirection
+TXT-2138,card,P1,inplace,0164b0,0x80025cb0,800ebe00,32,15,ＨＰ＋２００、射撃攻撃力５００,"HP +200, ranged attack 500.",27,no,draft,table-driven; use pointer redirection
 TXT-2139,card,P1,inplace,0164d0,0x80025cd0,800ebdf0,20,9,ストームソーダー,STORM SWORDER,13,no,draft,table-driven; use pointer redirection
-TXT-2140,card,P1,inplace,0164e4,0x80025ce4,800ebdc8,20,9,格闘攻撃力７００,Fighting attack 700.,20,no,draft,table-driven; use pointer redirection
+TXT-2140,card,P1,inplace,0164e4,0x80025ce4,800ebdc8,20,9,格闘攻撃力７００,Melee attack 700.,17,no,draft,table-driven; use pointer redirection
 TXT-2141,card,P1,inplace,0164f8,0x80025cf8,800ebdc4,48,23,ライオン型ゾイドに乗ったとき,"When riding a lion-type Zoid,",29,no,draft,table-driven; use pointer redirection
 TXT-2142,card,P1,inplace,016528,0x80025d28,800ebdbc,36,17,「レオマスター専用機」に乗ったとき,"When riding 'Leo Master Custom,'",32,no,draft,table-driven; use pointer redirection
 TXT-2143,card,P1,inplace,01654c,0x80025d4c,800ebdb0,28,13,シールドライガーＤＣＳ−Ｊ,SHIELD DCS-J,12,yes,draft,table-driven; use pointer redirection
-TXT-2144,card,P1,inplace,016568,0x80025d68,800ebdac,28,13,山　周囲への格闘攻撃反撃,Mountain: fighting attack/counter around,40,no,draft,table-driven; use pointer redirection
+TXT-2144,card,P1,inplace,016568,0x80025d68,800ebdac,28,13,山　周囲への格闘攻撃反撃,Mountain: melee attack/counter in all directions,48,no,draft,table-driven; use pointer redirection
 TXT-2145,card,P1,inplace,016584,0x80025d84,800ebd80,24,11,※Ｌ型のみ装備できる。,*Only L-types can equip.,24,no,draft,table-driven; use pointer redirection
 TXT-2146,card,P1,inplace,01659c,0x80025d9c,800ebd6c,36,17,［連射］攻撃の前に使用宣言する。,[Rapid Fire] Declare before attacking.,38,no,draft,table-driven; use pointer redirection
 TXT-2147,card,P1,inplace,0165c0,0x80025dc0,800ebd00,28,13,移動＋２、攻撃力＋３００,"movement +2, attack +300.",25,no,draft,table-driven; use pointer redirection
@@ -2149,7 +2149,7 @@ TXT-2160,card,P1,inplace,01674c,0x80025f4c,800ebc6c,20,9,水　ＨＰ＋２０�
 TXT-2161,card,P1,inplace,016760,0x80025f60,800ebc44,20,9,引くことができる。,You can draw 2 cards.,21,no,draft,table-driven; use pointer redirection
 TXT-2162,card,P1,inplace,016774,0x80025f74,800ebc40,36,17,代わりに自分の山札からカードを２枚,you may draw 2 cards from your deck.,36,no,draft,table-driven; use pointer redirection
 TXT-2163,card,P1,inplace,016798,0x80025f98,800ebc3c,36,17,攻撃が命中したら、ダメージを与える,"When an attack hits, instead of dealing damage,",47,no,draft,table-driven; use pointer redirection
-TXT-2164,card,P1,inplace,0167bc,0x80025fbc,800ebc38,20,9,空適性ゾイドのみ。,Flying-aptitude Zoids only.,27,no,draft,table-driven; use pointer redirection
+TXT-2164,card,P1,inplace,0167bc,0x80025fbc,800ebc38,20,9,空適性ゾイドのみ。,Air-aptitude Zoids only.,24,no,draft,table-driven; use pointer redirection
 TXT-2165,card,P1,inplace,0167d0,0x80025fd0,800ebc30,24,11,レドラー・レドラーＢＣ,Redler / Redler BC,18,no,draft,table-driven; use pointer redirection
 TXT-2166,card,P1,inplace,0167e8,0x80025fe8,800ebc2c,20,9,空　ＨＰ＋２００,Air: HP +200,12,no,draft,table-driven; use pointer redirection
 TXT-2167,card,P1,inplace,0167fc,0x80025ffc,800ebc04,36,17,枚を見て好きな順番で元に戻すことが,and return them in any order.,29,no,draft,table-driven; use pointer redirection
@@ -2234,7 +2234,7 @@ TXT-2245,card,P1,inplace,017078,0x80026878,800eb6ac,16,7,攻撃力＋３００,A
 TXT-2246,card,P1,inplace,017088,0x80026888,800eb678,12,5,与える。,you deal damage.,16,no,draft,table-driven; use pointer redirection
 TXT-2247,card,P1,inplace,017094,0x80026894,800eb674,36,17,カードの効果を無効にしてダメージを,of the target Zoid when,23,no,draft,table-driven; use pointer redirection
 TXT-2248,card,P1,inplace,0170b8,0x800268b8,800eb670,36,17,攻撃したゾイドに付けられたカスタム,Ignore the equipped Custom Card effects,39,no,draft,table-driven; use pointer redirection
-TXT-2249,card,P1,inplace,0170dc,0x800268dc,800eb66c,20,9,格闘攻撃力＋２００,Fighting attack +200.,21,no,draft,table-driven; use pointer redirection
+TXT-2249,card,P1,inplace,0170dc,0x800268dc,800eb66c,20,9,格闘攻撃力＋２００,Melee attack +200.,18,no,draft,table-driven; use pointer redirection
 TXT-2250,card,P1,inplace,0170f0,0x800268f0,800eb648,36,17,命中判定−１（砂・平地にいるとき）,hit -1 (when on sand or plain).,31,no,draft,table-driven; use pointer redirection
 TXT-2251,card,P1,inplace,017114,0x80026914,800eb644,36,17,砂適性ゾイドに乗ったとき、敵からの,"When riding a desert-aptitude Zoid, enemy",41,no,draft,table-driven; use pointer redirection
 TXT-2252,card,P1,inplace,017138,0x80026938,800eb640,36,17,ＨＰ＋２００、移動力５、直進＋１,"HP +200, movement 5, straight +1.",33,no,draft,table-driven; use pointer redirection
@@ -2244,7 +2244,7 @@ TXT-2255,card,P1,inplace,017188,0x80026988,800eb604,12,5,がつく。,movement a
 TXT-2256,card,P1,inplace,017194,0x80026994,800eb600,36,17,ＨＰ＋２００、森・山・砂の移動適性,HP +200 and gains forest/mountain/desert,40,no,draft,table-driven; use pointer redirection
 TXT-2257,card,P1,inplace,0171b8,0x800269b8,800eb5fc,36,17,「シュバルツ仕様機」に乗ったとき,"or 'Schwarz's Custom,'",22,no,draft,table-driven; use pointer redirection
 TXT-2258,card,P1,inplace,0171dc,0x800269dc,800eb5f0,44,21,アイアンコングＳＳ・セイバータイガーＳＳ,"When riding Iron Kong SS, Saber Tiger SS,",41,no,draft,table-driven; use pointer redirection
-TXT-2259,card,P1,inplace,017208,0x80026a08,800eb5ec,24,11,森　射撃・格闘＋１００,Forest: Shooting/Fighting +100.,31,no,draft,table-driven; use pointer redirection
+TXT-2259,card,P1,inplace,017208,0x80026a08,800eb5ec,24,11,森　射撃・格闘＋１００,Forest: Ranged/Melee +100.,26,no,draft,table-driven; use pointer redirection
 TXT-2260,card,P1,inplace,017220,0x80026a20,800eb5c4,12,5,　きる。,It can.,7,no,draft,table-driven; use pointer redirection
 TXT-2261,card,P1,inplace,01722c,0x80026a2c,800eb5c0,36,17,※攻撃は相手が射程内にいなくてもで,*The attack can be made even if the enemy is not in range.,58,no,draft,table-driven; use pointer redirection
 TXT-2262,card,P1,inplace,017250,0x80026a50,800eb5bc,16,7,ッシュする。,this card.,10,no,draft,table-driven; use pointer redirection
