@@ -87,6 +87,9 @@ foreach ($name in @("ZoidsBattleCardGame.execution.json", "game.toml", "game_opt
         Copy-Item -LiteralPath $source -Destination $stage -Recurse -Force
     }
 }
+Get-ChildItem -LiteralPath $build -Filter "*.dll" -File -ErrorAction SilentlyContinue | ForEach-Object {
+    Copy-Item -LiteralPath $_.FullName -Destination $stage -Force
+}
 Copy-Item -LiteralPath $retailExe -Destination (Join-Path $stage "disc") -Force
 if (!(Test-Path -LiteralPath $config -PathType Leaf)) { throw "Missing game.toml in $build" }
 if (!$SaveDir) { $SaveDir = Join-Path $stage "saves" }

@@ -6,9 +6,9 @@ import struct
 from collections import defaultdict
 from pathlib import Path
 
-from PIL import Image, ImageColor, ImageDraw, ImageFont
+from PIL import Image, ImageColor, ImageDraw
 
-from build_ui_textures import average_light, faded
+from build_ui_textures import ROOT, average_light, faded, load_font
 from card_catalog import card_records, cep_rule_indices, english_names, face_data
 from card_text_table import EXE
 from packed_ui import paletted_image
@@ -17,7 +17,7 @@ from translations_card_labels import COMPACT_CARD_LABELS
 SCALE = 4
 FACE_ARCHIVE_HASH = "78ba8b1ea0a37c8e47a2c4e81d01b67453b878faf28b1b10da99e56dc0d91e40"
 THUMB_ARCHIVE_HASH = "b38a63767faf619609cb6888c4cc77a75365c2db14c78ccecee9463666d772f0"
-PACK = Path("work/localization-textures/SLPS-03255")
+PACK = ROOT / "work/localization-textures/SLPS-03255"
 WATER_OR_AIR = "Water aptitude on water tiles. Air aptitude on all other tiles."
 BLADE_LIGER_SPECIAL = "Side melee power 800. Frontal attack damage taken -200."
 LIGER_ZERO_SPECIAL = "Frontal melee power +200.\nMelee power 700 against L-types."
@@ -360,7 +360,7 @@ def paint_label(face, box, label, background, ink, max_size=24, *, fit_title=Fal
     face.paste(background, (x, y, right, bottom))
     if not label:
         return
-    font = ImageFont.truetype("arialbd.ttf", max_size)
+    font = load_font("arialbd.ttf", max_size)
     if fit_title:
         # Size the type before rasterizing so long names retain their proportions.
         while font.size > 1:
@@ -385,7 +385,7 @@ def paint_rule(face, box, rule, background, bold=False):
     x, y, right, bottom = scaled(box)
     width, height = right - x - 12, bottom - y - 8
     for size in range(19, 9, -1):
-        font = ImageFont.truetype("arialbd.ttf" if bold else "arial.ttf", size)
+        font = load_font("arialbd.ttf" if bold else "arial.ttf", size)
         lines = []
         for paragraph in rule.splitlines():
             line = ""
@@ -575,14 +575,14 @@ def paint_thumbnail(source, panels, name_box, name, title_colors, ratio):
 
 
 def main():
-    archive = Path("extracted/TIM/ZOIDCARD.TIM").read_bytes()
+    archive = (ROOT / "extracted/TIM/ZOIDCARD.TIM").read_bytes()
     if hashlib.sha256(archive).hexdigest() != FACE_ARCHIVE_HASH:
         raise ValueError("The card texture keys were indexed for a different archive")
-    thumbs = Path("extracted/TIM/SZCARD.TIM").read_bytes()
+    thumbs = (ROOT / "extracted/TIM/SZCARD.TIM").read_bytes()
     if hashlib.sha256(thumbs).hexdigest() != THUMB_ARCHIVE_HASH:
         raise ValueError("The thumbnail texture keys were indexed for a different archive")
-    keys = texture_keys("analysis/CARD_FACE_KEYS.csv")
-    thumb_keys = texture_keys("analysis/CARD_THUMBNAIL_KEYS.csv")
+    keys = texture_keys(ROOT / "analysis/CARD_FACE_KEYS.csv")
+    thumb_keys = texture_keys(ROOT / "analysis/CARD_THUMBNAIL_KEYS.csv")
     names = english_names()
     executable = EXE.read_bytes()
     cep_rules = cep_rule_indices(executable)
@@ -630,7 +630,7 @@ def main():
                            round(right * miniature.width / 128), round(bottom * miniature.height / 160)))
         panels = [(box[:2], miniature.crop(box)) for box in bounds]
         thumb_name = name
-        small_font = ImageFont.truetype("arialbd.ttf", 9)
+        small_font = load_font("arialbd.ttf", 9)
         available = (name_box[2] - name_box[0]) * SCALE - 4
         if small_font.getlength(name) > available and name in COMPACT_CARD_LABELS:
             compact = COMPACT_CARD_LABELS[name]

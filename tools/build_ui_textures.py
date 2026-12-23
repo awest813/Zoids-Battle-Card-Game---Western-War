@@ -483,7 +483,7 @@ def briefing_map_labels(image, _ratio, font):
         hd.paste(background, (left, top, right, bottom))
         max_w, max_h = (right - left) - 8, (bottom - top) - 6
         for size in range(30, 14, -1):
-            typeface = ImageFont.truetype(font, size)
+            typeface = load_font(font, size)
             x0, y0, x1, y1 = typeface.getbbox(label, stroke_width=2)
             if x1 - x0 <= max_w and y1 - y0 <= max_h:
                 break

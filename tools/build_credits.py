@@ -2,9 +2,9 @@
 
 import hashlib
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
 
-from build_ui_textures import PACK, ROOT
+from build_ui_textures import PACK, ROOT, load_font
 from packed_ui import packed_texture, paletted_image
 
 
@@ -70,7 +70,7 @@ def paint_column(image, column, index, scale=4):
         max_w = 114 * scale
         max_h = (min(top + height, 256) - top) * scale
         for size in range((15 if not heading else 11) * scale, 7 * scale, -2):
-            font = ImageFont.truetype(face, size)
+            font = load_font(face, size)
             bounds = font.getbbox(label)
             if bounds[2] - bounds[0] <= max_w and bounds[3] - bounds[1] <= max_h:
                 break

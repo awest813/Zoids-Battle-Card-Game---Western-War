@@ -3,7 +3,7 @@
 import struct
 from pathlib import Path
 
-EXE = Path("extracted/SLPS_032.55")
+EXE = Path(__file__).resolve().parents[1] / "extracted/SLPS_032.55"
 RAM_BASE = 0x8000F800
 TABLE_START = 0x800EAB2C
 CARD_COUNT = 274

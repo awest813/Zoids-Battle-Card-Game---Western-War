@@ -5,7 +5,10 @@ The 0x40-byte card records can reference tiny strings outside the main text
 bank (0x800F6EE0..0x800F6FB0 and a few in-bank numeric strings). They are not in
 TEXT_TRACKER, so they need their own TOML entries.
 """
+from pathlib import Path
 from card_text_table import EXE, RAM_BASE, card_text_slots
+
+ROOT = Path(__file__).resolve().parents[1]
 
 b = EXE.read_bytes()
 
@@ -72,7 +75,7 @@ for target in sorted(targets):
         "",
     ]
 
-open("translations/zoids.card_short.toml", "w", encoding="utf-8").write("\n".join(lines))
+(ROOT / "translations/zoids.card_short.toml").write_text("\n".join(lines), encoding="utf-8")
 print("entries", len(targets))
 for t, a in sorted(targets.items()):
     print(hex(t), EN[t], [hex(x) for x in a])
