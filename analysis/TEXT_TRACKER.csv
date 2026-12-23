@@ -2119,9 +2119,9 @@ TXT-2117,016268,80025a68,31,15,card,inplace,1,800ebf40,32,15,31,P1,translated,�
 TXT-2118,016288,80025a88,33,16,card,inplace,1,800ebf3c,36,17,35,P1,translated,攻撃が命中したら、自分の山札から,"When an attack hits, you may draw 1 card from your deck.",1 pointer(s); pointer redirection
 TXT-2119,0162ac,80025aac,19,9,card,inplace,1,800ebf38,20,9,19,P1,translated,水適性ゾイドのみ。,Water-aptitude Zoids only.,1 pointer(s); pointer redirection
 TXT-2120,0162c0,80025ac0,15,7,card,inplace,1,800ebf30,16,7,15,P1,translated,ハンマーヘッド,HAMMERHEAD,1 pointer(s); pointer redirection
-TXT-2121,0162d0,80025ad0,13,6,card,inplace,2,800ebf08,16,7,15,P1,translated,とができる。,This can be done.,2 pointer(s); pointer redirection
-TXT-2122,0162e0,80025ae0,35,17,card,inplace,1,800ebf04,36,17,35,P1,translated,枚を見てそのままの順番で元に戻すこ,and return them in the same order.,1 pointer(s); pointer redirection
-TXT-2123,016304,80025b04,35,17,card,inplace,1,800ebf00,36,17,35,P1,translated,攻撃の代わりに相手の山札の上から４,"instead of attacking, look at the top 4 cards of the opponent's deck",1 pointer(s); pointer redirection
+TXT-2121,0162d0,80025ad0,13,6,card,inplace,2,800ebf08,16,7,15,P1,translated,とができる。,return them in the same order.,2 pointer(s); pointer redirection
+TXT-2122,0162e0,80025ae0,35,17,card,inplace,1,800ebf04,36,17,35,P1,translated,枚を見てそのままの順番で元に戻すこ,of the opponent's deck and,1 pointer(s); pointer redirection
+TXT-2123,016304,80025b04,35,17,card,inplace,1,800ebf00,36,17,35,P1,translated,攻撃の代わりに相手の山札の上から４,"instead of attacking, look at the top 4 cards",1 pointer(s); pointer redirection
 TXT-2124,016328,80025b28,27,13,card,inplace,1,800ebef0,28,13,27,P1,translated,ストームソーダー・レイノス,Storm Sworder / Raynos,1 pointer(s); pointer redirection
 TXT-2125,016344,80025b44,17,8,card,inplace,1,800ebeec,20,9,19,P1,translated,空　ＨＰ＋１００,Air: HP +100,1 pointer(s); pointer redirection
 TXT-2126,016358,80025b58,31,15,card,inplace,1,800ebebc,32,15,31,P1,translated,敵領地にいる場合は移動力に＋３,"In enemy territory, movement +3.",1 pointer(s); pointer redirection
@@ -2218,7 +2218,7 @@ TXT-2216,016d14,80026514,35,17,card,inplace,1,800eb8ec,36,17,35,P1,translated,�
 TXT-2217,016d38,80026538,31,15,card,inplace,1,800eb8b4,32,15,31,P1,translated,受けたダメージを無効にできる。,The damage taken can be nullified.,1 pointer(s); pointer redirection
 TXT-2218,016d58,80026558,35,17,card,inplace,1,800eb8ac,36,17,35,P1,translated,ゾイドがダメージを受けたときに使用,Use when a Zoid takes damage.,1 pointer(s); pointer redirection
 TXT-2219,016d7c,8002657c,35,17,card,inplace,1,800eb878,36,17,35,P1,translated,※最大耐久力を越えてプラスすること,*Adding beyond max durability,1 pointer(s); pointer redirection
-TXT-2220,016da0,800265a0,23,11,card,inplace,1,800eb874,24,11,23,P1,translated,ができる。（基地回復）,You can do this.,1 pointer(s); pointer redirection
+TXT-2220,016da0,800265a0,23,11,card,inplace,1,800eb874,24,11,23,P1,translated,ができる。（基地回復）,(Base repair.),1 pointer(s); pointer redirection
 TXT-2221,016db8,800265b8,35,17,card,inplace,1,800eb870,36,17,35,P1,translated,の現在のＨＰを基地にプラスすること,current HP to your base. (Base recovery),1 pointer(s); pointer redirection
 TXT-2222,016ddc,800265dc,35,17,card,inplace,1,800eb86c,36,17,35,P1,translated,自ゾイド１機を破壊して、そのゾイド,Destroy one of your Zoids and add that Zoid's,1 pointer(s); pointer redirection
 TXT-2223,016e00,80026600,25,12,card,inplace,1,800eb840,28,13,27,P1,translated,目から−１して判定する。,and check the result.,1 pointer(s); pointer redirection
@@ -2334,9 +2334,9 @@ TXT-2332,017a84,80027284,15,7,card,inplace,1,800eb0fc,32,15,31,P1,translated,※
 TXT-2333,017aa4,800272a4,33,16,card,inplace,1,800eb0f4,36,17,35,P1,translated,シュすることでＨＰを回復できる。,HP can be recovered by discarding.,1 pointer(s); pointer redirection
 TXT-2334,017ac8,800272c8,35,17,card,inplace,1,800eb0f0,36,17,35,P1,translated,を選び、カスタムカードを１枚トラッ,and discard one Custom Card to recover HP.,1 pointer(s); pointer redirection
 TXT-2335,017aec,800272ec,35,17,card,inplace,1,800eb0ec,36,17,35,P1,translated,ＨＰが３００以下の自分のゾイド１機,Choose one of your Zoids with 300 HP or less,1 pointer(s); pointer redirection
-TXT-2336,017b10,80027310,17,8,card,inplace,1,800eb0b4,20,9,19,P1,translated,ることができる。,You can do this.,1 pointer(s); pointer redirection
-TXT-2337,017b24,80027324,35,17,card,inplace,1,800eb0b0,36,17,35,P1,translated,ら好きなカードを１枚トラッシュさせ,one card of your choice.,1 pointer(s); pointer redirection
-TXT-2338,017b48,80027348,35,17,card,inplace,1,800eb0ac,36,17,35,P1,translated,相手の持っている手札を見て、そこか,Look at the opponent's hand and make them discard,1 pointer(s); pointer redirection
+TXT-2336,017b10,80027310,17,8,card,inplace,1,800eb0b4,20,9,19,P1,translated,ることができる。,have them discard it.,1 pointer(s); pointer redirection
+TXT-2337,017b24,80027324,35,17,card,inplace,1,800eb0b0,36,17,35,P1,translated,ら好きなカードを１枚トラッシュさせ,"choose 1 card, and",1 pointer(s); pointer redirection
+TXT-2338,017b48,80027348,35,17,card,inplace,1,800eb0ac,36,17,35,P1,translated,相手の持っている手札を見て、そこか,"Look at the opponent's hand,",1 pointer(s); pointer redirection
 TXT-2339,017b6c,8002736c,21,10,card,inplace,2,800eb084,24,11,23,P1,translated,※基地、味方も含む。,*Includes base and allies.,2 pointer(s); pointer redirection
 TXT-2340,017b84,80027384,25,12,card,inplace,1,800eb080,28,13,27,P1,translated,２マス目のダメージ２００,2nd square: 200 damage,1 pointer(s); pointer redirection
 TXT-2341,017ba0,800273a0,25,12,card,inplace,1,800eb07c,28,13,27,P1,translated,１マス目のダメージ３００,1st square: 300 damage,1 pointer(s); pointer redirection
@@ -2350,11 +2350,11 @@ TXT-2348,017c68,80027468,15,7,card,inplace,1,800eb030,16,7,15,P1,translated,プ�
 TXT-2349,017c78,80027478,35,17,card,inplace,1,800eb02c,36,17,35,P1,translated,自分のゾイドが攻撃する際、攻撃力が,"When your Zoid attacks, its attack power is",1 pointer(s); pointer redirection
 TXT-2350,017c9c,8002749c,31,15,card,inplace,1,800eaff0,32,15,31,P1,translated,ムカードを１枚手札にもどせる。,to your hand.,1 pointer(s); pointer redirection
 TXT-2351,017cbc,800274bc,35,17,card,inplace,1,800eafec,36,17,35,P1,translated,自分のカード捨て場の中から、カスタ,"From your discard pile, return one Custom Card",1 pointer(s); pointer redirection
-TXT-2352,017ce0,800274e0,11,5,card,inplace,1,800eafbc,12,5,11,P1,translated,　できる。,Can be done.,1 pointer(s); pointer redirection
-TXT-2353,017cec,800274ec,29,14,card,inplace,1,800eafb8,32,15,31,P1,translated,※移動後にゾイドの向きを決定,*Determine the Zoid's facing after moving.,1 pointer(s); pointer redirection
+TXT-2352,017ce0,800274e0,11,5,card,inplace,1,800eafbc,12,5,11,P1,translated,　できる。,after moving.,1 pointer(s); pointer redirection
+TXT-2353,017cec,800274ec,29,14,card,inplace,1,800eafb8,32,15,31,P1,translated,※移動後にゾイドの向きを決定,*Choose the Zoid's facing,1 pointer(s); pointer redirection
 TXT-2354,017d0c,8002750c,35,17,card,inplace,1,800eafb4,36,17,35,P1,translated,※地形効果による移動制限そのまま。,*Terrain movement restrictions still apply.,1 pointer(s); pointer redirection
-TXT-2355,017d30,80027530,11,5,card,inplace,2,800eafb0,12,5,11,P1,translated,ができる。,You can do this.,2 pointer(s); pointer redirection
-TXT-2356,017d3c,8002753c,35,17,card,inplace,1,800eafac,36,17,35,P1,translated,敵ゾイド１機を６マス移動させること,Move one enemy Zoid 6 spaces.,1 pointer(s); pointer redirection
+TXT-2355,017d30,80027530,11,5,card,inplace,2,800eafb0,12,5,11,P1,translated,ができる。,up to 6 squares.,2 pointer(s); pointer redirection
+TXT-2356,017d3c,8002753c,35,17,card,inplace,1,800eafac,36,17,35,P1,translated,敵ゾイド１機を６マス移動させること,Move one enemy Zoid,1 pointer(s); pointer redirection
 TXT-2357,017d60,80027560,35,17,card,inplace,2,800eaf74,36,17,35,P1,translated,※地形効果による移動制限は受けない,*Terrain movement restrictions do not apply.,2 pointer(s); pointer redirection
 TXT-2358,017d84,80027584,15,7,card,inplace,3,800eaf70,16,7,15,P1,translated,ことができる。,if you choose.,3 pointer(s); pointer redirection
 TXT-2359,017d94,80027594,35,17,card,inplace,2,800eaf6c,36,17,35,P1,translated,自分のゾイド１機を６マス移動させる,Move one of your Zoids 6 spaces,2 pointer(s); pointer redirection
@@ -2381,7 +2381,7 @@ TXT-2379,017f94,80027794,19,9,card,inplace,1,800eacb0,20,9,19,P1,translated,ダ�
 TXT-2380,017fa8,800277a8,13,6,card,inplace,2,800eacac,16,7,15,P1,translated,敵から受けた,Damage from enemy attacks,2 pointer(s); pointer redirection
 TXT-2381,017fb8,800277b8,35,17,card,inplace,2,800eac78,36,17,35,P1,translated,※反撃は２回の攻撃後に１回受ける。,"*After two attacks, you receive one counterattack.",2 pointer(s); pointer redirection
 TXT-2382,017fdc,800277dc,23,11,card,inplace,7,800eac74,24,11,23,P1,translated,※Ｓ型のみ装備できる。,*Only S-types can equip.,7 pointer(s); pointer redirection
-TXT-2383,017ff4,800277f4,9,4,card,inplace,8,800eac70,12,5,11,P1,translated,できる。,This can be done.,8 pointer(s); pointer redirection
+TXT-2383,017ff4,800277f4,9,4,card,inplace,8,800eac70,12,5,11,P1,translated,できる。,twice in a row.,8 pointer(s); pointer redirection
 TXT-2384,018000,80027800,35,17,card,inplace,2,800eac6c,36,17,35,P1,translated,攻撃の際、同じ敵に２回つづけて攻撃,"When attacking, attack the same enemy twice in a row.",2 pointer(s); pointer redirection
 TXT-2385,018024,80027824,23,11,card,inplace,1,800eac48,24,11,23,P1,translated,　ドをトラッシュする。,this card.,1 pointer(s); pointer redirection
 TXT-2386,01803c,8002783c,35,17,card,inplace,1,800eac44,36,17,35,P1,translated,※通常攻撃、反撃をしたい場合はカー,"*To make a normal attack or counterattack, discard",1 pointer(s); pointer redirection

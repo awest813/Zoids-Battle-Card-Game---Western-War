@@ -2160,9 +2160,9 @@ TXT-2117,card,１枚カードを引くことができる。,0x80025a68,1,800ebf4
 TXT-2118,card,攻撃が命中したら、自分の山札から,0x80025a88,1,800ebf3c,36,17,"When an attack hits, you may draw 1 card from your deck."
 TXT-2119,card,水適性ゾイドのみ。,0x80025aac,1,800ebf38,20,9,Water-aptitude Zoids only.
 TXT-2120,card,ハンマーヘッド,0x80025ac0,1,800ebf30,16,7,HAMMERHEAD
-TXT-2121,card,とができる。,0x80025ad0,2,800ebf08;800ec674,16,7,This can be done.
-TXT-2122,card,枚を見てそのままの順番で元に戻すこ,0x80025ae0,1,800ebf04,36,17,and return them in the same order.
-TXT-2123,card,攻撃の代わりに相手の山札の上から４,0x80025b04,1,800ebf00,36,17,"instead of attacking, look at the top 4 cards of the opponent's deck"
+TXT-2121,card,とができる。,0x80025ad0,2,800ebf08;800ec674,16,7,return them in the same order.
+TXT-2122,card,枚を見てそのままの順番で元に戻すこ,0x80025ae0,1,800ebf04,36,17,of the opponent's deck and
+TXT-2123,card,攻撃の代わりに相手の山札の上から４,0x80025b04,1,800ebf00,36,17,"instead of attacking, look at the top 4 cards"
 TXT-2124,card,ストームソーダー・レイノス,0x80025b28,1,800ebef0,28,13,Storm Sworder / Raynos
 TXT-2125,card,空　ＨＰ＋１００,0x80025b44,1,800ebeec,20,9,Air: HP +100
 TXT-2126,card,敵領地にいる場合は移動力に＋３,0x80025b58,1,800ebebc,32,15,"In enemy territory, movement +3."
@@ -2259,7 +2259,7 @@ TXT-2216,card,自分の山札を上から４枚見て、好きな,0x80026514,1,8
 TXT-2217,card,受けたダメージを無効にできる。,0x80026538,1,800eb8b4,32,15,The damage taken can be nullified.
 TXT-2218,card,ゾイドがダメージを受けたときに使用,0x80026558,1,800eb8ac,36,17,Use when a Zoid takes damage.
 TXT-2219,card,※最大耐久力を越えてプラスすること,0x8002657c,1,800eb878,36,17,*Adding beyond max durability
-TXT-2220,card,ができる。（基地回復）,0x800265a0,1,800eb874,24,11,You can do this.
+TXT-2220,card,ができる。（基地回復）,0x800265a0,1,800eb874,24,11,(Base repair.)
 TXT-2221,card,の現在のＨＰを基地にプラスすること,0x800265b8,1,800eb870,36,17,current HP to your base. (Base recovery)
 TXT-2222,card,自ゾイド１機を破壊して、そのゾイド,0x800265dc,1,800eb86c,36,17,Destroy one of your Zoids and add that Zoid's
 TXT-2223,card,目から−１して判定する。,0x80026600,1,800eb840,28,13,and check the result.
@@ -2375,9 +2375,9 @@ TXT-2332,card,※基地を除く。,0x80027284,1,800eb0fc,32,15,*Excludes bases.
 TXT-2333,card,シュすることでＨＰを回復できる。,0x800272a4,1,800eb0f4,36,17,HP can be recovered by discarding.
 TXT-2334,card,を選び、カスタムカードを１枚トラッ,0x800272c8,1,800eb0f0,36,17,and discard one Custom Card to recover HP.
 TXT-2335,card,ＨＰが３００以下の自分のゾイド１機,0x800272ec,1,800eb0ec,36,17,Choose one of your Zoids with 300 HP or less
-TXT-2336,card,ることができる。,0x80027310,1,800eb0b4,20,9,You can do this.
-TXT-2337,card,ら好きなカードを１枚トラッシュさせ,0x80027324,1,800eb0b0,36,17,one card of your choice.
-TXT-2338,card,相手の持っている手札を見て、そこか,0x80027348,1,800eb0ac,36,17,Look at the opponent's hand and make them discard
+TXT-2336,card,ることができる。,0x80027310,1,800eb0b4,20,9,have them discard it.
+TXT-2337,card,ら好きなカードを１枚トラッシュさせ,0x80027324,1,800eb0b0,36,17,"choose 1 card, and"
+TXT-2338,card,相手の持っている手札を見て、そこか,0x80027348,1,800eb0ac,36,17,"Look at the opponent's hand,"
 TXT-2339,card,※基地、味方も含む。,0x8002736c,2,800eb084;800eb6bc,24,11,*Includes base and allies.
 TXT-2340,card,２マス目のダメージ２００,0x80027384,1,800eb080,28,13,2nd square: 200 damage
 TXT-2341,card,１マス目のダメージ３００,0x800273a0,1,800eb07c,28,13,1st square: 300 damage
@@ -2391,11 +2391,11 @@ TXT-2348,card,プラスされる。,0x80027468,1,800eb030,16,7,increased by 200.
 TXT-2349,card,自分のゾイドが攻撃する際、攻撃力が,0x80027478,1,800eb02c,36,17,"When your Zoid attacks, its attack power is"
 TXT-2350,card,ムカードを１枚手札にもどせる。,0x8002749c,1,800eaff0,32,15,to your hand.
 TXT-2351,card,自分のカード捨て場の中から、カスタ,0x800274bc,1,800eafec,36,17,"From your discard pile, return one Custom Card"
-TXT-2352,card,　できる。,0x800274e0,1,800eafbc,12,5,Can be done.
-TXT-2353,card,※移動後にゾイドの向きを決定,0x800274ec,1,800eafb8,32,15,*Determine the Zoid's facing after moving.
+TXT-2352,card,　できる。,0x800274e0,1,800eafbc,12,5,after moving.
+TXT-2353,card,※移動後にゾイドの向きを決定,0x800274ec,1,800eafb8,32,15,*Choose the Zoid's facing
 TXT-2354,card,※地形効果による移動制限そのまま。,0x8002750c,1,800eafb4,36,17,*Terrain movement restrictions still apply.
-TXT-2355,card,ができる。,0x80027530,2,800eafb0;800eb9b4,12,5,You can do this.
-TXT-2356,card,敵ゾイド１機を６マス移動させること,0x8002753c,1,800eafac,36,17,Move one enemy Zoid 6 spaces.
+TXT-2355,card,ができる。,0x80027530,2,800eafb0;800eb9b4,12,5,up to 6 squares.
+TXT-2356,card,敵ゾイド１機を６マス移動させること,0x8002753c,1,800eafac,36,17,Move one enemy Zoid
 TXT-2357,card,※地形効果による移動制限は受けない,0x80027560,2,800eaf74;800ebd34,36,17,*Terrain movement restrictions do not apply.
 TXT-2358,card,ことができる。,0x80027584,3,800eaf70;800ebb04;800ebd30,16,7,if you choose.
 TXT-2359,card,自分のゾイド１機を６マス移動させる,0x80027594,2,800eaf6c;800ebd2c,36,17,Move one of your Zoids 6 spaces
@@ -2422,7 +2422,7 @@ TXT-2379,card,ダメージを−１００,0x80027794,1,800eacb0,20,9,is reduced 
 TXT-2380,card,敵から受けた,0x800277a8,2,800eacac;800eaeec,16,7,Damage from enemy attacks
 TXT-2381,card,※反撃は２回の攻撃後に１回受ける。,0x800277b8,2,800eac78;800ebd7c,36,17,"*After two attacks, you receive one counterattack."
 TXT-2382,card,※Ｓ型のみ装備できる。,0x800277dc,7,800eac74;800eaef8;800eb6c0;800eb7bc;800ec0c8;800ec0fc;800ec23c,24,11,*Only S-types can equip.
-TXT-2383,card,できる。,0x800277f4,8,800eac70;800eacb4;800eaef4;800eb134;800eb8b0;800ebab0;800ebc08;800ebd74,12,5,This can be done.
+TXT-2383,card,できる。,0x800277f4,8,800eac70;800eacb4;800eaef4;800eb134;800eb8b0;800ebab0;800ebc08;800ebd74,12,5,twice in a row.
 TXT-2384,card,攻撃の際、同じ敵に２回つづけて攻撃,0x80027800,2,800eac6c;800ebd70,36,17,"When attacking, attack the same enemy twice in a row."
 TXT-2385,card,　ドをトラッシュする。,0x80027824,1,800eac48,24,11,this card.
 TXT-2386,card,※通常攻撃、反撃をしたい場合はカー,0x8002783c,1,800eac44,36,17,"*To make a normal attack or counterattack, discard"

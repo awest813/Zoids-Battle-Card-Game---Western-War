@@ -28670,7 +28670,7 @@ ptr_addrs = ["0x800ebf08", "0x800ec674"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "This can be done."
+en = "return them in the same order."
 note = "card inplace max=7"
 
 [[entry]]
@@ -28683,7 +28683,7 @@ ptr_addrs = ["0x800ebf04"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "and return them in the same order."
+en = "of the opponent's deck and"
 note = "card inplace max=17"
 
 [[entry]]
@@ -28696,7 +28696,7 @@ ptr_addrs = ["0x800ebf00"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "instead of attacking, look at the top 4 cards of the opponent's deck"
+en = "instead of attacking, look at the top 4 cards"
 note = "card inplace max=17"
 
 [[entry]]
@@ -29957,7 +29957,7 @@ ptr_addrs = ["0x800eb874"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "You can do this."
+en = "(Base repair.)"
 note = "card inplace max=11"
 
 [[entry]]
@@ -31465,7 +31465,7 @@ ptr_addrs = ["0x800eb0b4"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "You can do this."
+en = "have them discard it."
 note = "card inplace max=9"
 
 [[entry]]
@@ -31478,7 +31478,7 @@ ptr_addrs = ["0x800eb0b0"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "one card of your choice."
+en = "choose 1 card, and"
 note = "card inplace max=17"
 
 [[entry]]
@@ -31491,7 +31491,7 @@ ptr_addrs = ["0x800eb0ac"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "Look at the opponent's hand and make them discard"
+en = "Look at the opponent's hand,"
 note = "card inplace max=17"
 
 [[entry]]
@@ -31673,7 +31673,7 @@ ptr_addrs = ["0x800eafbc"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "Can be done."
+en = "after moving."
 note = "card inplace max=5"
 
 [[entry]]
@@ -31686,7 +31686,7 @@ ptr_addrs = ["0x800eafb8"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "*Determine the Zoid's facing after moving."
+en = "*Choose the Zoid's facing"
 note = "card inplace max=15"
 
 [[entry]]
@@ -31712,7 +31712,7 @@ ptr_addrs = ["0x800eafb0", "0x800eb9b4"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "You can do this."
+en = "up to 6 squares."
 note = "card inplace max=5"
 
 [[entry]]
@@ -31725,7 +31725,7 @@ ptr_addrs = ["0x800eafac"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "Move one enemy Zoid 6 spaces."
+en = "Move one enemy Zoid"
 note = "card inplace max=17"
 
 [[entry]]
@@ -32076,7 +32076,7 @@ ptr_addrs = ["0x800eac70", "0x800eacb4", "0x800eaef4", "0x800eb134", "0x800eb8b0
 term = "nul"
 pad = "none"
 orig_w = 4
-en = "This can be done."
+en = "twice in a row."
 note = "card inplace max=5"
 
 [[entry]]

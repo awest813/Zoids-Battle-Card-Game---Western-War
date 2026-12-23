@@ -24,7 +24,7 @@ LIGER_ZERO_SPECIAL = "Frontal melee power +200.\nMelee power 700 against L-types
 LIGER_ZERO_CARDS = (79, 80)
 FOCUSED_CANNON = "Focused Charged Particle Cannon. Spend 200 HP. Deal 700 piercing damage to 2 Zoids in front range."
 TRANSPORT = "When moving, carry up to 2 adjacent allied M-types or 4 adjacent allied S-types."
-WEAPON_DESTROY = "On a hit, discard 1 target Custom Card instead of dealing damage."
+WEAPON_DESTROY = "On hit, discard 1 target Custom Card instead of damage."
 BERSERK_CANNON = ("Built-in Charged Particle Cannon. Deal 700 piercing damage to 2 Zoids in front or rear range. "
                  "Berserk. Roll 1 on a hit check and attack an ally in range.")
 AMBUSH = "Ambush. When attacked by a Zoid in range, attack first. No counterattack after an ambush."

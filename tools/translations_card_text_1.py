@@ -45,8 +45,8 @@ CARD_TEXT_1 = {
     "TXT-2385": "this card.",
 
     # Card 5 — Brachios
-    "TXT-2384": "When attacking, attack the same enemy twice in a row.",
-    "TXT-2383": "This can be done.",
+    "TXT-2384": "When attacking, attack the same enemy",
+    "TXT-2383": "twice in a row.",
     "TXT-2382": "*Only S-types can equip.",
     "TXT-2381": "*After two attacks, you receive one counterattack.",
 
@@ -93,11 +93,11 @@ CARD_TEXT_1 = {
     "TXT-2357": "*Terrain movement restrictions do not apply.",
 
     # Card 18 — Iron Kong PK
-    "TXT-2356": "Move one enemy Zoid 6 spaces.",
-    "TXT-2355": "You can do this.",
+    "TXT-2356": "Move one enemy Zoid",
+    "TXT-2355": "up to 6 squares.",
     "TXT-2354": "*Terrain movement restrictions still apply.",
-    "TXT-2353": "*Determine the Zoid's facing after moving.",
-    "TXT-2352": "Can be done.",
+    "TXT-2353": "*Choose the Zoid's facing",
+    "TXT-2352": "after moving.",
 
     # Card 19 — Saber Tiger SS
     "TXT-2351": "From your discard pile, return one Custom Card",
@@ -119,9 +119,9 @@ CARD_TEXT_1 = {
     "TXT-2339": "*Includes base and allies.",
 
     # Card 22 — Redler BC
-    "TXT-2338": "Look at the opponent's hand and make them discard",
-    "TXT-2337": "one card of your choice.",
-    "TXT-2336": "You can do this.",
+    "TXT-2338": "Look at the opponent's hand,",
+    "TXT-2337": "choose 1 card, and",
+    "TXT-2336": "have them discard it.",
 
     # Card 23 — Thinker
     "TXT-2335": "Choose one of your Zoids with 300 HP or less",

@@ -129,7 +129,7 @@ CARD_TEXT_2 = {
     # Card 53 — Cannon Tortoise HBG
     "TXT-2222": "Destroy one of your Zoids and add that Zoid's",
     "TXT-2221": "current HP to your base. (Base recovery)",
-    "TXT-2220": "You can do this.",
+    "TXT-2220": "(Base repair.)",
     "TXT-2219": "*Adding beyond max durability",
 
     # Card 54 — Gunsniper

@@ -79,7 +79,7 @@ CARD_TEXT_3 = {
     # Card 73 — Cerberus
     "TXT-2146": "[Rapid Fire] Declare before attacking.",
     "TXT-2384": "When attacking, attack the same enemy twice in a row.",
-    "TXT-2383": "This can be done.",
+    # (TXT-2383 is defined in translations_card_text_1.py)
     "TXT-2301": "Range 7, attack 500.",
     "TXT-2381": "*After two attacks, you receive one counterattack.",
     "TXT-2145": "*Only L-types can equip.",
@@ -117,9 +117,9 @@ CARD_TEXT_3 = {
     # Card 79 — Liger Zero
     "TXT-2125": "Air: HP +100",
     "TXT-2124": "Storm Sworder / Raynos",
-    "TXT-2123": "instead of attacking, look at the top 4 cards of the opponent's deck",
-    "TXT-2122": "and return them in the same order.",
-    "TXT-2121": "This can be done.",
+    "TXT-2123": "instead of attacking, look at the top 4 cards",
+    "TXT-2122": "of the opponent's deck and",
+    "TXT-2121": "return them in the same order.",
 
     # Card 80 — Liger Zero (second)
     "TXT-2120": "Hammerhead",
