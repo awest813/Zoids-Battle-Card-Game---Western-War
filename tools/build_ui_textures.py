@@ -1,6 +1,7 @@
 """Render English lettering onto local SLPS-03255 texture dumps."""
 
 import argparse
+import os
 import struct
 from collections import Counter
 from pathlib import Path
@@ -27,9 +28,14 @@ ATLAS_ROWS = (
 )
 
 
+def load_font(font_name, font_size):
+    win_fonts = Path(os.environ.get("WINDIR", r"C:\Windows")) / "Fonts" / font_name
+    return ImageFont.truetype(str(win_fonts) if win_fonts.is_file() else font_name, font_size)
+
+
 def hd_text_layer(text, size, font_name, font_size, color, outline, *,
                   stroke_width=3, align="center"):
-    font = ImageFont.truetype(font_name, font_size)
+    font = load_font(font_name, font_size)
     left, top, right, bottom = font.getbbox(text, stroke_width=stroke_width)
     glyphs = Image.new("RGBA", (right - left, bottom - top))
     ImageDraw.Draw(glyphs).text(
@@ -50,7 +56,7 @@ def hd_text_layer(text, size, font_name, font_size, color, outline, *,
 
 
 def text_layer(text, size, font_name, font_size, color, outline, *, align="center"):
-    font = ImageFont.truetype(font_name, font_size)
+    font = load_font(font_name, font_size)
     left, top, right, bottom = font.getbbox(text, stroke_width=1)
     glyphs = Image.new("RGBA", (right - left, bottom - top))
     ImageDraw.Draw(glyphs).text(

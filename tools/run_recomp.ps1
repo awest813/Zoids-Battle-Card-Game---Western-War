@@ -16,18 +16,42 @@ param(
 $ErrorActionPreference = "Stop"
 if ($Headless -and $HeadlessOpenGL) { throw "Choose one headless renderer." }
 
+function Resolve-PythonCommand {
+    $candidates = @(
+        @{ Exe = "python"; Prefix = @() },
+        @{ Exe = "py"; Prefix = @("-3") }
+    )
+    foreach ($cand in $candidates) {
+        $cmd = Get-Command $cand.Exe -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
+        if (!$cmd) { continue }
+        # Skip the Microsoft Store app-execution alias stub when real Python isn't installed there.
+        if ($cmd.Source -like "*\WindowsApps\python*.exe") {
+            & $cmd.Source --version *> $null
+            if ($LASTEXITCODE -ne 0) { continue }
+        }
+        return @{ Exe = $cmd.Source; Prefix = $cand.Prefix }
+    }
+    throw "Python 3.11+ was not found on PATH. Install Python 3 for Windows or add it to PATH."
+}
+
 $workspace = Split-Path -Parent $PSScriptRoot
+if (!(Test-Path -LiteralPath $ProjectDir -PathType Container)) {
+    throw "PSXRecomp project directory not found: $ProjectDir. Follow README.md ('Prepare the REFERENCE runtime') or pass -ProjectDir."
+}
 $project = (Resolve-Path -LiteralPath $ProjectDir).Path
 $build = Join-Path $project $BuildDir
 $exeName = "ZoidsBattleCardGame.exe"
 if (!(Test-Path -LiteralPath (Join-Path $build $exeName) -PathType Leaf)) {
-    throw "Build not found in $build"
+    throw "Build not found in $build. Build the REFERENCE psx-runtime target first (see README.md)."
 }
 $english = $Lang -eq "en"
 $runtimeExe = Join-Path $build $exeName
 if ($english) {
-    $runtimeExe = python -B -X utf8 (Join-Path $PSScriptRoot "build_safe_runtime.py") --project-dir $project --toolchain-bin $ToolchainBin --build-dir $BuildDir
-    if ($LASTEXITCODE -ne 0 -or !(Test-Path -LiteralPath $runtimeExe -PathType Leaf)) {
+    $py = Resolve-PythonCommand
+    $pyArgs = @($py.Prefix) + @("-B", "-X", "utf8", (Join-Path $PSScriptRoot "build_safe_runtime.py"),
+        "--project-dir", $project, "--toolchain-bin", $ToolchainBin, "--build-dir", $BuildDir)
+    $runtimeExe = & $py.Exe @pyArgs
+    if ($LASTEXITCODE -ne 0 -or !$runtimeExe -or !(Test-Path -LiteralPath $runtimeExe -PathType Leaf)) {
         throw "Could not build the isolated English runtime."
     }
 }
@@ -52,7 +76,11 @@ foreach ($name in $tableNames) {
     }
     Copy-Item -LiteralPath $source -Destination $activeTables -Force
 }
-Copy-Item -LiteralPath $runtimeExe -Destination (Join-Path $stage $exeName) -Force
+try {
+    Copy-Item -LiteralPath $runtimeExe -Destination (Join-Path $stage $exeName) -Force
+} catch [System.IO.IOException] {
+    throw "Could not update $(Join-Path $stage $exeName) because it is locked by a running process. Close the existing game window or pass a different -Port."
+}
 foreach ($name in @("ZoidsBattleCardGame.execution.json", "game.toml", "game_options.toml", "bios", "assets")) {
     $source = Join-Path $build $name
     if (Test-Path -LiteralPath $source) {
@@ -63,6 +91,7 @@ Copy-Item -LiteralPath $retailExe -Destination (Join-Path $stage "disc") -Force
 if (!(Test-Path -LiteralPath $config -PathType Leaf)) { throw "Missing game.toml in $build" }
 if (!$SaveDir) { $SaveDir = Join-Path $stage "saves" }
 $SaveDir = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($SaveDir)
+New-Item -ItemType Directory -Force -Path $SaveDir | Out-Null
 
 $pack = Join-Path $workspace "work\localization-textures\SLPS-03255"
 $replace = !$NoTextures -and ($Lang -eq "en") -and (Test-Path -LiteralPath (Join-Path $pack "replacements") -PathType Container) -and
@@ -123,7 +152,7 @@ package_id = "zoids.localization.battle-labels"
 id = "battle-labels"
 enabled = $("$english".ToLowerInvariant())
 "@
-[IO.File]::WriteAllText((Join-Path $mods "state.toml"), $modState)
+[IO.File]::WriteAllText((Join-Path $mods "state.toml"), $modState, [Text.UTF8Encoding]::new($false))
 
 $env:PSX_XLATE_CAPTURE = if ($Capture) { "1" } else { "0" }
 $env:PSX_XLATE_TABLE_DIR = $activeTables

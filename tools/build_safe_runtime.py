@@ -326,12 +326,18 @@ extern "C" int gpu_hd_textures_residency_save(uint8_t** data, size_t* size) {"""
     return source
 
 
+def split_after_tool(command, tool_name):
+    match = re.search(rf'(?:^|[/\\"]){re.escape(tool_name)}"?\s+', command, re.I)
+    if not match:
+        raise ValueError(f"Unexpected {tool_name} invocation in build.ninja: {command!r}")
+    return command[match.end():]
+
+
 def compile_replacement(build, toolchain, target, compiler_name, source, output, original):
     compile_command = command_for(build, target, toolchain)
-    compiler_marker = compiler_name + " "
-    if compiler_marker not in compile_command or " -MD -MT " not in compile_command:
+    if " -MD -MT " not in compile_command:
         raise ValueError(f"Unexpected compiler invocation for {target}")
-    flags = compile_command.split(compiler_marker, 1)[1].split(" -MD -MT ", 1)[0]
+    flags = split_after_tool(compile_command, compiler_name).split(" -MD -MT ", 1)[0]
     subprocess.run(f'"{toolchain / compiler_name}" {flags} -iquote "{original.parent}" '
                    f'-o "{output}" -c "{source}"', cwd=build, check=True)
 
@@ -344,6 +350,9 @@ def main():
     args = parser.parse_args()
     project = args.project_dir.resolve()
     toolchain = args.toolchain_bin.resolve()
+    for tool in ("ninja.exe", "clang.exe", "clang++.exe"):
+        if not (toolchain / tool).is_file():
+            raise FileNotFoundError(f"Missing {tool} in toolchain directory: {toolchain}")
     build = project / args.build_dir
     output = WORKSPACE / "work" / "localization-build" / build.name
     output.mkdir(parents=True, exist_ok=True)
@@ -360,7 +369,7 @@ def main():
     fingerprint = hashlib.sha256(b"".join(path.read_bytes() for path in sources)
                                  + str(build).encode() + str(toolchain).encode()).hexdigest()
     stamp = output / "source.sha256"
-    if (output / TARGET).is_file() and stamp.is_file() and stamp.read_text() == fingerprint:
+    if (output / TARGET).is_file() and stamp.is_file() and stamp.read_text(encoding="ascii") == fingerprint:
         print(output / TARGET)
         return
 
@@ -408,12 +417,17 @@ def main():
     rsp.write_text(" ".join((inputs, variables.get("LINK_PATH", ""), variables["LINK_LIBRARIES"])),
                    encoding="utf-8")
     link_command = command_for(build, TARGET, toolchain)
-    link_flags = link_command.split("clang++.exe ", 1)[1].split(" @", 1)[0]
+    link_flags = split_after_tool(link_command, "clang++.exe").split(" @", 1)[0]
     temporary = output / "ZoidsBattleCardGame.new.exe"
     wrappers = "-Wl,--wrap=func_800BBF6C,--wrap=func_8005C36C,--wrap=func_8005B2A8"
     subprocess.run(f'"{compiler}" {link_flags} {wrappers} "@{rsp}" -o "{temporary}"',
                    cwd=build, check=True)
-    temporary.replace(output / TARGET)
+    try:
+        temporary.replace(output / TARGET)
+    except PermissionError as exc:
+        raise RuntimeError(
+            f"Cannot replace {output / TARGET} while it is in use; close any running Zoids window and retry."
+        ) from exc
     stamp.write_text(fingerprint, encoding="ascii")
     print(output / TARGET)
 

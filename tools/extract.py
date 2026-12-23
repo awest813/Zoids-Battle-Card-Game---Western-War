@@ -1,10 +1,11 @@
 """Extract files from the Zoids PSX image using psxdisc."""
 import os
-import sys
+from pathlib import Path
 import psxdisc
 
-BIN = r"Zoids - Battle Card Game - Seihou Tairiku Senki (Japan).bin"
-OUT = r"extracted"
+ROOT = Path(__file__).resolve().parents[1]
+BIN = str(ROOT / "Zoids - Battle Card Game - Seihou Tairiku Senki (Japan).bin")
+OUT = str(ROOT / "extracted")
 
 disc = psxdisc.Disc(BIN)
 pvd = disc.read_sector(16, 1)
