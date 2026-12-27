@@ -2,9 +2,12 @@
 param(
     [switch]$Headless,
     [switch]$HeadlessOpenGL,
+    [switch]$Launcher,
     [switch]$Capture,
     [switch]$TextureDump,
     [switch]$NoTextures,
+    [switch]$Wait,
+    [ValidateSet("", "opengl", "software", "vulkan")][string]$Renderer = "",
     [string]$ProjectDir = (Join-Path $env:USERPROFILE "zoids-recomp\zoids-battle-card-game"),
     [string]$ToolchainBin = (Join-Path $env:USERPROFILE ".local\share\retcomm\toolchains\cmake-clang-v1\latest\bin"),
     [string]$BuildDir = "build-reference",
@@ -15,6 +18,7 @@ param(
 )
 $ErrorActionPreference = "Stop"
 if ($Headless -and $HeadlessOpenGL) { throw "Choose one headless renderer." }
+if ($Launcher -and ($Headless -or $HeadlessOpenGL)) { throw "-Launcher cannot be combined with -Headless or -HeadlessOpenGL." }
 
 function Resolve-PythonCommand {
     $candidates = @(
@@ -85,6 +89,14 @@ foreach ($name in @("ZoidsBattleCardGame.execution.json", "game.toml", "game_opt
     $source = Join-Path $build $name
     if (Test-Path -LiteralPath $source) {
         Copy-Item -LiteralPath $source -Destination $stage -Recurse -Force
+    }
+}
+# Seed default keyboard/controller bindings and overlay captures without overwriting user customizations.
+foreach ($seed in @("input.ini", "keybinds.ini", "overlay_captures.json")) {
+    $source = Join-Path $build $seed
+    $dest = Join-Path $stage $seed
+    if ((Test-Path -LiteralPath $source -PathType Leaf) -and !(Test-Path -LiteralPath $dest -PathType Leaf)) {
+        Copy-Item -LiteralPath $source -Destination $dest
     }
 }
 Get-ChildItem -LiteralPath $build -Filter "*.dll" -File -ErrorAction SilentlyContinue | ForEach-Object {
@@ -161,7 +173,10 @@ $env:PSX_XLATE_CAPTURE = if ($Capture) { "1" } else { "0" }
 $env:PSX_XLATE_TABLE_DIR = $activeTables
 $env:PSX_LANG = $Lang
 $env:PSX_STARVATION_TIMEOUT_US = "0"
-$argLine = "--no-launcher --game `"$config`" --disc `"$cue`" --memcard-dir `"$SaveDir`" --debug-port $Port"
+$launcherFlag = if ($Launcher) { "--launcher" } else { "--no-launcher" }
+$windowTitle = if ($english) { "Zoids Battle Card Game: Western Continental War" } else { "Zoids Battle Card Game (JP)" }
+$argLine = "$launcherFlag --game `"$config`" --disc `"$cue`" --memcard-dir `"$SaveDir`" --debug-port $Port --window-title `"$windowTitle`""
+if ($Renderer) { $argLine = "$argLine --renderer $Renderer" }
 if ($Headless) { $argLine = "--headless $argLine" }
 if ($HeadlessOpenGL) { $argLine = "--headless-opengl $argLine" }
 $launch = @{
@@ -172,8 +187,14 @@ $launch = @{
 }
 if ($Headless -or $HeadlessOpenGL) { $launch.WindowStyle = "Hidden" }
 if ($Log) {
+    $Log = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Log)
+    $logDir = Split-Path -Parent $Log
+    if ($logDir) { New-Item -ItemType Directory -Force -Path $logDir | Out-Null }
     $launch.RedirectStandardOutput = "$Log.out"
     $launch.RedirectStandardError = "$Log.err"
 }
 $process = Start-Process @launch
 Write-Output "Launched PID $($process.Id) on port $Port ($Lang). Config: $config"
+if ($Wait) {
+    Wait-Process -Id $process.Id
+}

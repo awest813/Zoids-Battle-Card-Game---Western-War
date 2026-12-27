@@ -15,7 +15,7 @@ python -B -X utf8 tools/extract.py
 & .\tools\run_recomp.ps1
 ```
 
-Pass `-ProjectDir`, `-BuildDir`, or `-ToolchainBin` to select a different build location. The launcher stages its own configuration, runtime, and test saves under `work/localization-runtime/<port>/`. English is the default. Pass `-Lang jp` to play in Japanese. In-game memory-card saves work across languages. Emulator savestates must match the runtime's RAM size. When copying an English emulator checkpoint, keep its `.pst` and matching `.hdres` together to preserve translated menu and card artwork.
+On Windows, you can also double-click `Play Zoids.bat` to launch the English build directly without changing your PowerShell execution policy. Pass `-Launcher` to open the PSXRecomp pre-game launcher (for audio, video, controller, and mod settings), `-Renderer opengl|software|vulkan` to override the graphics backend, or `-ProjectDir`, `-BuildDir`, and `-ToolchainBin` to select a different build location. The launcher stages its own configuration, runtime, and test saves under `work/localization-runtime/<port>/`. English is the default. Pass `-Lang jp` to play in Japanese. In-game memory-card saves work across languages. Emulator savestates must match the runtime's RAM size. When copying an English emulator checkpoint, keep its `.pst` and matching `.hdres` together to preserve translated menu and card artwork.
 
 ### Prepare the REFERENCE runtime
 
