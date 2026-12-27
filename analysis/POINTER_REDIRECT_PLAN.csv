@@ -143,7 +143,7 @@ TXT-0128,voice,あたしの商売道具ー！,0x80012c68,1,800c4148,24,11,My mer
 TXT-0129,voice,あーっ！,0x80012c80,1,800c4144,12,5,Ah!
 TXT-0130,voice,修理代ははらってもらうわよ！,0x80012c8c,1,800c4140,32,15,You'll pay for repairs!
 TXT-0131,voice,ちょっと！,0x80012cac,3,800c413c;800c4340;800c4400,12,5,Hey!
-TXT-0132,voice,ただで帰れるワケないでしょ！,0x80012cb8,1,800c4138,32,15,You don't think you can leave for free!
+TXT-0132,voice,ただで帰れるワケないでしょ！,0x80012cb8,1,800c4138,32,15,Don't think you're walking away for free!
 TXT-0133,voice,あたしのグスタフこんなにして,0x80012cd8,1,800c4134,32,15,Look what you did to my Gustav!
 TXT-0134,voice,どいたどいたっ！,0x80012cf8,1,800c4130,20,9,Out of the way!
 TXT-0135,voice,ちょっと、道開けてよねっ！,0x80012d0c,1,800c412c,28,13,"Hey, clear the road!"
@@ -174,8 +174,8 @@ TXT-0159,voice,私をここまで追いつめるとは…,0x80012f00,1,800c4238,
 TXT-0160,voice,これで終わりにしてくれる,0x80012f20,1,800c4234,28,13,I'll finish this.
 TXT-0161,voice,死ね、虫ケラども,0x80012f3c,1,800c4230,20,9,"Die, you insects."
 TXT-0162,voice,クックックッ…,0x80012f50,1,800c422c,16,7,Heh heh heh...
-TXT-0163,voice,するつもりは無い,0x80012f60,1,800c4228,20,9,I don't intend to.
-TXT-0164,voice,このまま終わりになど,0x80012f74,1,800c4224,24,11,To end like this...
+TXT-0163,voice,するつもりは無い,0x80012f60,1,800c4228,20,9,of ending like this...
+TXT-0164,voice,このまま終わりになど,0x80012f74,1,800c4224,24,11,I have no intention
 TXT-0165,voice,消えてしまえ！,0x80012f8c,1,800c4220,16,7,Disappear!
 TXT-0166,voice,虫ケラの分際で…,0x80012f9c,1,800c421c,20,9,"Insects, all of you..."
 TXT-0167,voice,光栄に思いたまえ,0x80012fb0,1,800c4218,20,9,Consider it an honor.
@@ -191,19 +191,19 @@ TXT-0176,voice,オイっ！,0x80013078,1,800c428c,12,5,Hey!
 TXT-0177,voice,ザコはひっこんでなっ！,0x80013084,1,800c4288,24,11,"Small fry, stay back!"
 TXT-0178,voice,オレのゾイドに何しやがんだ！,0x8001309c,1,800c4284,32,15,What are you doing to my Zoid!
 TXT-0179,voice,くそっ！,0x800130bc,2,800c4280;800c42a0,12,5,Damn!
-TXT-0180,voice,思っちゃいないよなっ！,0x800130c8,1,800c427c,24,11,You don't really think that!
-TXT-0181,voice,これで、終わりだとは,0x800130e0,1,800c4278,24,11,This isn't the end
+TXT-0180,voice,思っちゃいないよなっ！,0x800130c8,1,800c427c,24,11,the end of it!
+TXT-0181,voice,これで、終わりだとは,0x800130e0,1,800c4278,24,11,Don't think this is
 TXT-0182,voice,まぁ、楽しくやろうぜっ！,0x800130f8,1,800c4274,28,13,Let's have some fun!
 TXT-0183,voice,オレと勝負できるんだ,0x80013114,1,800c4270,24,11,You get to fight me
 TXT-0184,voice,いくぜっ！　コマンドウルフ！,0x8001312c,1,800c426c,32,15,"Let's go, Command Wolf!"
 TXT-0185,voice,次は、こうはいかないよ！,0x8001314c,1,800c4310,28,13,Next time won't be so easy!
-TXT-0186,voice,つぶしてやるっ！,0x80013168,1,800c4308,20,9,I'll crush you!
-TXT-0187,voice,跡形も残らないように,0x8001317c,1,800c4304,24,11,Without leaving a trace
+TXT-0186,voice,つぶしてやるっ！,0x80013168,1,800c4308,20,9,leaving a trace!
+TXT-0187,voice,跡形も残らないように,0x8001317c,1,800c4304,24,11,I'll crush you without
 TXT-0188,voice,つぶす！,0x80013194,1,800c4300,12,5,Crush!
 TXT-0189,voice,いまいましいっ！,0x800131a0,1,800c42fc,20,9,Damn you!
 TXT-0190,voice,これでもくらいなっ！,0x800131b4,1,800c42f8,24,11,Take this!
-TXT-0191,voice,悪いんだよ！,0x800131cc,1,800c42f4,16,7,It's your fault!
-TXT-0192,voice,ノコノコ出てくるやつが,0x800131dc,1,800c42f0,24,11,You came waltzing out
+TXT-0191,voice,悪いんだよ！,0x800131cc,1,800c42f4,16,7,wandering out here!
+TXT-0192,voice,ノコノコ出てくるやつが,0x800131dc,1,800c42f0,24,11,It's your own fault for
 TXT-0193,voice,つけるなぁっ！,0x800131f4,1,800c42ec,16,7,Don't scratch it!
 TXT-0194,voice,あたしのゾイドに傷を,0x80013204,1,800c42e8,24,11,Don't damage my Zoid!
 TXT-0195,voice,閣下にいただいた、,0x8001321c,1,800c42e4,20,9,"A gift from His Excellency,"
@@ -213,7 +213,7 @@ TXT-0198,voice,死になっ！,0x80013254,1,800c42d8,12,5,Die!
 TXT-0199,voice,閣下のためだ,0x80013260,1,800c42d4,16,7,For His Excellency.
 TXT-0200,voice,その身で味わうがいい！,0x80013270,1,800c42d0,24,11,Feel it for yourself!
 TXT-0201,voice,親衛隊の恐ろしさ、,0x80013288,1,800c42cc,20,9,"The terror of the Imperial Guard,"
-TXT-0202,voice,く、くやしーっ！,0x8001329c,1,800c4368,20,9,F-frustrating!
+TXT-0202,voice,く、くやしーっ！,0x8001329c,1,800c4368,20,9,H-how frustrating!
 TXT-0203,voice,お願い、あたって！,0x800132b0,1,800c4364,20,9,"Please, hit!"
 TXT-0204,voice,ちょっとマズいわね,0x800132c4,1,800c4360,20,9,This doesn't look good.
 TXT-0205,voice,逃がさないわ！,0x800132d8,1,800c435c,16,7,I won't let you escape!
@@ -225,8 +225,8 @@ TXT-0210,voice,いいかげんにしなさいよ！,0x80013320,1,800c4344,28,13,
 TXT-0211,voice,やっぱり戦闘は頭脳よね！,0x8001333c,1,800c433c,28,13,Battle is all about brains!
 TXT-0212,voice,スピードの違いを見せてやるわ,0x80013358,1,800c4338,32,15,I'll show you the difference in speed!
 TXT-0213,voice,フフッ…,0x80013378,1,800c43c0,12,5,Heh...
-TXT-0214,voice,見せてあげよう,0x80013384,1,800c43bc,16,7,I'll show you
-TXT-0215,voice,ボクの最後の力を,0x80013394,1,800c43b8,20,9,My final strength
+TXT-0214,voice,見せてあげよう,0x80013384,1,800c43bc,16,7,final strength!
+TXT-0215,voice,ボクの最後の力を,0x80013394,1,800c43b8,20,9,I'll show you my
 TXT-0216,voice,いっしょにイクかい？,0x800133a8,1,800c43b4,24,11,Shall we go together?
 TXT-0217,voice,キミを壊してあげよう,0x800133c0,1,800c43b0,24,11,I'll break you
 TXT-0218,voice,そう、そのまま動かないで…,0x800133d8,1,800c43ac,28,13,"Yes, stay still..."
@@ -234,8 +234,8 @@ TXT-0219,voice,傷は深いほど燃えるものさ…,0x800133f4,1,800c43a8,28,
 TXT-0220,voice,フフフフ…,0x80013410,1,800c43a4,12,5,Heh heh heh...
 TXT-0221,voice,ボクもヤキがまわったかな？,0x8001341c,1,800c43a0,28,13,Have I gotten rusty?
 TXT-0222,voice,鬼ゴッコはお終いにしようよ,0x80013438,1,800c4398,28,13,Let's end this game of tag.
-TXT-0223,voice,逃げられないよ…,0x80013454,1,800c4394,20,9,You can't escape...
-TXT-0224,voice,ボクのヘルディガンナーからは,0x80013468,1,800c4390,32,15,From my Heldigunner
+TXT-0223,voice,逃げられないよ…,0x80013454,1,800c4394,20,9,my Heldigunner...
+TXT-0224,voice,ボクのヘルディガンナーからは,0x80013468,1,800c4390,32,15,You can't escape
 TXT-0225,voice,プンスカプンだっ！,0x80013488,1,800c4424,20,9,I'm furious!
 TXT-0226,voice,もう！覚えてなさいよ！,0x8001349c,1,800c4420,24,11,Just you wait!
 TXT-0227,voice,良くもやってくれたわねっ！,0x800134b4,1,800c441c,28,13,You'll pay for that!
@@ -261,8 +261,8 @@ TXT-0246,voice,どーれーにーしーよーうかな,0x80013640,1,800c4474,28,
 TXT-0247,voice,ドシロウトが,0x8001365c,1,800c4470,16,7,Amateur.
 TXT-0248,voice,ゲーターをなめんなよぉ！,0x8001366c,1,800c4468,28,13,Don't underestimate the Gator!
 TXT-0249,voice,このぉ！,0x80013688,1,800c4464,12,5,Why you!
-TXT-0250,voice,だまってらんねーぜ！,0x80013694,1,800c4460,24,11,I can't stay quiet!
-TXT-0251,voice,ここまでやられちゃ、,0x800136ac,1,800c445c,24,11,"If I've been beaten this badly,"
+TXT-0250,voice,だまってらんねーぜ！,0x80013694,1,800c4460,24,11,and I can't stay quiet!
+TXT-0251,voice,ここまでやられちゃ、,0x800136ac,1,800c445c,24,11,Take a hit like that
 TXT-0252,voice,わりいな、こっちも仕事でね,0x800136c4,1,800c4458,28,13,"Sorry, but this is my job."
 TXT-0253,voice,やってきやがったぜ！,0x800136e0,1,800c4454,24,11,here they come!
 TXT-0254,voice,カモがネギしょって,0x800136f8,1,800c4450,20,9,"Like lambs to the slaughter,"
@@ -286,20 +286,20 @@ TXT-0271,voice,やってやるわよ！,0x80013854,1,800c4550,20,9,I'll do it!
 TXT-0272,voice,こんのー！,0x80013868,1,800c454c,12,5,Why you!
 TXT-0273,voice,ちょっと、きついかしら？,0x80013874,1,800c4548,28,13,This might be a bit tough...
 TXT-0274,voice,そこっ！　動かないでよ！,0x80013890,1,800c4544,28,13,There! Don't move!
-TXT-0275,voice,教えてあげるわ！,0x800138ac,1,800c4540,20,9,I'll teach you!
-TXT-0276,voice,レディの扱い方を,0x800138c0,1,800c453c,20,9,How to treat a lady.
+TXT-0275,voice,教えてあげるわ！,0x800138ac,1,800c4540,20,9,to treat a lady!
+TXT-0276,voice,レディの扱い方を,0x800138c0,1,800c453c,20,9,I'll teach you how
 TXT-0277,voice,レドラー！,0x800138d4,1,800c4538,12,5,Redler!
-TXT-0278,voice,まだ落ちるには早いわよ,0x800138e0,1,800c4534,24,11,It's too early to fall.
+TXT-0278,voice,まだ落ちるには早いわよ,0x800138e0,1,800c4534,24,11,Too soon to go down!
 TXT-0279,voice,後悔するわよ！,0x800138f8,1,800c4530,16,7,You'll regret this!
 TXT-0280,voice,女だからってあまく見てると,0x80013908,1,800c452c,28,13,"If you underestimate me because I'm a woman,"
-TXT-0281,voice,逃げられないわよ！,0x80013924,1,800c4528,20,9,You can't escape!
-TXT-0282,voice,レドラーの照準からは,0x80013938,1,800c4524,24,11,From the Redler's sights
+TXT-0281,voice,逃げられないわよ！,0x80013924,1,800c4528,20,9,the Redler's sights!
+TXT-0282,voice,レドラーの照準からは,0x80013938,1,800c4524,24,11,You can't escape
 TXT-0283,voice,さぁ、かわいがってあげるわ！,0x80013950,1,800c4520,32,15,"Now, I'll take good care of you!"
 TXT-0284,voice,おぼえてやがれっ！,0x80013970,1,800c45c4,20,9,Remember this!
 TXT-0285,voice,こんのぉぉぉぉぉぉぉっ！,0x80013984,1,800c45c0,28,13,"Why, you...!"
 TXT-0286,voice,しねーぞぉ！,0x800139a0,1,800c45bc,16,7,I won't die!
 TXT-0287,voice,これで終わりになんか,0x800139b0,1,800c45b8,24,11,This won't be the end!
-TXT-0288,voice,今日は、日がわりぃな…,0x800139c8,1,800c45b0,24,11,Today is a bad day...
+TXT-0288,voice,今日は、日がわりぃな…,0x800139c8,1,800c45b0,24,11,Not my day today...
 TXT-0289,voice,このっ！,0x800139e0,1,800c45ac,12,5,Why you!
 TXT-0290,voice,うまくあたれぇっ！,0x800139ec,1,800c45a8,20,9,Hit your mark!
 TXT-0291,voice,とりゃぁぁぁぁぁっ！,0x80013a00,1,800c45a4,24,11,Take that!
@@ -327,8 +327,8 @@ TXT-0312,tutorial,いくら重装甲ブラキオスでも,0x80013bdc,1,800c45fc,
 TXT-0313,tutorial,私に見つかるとは…,0x80013bf8,1,800c45f8,20,9,To be found by me...
 TXT-0314,tutorial,運がなかったな,0x80013c0c,1,800c45f4,16,7,Bad luck.
 TXT-0315,tutorial,ブラキオス攻撃開始！,0x80013c1c,1,800c45f0,24,11,"Brachios, attack!"
-TXT-0316,tutorial,エンカウントしました。,0x80013c34,2,800c4678;800c613c,24,11,Enemy encountered.
-TXT-0317,tutorial,スリーパーゾイドに,0x80013c4c,2,800c4674;800c6138,20,9,A Sleeper Zoid...
+TXT-0316,tutorial,エンカウントしました。,0x80013c34,2,800c4678;800c613c,24,11,Sleeper Zoid!
+TXT-0317,tutorial,スリーパーゾイドに,0x80013c4c,2,800c4674;800c6138,20,9,Encountered a
 TXT-0318,tutorial,全機撤退！,0x80013c60,2,800c46b4;800c5308,12,5,"All units, retreat!"
 TXT-0319,tutorial,選びます。,0x80013c6c,2,800c479c;800c625c,12,5,then pick which way to face.
 TXT-0320,tutorial,移動先と移動後の方向を,0x80013c78,2,800c4798;800c6258,24,11,"Choose a destination,"
@@ -536,8 +536,8 @@ TXT-0507,story,一時退却！,0x80014e48,1,800c66d0,12,5,Retreat for now!
 TXT-0508,story,勝利：レッドホーンの破壊,0x80014e54,1,800c6710,28,13,Beat Red Horn
 TXT-0509,story,『自己修復強化ユニット』,0x80014e70,1,800c6754,28,13,Self-Repair Unit
 TXT-0510,story,一時退却する！,0x80014e8c,1,800c679c,16,7,Retreat for now!
-TXT-0511,story,ようだな…。,0x80014e9c,1,800c6798,16,7,I see...
-TXT-0512,story,帝国もかなり準備していた,0x80014eac,1,800c6794,28,13,The Empire was well prepared.
+TXT-0511,story,ようだな…。,0x80014e9c,1,800c6798,16,7,well prepared for this...
+TXT-0512,story,帝国もかなり準備していた,0x80014eac,1,800c6794,28,13,Looks like the Empire was
 TXT-0513,story,勝利：敵４体の破壊,0x80014ec8,1,800c67d8,20,9,Beat 4 foes
 TXT-0514,story,『フィーネ』,0x80014edc,2,800c688c;800cc850,16,7,Fine
 TXT-0515,story,イベント,0x80014eec,2,800c6888;800cc84c,12,5,Event
@@ -1078,14 +1078,14 @@ TXT-1029,story,こんなところで、群れをつくる,0x80017f2c,1,800cc070,
 TXT-1030,story,野良ゾイドのようだ。,0x80017f4c,1,800cc044,24,11,They seem to be wild Zoids.
 TXT-1031,story,前方にゾイドの群れを確認。,0x80017f64,1,800cc040,28,13,Zoid pack confirmed ahead.
 TXT-1032,story,『セイバータイガーＡＴ・Ｐ』,0x80017f80,1,800cc1f8,32,15,Saber Tiger AT P
-TXT-1033,story,するか。,0x80017fa0,1,800cc1ac,12,5,Shall we?
-TXT-1034,story,補給が追いついたので良しと,0x80017fac,1,800cc1a8,28,13,"The supplies caught up, so it's fine."
+TXT-1033,story,するか。,0x80017fa0,1,800cc1ac,12,5,I'll call that good enough.
+TXT-1034,story,補給が追いついたので良しと,0x80017fac,1,800cc1a8,28,13,"Supplies caught up, so"
 TXT-1035,story,ガイガロスより、ゾイドが,0x80017fc8,1,800cc178,28,13,Zoids have arrived
 TXT-1036,story,余計な時間を使ったか。,0x80017fe4,1,800cc148,24,11,Did we waste extra time?
 TXT-1037,story,調べてみるのもいいだろう。,0x80017ffc,1,800cc2cc,28,13,It might be worth investigating.
 TXT-1038,story,まだ、作戦開始までには時間が,0x80018018,1,800cc2c4,32,15,There's still time before the operation.
-TXT-1039,story,多いというが…。,0x80018038,1,800cc298,20,9,"I hear there are many, but..."
-TXT-1040,story,エウロペには、まだ見ぬ謎が,0x8001804c,1,800cc294,28,13,Europa still holds unseen mysteries.
+TXT-1039,story,多いというが…。,0x80018038,1,800cc298,20,9,many unseen mysteries...
+TXT-1040,story,エウロペには、まだ見ぬ謎が,0x8001804c,1,800cc294,28,13,They say Europa still holds
 TXT-1041,story,やはり…。,0x80018068,1,800cc280,12,5,Just as I thought...
 TXT-1042,story,遺跡のためと思われます。,0x80018074,1,800cc254,28,13,because of the ruins.
 TXT-1043,story,ゾイドが群れていたのは、,0x80018090,1,800cc250,28,13,The Zoids likely gathered
@@ -1111,11 +1111,11 @@ TXT-1059,story,どっちにしたって,0x80018218,1,800cc4e4,20,9,"Either way,"
 TXT-1060,story,遺跡の調査はできそうに,0x8001822c,1,800cc4b4,24,11,we probably can't
 TXT-1061,story,野良ゾイドを破壊しないかぎり,0x80018244,1,800cc4b0,32,15,"Until we destroy the wild Zoids,"
 TXT-1062,story,遺跡周辺に野良ゾイドを確認。,0x80018264,1,800cc484,32,15,Wild Zoids confirmed around the ruins.
-TXT-1063,story,うつります。,0x80018284,1,800cc558,16,7,We will move on.
-TXT-1064,story,引き続き、遺跡内の調査に,0x80018294,1,800cc554,28,13,Continue investigating the ruins.
+TXT-1063,story,うつります。,0x80018284,1,800cc558,16,7,investigating the ruins.
+TXT-1064,story,引き続き、遺跡内の調査に,0x80018294,1,800cc554,28,13,We'll now proceed with
 TXT-1065,story,どうやら、かたづいたようだね,0x800182b0,1,800cc528,32,15,Looks like that's settled.
-TXT-1066,story,てはいかんのか…。,0x800182d0,1,800cc6c4,20,9,Can't we...?
-TXT-1067,story,量に加えて、時間とも戦わなく,0x800182e4,1,800cc6c0,32,15,"In addition to numbers, we must fight time."
+TXT-1066,story,てはいかんのか…。,0x800182d0,1,800cc6c4,20,9,we're fighting the clock too...
+TXT-1067,story,量に加えて、時間とも戦わなく,0x800182e4,1,800cc6c0,32,15,So it's not just their numbers;
 TXT-1068,story,作戦開始まで、時間があまり,0x80018304,1,800cc690,28,13,the operation begins
 TXT-1069,story,作戦が水の泡と化す。,0x80018320,1,800cc660,24,11,will be completely ruined.
 TXT-1070,story,ニューヘリックシティでの,0x80018338,2,800cc65c;800cc68c,28,13,Our operation at New Helic City
@@ -1128,8 +1128,8 @@ TXT-1076,story,共和国の部隊接近。,0x800183b4,1,800cc5a0,20,9,Republic f
 TXT-1077,story,準備を急げ！,0x800183c8,1,800cc730,16,7,Hurry the preparations!
 TXT-1078,story,良し、ラストミッションだ。,0x800183d8,1,800cc72c,28,13,"Good, this is the last mission."
 TXT-1079,story,なんとか間に合いましたな。,0x800183f4,1,800cc700,28,13,We somehow made it in time.
-TXT-1080,story,となります。,0x80018410,1,800cc788,16,7,It will be.
-TXT-1081,story,調査部隊はＳ型ゾイドのみ,0x80018420,1,800cc784,28,13,The survey team will use only S-type Zoids.
+TXT-1080,story,となります。,0x80018410,1,800cc788,16,7,to S-type Zoids only.
+TXT-1081,story,調査部隊はＳ型ゾイドのみ,0x80018420,1,800cc784,28,13,The survey team is limited
 TXT-1082,story,なお、遺跡内が狭いため、,0x8001843c,1,800cc780,28,13,"Also, since the ruins are narrow,"
 TXT-1083,story,これより、遺跡を調査します。,0x80018458,1,800cc76c,32,15,We will now investigate the ruins.
 TXT-1084,story,突入する。,0x80018478,1,800cc89c,12,5,begins now.
@@ -1338,10 +1338,10 @@ TXT-1285,story,敵機発見。,0x800197b4,1,800cda00,12,5,Enemy unit spotted.
 TXT-1286,story,『シールドライガーＤＣＳ』,0x800197c0,1,800cddb0,28,13,Shield Liger DCS
 TXT-1287,story,『マミ・ブリジット』,0x800197dc,1,800cdd74,24,11,Mami Bridget
 TXT-1288,story,『レイ・グレック』,0x800197f4,1,800cdd38,20,9,Ray Greck
-TXT-1289,story,お願いしたい。,0x80019808,1,800cdce8,16,7,I want to ask you.
-TXT-1290,story,２人には建設中の基地防衛を,0x80019818,1,800cdce4,28,13,You two will defend the new base.
-TXT-1291,story,わけではないだろう。,0x80019834,1,800cdcd0,24,11,It's not that.
-TXT-1292,story,帝国も指をくわえてみている,0x8001984c,1,800cdccc,28,13,The Empire won't just stand by either.
+TXT-1289,story,お願いしたい。,0x80019808,1,800cdce8,16,7,defend the new base.
+TXT-1290,story,２人には建設中の基地防衛を,0x80019818,1,800cdce4,28,13,I want the two of you to
+TXT-1291,story,わけではないだろう。,0x80019834,1,800cdcd0,24,11,and watch us build it.
+TXT-1292,story,帝国も指をくわえてみている,0x8001984c,1,800cdccc,28,13,The Empire won't just sit back
 TXT-1293,story,建設する。,0x80019868,1,800cdcb8,12,5,north tip of South Europa.
 TXT-1294,story,南エウロペの最北に防衛拠点を,0x80019874,1,800cdcb4,32,15,a defensive base at the
 TXT-1295,story,これから、われわれは,0x80019894,1,800cdcb0,24,11,"From now on, we will build"
@@ -1584,8 +1584,8 @@ TXT-1530,story,発生装置が組み込まれて,0x8001aefc,1,800cf7ec,24,11,hav
 TXT-1531,story,敵ゾイドにレアヘルツの,0x8001af14,1,800cf7e8,24,11,That enemy Zoid seems to
 TXT-1532,story,レアヘルツの上昇を確認。,0x8001af2c,1,800cf7d4,28,13,Rare Hertz increase confirmed.
 TXT-1533,story,あ、待ってください。,0x8001af48,1,800cf7c0,24,11,"Ah, please wait."
-TXT-1534,story,停止しました。,0x8001af60,1,800cf75c,16,7,It stopped.
-TXT-1535,story,本隊と距離をおいて,0x8001af70,1,800cf758,20,9,Keep your distance from the main force.
+TXT-1534,story,停止しました。,0x8001af60,1,800cf75c,16,7,from their main force.
+TXT-1535,story,本隊と距離をおいて,0x8001af70,1,800cf758,20,9,It has halted at a distance
 TXT-1536,story,四方向より、帝国ゾイド接近。,0x8001af84,1,800cf730,32,15,Imperial Zoids closing from four sides.
 TXT-1537,story,がんばってほしい。,0x8001afa4,1,800cf908,20,9,I'm counting on you.
 TXT-1538,story,これからも厳しくなるが、,0x8001afb8,1,800cf904,28,13,"It will be tough from now on, but"

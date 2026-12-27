@@ -1861,7 +1861,7 @@ ptr_addrs = ["0x800c4138"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "You don't think you can leave for free!"
+en = "Don't think you're walking away for free!"
 note = "voice inplace max=15"
 
 [[entry]]
@@ -2264,7 +2264,7 @@ ptr_addrs = ["0x800c4228"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "I don't intend to."
+en = "of ending like this..."
 note = "voice inplace max=9"
 
 [[entry]]
@@ -2277,7 +2277,7 @@ ptr_addrs = ["0x800c4224"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "To end like this..."
+en = "I have no intention"
 note = "voice inplace max=11"
 
 [[entry]]
@@ -2485,7 +2485,7 @@ ptr_addrs = ["0x800c427c"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "You don't really think that!"
+en = "the end of it!"
 note = "voice inplace max=11"
 
 [[entry]]
@@ -2498,7 +2498,7 @@ ptr_addrs = ["0x800c4278"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "This isn't the end"
+en = "Don't think this is"
 note = "voice inplace max=11"
 
 [[entry]]
@@ -2563,7 +2563,7 @@ ptr_addrs = ["0x800c4308"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "I'll crush you!"
+en = "leaving a trace!"
 note = "voice inplace max=9"
 
 [[entry]]
@@ -2576,7 +2576,7 @@ ptr_addrs = ["0x800c4304"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "Without leaving a trace"
+en = "I'll crush you without"
 note = "voice inplace max=11"
 
 [[entry]]
@@ -2628,7 +2628,7 @@ ptr_addrs = ["0x800c42f4"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "It's your fault!"
+en = "wandering out here!"
 note = "voice inplace max=7"
 
 [[entry]]
@@ -2641,7 +2641,7 @@ ptr_addrs = ["0x800c42f0"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "You came waltzing out"
+en = "It's your own fault for"
 note = "voice inplace max=11"
 
 [[entry]]
@@ -2771,7 +2771,7 @@ ptr_addrs = ["0x800c4368"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "F-frustrating!"
+en = "H-how frustrating!"
 note = "voice inplace max=9"
 
 [[entry]]
@@ -2927,7 +2927,7 @@ ptr_addrs = ["0x800c43bc"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "I'll show you"
+en = "final strength!"
 note = "voice inplace max=7"
 
 [[entry]]
@@ -2940,7 +2940,7 @@ ptr_addrs = ["0x800c43b8"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "My final strength"
+en = "I'll show you my"
 note = "voice inplace max=9"
 
 [[entry]]
@@ -3044,7 +3044,7 @@ ptr_addrs = ["0x800c4394"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "You can't escape..."
+en = "my Heldigunner..."
 note = "voice inplace max=9"
 
 [[entry]]
@@ -3057,7 +3057,7 @@ ptr_addrs = ["0x800c4390"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "From my Heldigunner"
+en = "You can't escape"
 note = "voice inplace max=15"
 
 [[entry]]
@@ -3395,7 +3395,7 @@ ptr_addrs = ["0x800c4460"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "I can't stay quiet!"
+en = "and I can't stay quiet!"
 note = "voice inplace max=11"
 
 [[entry]]
@@ -3408,7 +3408,7 @@ ptr_addrs = ["0x800c445c"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "If I've been beaten this badly,"
+en = "Take a hit like that"
 note = "voice inplace max=11"
 
 [[entry]]
@@ -3720,7 +3720,7 @@ ptr_addrs = ["0x800c4540"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "I'll teach you!"
+en = "to treat a lady!"
 note = "voice inplace max=9"
 
 [[entry]]
@@ -3733,7 +3733,7 @@ ptr_addrs = ["0x800c453c"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "How to treat a lady."
+en = "I'll teach you how"
 note = "voice inplace max=9"
 
 [[entry]]
@@ -3759,7 +3759,7 @@ ptr_addrs = ["0x800c4534"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "It's too early to fall."
+en = "Too soon to go down!"
 note = "voice inplace max=11"
 
 [[entry]]
@@ -3798,7 +3798,7 @@ ptr_addrs = ["0x800c4528"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "You can't escape!"
+en = "the Redler's sights!"
 note = "voice inplace max=9"
 
 [[entry]]
@@ -3811,7 +3811,7 @@ ptr_addrs = ["0x800c4524"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "From the Redler's sights"
+en = "You can't escape"
 note = "voice inplace max=11"
 
 [[entry]]
@@ -3889,7 +3889,7 @@ ptr_addrs = ["0x800c45b0"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Today is a bad day..."
+en = "Not my day today..."
 note = "voice inplace max=11"
 
 [[entry]]
@@ -4253,7 +4253,7 @@ ptr_addrs = ["0x800c4678", "0x800c613c"]
 term = "nul"
 pad = "none"
 orig_w = 11
-en = "Enemy encountered."
+en = "Sleeper Zoid!"
 note = "tutorial inplace max=11"
 
 [[entry]]
@@ -4266,7 +4266,7 @@ ptr_addrs = ["0x800c4674", "0x800c6138"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "A Sleeper Zoid..."
+en = "Encountered a"
 note = "tutorial inplace max=9"
 
 [[entry]]
@@ -6970,7 +6970,7 @@ ptr_addrs = ["0x800c6798"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "I see..."
+en = "well prepared for this..."
 note = "story inplace max=7"
 
 [[entry]]
@@ -6983,7 +6983,7 @@ ptr_addrs = ["0x800c6794"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "The Empire was well prepared."
+en = "Looks like the Empire was"
 note = "story inplace max=13"
 
 [[entry]]
@@ -14016,7 +14016,7 @@ ptr_addrs = ["0x800cc1ac"]
 term = "nul"
 pad = "none"
 orig_w = 4
-en = "Shall we?"
+en = "I'll call that good enough."
 note = "story inplace max=5"
 
 [[entry]]
@@ -14029,7 +14029,7 @@ ptr_addrs = ["0x800cc1a8"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "The supplies caught up, so it's fine."
+en = "Supplies caught up, so"
 note = "story inplace max=13"
 
 [[entry]]
@@ -14094,7 +14094,7 @@ ptr_addrs = ["0x800cc298"]
 term = "nul"
 pad = "none"
 orig_w = 8
-en = "I hear there are many, but..."
+en = "many unseen mysteries..."
 note = "story inplace max=9"
 
 [[entry]]
@@ -14107,7 +14107,7 @@ ptr_addrs = ["0x800cc294"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "Europa still holds unseen mysteries."
+en = "They say Europa still holds"
 note = "story inplace max=13"
 
 [[entry]]
@@ -14445,7 +14445,7 @@ ptr_addrs = ["0x800cc558"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "We will move on."
+en = "investigating the ruins."
 note = "story inplace max=7"
 
 [[entry]]
@@ -14458,7 +14458,7 @@ ptr_addrs = ["0x800cc554"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "Continue investigating the ruins."
+en = "We'll now proceed with"
 note = "story inplace max=13"
 
 [[entry]]
@@ -14484,7 +14484,7 @@ ptr_addrs = ["0x800cc6c4"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Can't we...?"
+en = "we're fighting the clock too..."
 note = "story inplace max=9"
 
 [[entry]]
@@ -14497,7 +14497,7 @@ ptr_addrs = ["0x800cc6c0"]
 term = "nul"
 pad = "none"
 orig_w = 14
-en = "In addition to numbers, we must fight time."
+en = "So it's not just their numbers;"
 note = "story inplace max=15"
 
 [[entry]]
@@ -14666,7 +14666,7 @@ ptr_addrs = ["0x800cc788"]
 term = "nul"
 pad = "none"
 orig_w = 6
-en = "It will be."
+en = "to S-type Zoids only."
 note = "story inplace max=7"
 
 [[entry]]
@@ -14679,7 +14679,7 @@ ptr_addrs = ["0x800cc784"]
 term = "nul"
 pad = "none"
 orig_w = 12
-en = "The survey team will use only S-type Zoids."
+en = "The survey team is limited"
 note = "story inplace max=13"
 
 [[entry]]
@@ -17396,7 +17396,7 @@ ptr_addrs = ["0x800cdce8"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "I want to ask you."
+en = "defend the new base."
 note = "story inplace max=7"
 
 [[entry]]
@@ -17409,7 +17409,7 @@ ptr_addrs = ["0x800cdce4"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "You two will defend the new base."
+en = "I want the two of you to"
 note = "story inplace max=13"
 
 [[entry]]
@@ -17422,7 +17422,7 @@ ptr_addrs = ["0x800cdcd0"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "It's not that."
+en = "and watch us build it."
 note = "story inplace max=11"
 
 [[entry]]
@@ -17435,7 +17435,7 @@ ptr_addrs = ["0x800cdccc"]
 term = "nul"
 pad = "none"
 orig_w = 13
-en = "The Empire won't just stand by either."
+en = "The Empire won't just sit back"
 note = "story inplace max=13"
 
 [[entry]]
@@ -20594,7 +20594,7 @@ ptr_addrs = ["0x800cf75c"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "It stopped."
+en = "from their main force."
 note = "story inplace max=7"
 
 [[entry]]
@@ -20607,7 +20607,7 @@ ptr_addrs = ["0x800cf758"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "Keep your distance from the main force."
+en = "It has halted at a distance"
 note = "story inplace max=9"
 
 [[entry]]
