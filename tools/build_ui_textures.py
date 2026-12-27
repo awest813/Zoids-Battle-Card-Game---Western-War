@@ -97,12 +97,15 @@ def mode_atlas(image, ratio, font):
 
 
 def memory_card(image, ratio, font):
-    box = (0, 16, 76, 31)
-    image.paste((0, 0, 0, 0), box)
-    ink = faded((211, 211, 226, 255), ratio)
-    lettering = text_layer("- SAVE DATA -", (70, 12), font, 10, ink, (0, 0, 0, 255), align="left")
-    image.alpha_composite(lettering, (0, 17))
-    return image
+    scale = 2 if ratio >= 0.95 else 1
+    hd = image.resize((image.width * scale, image.height * scale), Image.Resampling.NEAREST)
+    box = (0, 16 * scale, 76 * scale, 31 * scale)
+    hd.paste((0, 0, 0, 0), box)
+    ink = faded((225, 228, 240, 255), ratio)
+    lettering = hd_text_layer("- SAVE DATA -", (72 * scale, 13 * scale), font, 10 * scale,
+                              ink, (0, 0, 0, 255), stroke_width=scale, align="left")
+    hd.alpha_composite(lettering, (0, 17 * scale))
+    return hd
 
 
 def name_banner(image, ratio, font):
