@@ -147,8 +147,9 @@ def transparent_caption(image, box, label, ratio, font):
 def button_label(image, box, label, ratio, font):
     button = image.crop(box)
     pixels = list(struct.iter_unpack("4B", button.tobytes()))
+    min_r = max(8, int(round(40 * ratio)))
     mask = Image.new("L", button.size)
-    mask.putdata([255 if a and r >= 40 and r <= g * 1.2 and g <= b * 1.35 else 0
+    mask.putdata([255 if a and r >= min_r and r <= g * 1.2 and g <= b * 1.35 else 0
                   for r, g, b, a in pixels])
     mask = mask.filter(ImageFilter.MaxFilter(5))
     mask.putdata([0 if r > g * 1.2 and g > b * 1.2 else erase
@@ -315,8 +316,9 @@ def battle_result(image, ratio, font):
         else:
             # Remove lettering and its stroke while retaining the red underline.
             raw = list(struct.iter_unpack("4B", original.tobytes()))
+            min_r = max(12, int(round(65 * ratio)))
             mask = Image.new("L", original.size)
-            mask.putdata([255 if r >= 65 and r * 5 >= b * 4 else 0 for r, _, b, _ in raw])
+            mask.putdata([255 if r >= min_r and r * 5 >= b * 4 else 0 for r, _, b, _ in raw])
             mask = mask.filter(ImageFilter.MaxFilter(5))
             mask.putdata([0 if r > g * 1.30 and r > b * 1.30 else erase
                           for (r, g, b, _), erase in zip(raw, mask.tobytes())])
