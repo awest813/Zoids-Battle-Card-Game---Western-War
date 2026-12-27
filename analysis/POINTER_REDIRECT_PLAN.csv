@@ -2140,9 +2140,9 @@ TXT-2097,card,※攻撃すると反動で自機ゾイドは,0x80025814,1,800ec0b
 TXT-2098,card,攻撃力７００,0x80025834,1,800ec0b0,16,7,Attack 700.
 TXT-2099,card,大口径衝撃砲を使用宣言する。,0x80025844,1,800ec0ac,32,15,Declare the use of the large-bore impact cannon.
 TXT-2100,card,ードはトラッシュされる。,0x80025864,1,800ec084,28,13,is discarded.
-TXT-2101,card,射撃武器として使用した場合、このカ,0x80025880,1,800ec080,36,17,"If used as a shooting weapon, this card"
-TXT-2102,card,として使用できる。,0x800258a4,1,800ec07c,20,9,It can be used as.
-TXT-2103,card,射程６　攻撃力５００の射撃武器,0x800258b8,1,800ec078,32,15,it can be used as a shooting weapon with range 6 and attack 500.
+TXT-2101,card,射撃武器として使用した場合、このカ,0x80025880,1,800ec080,36,17,"If used as a ranged weapon, this card"
+TXT-2102,card,として使用できる。,0x800258a4,1,800ec07c,20,9,Range 6 and Attack 500.
+TXT-2103,card,射程６　攻撃力５００の射撃武器,0x800258b8,1,800ec078,32,15,fire it as a ranged weapon with
 TXT-2104,card,を得る。戦闘時に使用宣言することで,0x800258d8,1,800ec074,36,17,"By declaring its use in battle,"
 TXT-2105,card,持っている移動適性を無くし、空適性,0x800258fc,1,800ec070,36,17,movement aptitude and gains air aptitude.
 TXT-2106,card,このカードが付けられたゾイドが元々,0x80025920,1,800ec06c,36,17,The Zoid this card is attached to loses its original
@@ -2269,12 +2269,12 @@ TXT-2226,card,攻撃力＋４００,0x80026664,1,800eb834,16,7,Attack +400.
 TXT-2227,card,水にいるゾイドにしか攻撃できない。,0x80026674,1,800eb830,36,17,Can only attack Zoids in water.
 TXT-2228,card,　ドにはカスタマイズできない。,0x80026698,1,800eb800,32,15,cannot be customized.
 TXT-2229,card,※すでにパイロットが乗っているゾイ,0x800266b8,1,800eb7fc,36,17,*A Zoid that already has a pilot
-TXT-2230,card,カスタマイズできる。,0x800266dc,1,800eb7f8,24,11,This is allowed.
-TXT-2231,card,トとこのカードを一緒に他のゾイドに,0x800266f4,1,800eb7f4,36,17,together to another Zoid.
-TXT-2232,card,ゾイドが移動する代わりに、パイロッ,0x80026718,1,800eb7f0,36,17,"Instead of moving a Zoid, move the pilot and this card"
-TXT-2233,card,で移動できる。,0x8002673c,1,800eb7b8,16,7,It can move.
-TXT-2234,card,移動力１,0x8002674c,1,800eb7b4,12,5,at movement 1.
-TXT-2235,card,砂漠地形を,0x80026758,1,800eb7b0,12,5,Desert terrain can be crossed
+TXT-2230,card,カスタマイズできる。,0x800266dc,1,800eb7f8,24,11,onto another Zoid.
+TXT-2231,card,トとこのカードを一緒に他のゾイドに,0x800266f4,1,800eb7f4,36,17,move the pilot and this card together
+TXT-2232,card,ゾイドが移動する代わりに、パイロッ,0x80026718,1,800eb7f0,36,17,"Instead of moving a Zoid, you may"
+TXT-2233,card,で移動できる。,0x8002673c,1,800eb7b8,16,7,movement cost 1.
+TXT-2234,card,移動力１,0x8002674c,1,800eb7b4,12,5,Desert terrain at
+TXT-2235,card,砂漠地形を,0x80026758,1,800eb7b0,12,5,The Zoid can cross
 TXT-2236,card,装備したゾイドに砂漠適性が付く。,0x80026764,1,800eb7ac,36,17,The equipped Zoid gains desert aptitude.
 TXT-2237,card,の水のマスを凍らせて平地とする。,0x80026788,1,800eb774,36,17,freeze that many water squares into plains.
 TXT-2238,card,の森のマスを焼いて平地とする。,0x800267ac,1,800eb734,32,15,burn that many forest squares into plains.
@@ -2299,8 +2299,8 @@ TXT-2256,card,ＨＰ＋２００、森・山・砂の移動適性,0x80026994,1,8
 TXT-2257,card,「シュバルツ仕様機」に乗ったとき,0x800269b8,1,800eb5fc,36,17,"or 'Schwarz's Custom,'"
 TXT-2258,card,アイアンコングＳＳ・セイバータイガーＳＳ,0x800269dc,1,800eb5f0,44,21,"When riding Iron Kong SS, Saber Tiger SS,"
 TXT-2259,card,森　射撃・格闘＋１００,0x80026a08,1,800eb5ec,24,11,Forest: Ranged/Melee +100.
-TXT-2260,card,　きる。,0x80026a20,1,800eb5c4,12,5,It can.
-TXT-2261,card,※攻撃は相手が射程内にいなくてもで,0x80026a2c,1,800eb5c0,36,17,*The attack can be made even if the enemy is not in range.
+TXT-2260,card,　きる。,0x80026a20,1,800eb5c4,12,5,the enemy is out of range.
+TXT-2261,card,※攻撃は相手が射程内にいなくてもで,0x80026a2c,1,800eb5c0,36,17,*You can make this attack even if
 TXT-2262,card,ッシュする。,0x80026a50,1,800eb5bc,16,7,this card.
 TXT-2263,card,て１度だけ攻撃できる。攻撃後にトラ,0x80026a60,1,800eb5b8,36,17,"After attacking, discard"
 TXT-2264,card,破壊されたゾイドは相手ゾイドに対し,0x80026a84,1,800eb5b4,36,17,The destroyed Zoid can attack an enemy Zoid once.

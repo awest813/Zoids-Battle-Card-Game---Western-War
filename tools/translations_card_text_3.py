@@ -149,9 +149,9 @@ CARD_TEXT_3 = {
     "TXT-2106": "The Zoid this card is attached to loses its original",
     "TXT-2105": "movement aptitude and gains air aptitude.",
     "TXT-2104": "By declaring its use in battle,",
-    "TXT-2103": "it can be used as a shooting weapon with range 6 and attack 500.",
-    "TXT-2102": "It can be used as.",
-    "TXT-2101": "If used as a shooting weapon, this card",
+    "TXT-2103": "fire it as a ranged weapon with",
+    "TXT-2102": "Range 6 and Attack 500.",
+    "TXT-2101": "If used as a ranged weapon, this card",
     "TXT-2100": "is discarded.",
 
     # Card 86 — Twin Rapid-Fire Gun

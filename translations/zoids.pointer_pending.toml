@@ -27653,7 +27653,7 @@ ptr_addrs = ["0x800ec080"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "If used as a shooting weapon, this card"
+en = "If used as a ranged weapon, this card"
 note = "card inplace max=17"
 
 [[entry]]
@@ -27666,7 +27666,7 @@ ptr_addrs = ["0x800ec07c"]
 term = "nul"
 pad = "none"
 orig_w = 9
-en = "It can be used as."
+en = "Range 6 and Attack 500."
 note = "card inplace max=9"
 
 [[entry]]
@@ -27679,7 +27679,7 @@ ptr_addrs = ["0x800ec078"]
 term = "nul"
 pad = "none"
 orig_w = 15
-en = "it can be used as a shooting weapon with range 6 and attack 500."
+en = "fire it as a ranged weapon with"
 note = "card inplace max=15"
 
 [[entry]]
@@ -29330,7 +29330,7 @@ ptr_addrs = ["0x800eb7f8"]
 term = "nul"
 pad = "none"
 orig_w = 10
-en = "This is allowed."
+en = "onto another Zoid."
 note = "card inplace max=11"
 
 [[entry]]
@@ -29343,7 +29343,7 @@ ptr_addrs = ["0x800eb7f4"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "together to another Zoid."
+en = "move the pilot and this card together"
 note = "card inplace max=17"
 
 [[entry]]
@@ -29356,7 +29356,7 @@ ptr_addrs = ["0x800eb7f0"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "Instead of moving a Zoid, move the pilot and this card"
+en = "Instead of moving a Zoid, you may"
 note = "card inplace max=17"
 
 [[entry]]
@@ -29369,7 +29369,7 @@ ptr_addrs = ["0x800eb7b8"]
 term = "nul"
 pad = "none"
 orig_w = 7
-en = "It can move."
+en = "movement cost 1."
 note = "card inplace max=7"
 
 [[entry]]
@@ -29382,7 +29382,7 @@ ptr_addrs = ["0x800eb7b4"]
 term = "nul"
 pad = "none"
 orig_w = 4
-en = "at movement 1."
+en = "Desert terrain at"
 note = "card inplace max=5"
 
 [[entry]]
@@ -29395,7 +29395,7 @@ ptr_addrs = ["0x800eb7b0"]
 term = "nul"
 pad = "none"
 orig_w = 5
-en = "Desert terrain can be crossed"
+en = "The Zoid can cross"
 note = "card inplace max=5"
 
 [[entry]]
@@ -29720,7 +29720,7 @@ ptr_addrs = ["0x800eb5c4"]
 term = "nul"
 pad = "none"
 orig_w = 4
-en = "It can."
+en = "the enemy is out of range."
 note = "card inplace max=5"
 
 [[entry]]
@@ -29733,7 +29733,7 @@ ptr_addrs = ["0x800eb5c0"]
 term = "nul"
 pad = "none"
 orig_w = 17
-en = "*The attack can be made even if the enemy is not in range."
+en = "*You can make this attack even if"
 note = "card inplace max=17"
 
 [[entry]]

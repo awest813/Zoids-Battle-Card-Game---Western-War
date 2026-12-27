@@ -2099,9 +2099,9 @@ TXT-2097,016014,80025814,31,15,card,inplace,1,800ec0b4,32,15,31,P1,translated,�
 TXT-2098,016034,80025834,13,6,card,inplace,1,800ec0b0,16,7,15,P1,translated,攻撃力７００,Attack 700.,1 pointer(s); pointer redirection
 TXT-2099,016044,80025844,29,14,card,inplace,1,800ec0ac,32,15,31,P1,translated,大口径衝撃砲を使用宣言する。,Declare the use of the large-bore impact cannon.,1 pointer(s); pointer redirection
 TXT-2100,016064,80025864,25,12,card,inplace,1,800ec084,28,13,27,P1,translated,ードはトラッシュされる。,is discarded.,1 pointer(s); pointer redirection
-TXT-2101,016080,80025880,35,17,card,inplace,1,800ec080,36,17,35,P1,translated,射撃武器として使用した場合、このカ,"If used as a shooting weapon, this card",1 pointer(s); pointer redirection
-TXT-2102,0160a4,800258a4,19,9,card,inplace,1,800ec07c,20,9,19,P1,translated,として使用できる。,It can be used as.,1 pointer(s); pointer redirection
-TXT-2103,0160b8,800258b8,31,15,card,inplace,1,800ec078,32,15,31,P1,translated,射程６　攻撃力５００の射撃武器,it can be used as a shooting weapon with range 6 and attack 500.,1 pointer(s); pointer redirection
+TXT-2101,016080,80025880,35,17,card,inplace,1,800ec080,36,17,35,P1,translated,射撃武器として使用した場合、このカ,"If used as a ranged weapon, this card",1 pointer(s); pointer redirection
+TXT-2102,0160a4,800258a4,19,9,card,inplace,1,800ec07c,20,9,19,P1,translated,として使用できる。,Range 6 and Attack 500.,1 pointer(s); pointer redirection
+TXT-2103,0160b8,800258b8,31,15,card,inplace,1,800ec078,32,15,31,P1,translated,射程６　攻撃力５００の射撃武器,fire it as a ranged weapon with,1 pointer(s); pointer redirection
 TXT-2104,0160d8,800258d8,35,17,card,inplace,1,800ec074,36,17,35,P1,translated,を得る。戦闘時に使用宣言することで,"By declaring its use in battle,",1 pointer(s); pointer redirection
 TXT-2105,0160fc,800258fc,35,17,card,inplace,1,800ec070,36,17,35,P1,translated,持っている移動適性を無くし、空適性,movement aptitude and gains air aptitude.,1 pointer(s); pointer redirection
 TXT-2106,016120,80025920,35,17,card,inplace,1,800ec06c,36,17,35,P1,translated,このカードが付けられたゾイドが元々,The Zoid this card is attached to loses its original,1 pointer(s); pointer redirection
@@ -2228,12 +2228,12 @@ TXT-2226,016e64,80026664,15,7,card,inplace,1,800eb834,16,7,15,P1,translated,攻�
 TXT-2227,016e74,80026674,35,17,card,inplace,1,800eb830,36,17,35,P1,translated,水にいるゾイドにしか攻撃できない。,Can only attack Zoids in water.,1 pointer(s); pointer redirection
 TXT-2228,016e98,80026698,31,15,card,inplace,1,800eb800,32,15,31,P1,translated,　ドにはカスタマイズできない。,cannot be customized.,1 pointer(s); pointer redirection
 TXT-2229,016eb8,800266b8,35,17,card,inplace,1,800eb7fc,36,17,35,P1,translated,※すでにパイロットが乗っているゾイ,*A Zoid that already has a pilot,1 pointer(s); pointer redirection
-TXT-2230,016edc,800266dc,21,10,card,inplace,1,800eb7f8,24,11,23,P1,translated,カスタマイズできる。,This is allowed.,1 pointer(s); pointer redirection
-TXT-2231,016ef4,800266f4,35,17,card,inplace,1,800eb7f4,36,17,35,P1,translated,トとこのカードを一緒に他のゾイドに,together to another Zoid.,1 pointer(s); pointer redirection
-TXT-2232,016f18,80026718,35,17,card,inplace,1,800eb7f0,36,17,35,P1,translated,ゾイドが移動する代わりに、パイロッ,"Instead of moving a Zoid, move the pilot and this card",1 pointer(s); pointer redirection
-TXT-2233,016f3c,8002673c,15,7,card,inplace,1,800eb7b8,16,7,15,P1,translated,で移動できる。,It can move.,1 pointer(s); pointer redirection
-TXT-2234,016f4c,8002674c,9,4,card,inplace,1,800eb7b4,12,5,11,P1,translated,移動力１,at movement 1.,1 pointer(s); pointer redirection
-TXT-2235,016f58,80026758,11,5,card,inplace,1,800eb7b0,12,5,11,P1,translated,砂漠地形を,Desert terrain can be crossed,1 pointer(s); pointer redirection
+TXT-2230,016edc,800266dc,21,10,card,inplace,1,800eb7f8,24,11,23,P1,translated,カスタマイズできる。,onto another Zoid.,1 pointer(s); pointer redirection
+TXT-2231,016ef4,800266f4,35,17,card,inplace,1,800eb7f4,36,17,35,P1,translated,トとこのカードを一緒に他のゾイドに,move the pilot and this card together,1 pointer(s); pointer redirection
+TXT-2232,016f18,80026718,35,17,card,inplace,1,800eb7f0,36,17,35,P1,translated,ゾイドが移動する代わりに、パイロッ,"Instead of moving a Zoid, you may",1 pointer(s); pointer redirection
+TXT-2233,016f3c,8002673c,15,7,card,inplace,1,800eb7b8,16,7,15,P1,translated,で移動できる。,movement cost 1.,1 pointer(s); pointer redirection
+TXT-2234,016f4c,8002674c,9,4,card,inplace,1,800eb7b4,12,5,11,P1,translated,移動力１,Desert terrain at,1 pointer(s); pointer redirection
+TXT-2235,016f58,80026758,11,5,card,inplace,1,800eb7b0,12,5,11,P1,translated,砂漠地形を,The Zoid can cross,1 pointer(s); pointer redirection
 TXT-2236,016f64,80026764,33,16,card,inplace,1,800eb7ac,36,17,35,P1,translated,装備したゾイドに砂漠適性が付く。,The equipped Zoid gains desert aptitude.,1 pointer(s); pointer redirection
 TXT-2237,016f88,80026788,33,16,card,inplace,1,800eb774,36,17,35,P1,translated,の水のマスを凍らせて平地とする。,freeze that many water squares into plains.,1 pointer(s); pointer redirection
 TXT-2238,016fac,800267ac,31,15,card,inplace,1,800eb734,32,15,31,P1,translated,の森のマスを焼いて平地とする。,burn that many forest squares into plains.,1 pointer(s); pointer redirection
@@ -2258,8 +2258,8 @@ TXT-2256,017194,80026994,35,17,card,inplace,1,800eb600,36,17,35,P1,translated,�
 TXT-2257,0171b8,800269b8,33,16,card,inplace,1,800eb5fc,36,17,35,P1,translated,「シュバルツ仕様機」に乗ったとき,"or 'Schwarz's Custom,'",1 pointer(s); pointer redirection
 TXT-2258,0171dc,800269dc,41,20,card,inplace,1,800eb5f0,44,21,43,P1,translated,アイアンコングＳＳ・セイバータイガーＳＳ,"When riding Iron Kong SS, Saber Tiger SS,",1 pointer(s); pointer redirection
 TXT-2259,017208,80026a08,23,11,card,inplace,1,800eb5ec,24,11,23,P1,translated,森　射撃・格闘＋１００,Forest: Ranged/Melee +100.,1 pointer(s); pointer redirection
-TXT-2260,017220,80026a20,9,4,card,inplace,1,800eb5c4,12,5,11,P1,translated,　きる。,It can.,1 pointer(s); pointer redirection
-TXT-2261,01722c,80026a2c,35,17,card,inplace,1,800eb5c0,36,17,35,P1,translated,※攻撃は相手が射程内にいなくてもで,*The attack can be made even if the enemy is not in range.,1 pointer(s); pointer redirection
+TXT-2260,017220,80026a20,9,4,card,inplace,1,800eb5c4,12,5,11,P1,translated,　きる。,the enemy is out of range.,1 pointer(s); pointer redirection
+TXT-2261,01722c,80026a2c,35,17,card,inplace,1,800eb5c0,36,17,35,P1,translated,※攻撃は相手が射程内にいなくてもで,*You can make this attack even if,1 pointer(s); pointer redirection
 TXT-2262,017250,80026a50,13,6,card,inplace,1,800eb5bc,16,7,15,P1,translated,ッシュする。,this card.,1 pointer(s); pointer redirection
 TXT-2263,017260,80026a60,35,17,card,inplace,1,800eb5b8,36,17,35,P1,translated,て１度だけ攻撃できる。攻撃後にトラ,"After attacking, discard",1 pointer(s); pointer redirection
 TXT-2264,017284,80026a84,35,17,card,inplace,1,800eb5b4,36,17,35,P1,translated,破壊されたゾイドは相手ゾイドに対し,The destroyed Zoid can attack an enemy Zoid once.,1 pointer(s); pointer redirection

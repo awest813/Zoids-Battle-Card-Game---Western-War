@@ -66,8 +66,8 @@ CARD_TEXT_2 = {
     "TXT-2264": "The destroyed Zoid can attack an enemy Zoid once.",
     "TXT-2263": "After attacking, discard",
     "TXT-2262": "this card.",
-    "TXT-2261": "*The attack can be made even if the enemy is not in range.",
-    "TXT-2260": "It can.",
+    "TXT-2261": "*You can make this attack even if",
+    "TXT-2260": "the enemy is out of range.",
 
     # Card 43 — Gysack
     "TXT-2259": "Forest: Ranged/Melee +100.",
@@ -108,14 +108,14 @@ CARD_TEXT_2 = {
 
     # Card 50 — Mammoth
     "TXT-2236": "The equipped Zoid gains desert aptitude.",
-    "TXT-2235": "Desert terrain can be crossed",
-    "TXT-2234": "at movement 1.",
-    "TXT-2233": "It can move.",
+    "TXT-2235": "The Zoid can cross",
+    "TXT-2234": "Desert terrain at",
+    "TXT-2233": "movement cost 1.",
 
     # Card 51 — Hammerhead
-    "TXT-2232": "Instead of moving a Zoid, move the pilot and this card",
-    "TXT-2231": "together to another Zoid.",
-    "TXT-2230": "This is allowed.",
+    "TXT-2232": "Instead of moving a Zoid, you may",
+    "TXT-2231": "move the pilot and this card together",
+    "TXT-2230": "onto another Zoid.",
     "TXT-2229": "*A Zoid that already has a pilot",
     "TXT-2228": "cannot be customized.",
 

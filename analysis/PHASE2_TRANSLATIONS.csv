@@ -2086,9 +2086,9 @@ TXT-2097,card,P1,inplace,016014,0x80025814,800ec0b4,32,15,※攻撃すると反�
 TXT-2098,card,P1,inplace,016034,0x80025834,800ec0b0,16,7,攻撃力７００,Attack 700.,11,no,draft,table-driven; use pointer redirection
 TXT-2099,card,P1,inplace,016044,0x80025844,800ec0ac,32,15,大口径衝撃砲を使用宣言する。,Declare the use of the large-bore impact cannon.,48,no,draft,table-driven; use pointer redirection
 TXT-2100,card,P1,inplace,016064,0x80025864,800ec084,28,13,ードはトラッシュされる。,is discarded.,13,yes,draft,table-driven; use pointer redirection
-TXT-2101,card,P1,inplace,016080,0x80025880,800ec080,36,17,射撃武器として使用した場合、このカ,"If used as a shooting weapon, this card",39,no,draft,table-driven; use pointer redirection
-TXT-2102,card,P1,inplace,0160a4,0x800258a4,800ec07c,20,9,として使用できる。,It can be used as.,18,no,draft,table-driven; use pointer redirection
-TXT-2103,card,P1,inplace,0160b8,0x800258b8,800ec078,32,15,射程６　攻撃力５００の射撃武器,it can be used as a shooting weapon with range 6 and attack 500.,64,no,draft,table-driven; use pointer redirection
+TXT-2101,card,P1,inplace,016080,0x80025880,800ec080,36,17,射撃武器として使用した場合、このカ,"If used as a ranged weapon, this card",37,no,draft,table-driven; use pointer redirection
+TXT-2102,card,P1,inplace,0160a4,0x800258a4,800ec07c,20,9,として使用できる。,Range 6 and Attack 500.,23,no,draft,table-driven; use pointer redirection
+TXT-2103,card,P1,inplace,0160b8,0x800258b8,800ec078,32,15,射程６　攻撃力５００の射撃武器,fire it as a ranged weapon with,31,no,draft,table-driven; use pointer redirection
 TXT-2104,card,P1,inplace,0160d8,0x800258d8,800ec074,36,17,を得る。戦闘時に使用宣言することで,"By declaring its use in battle,",31,no,draft,table-driven; use pointer redirection
 TXT-2105,card,P1,inplace,0160fc,0x800258fc,800ec070,36,17,持っている移動適性を無くし、空適性,movement aptitude and gains air aptitude.,41,no,draft,table-driven; use pointer redirection
 TXT-2106,card,P1,inplace,016120,0x80025920,800ec06c,36,17,このカードが付けられたゾイドが元々,The Zoid this card is attached to loses its original,52,no,draft,table-driven; use pointer redirection
@@ -2215,12 +2215,12 @@ TXT-2226,card,P1,inplace,016e64,0x80026664,800eb834,16,7,攻撃力＋４００,A
 TXT-2227,card,P1,inplace,016e74,0x80026674,800eb830,36,17,水にいるゾイドにしか攻撃できない。,Can only attack Zoids in water.,31,no,draft,table-driven; use pointer redirection
 TXT-2228,card,P1,inplace,016e98,0x80026698,800eb800,32,15,　ドにはカスタマイズできない。,cannot be customized.,21,no,draft,table-driven; use pointer redirection
 TXT-2229,card,P1,inplace,016eb8,0x800266b8,800eb7fc,36,17,※すでにパイロットが乗っているゾイ,*A Zoid that already has a pilot,32,no,draft,table-driven; use pointer redirection
-TXT-2230,card,P1,inplace,016edc,0x800266dc,800eb7f8,24,11,カスタマイズできる。,This is allowed.,16,no,draft,table-driven; use pointer redirection
-TXT-2231,card,P1,inplace,016ef4,0x800266f4,800eb7f4,36,17,トとこのカードを一緒に他のゾイドに,together to another Zoid.,25,no,draft,table-driven; use pointer redirection
-TXT-2232,card,P1,inplace,016f18,0x80026718,800eb7f0,36,17,ゾイドが移動する代わりに、パイロッ,"Instead of moving a Zoid, move the pilot and this card",54,no,draft,table-driven; use pointer redirection
-TXT-2233,card,P1,inplace,016f3c,0x8002673c,800eb7b8,16,7,で移動できる。,It can move.,12,no,draft,table-driven; use pointer redirection
-TXT-2234,card,P1,inplace,016f4c,0x8002674c,800eb7b4,12,5,移動力１,at movement 1.,14,no,draft,table-driven; use pointer redirection
-TXT-2235,card,P1,inplace,016f58,0x80026758,800eb7b0,12,5,砂漠地形を,Desert terrain can be crossed,29,no,draft,table-driven; use pointer redirection
+TXT-2230,card,P1,inplace,016edc,0x800266dc,800eb7f8,24,11,カスタマイズできる。,onto another Zoid.,18,no,draft,table-driven; use pointer redirection
+TXT-2231,card,P1,inplace,016ef4,0x800266f4,800eb7f4,36,17,トとこのカードを一緒に他のゾイドに,move the pilot and this card together,37,no,draft,table-driven; use pointer redirection
+TXT-2232,card,P1,inplace,016f18,0x80026718,800eb7f0,36,17,ゾイドが移動する代わりに、パイロッ,"Instead of moving a Zoid, you may",33,no,draft,table-driven; use pointer redirection
+TXT-2233,card,P1,inplace,016f3c,0x8002673c,800eb7b8,16,7,で移動できる。,movement cost 1.,16,no,draft,table-driven; use pointer redirection
+TXT-2234,card,P1,inplace,016f4c,0x8002674c,800eb7b4,12,5,移動力１,Desert terrain at,17,no,draft,table-driven; use pointer redirection
+TXT-2235,card,P1,inplace,016f58,0x80026758,800eb7b0,12,5,砂漠地形を,The Zoid can cross,18,no,draft,table-driven; use pointer redirection
 TXT-2236,card,P1,inplace,016f64,0x80026764,800eb7ac,36,17,装備したゾイドに砂漠適性が付く。,The equipped Zoid gains desert aptitude.,40,no,draft,table-driven; use pointer redirection
 TXT-2237,card,P1,inplace,016f88,0x80026788,800eb774,36,17,の水のマスを凍らせて平地とする。,freeze that many water squares into plains.,43,no,draft,table-driven; use pointer redirection
 TXT-2238,card,P1,inplace,016fac,0x800267ac,800eb734,32,15,の森のマスを焼いて平地とする。,burn that many forest squares into plains.,42,no,draft,table-driven; use pointer redirection
@@ -2245,8 +2245,8 @@ TXT-2256,card,P1,inplace,017194,0x80026994,800eb600,36,17,ＨＰ＋２００、�
 TXT-2257,card,P1,inplace,0171b8,0x800269b8,800eb5fc,36,17,「シュバルツ仕様機」に乗ったとき,"or 'Schwarz's Custom,'",22,no,draft,table-driven; use pointer redirection
 TXT-2258,card,P1,inplace,0171dc,0x800269dc,800eb5f0,44,21,アイアンコングＳＳ・セイバータイガーＳＳ,"When riding Iron Kong SS, Saber Tiger SS,",41,no,draft,table-driven; use pointer redirection
 TXT-2259,card,P1,inplace,017208,0x80026a08,800eb5ec,24,11,森　射撃・格闘＋１００,Forest: Ranged/Melee +100.,26,no,draft,table-driven; use pointer redirection
-TXT-2260,card,P1,inplace,017220,0x80026a20,800eb5c4,12,5,　きる。,It can.,7,no,draft,table-driven; use pointer redirection
-TXT-2261,card,P1,inplace,01722c,0x80026a2c,800eb5c0,36,17,※攻撃は相手が射程内にいなくてもで,*The attack can be made even if the enemy is not in range.,58,no,draft,table-driven; use pointer redirection
+TXT-2260,card,P1,inplace,017220,0x80026a20,800eb5c4,12,5,　きる。,the enemy is out of range.,26,no,draft,table-driven; use pointer redirection
+TXT-2261,card,P1,inplace,01722c,0x80026a2c,800eb5c0,36,17,※攻撃は相手が射程内にいなくてもで,*You can make this attack even if,33,no,draft,table-driven; use pointer redirection
 TXT-2262,card,P1,inplace,017250,0x80026a50,800eb5bc,16,7,ッシュする。,this card.,10,no,draft,table-driven; use pointer redirection
 TXT-2263,card,P1,inplace,017260,0x80026a60,800eb5b8,36,17,て１度だけ攻撃できる。攻撃後にトラ,"After attacking, discard",24,no,draft,table-driven; use pointer redirection
 TXT-2264,card,P1,inplace,017284,0x80026a84,800eb5b4,36,17,破壊されたゾイドは相手ゾイドに対し,The destroyed Zoid can attack an enemy Zoid once.,49,no,draft,table-driven; use pointer redirection
