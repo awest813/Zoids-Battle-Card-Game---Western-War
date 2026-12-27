@@ -80,7 +80,7 @@ TXT-0064,system,帝国　　〜シナリオ１７〜　,0x80012180,2,800122a4;80
 TXT-0065,system,帝国　　〜シナリオ１８〜　,0x8001219c,1,800122ac,28,13,Empire 18
 TXT-0066,system,シナリオデータがありません,0x800121b8,1,800122b0,27,13,No scenario.
 TXT-0068,voice,うわっ！,0x8001277c,1,800c3f70,12,5,Whoa!
-TXT-0069,voice,がんばってくれよ…,0x80012788,1,800c3f6c,20,9,Do your best...
+TXT-0069,voice,がんばってくれよ…,0x80012788,1,800c3f6c,20,9,Give it your all...
 TXT-0070,voice,もう少しだ,0x8001279c,1,800c3f68,12,5,Almost there.
 TXT-0071,voice,まだまだ、いけるさっ！,0x800127a8,1,800c3f64,24,11,We can still go!
 TXT-0072,voice,これでどうだっ！,0x800127c0,1,800c3f60,20,9,How's this!
@@ -251,7 +251,7 @@ TXT-0236,voice,ハンマーヘッド！,0x8001356c,1,800c43f4,20,9,Hammerhead!
 TXT-0237,voice,よーくねらってよ,0x80013580,1,800c43f0,20,9,Aim carefully.
 TXT-0238,voice,いっくわよーっ！,0x80013594,1,800c43ec,20,9,Here I go!
 TXT-0239,voice,よーし、そこっ！,0x800135a8,1,800c43e8,20,9,"All right, there!"
-TXT-0240,voice,しかたがねぇなぁ,0x800135bc,1,800c448c,20,9,Can't be helped.
+TXT-0240,voice,しかたがねぇなぁ,0x800135bc,1,800c448c,20,9,"No choice, huh?"
 TXT-0241,voice,やられちゃったものは,0x800135d0,1,800c4488,24,11,"If I've been beaten,"
 TXT-0242,voice,こりゃ、ちょっとヤバイかな？,0x800135e8,1,800c4484,32,15,"Whoa, this might be bad..."
 TXT-0243,voice,オレばっかり狙うなよな！,0x80013608,1,800c4480,28,13,Don't just target me!
@@ -477,8 +477,8 @@ TXT-0449,story,やむをえない、撤退しよう。,0x8001490c,3,800c54cc;800
 TXT-0450,story,　　　の破壊,0x80014928,1,800c5540,16,7, destroyed
 TXT-0451,story,勝利：ゴジュラス　ジ・オーガ,0x80014938,1,800c553c,32,15,Gojulas Ogre
 TXT-0452,story,今のうちに破壊するぞ！,0x80014958,1,800c5510,24,11,Let's destroy it while we can!
-TXT-0453,story,固定されている。,0x80014970,1,800c550c,20,9,It's fixed in place.
-TXT-0454,story,ゴジュラスはカタパルトに,0x80014984,1,800c5508,28,13,The Gojulas is on the catapult
+TXT-0453,story,固定されている。,0x80014970,1,800c550c,20,9,the catapult.
+TXT-0454,story,ゴジュラスはカタパルトに,0x80014984,1,800c5508,28,13,The Gojulas is locked onto
 TXT-0455,story,『魚雷』,0x800149a0,2,800c5584;800c74f0,12,5,Torpedo
 TXT-0456,story,一時退却しよう！,0x800149ac,1,800c55c8,20,9,Let's retreat for now!
 TXT-0457,story,恐るべきパワーだ。,0x800149c0,1,800c55c4,20,9,What terrible power.
@@ -582,8 +582,8 @@ TXT-0552,story,やむをえんな。,0x80015234,1,800c7530,16,7,It can't be help
 TXT-0553,story,勝利：ジェノブレイカーの破壊,0x80015244,1,800c75b0,32,15,Geno Breaker
 TXT-0554,story,慣れない機体ではこんなものだ,0x80015264,1,800c7638,32,15,This is all I can do in an unfamiliar unit.
 TXT-0555,story,まぁいい。,0x80015284,1,800c7634,12,5,"Well, fine."
-TXT-0556,story,上陸になります。,0x80015290,1,800c76d8,20,9,We're landing.
-TXT-0557,story,ゾイドを敵の領地に移動すると,0x800152a4,1,800c76d4,32,15,Moving a Zoid into enemy territory
+TXT-0556,story,上陸になります。,0x80015290,1,800c76d8,20,9,to make a landing.
+TXT-0557,story,ゾイドを敵の領地に移動すると,0x800152a4,1,800c76d4,32,15,Move a Zoid into enemy territory
 TXT-0558,story,『上陸』,0x800152c4,1,800c76d0,12,5,Land
 TXT-0559,story,敗北：味方４体の破壊,0x800152d0,1,800c76b8,24,11,Lose: 4 down
 TXT-0560,story,勝利：敵の全滅・５体の上陸,0x800152e8,1,800c76b4,28,13,Rout or land 5
@@ -631,7 +631,7 @@ TXT-0601,story,ゾイドを８体選んでください。,0x800156f8,1,800c9278,
 TXT-0602,story,出撃ゾイド：８体,0x80015718,1,800c9260,20,9,Deploy 8 Zoids
 TXT-0603,story,出撃可能ゾイド：４体限定,0x8001572c,1,800c9408,28,13,4 Zoids only
 TXT-0604,story,配備ポイント：８０Ｐ,0x80015748,1,800c9488,24,11,80 deploy pts
-TXT-0605,story,がんばってくれたまえ。,0x80015760,1,800c9940,24,11,Do your best.
+TXT-0605,story,がんばってくれたまえ。,0x80015760,1,800c9940,24,11,Give it your best.
 TXT-0606,story,演習の準備は整っている。,0x80015778,1,800c993c,28,13,Everything is ready.
 TXT-0607,story,見せてやってほしい。,0x80015794,1,800c9928,24,11,in a training exercise.
 TXT-0608,story,演習を行い、君の実力を,0x800157ac,1,800c9924,24,11,show them what you can do
@@ -919,12 +919,12 @@ TXT-0878,story,悪いが、ここから先は、,0x80017168,1,800cb030,24,11,"So
 TXT-0879,story,通信が入っています。,0x80017180,1,800caff8,24,11,We have a transmission.
 TXT-0880,story,敵部隊接近。,0x80017198,1,800caff4,16,7,Enemy unit approaching.
 TXT-0881,story,先を急ごう！,0x800171a8,1,800cb1e0,16,7,Let's hurry!
-TXT-0882,story,思われます。,0x800171b8,1,800cb1b0,16,7,It is thought.
-TXT-0883,story,共和国の研究施設と,0x800171c8,1,800cb1ac,20,9,A Republic research facility
+TXT-0882,story,思われます。,0x800171b8,1,800cb1b0,16,7,Republic research facility.
+TXT-0883,story,共和国の研究施設と,0x800171c8,1,800cb1ac,20,9,It appears to be a
 TXT-0884,story,建造物があります。,0x800171dc,1,800cb1a8,20,9,There is a structure.
 TXT-0885,story,大尉、この先に反応は？,0x800171f0,1,800cb17c,24,11,"Captain, any reaction ahead?"
-TXT-0886,story,できたかもしれないな。,0x80017208,1,800cb154,24,11,It might have been possible.
-TXT-0887,story,うまい酒をくみかわすことが,0x80017220,1,800cb150,28,13,We could share a good drink.
+TXT-0886,story,できたかもしれないな。,0x80017208,1,800cb154,24,11,a good drink together.
+TXT-0887,story,うまい酒をくみかわすことが,0x80017220,1,800cb150,28,13,We might have shared
 TXT-0888,story,おたがい、戦争でなければ,0x8001723c,1,800cb14c,28,13,If only there weren't a war.
 TXT-0889,story,アーバインか…。,0x80017258,1,800cb138,20,9,"Irvine, huh..."
 TXT-0890,story,やっかいだな…。,0x8001726c,1,800cb268,20,9,This is troublesome...
@@ -941,14 +941,14 @@ TXT-0900,story,本国より、ゾイドが到着して,0x80017354,1,800cb2d0,28,
 TXT-0901,story,ごくろうだった。,0x80017370,5,800cb2a4;800cbfec;800cc3d8;800ccb50;800cf8d8,20,9,Good work.
 TXT-0902,story,いくぞ。,0x80017384,1,800cb408,12,5,Let's go.
 TXT-0903,story,整備中の今が好機だ。,0x80017390,1,800cb404,24,11,Now's our chance while it's being serviced.
-TXT-0904,story,いいかもしれない。,0x800173a8,1,800cb3f0,20,9,That might be good.
-TXT-0905,story,今のうちにたたいた方が,0x800173bc,1,800cb3ec,24,11,We should strike while we can.
-TXT-0906,story,まだ、研究段階のようだが、,0x800173d4,1,800cb3e8,28,13,"It seems still in the research stage, but"
-TXT-0907,story,乗ったゾイドと似ている…。,0x800173f0,1,800cb3d4,28,13,It resembles the Zoid I rode...
-TXT-0908,story,以前戦った、オーガノイドの,0x8001740c,1,800cb3d0,28,13,The Organoid we fought before
+TXT-0904,story,いいかもしれない。,0x800173a8,1,800cb3f0,20,9,while we have the chance.
+TXT-0905,story,今のうちにたたいた方が,0x800173bc,1,800cb3ec,24,11,we should probably strike
+TXT-0906,story,まだ、研究段階のようだが、,0x800173d4,1,800cb3e8,28,13,"It's still a prototype, so"
+TXT-0907,story,乗ったゾイドと似ている…。,0x800173f0,1,800cb3d4,28,13,carried the Organoid we fought...
+TXT-0908,story,以前戦った、オーガノイドの,0x8001740c,1,800cb3d0,28,13,It resembles the Zoid that
 TXT-0909,story,あの迫力…、,0x80017428,1,800cb3cc,16,7,That intensity...
-TXT-0910,story,ゾイドなのか？,0x80017438,1,800cb3b8,16,7,Is that a Zoid?
-TXT-0911,story,あれが新システムを搭載した,0x80017448,1,800cb3b4,28,13,That's the one equipped with the new system
+TXT-0910,story,ゾイドなのか？,0x80017438,1,800cb3b8,16,7,with the new system?
+TXT-0911,story,あれが新システムを搭載した,0x80017448,1,800cb3b4,28,13,Is that the Zoid equipped
 TXT-0912,story,思われる機体を確認。,0x80017464,1,800cb388,24,11,Confirmed the suspected unit.
 TXT-0913,story,施設中央にゴジュラスと,0x8001747c,1,800cb384,24,11,"In the center of the facility, a Gojulas and"
 TXT-0914,story,共和国の研究施設に接近。,0x80017494,1,800cb370,28,13,Approaching the Republic research facility.
@@ -983,7 +983,7 @@ TXT-0941,story,とは思うが…。,0x8001771c,1,800cb71c,16,7,in the right han
 TXT-0942,story,うまく、使えば良い戦力になる,0x8001772c,1,800cb718,32,15,It could be a powerful weapon
 TXT-0943,story,だったな。,0x8001774c,1,800cb704,12,5,destructive power!
 TXT-0944,story,しかし、すさまじい破壊力,0x80017758,1,800cb700,28,13,What
-TXT-0945,story,おさまったようだ…。,0x80017774,1,800cb6ec,24,11,It seems to have settled down...
+TXT-0945,story,おさまったようだ…。,0x80017774,1,800cb6ec,24,11,Things seem to have calmed down...
 TXT-0946,story,正常動作を確認。,0x8001778c,1,800cb6c0,20,9,Systems OK.
 TXT-0947,story,デススティンガー停止。,0x800177a0,1,800cb6bc,24,11,Death Stinger halted.
 TXT-0948,story,全員戦闘配備！,0x800177b8,1,800cb858,16,7,"All hands, battle stations!"
@@ -1071,8 +1071,8 @@ TXT-1022,story,さっさとかたづけてしまえ。,0x80017e80,1,800cc10c,28,
 TXT-1023,story,逃げ出すだろう。,0x80017e9c,1,800cc108,20,9,They'll run away.
 TXT-1024,story,群れのリーダーを倒せば、,0x80017eb0,1,800cc104,28,13,"If we defeat the pack leader,"
 TXT-1025,story,作戦のじゃまでしかない。,0x80017ecc,1,800cc0ac,28,13,They're only a hindrance to the operation.
-TXT-1026,story,ゾイドだ。,0x80017ee8,1,800cc0a8,12,5,They're Zoids.
-TXT-1027,story,しょせんは、ゴミとなった,0x80017ef4,1,800cc0a4,28,13,"In the end, they're just garbage"
+TXT-1026,story,ゾイドだ。,0x80017ee8,1,800cc0a8,12,5,discarded scrap Zoids.
+TXT-1027,story,しょせんは、ゴミとなった,0x80017ef4,1,800cc0a4,28,13,"In the end, they're just"
 TXT-1028,story,何か原因があるのでは…？,0x80017f10,1,800cc078,28,13,Could there be some cause...?
 TXT-1029,story,こんなところで、群れをつくる,0x80017f2c,1,800cc070,32,15,Forming a pack in a place like this
 TXT-1030,story,野良ゾイドのようだ。,0x80017f4c,1,800cc044,24,11,They seem to be wild Zoids.
@@ -1086,12 +1086,12 @@ TXT-1037,story,調べてみるのもいいだろう。,0x80017ffc,1,800cc2cc,28,
 TXT-1038,story,まだ、作戦開始までには時間が,0x80018018,1,800cc2c4,32,15,There's still time before the operation.
 TXT-1039,story,多いというが…。,0x80018038,1,800cc298,20,9,"I hear there are many, but..."
 TXT-1040,story,エウロペには、まだ見ぬ謎が,0x8001804c,1,800cc294,28,13,Europa still holds unseen mysteries.
-TXT-1041,story,やはり…。,0x80018068,1,800cc280,12,5,As expected...
-TXT-1042,story,遺跡のためと思われます。,0x80018074,1,800cc254,28,13,It is thought to be because of the ruins.
-TXT-1043,story,ゾイドが群れていたのは、,0x80018090,1,800cc250,28,13,The reason the Zoids gathered was
+TXT-1041,story,やはり…。,0x80018068,1,800cc280,12,5,Just as I thought...
+TXT-1042,story,遺跡のためと思われます。,0x80018074,1,800cc254,28,13,because of the ruins.
+TXT-1043,story,ゾイドが群れていたのは、,0x80018090,1,800cc250,28,13,The Zoids likely gathered
 TXT-1044,story,前方に古代遺跡を確認。,0x800180ac,1,800cc23c,24,11,Ancient ruins confirmed ahead.
-TXT-1045,story,いうわけか。,0x800180c4,1,800cc358,16,7,So that's why.
-TXT-1046,story,海路での移動は難しい…と,0x800180d4,1,800cc354,28,13,Moving by sea is difficult... so
+TXT-1045,story,いうわけか。,0x800180c4,1,800cc358,16,7,out of the question...
+TXT-1046,story,海路での移動は難しい…と,0x800180d4,1,800cc354,28,13,So moving by sea is
 TXT-1047,story,あの基地を壊さないかぎり、,0x800180f0,1,800cc350,28,13,"Unless we destroy that base,"
 TXT-1048,story,前方に共和国の基地を確認。,0x8001810c,1,800cc324,28,13,Republic base confirmed ahead.
 TXT-1049,story,しました。,0x80018128,1,800cc310,12,5,of the Ubas Mountains.
@@ -1113,12 +1113,12 @@ TXT-1061,story,野良ゾイドを破壊しないかぎり,0x80018244,1,800cc4b0,
 TXT-1062,story,遺跡周辺に野良ゾイドを確認。,0x80018264,1,800cc484,32,15,Wild Zoids confirmed around the ruins.
 TXT-1063,story,うつります。,0x80018284,1,800cc558,16,7,We will move on.
 TXT-1064,story,引き続き、遺跡内の調査に,0x80018294,1,800cc554,28,13,Continue investigating the ruins.
-TXT-1065,story,どうやら、かたづいたようだね,0x800182b0,1,800cc528,32,15,It seems it's been settled.
+TXT-1065,story,どうやら、かたづいたようだね,0x800182b0,1,800cc528,32,15,Looks like that's settled.
 TXT-1066,story,てはいかんのか…。,0x800182d0,1,800cc6c4,20,9,Can't we...?
 TXT-1067,story,量に加えて、時間とも戦わなく,0x800182e4,1,800cc6c0,32,15,"In addition to numbers, we must fight time."
 TXT-1068,story,作戦開始まで、時間があまり,0x80018304,1,800cc690,28,13,the operation begins
-TXT-1069,story,作戦が水の泡と化す。,0x80018320,1,800cc660,24,11,The operation will be ruined.
-TXT-1070,story,ニューヘリックシティでの,0x80018338,2,800cc65c;800cc68c,28,13,At New Helic City
+TXT-1069,story,作戦が水の泡と化す。,0x80018320,1,800cc660,24,11,will be completely ruined.
+TXT-1070,story,ニューヘリックシティでの,0x80018338,2,800cc65c;800cc68c,28,13,Our operation at New Helic City
 TXT-1071,story,ここでおさえないと、,0x80018354,1,800cc658,24,11,"If we don't hold here,"
 TXT-1072,story,むぅ…。,0x8001836c,1,800cc644,12,5,Hm...
 TXT-1073,story,デルポイからの増援です。,0x80018378,1,800cc618,28,13,Reinforcements from Delphi.
@@ -1325,11 +1325,11 @@ TXT-1272,story,目の前のゾイドをたたく！,0x8001967c,1,800cdb5c,28,13,
 TXT-1273,story,目的を変更。,0x80019698,1,800cdb58,16,7,Change of objective.
 TXT-1274,story,追撃は無理のようだな。,0x800196a8,1,800cdb44,24,11,Pursuit seems impossible.
 TXT-1275,story,敵部隊、展開します！,0x800196c0,1,800cdb14,24,11,"Enemy unit, deploying!"
-TXT-1276,story,かせがせてもらう。,0x800196d8,1,800cdae8,20,9,We'll make them buy time.
-TXT-1277,story,部隊が退却するまでの時間を,0x800196ec,1,800cdae4,28,13,The time until the unit retreats
-TXT-1278,story,いかない。,0x80019708,1,800cdad0,12,5,We won't go.
-TXT-1279,story,追撃をゆるすわけには,0x80019714,1,800cdacc,24,11,We can't allow pursuit.
-TXT-1280,story,すまないが、これ以上の,0x8001972c,1,800cdac8,24,11,"Sorry, but any more than this"
+TXT-1276,story,かせがせてもらう。,0x800196d8,1,800cdae8,20,9,for our unit to retreat.
+TXT-1277,story,部隊が退却するまでの時間を,0x800196ec,1,800cdae4,28,13,I'll buy enough time
+TXT-1278,story,いかない。,0x80019708,1,800cdad0,12,5,any further.
+TXT-1279,story,追撃をゆるすわけには,0x80019714,1,800cdacc,24,11,pursue our forces
+TXT-1280,story,すまないが、これ以上の,0x8001972c,1,800cdac8,24,11,"Sorry, but I can't let you"
 TXT-1281,story,私は帝国軍シュバルツ中佐だ。,0x80019744,1,800cdab4,32,15,I am Lt. Col. Schwarz of the Imperial Army.
 TXT-1282,story,あ、通信開きます。,0x80019764,1,800cda7c,20,9,"Ah, a transmission is opening."
 TXT-1283,story,敵の本隊は、まだ先のはずだ。,0x80019778,1,800cda44,32,15,The enemy main force should still be ahead.
@@ -1342,9 +1342,9 @@ TXT-1289,story,お願いしたい。,0x80019808,1,800cdce8,16,7,I want to ask yo
 TXT-1290,story,２人には建設中の基地防衛を,0x80019818,1,800cdce4,28,13,You two will defend the new base.
 TXT-1291,story,わけではないだろう。,0x80019834,1,800cdcd0,24,11,It's not that.
 TXT-1292,story,帝国も指をくわえてみている,0x8001984c,1,800cdccc,28,13,The Empire won't just stand by either.
-TXT-1293,story,建設する。,0x80019868,1,800cdcb8,12,5,We will build it.
-TXT-1294,story,南エウロペの最北に防衛拠点を,0x80019874,1,800cdcb4,32,15,A base at South Europa's northern tip.
-TXT-1295,story,これから、われわれは,0x80019894,1,800cdcb0,24,11,"From now on, we"
+TXT-1293,story,建設する。,0x80019868,1,800cdcb8,12,5,north tip of South Europa.
+TXT-1294,story,南エウロペの最北に防衛拠点を,0x80019874,1,800cdcb4,32,15,a defensive base at the
+TXT-1295,story,これから、われわれは,0x80019894,1,800cdcb0,24,11,"From now on, we will build"
 TXT-1296,story,よろしくおねがいします。,0x800198ac,1,800cdc84,28,13,Pleased to meet you.
 TXT-1297,story,マミ・ブリジット少尉です。,0x800198c8,1,800cdc80,28,13,Second Lieutenant Mami Bridget.
 TXT-1298,story,レイ・グレック中尉だ。,0x800198e4,1,800cdc50,24,11,Lieutenant Ray Greck.
@@ -1352,12 +1352,12 @@ TXT-1299,story,ゾイド１台です。,0x800198fc,1,800cdc24,20,9,One Zoid.
 TXT-1300,story,パイロット２名と,0x80019910,1,800cdc20,20,9,Two pilots and
 TXT-1301,story,増援が到着しています。,0x80019924,2,800cdc0c;800cebc8,24,11,Reinforcements have arrived.
 TXT-1302,story,ニューヘリックシティから、,0x8001993c,1,800cdc08,28,13,"From New Helic City,"
-TXT-1303,story,うまく逃げられてしまったな。,0x80019958,1,800cdbdc,32,15,They got away well.
-TXT-1304,story,したもようです。,0x80019978,1,800cdbb0,20,9,It seems they did.
-TXT-1305,story,敵本隊、西エウロペに退却,0x8001998c,1,800cdbac,28,13,Enemy main force retreating to West Europa.
+TXT-1303,story,うまく逃げられてしまったな。,0x80019958,1,800cdbdc,32,15,They slipped right past us.
+TXT-1304,story,したもようです。,0x80019978,1,800cdbb0,20,9,to have fled to West Europa.
+TXT-1305,story,敵本隊、西エウロペに退却,0x8001998c,1,800cdbac,28,13,The enemy main force seems
 TXT-1306,story,敵ゾイド、高速で離脱。,0x800199a8,1,800cdb98,24,11,"Enemy Zoid, leaving at high speed."
 TXT-1307,story,建設中の基地には近づけるな！,0x800199c0,1,800cdeb0,32,15,Keep them away from the new base!
-TXT-1308,story,やはり、きたか。,0x800199e0,1,800cde9c,20,9,"As expected, they came."
+TXT-1308,story,やはり、きたか。,0x800199e0,1,800cde9c,20,9,Just as I thought. They came.
 TXT-1309,story,敵機接近。,0x800199f4,1,800cde64,12,5,Enemy approaching.
 TXT-1310,story,後でお店の方によってね！,0x80019a00,1,800ce280,28,13,Drop by later!
 TXT-1311,story,調子はどう？,0x80019a1c,1,800ce268,16,7,How's it going?
@@ -1372,8 +1372,8 @@ TXT-1319,story,逃げ込んだといっても、,0x80019ad4,1,800ce0d8,24,11,"Ev
 TXT-1320,story,しかし、帝国が西エウロペに,0x80019aec,1,800ce0d4,28,13,"However, if the Empire is in West Europa"
 TXT-1321,story,北エウロペに進行する。,0x80019b08,1,800ce0c0,24,11,They will advance to North Europa.
 TXT-1322,story,そこで、予定どおり、,0x80019b20,1,800ce0bc,24,11,"So, as planned,"
-TXT-1323,story,起こすことはないだろう。,0x80019b38,1,800ce0a8,28,13,They won't cause it.
-TXT-1324,story,しばらくの間、帝国が行動を,0x80019b54,1,800ce0a4,28,13,"For a while, the Empire's actions"
+TXT-1323,story,起こすことはないだろう。,0x80019b38,1,800ce0a8,28,13,any moves for a while.
+TXT-1324,story,しばらくの間、帝国が行動を,0x80019b54,1,800ce0a4,28,13,The Empire won't be making
 TXT-1325,story,今後の作戦のことだが…,0x80019b70,1,800ce090,24,11,About future operations...
 TXT-1326,story,外でやってもらおうか。,0x80019b88,1,800ce064,24,11,Let's do it outside.
 TXT-1327,story,すまないが、そういうことは,0x80019ba0,1,800ce060,28,13,"Sorry, but that sort of thing"
@@ -1387,8 +1387,8 @@ TXT-1334,story,バルディ・ガータだ。,0x80019c44,1,800cdf90,24,11,I'm Ba
 TXT-1335,story,よぉ、オレ様の名は,0x80019c5c,1,800cdf8c,20,9,"Yo, my name is"
 TXT-1336,story,パイロット２名とゾイド１台,0x80019c70,1,800cdf5c,28,13,Two pilots and one Zoid
 TXT-1337,story,新たに増援が到着しています。,0x80019c8c,1,800cdf48,32,15,New reinforcements have arrived.
-TXT-1338,story,よし、基地の完成を急げ！,0x80019cac,1,800cdf1c,28,13,"Good, hurry the base's completion!"
-TXT-1339,story,基地の被害もありません。,0x80019cc8,1,800cdef0,28,13,There is no damage to the base.
+TXT-1338,story,よし、基地の完成を急げ！,0x80019cac,1,800cdf1c,28,13,Good. Hurry and finish the base!
+TXT-1339,story,基地の被害もありません。,0x80019cc8,1,800cdef0,28,13,The base took no damage.
 TXT-1340,story,敵ゾイドすべて破壊しました。,0x80019ce4,1,800cdeec,32,15,All enemy Zoids destroyed.
 TXT-1341,story,攻略する。,0x80019d04,1,800ce2ec,12,5,on the Rob Plain.
 TXT-1341,story,攻略する。,0x80019d04,1,800cf250,12,5,to West Europa.
@@ -1408,9 +1408,9 @@ TXT-1354,story,こちらとしても、北エウロペの,0x80019e30,1,800ce530,
 TXT-1355,story,どうしましょうか？,0x80019e50,1,800ce500,20,9,What shall we do?
 TXT-1356,story,共和国に協力したい。,0x80019e64,1,800ce4c0,24,11,I want to cooperate with the Republic.
 TXT-1357,story,ということで、だ。,0x80019e7c,1,800ce4bc,20,9,"So, then."
-TXT-1358,story,気にいらねぇ。,0x80019e90,1,800ce4a8,16,7,I don't like it.
-TXT-1359,story,好き放題やっているのが,0x80019ea0,1,800ce4a4,24,11,They're doing as they please.
-TXT-1360,story,北エウロペで帝国のやつらが、,0x80019eb8,1,800ce4a0,32,15,"In North Europa, the Imperial bastards"
+TXT-1358,story,気にいらねぇ。,0x80019e90,1,800ce4a8,16,7,all over North Europa.
+TXT-1359,story,好き放題やっているのが,0x80019ea0,1,800ce4a4,24,11,Imperial bastards run wild
+TXT-1360,story,北エウロペで帝国のやつらが、,0x80019eb8,1,800ce4a0,32,15,I can't stand watching those
 TXT-1361,story,オレの名はアーバインだ。,0x80019ed8,1,800ce48c,28,13,My name is Irvine.
 TXT-1362,story,通信まわします。,0x80019ef4,1,800ce454,20,9,I'll put you through.
 TXT-1363,story,帝国軍でもないようです。,0x80019f08,1,800ce440,28,13,They don't seem to be Imperial either.
@@ -1565,38 +1565,38 @@ TXT-1511,story,全滅させるんだ！,0x8001ad2c,1,800cf620,20,9,their main fo
 TXT-1512,story,敵の本隊が来る前に、,0x8001ad40,1,800cf61c,24,11,Wipe them out before
 TXT-1513,story,敵の偵察部隊です。,0x8001ad58,1,800cf5ec,20,9,It's an enemy scout unit.
 TXT-1514,story,現在、調整中です。,0x8001ad6c,1,800cf57c,20,9,It's currently under adjustment.
-TXT-1515,story,順調に進んでいるか？,0x8001ad80,1,800cf550,24,11,Is it going smoothly?
-TXT-1516,story,ウルトラザウルスの受け取りは,0x8001ad98,1,800cf54c,32,15,The receipt of the Ultrasaurus
-TXT-1517,story,北上する！,0x8001adb8,1,800cf694,12,5,We'll head north!
-TXT-1518,story,よし、海側のルートを通って,0x8001adc4,1,800cf690,28,13,"Good, take the sea-side route"
+TXT-1515,story,順調に進んでいるか？,0x8001ad80,1,800cf550,24,11,going smoothly?
+TXT-1516,story,ウルトラザウルスの受け取りは,0x8001ad98,1,800cf54c,32,15,Is the Ultrasaurus handover
+TXT-1517,story,北上する！,0x8001adb8,1,800cf694,12,5,and head north!
+TXT-1518,story,よし、海側のルートを通って,0x8001adc4,1,800cf690,28,13,Good. Take the coastal route
 TXT-1519,story,敵本隊が到着する前に終了,0x8001ade0,1,800cf660,28,13,the Ultrasaurus before
 TXT-1520,story,ウルトラザウルスの積みこみ、,0x8001adfc,1,800cf65c,32,15,We finished loading
 TXT-1521,story,時間がない。頼むぞ！,0x8001ae1c,1,800cf89c,24,11,There's no time. Please!
 TXT-1522,story,聞いてのとおりだ。,0x8001ae34,1,800cf898,20,9,As you heard.
-TXT-1523,story,ゾイドが行動不能になります。,0x8001ae48,1,800cf868,32,15,The Zoids will become immobile.
-TXT-1524,story,この調子でゆくと、２０分後に,0x8001ae68,1,800cf864,32,15,"At this rate, in 20 minutes"
-TXT-1525,story,使い物にならなくする気だ！,0x8001ae88,1,800cf838,28,13,They intend to make them useless!
+TXT-1523,story,ゾイドが行動不能になります。,0x8001ae48,1,800cf868,32,15,shut down in 20 minutes.
+TXT-1524,story,この調子でゆくと、２０分後に,0x8001ae68,1,800cf864,32,15,"At this rate, our Zoids will"
+TXT-1525,story,使い物にならなくする気だ！,0x8001ae88,1,800cf838,28,13,disable all of our Zoids!
 TXT-1526,story,帝国は、こっちのゾイドを,0x8001aea4,1,800cf834,28,13,The Empire is trying to
 TXT-1527,story,ゾイドを狂わす電磁波か！,0x8001aec0,1,800cf820,28,13,Electromagnetic waves to disrupt Zoids!
 TXT-1528,story,レアヘルツ？,0x8001aedc,1,800cf81c,16,7,Rare Hertz?
-TXT-1529,story,いるようです。,0x8001aeec,1,800cf7f0,16,7,It seems there is.
-TXT-1530,story,発生装置が組み込まれて,0x8001aefc,1,800cf7ec,24,11,A generator is built in.
-TXT-1531,story,敵ゾイドにレアヘルツの,0x8001af14,1,800cf7e8,24,11,The enemy Zoid has a Rare Hertz
+TXT-1529,story,いるようです。,0x8001aeec,1,800cf7f0,16,7,built right into it.
+TXT-1530,story,発生装置が組み込まれて,0x8001aefc,1,800cf7ec,24,11,have a Rare Hertz generator
+TXT-1531,story,敵ゾイドにレアヘルツの,0x8001af14,1,800cf7e8,24,11,That enemy Zoid seems to
 TXT-1532,story,レアヘルツの上昇を確認。,0x8001af2c,1,800cf7d4,28,13,Rare Hertz increase confirmed.
 TXT-1533,story,あ、待ってください。,0x8001af48,1,800cf7c0,24,11,"Ah, please wait."
 TXT-1534,story,停止しました。,0x8001af60,1,800cf75c,16,7,It stopped.
 TXT-1535,story,本隊と距離をおいて,0x8001af70,1,800cf758,20,9,Keep your distance from the main force.
 TXT-1536,story,四方向より、帝国ゾイド接近。,0x8001af84,1,800cf730,32,15,Imperial Zoids closing from four sides.
-TXT-1537,story,がんばってほしい。,0x8001afa4,1,800cf908,20,9,I want you to do your best.
+TXT-1537,story,がんばってほしい。,0x8001afa4,1,800cf908,20,9,I'm counting on you.
 TXT-1538,story,これからも厳しくなるが、,0x8001afb8,1,800cf904,28,13,"It will be tough from now on, but"
-TXT-1539,story,くるようだな。,0x8001afd4,1,800cf8f0,16,7,It seems they're coming.
-TXT-1540,story,敵もさまざまな手で攻めて,0x8001afe4,1,800cf8ec,28,13,The enemy attacks with various methods.
+TXT-1539,story,くるようだな。,0x8001afd4,1,800cf8f0,16,7,tactic they have.
+TXT-1540,story,敵もさまざまな手で攻めて,0x8001afe4,1,800cf8ec,28,13,The enemy is trying every
 TXT-1541,story,ブラキオスをねらえ！,0x8001b000,1,800cf9e0,24,11,Aim for the Brachios!
 TXT-1542,story,総員！戦闘配備！,0x8001b018,1,800cf9dc,20,9,All hands! Battle stations!
-TXT-1543,story,遅れたものと思われます。,0x8001b02c,1,800cf9a4,28,13,It seems we were late.
-TXT-1544,story,水中からの接近で、発見が,0x8001b048,1,800cf9a0,28,13,"Approaching underwater, detection was"
-TXT-1545,story,水中部隊です。,0x8001b064,1,800cf98c,16,7,It's an underwater unit.
-TXT-1546,story,ブラキオスを中心とした,0x8001b074,1,800cf988,24,11,With the Brachios at its center
+TXT-1543,story,遅れたものと思われます。,0x8001b02c,1,800cf9a4,28,13,so we spotted them late.
+TXT-1544,story,水中からの接近で、発見が,0x8001b048,1,800cf9a0,28,13,"They approached underwater,"
+TXT-1545,story,水中部隊です。,0x8001b064,1,800cf98c,16,7,led by Brachios.
+TXT-1546,story,ブラキオスを中心とした,0x8001b074,1,800cf988,24,11,It's an underwater unit
 TXT-1547,story,敵ゾイドが接近してきます。,0x8001b08c,1,800cf984,28,13,Enemy Zoids are approaching.
 TXT-1548,story,海路で、グレイラストに上陸,0x8001b0a8,1,800cf948,28,13,Land at Grey Last by sea route.
 TXT-1549,story,ここダイノ島で、装備を整え、,0x8001b0c4,1,800cf944,32,15,"Here on Dino Island, prepare equipment,"
@@ -1639,7 +1639,7 @@ TXT-1585,story,準備が整いしだい、これを,0x8001b440,1,800cfe1c,28,13,
 TXT-1586,story,退却したようだ。,0x8001b45c,1,800cfe08,20,9,seems to have withdrawn.
 TXT-1587,story,しかし、帝国の主力部隊は,0x8001b470,1,800cfe04,28,13,But the Empire's main force
 TXT-1588,story,良くやってくれた。,0x8001b48c,1,800cfdf0,20,9,Well done.
-TXT-1589,story,がんばってください。,0x8001b4a0,1,800cffe0,24,11,do your best.
+TXT-1589,story,がんばってください。,0x8001b4a0,1,800cffe0,24,11,give it your all.
 TXT-1590,story,戦力的に難しい状況ですが、,0x8001b4b8,1,800cffdc,28,13,"This will be tough, but"
 TXT-1591,story,出撃できません。,0x8001b4d4,1,800cffc8,20,9,L-types and larger can't deploy.
 TXT-1592,story,基地内ですので、Ｌ型以上は,0x8001b4e8,1,800cffc4,28,13,We're inside the base.
@@ -1816,7 +1816,7 @@ TXT-1725,ui,『二重スパイ』のカードを,0x8001c1a4,1,800d187c,28,13,Pla
 TXT-1726,ui,発動しました。,0x8001c1c0,1,800d18c0,16,7,took effect.
 TXT-1727,ui,『二重スパイ』の効果が,0x8001c1d0,1,800d18bc,24,11,Double Agent
 TXT-1728,ui,ミサイルの着弾地点を,0x8001c1e8,1,800d19ac,24,11,Choose the
-TXT-1729,ui,ミサイルの着弾地点は,0x8001c200,1,800d19ec,24,11,Fire a missile
+TXT-1729,ui,ミサイルの着弾地点は,0x8001c200,1,800d19ec,24,11,Missile impact point:
 TXT-1730,ui,ＨＰが回復します。,0x8001c218,1,800d1a80,20,9,per pip rolled.
 TXT-1731,ui,ダイス目×１００ポイントの,0x8001c22c,1,800d1a7c,28,13,Heal 100 HP
 TXT-1732,ui,攻撃や反撃が行えません。,0x8001c248,1,800d1aec,28,13,until next turn.

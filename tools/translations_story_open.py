@@ -29,7 +29,7 @@ STORY_OPEN = {
     "TXT-1592": "We're inside the base.",
     "TXT-1591": "L-types and larger can't deploy.",
     "TXT-1590": "This will be tough, but",
-    "TXT-1589": "do your best.",
+    "TXT-1589": "give it your all.",
     "TXT-1366": "Well done.",
 
     # Reflection after the opening battle

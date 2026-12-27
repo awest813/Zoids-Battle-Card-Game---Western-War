@@ -105,7 +105,7 @@ UI = {
     "TXT-1726": "took effect.",
     "TXT-1727": "Double Agent",
     "TXT-1728": "Choose the",
-    "TXT-1729": "Fire a missile",
+    "TXT-1729": "Missile impact point:",
     "TXT-1730": "per pip rolled.",
     "TXT-1731": "Heal 100 HP",
     "TXT-1732": "until next turn.",

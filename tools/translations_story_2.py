@@ -5,7 +5,7 @@ STORY_2 = {
     "TXT-0602": "Deployed Zoids: 8",
     "TXT-0603": "Deployable Zoids: 4 only",
     "TXT-0604": "Deployment points: 80P",
-    "TXT-0605": "Do your best.",
+    "TXT-0605": "Give it your best.",
     "TXT-0606": "Everything is ready.",
     "TXT-0607": "in a training exercise.",
     "TXT-0608": "show them what you can do",

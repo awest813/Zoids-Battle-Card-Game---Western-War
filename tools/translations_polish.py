@@ -15,7 +15,7 @@ POLISH = {
     "TXT-1142": "But there truly isn't much time.",
     "TXT-1281": "I am Lt. Col. Schwarz of the Imperial Army.",
     "TXT-1290": "You two will defend the new base.",
-    "TXT-1294": "A base at South Europa's northern tip.",
+    "TXT-1294": "a defensive base at the",
     "TXT-1307": "Keep them away from the new base!",
     "TXT-1347": "Good, the North Europa base is",
     "TXT-1410": "Then if we're going to strike,",

@@ -67,7 +67,7 @@ TXT-0065,00299c,8001219c,27,13,system,inplace,1,800122ac,28,13,27,P0,translated,
 TXT-0066,0029b8,800121b8,27,13,system,inplace,1,800122b0,27,13,26,P0,translated,シナリオデータがありません,No scenario.,1 pointer(s); patch record in place; hash substitution
 TXT-0067,002ae4,800122e4,13,6,system,hash,0,,13,6,12,P0,translated,は　いいいえ,YesNo ,dispatch-arg content hash; fallback static patch
 TXT-0068,002f7c,8001277c,9,4,voice,inplace,1,800c3f70,12,5,11,P2,translated,うわっ！,Whoa!,1 pointer(s); pointer redirection
-TXT-0069,002f88,80012788,19,9,voice,inplace,1,800c3f6c,20,9,19,P2,translated,がんばってくれよ…,Do your best...,1 pointer(s); pointer redirection
+TXT-0069,002f88,80012788,19,9,voice,inplace,1,800c3f6c,20,9,19,P2,translated,がんばってくれよ…,Give it your all...,1 pointer(s); pointer redirection
 TXT-0070,002f9c,8001279c,11,5,voice,inplace,1,800c3f68,12,5,11,P2,translated,もう少しだ,Almost there.,1 pointer(s); pointer redirection
 TXT-0071,002fa8,800127a8,23,11,voice,inplace,1,800c3f64,24,11,23,P2,translated,まだまだ、いけるさっ！,We can still go!,1 pointer(s); pointer redirection
 TXT-0072,002fc0,800127c0,17,8,voice,inplace,1,800c3f60,20,9,19,P2,translated,これでどうだっ！,How's this!,1 pointer(s); pointer redirection
@@ -238,7 +238,7 @@ TXT-0236,003d6c,8001356c,17,8,voice,inplace,1,800c43f4,20,9,19,P2,translated,ハ
 TXT-0237,003d80,80013580,17,8,voice,inplace,1,800c43f0,20,9,19,P2,translated,よーくねらってよ,Aim carefully.,1 pointer(s); pointer redirection
 TXT-0238,003d94,80013594,17,8,voice,inplace,1,800c43ec,20,9,19,P2,translated,いっくわよーっ！,Here I go!,1 pointer(s); pointer redirection
 TXT-0239,003da8,800135a8,17,8,voice,inplace,1,800c43e8,20,9,19,P2,translated,よーし、そこっ！,"All right, there!",1 pointer(s); pointer redirection
-TXT-0240,003dbc,800135bc,17,8,voice,inplace,1,800c448c,20,9,19,P2,translated,しかたがねぇなぁ,Can't be helped.,1 pointer(s); pointer redirection
+TXT-0240,003dbc,800135bc,17,8,voice,inplace,1,800c448c,20,9,19,P2,translated,しかたがねぇなぁ,"No choice, huh?",1 pointer(s); pointer redirection
 TXT-0241,003dd0,800135d0,21,10,voice,inplace,1,800c4488,24,11,23,P2,translated,やられちゃったものは,"If I've been beaten,",1 pointer(s); pointer redirection
 TXT-0242,003de8,800135e8,29,14,voice,inplace,1,800c4484,32,15,31,P2,translated,こりゃ、ちょっとヤバイかな？,"Whoa, this might be bad...",1 pointer(s); pointer redirection
 TXT-0243,003e08,80013608,25,12,voice,inplace,1,800c4480,28,13,27,P2,translated,オレばっかり狙うなよな！,Don't just target me!,1 pointer(s); pointer redirection
@@ -451,8 +451,8 @@ TXT-0449,00510c,8001490c,27,13,story,inplace,3,800c54cc,28,13,27,P1,translated,�
 TXT-0450,005128,80014928,13,6,story,inplace,1,800c5540,16,7,15,P1,translated,　　　の破壊, destroyed,1 pointer(s); pointer redirection
 TXT-0451,005138,80014938,29,14,story,inplace,1,800c553c,32,15,31,P1,translated,勝利：ゴジュラス　ジ・オーガ,Gojulas Ogre,1 pointer(s); pointer redirection
 TXT-0452,005158,80014958,23,11,story,inplace,1,800c5510,24,11,23,P1,translated,今のうちに破壊するぞ！,Let's destroy it while we can!,1 pointer(s); pointer redirection
-TXT-0453,005170,80014970,17,8,story,inplace,1,800c550c,20,9,19,P1,translated,固定されている。,It's fixed in place.,1 pointer(s); pointer redirection
-TXT-0454,005184,80014984,25,12,story,inplace,1,800c5508,28,13,27,P1,translated,ゴジュラスはカタパルトに,The Gojulas is on the catapult,1 pointer(s); pointer redirection
+TXT-0453,005170,80014970,17,8,story,inplace,1,800c550c,20,9,19,P1,translated,固定されている。,the catapult.,1 pointer(s); pointer redirection
+TXT-0454,005184,80014984,25,12,story,inplace,1,800c5508,28,13,27,P1,translated,ゴジュラスはカタパルトに,The Gojulas is locked onto,1 pointer(s); pointer redirection
 TXT-0455,0051a0,800149a0,9,4,story,inplace,2,800c5584,12,5,11,P1,translated,『魚雷』,Torpedo,2 pointer(s); pointer redirection
 TXT-0456,0051ac,800149ac,17,8,story,inplace,1,800c55c8,20,9,19,P1,translated,一時退却しよう！,Let's retreat for now!,1 pointer(s); pointer redirection
 TXT-0457,0051c0,800149c0,19,9,story,inplace,1,800c55c4,20,9,19,P1,translated,恐るべきパワーだ。,What terrible power.,1 pointer(s); pointer redirection
@@ -554,8 +554,8 @@ TXT-0552,005a34,80015234,15,7,story,inplace,1,800c7530,16,7,15,P1,translated,や
 TXT-0553,005a44,80015244,29,14,story,inplace,1,800c75b0,32,15,31,P1,translated,勝利：ジェノブレイカーの破壊,Geno Breaker,1 pointer(s); pointer redirection
 TXT-0554,005a64,80015264,29,14,story,inplace,1,800c7638,32,15,31,P1,translated,慣れない機体ではこんなものだ,This is all I can do in an unfamiliar unit.,1 pointer(s); pointer redirection
 TXT-0555,005a84,80015284,11,5,story,inplace,1,800c7634,12,5,11,P1,translated,まぁいい。,"Well, fine.",1 pointer(s); pointer redirection
-TXT-0556,005a90,80015290,17,8,story,inplace,1,800c76d8,20,9,19,P1,translated,上陸になります。,We're landing.,1 pointer(s); pointer redirection
-TXT-0557,005aa4,800152a4,29,14,story,inplace,1,800c76d4,32,15,31,P1,translated,ゾイドを敵の領地に移動すると,Moving a Zoid into enemy territory,1 pointer(s); pointer redirection
+TXT-0556,005a90,80015290,17,8,story,inplace,1,800c76d8,20,9,19,P1,translated,上陸になります。,to make a landing.,1 pointer(s); pointer redirection
+TXT-0557,005aa4,800152a4,29,14,story,inplace,1,800c76d4,32,15,31,P1,translated,ゾイドを敵の領地に移動すると,Move a Zoid into enemy territory,1 pointer(s); pointer redirection
 TXT-0558,005ac4,800152c4,9,4,story,inplace,1,800c76d0,12,5,11,P1,translated,『上陸』,Land,1 pointer(s); pointer redirection
 TXT-0559,005ad0,800152d0,21,10,story,inplace,1,800c76b8,24,11,23,P1,translated,敗北：味方４体の破壊,Lose: 4 down,1 pointer(s); pointer redirection
 TXT-0560,005ae8,800152e8,27,13,story,inplace,1,800c76b4,28,13,27,P1,translated,勝利：敵の全滅・５体の上陸,Rout or land 5,1 pointer(s); pointer redirection
@@ -603,7 +603,7 @@ TXT-0601,005ef8,800156f8,29,14,story,inplace,1,800c9278,32,15,31,P1,translated,�
 TXT-0602,005f18,80015718,17,8,story,inplace,1,800c9260,20,9,19,P1,translated,出撃ゾイド：８体,Deploy 8 Zoids,1 pointer(s); pointer redirection
 TXT-0603,005f2c,8001572c,25,12,story,inplace,1,800c9408,28,13,27,P1,translated,出撃可能ゾイド：４体限定,4 Zoids only,1 pointer(s); pointer redirection
 TXT-0604,005f48,80015748,21,10,story,inplace,1,800c9488,24,11,23,P1,translated,配備ポイント：８０Ｐ,80 deploy pts,1 pointer(s); pointer redirection
-TXT-0605,005f60,80015760,23,11,story,inplace,1,800c9940,24,11,23,P1,translated,がんばってくれたまえ。,Do your best.,1 pointer(s); pointer redirection
+TXT-0605,005f60,80015760,23,11,story,inplace,1,800c9940,24,11,23,P1,translated,がんばってくれたまえ。,Give it your best.,1 pointer(s); pointer redirection
 TXT-0606,005f78,80015778,25,12,story,inplace,1,800c993c,28,13,27,P1,translated,演習の準備は整っている。,Everything is ready.,1 pointer(s); pointer redirection
 TXT-0607,005f94,80015794,21,10,story,inplace,1,800c9928,24,11,23,P1,translated,見せてやってほしい。,in a training exercise.,1 pointer(s); pointer redirection
 TXT-0608,005fac,800157ac,23,11,story,inplace,1,800c9924,24,11,23,P1,translated,演習を行い、君の実力を,show them what you can do,1 pointer(s); pointer redirection
@@ -880,12 +880,12 @@ TXT-0878,007968,80017168,23,11,story,inplace,1,800cb030,24,11,23,P1,translated,�
 TXT-0879,007980,80017180,21,10,story,inplace,1,800caff8,24,11,23,P1,translated,通信が入っています。,We have a transmission.,1 pointer(s); pointer redirection
 TXT-0880,007998,80017198,13,6,story,inplace,1,800caff4,16,7,15,P1,translated,敵部隊接近。,Enemy unit approaching.,1 pointer(s); pointer redirection
 TXT-0881,0079a8,800171a8,13,6,story,inplace,1,800cb1e0,16,7,15,P1,translated,先を急ごう！,Let's hurry!,1 pointer(s); pointer redirection
-TXT-0882,0079b8,800171b8,13,6,story,inplace,1,800cb1b0,16,7,15,P1,translated,思われます。,It is thought.,1 pointer(s); pointer redirection
-TXT-0883,0079c8,800171c8,19,9,story,inplace,1,800cb1ac,20,9,19,P1,translated,共和国の研究施設と,A Republic research facility,1 pointer(s); pointer redirection
+TXT-0882,0079b8,800171b8,13,6,story,inplace,1,800cb1b0,16,7,15,P1,translated,思われます。,Republic research facility.,1 pointer(s); pointer redirection
+TXT-0883,0079c8,800171c8,19,9,story,inplace,1,800cb1ac,20,9,19,P1,translated,共和国の研究施設と,It appears to be a,1 pointer(s); pointer redirection
 TXT-0884,0079dc,800171dc,19,9,story,inplace,1,800cb1a8,20,9,19,P1,translated,建造物があります。,There is a structure.,1 pointer(s); pointer redirection
 TXT-0885,0079f0,800171f0,23,11,story,inplace,1,800cb17c,24,11,23,P1,translated,大尉、この先に反応は？,"Captain, any reaction ahead?",1 pointer(s); pointer redirection
-TXT-0886,007a08,80017208,23,11,story,inplace,1,800cb154,24,11,23,P1,translated,できたかもしれないな。,It might have been possible.,1 pointer(s); pointer redirection
-TXT-0887,007a20,80017220,27,13,story,inplace,1,800cb150,28,13,27,P1,translated,うまい酒をくみかわすことが,We could share a good drink.,1 pointer(s); pointer redirection
+TXT-0886,007a08,80017208,23,11,story,inplace,1,800cb154,24,11,23,P1,translated,できたかもしれないな。,a good drink together.,1 pointer(s); pointer redirection
+TXT-0887,007a20,80017220,27,13,story,inplace,1,800cb150,28,13,27,P1,translated,うまい酒をくみかわすことが,We might have shared,1 pointer(s); pointer redirection
 TXT-0888,007a3c,8001723c,25,12,story,inplace,1,800cb14c,28,13,27,P1,translated,おたがい、戦争でなければ,If only there weren't a war.,1 pointer(s); pointer redirection
 TXT-0889,007a58,80017258,17,8,story,inplace,1,800cb138,20,9,19,P1,translated,アーバインか…。,"Irvine, huh...",1 pointer(s); pointer redirection
 TXT-0890,007a6c,8001726c,17,8,story,inplace,1,800cb268,20,9,19,P1,translated,やっかいだな…。,This is troublesome...,1 pointer(s); pointer redirection
@@ -902,14 +902,14 @@ TXT-0900,007b54,80017354,27,13,story,inplace,1,800cb2d0,28,13,27,P1,translated,�
 TXT-0901,007b70,80017370,17,8,story,inplace,5,800cb2a4,20,9,19,P1,translated,ごくろうだった。,Good work.,5 pointer(s); pointer redirection
 TXT-0902,007b84,80017384,9,4,story,inplace,1,800cb408,12,5,11,P1,translated,いくぞ。,Let's go.,1 pointer(s); pointer redirection
 TXT-0903,007b90,80017390,21,10,story,inplace,1,800cb404,24,11,23,P1,translated,整備中の今が好機だ。,Now's our chance while it's being serviced.,1 pointer(s); pointer redirection
-TXT-0904,007ba8,800173a8,19,9,story,inplace,1,800cb3f0,20,9,19,P1,translated,いいかもしれない。,That might be good.,1 pointer(s); pointer redirection
-TXT-0905,007bbc,800173bc,23,11,story,inplace,1,800cb3ec,24,11,23,P1,translated,今のうちにたたいた方が,We should strike while we can.,1 pointer(s); pointer redirection
-TXT-0906,007bd4,800173d4,27,13,story,inplace,1,800cb3e8,28,13,27,P1,translated,まだ、研究段階のようだが、,"It seems still in the research stage, but",1 pointer(s); pointer redirection
-TXT-0907,007bf0,800173f0,27,13,story,inplace,1,800cb3d4,28,13,27,P1,translated,乗ったゾイドと似ている…。,It resembles the Zoid I rode...,1 pointer(s); pointer redirection
-TXT-0908,007c0c,8001740c,27,13,story,inplace,1,800cb3d0,28,13,27,P1,translated,以前戦った、オーガノイドの,The Organoid we fought before,1 pointer(s); pointer redirection
+TXT-0904,007ba8,800173a8,19,9,story,inplace,1,800cb3f0,20,9,19,P1,translated,いいかもしれない。,while we have the chance.,1 pointer(s); pointer redirection
+TXT-0905,007bbc,800173bc,23,11,story,inplace,1,800cb3ec,24,11,23,P1,translated,今のうちにたたいた方が,we should probably strike,1 pointer(s); pointer redirection
+TXT-0906,007bd4,800173d4,27,13,story,inplace,1,800cb3e8,28,13,27,P1,translated,まだ、研究段階のようだが、,"It's still a prototype, so",1 pointer(s); pointer redirection
+TXT-0907,007bf0,800173f0,27,13,story,inplace,1,800cb3d4,28,13,27,P1,translated,乗ったゾイドと似ている…。,carried the Organoid we fought...,1 pointer(s); pointer redirection
+TXT-0908,007c0c,8001740c,27,13,story,inplace,1,800cb3d0,28,13,27,P1,translated,以前戦った、オーガノイドの,It resembles the Zoid that,1 pointer(s); pointer redirection
 TXT-0909,007c28,80017428,13,6,story,inplace,1,800cb3cc,16,7,15,P1,translated,あの迫力…、,That intensity...,1 pointer(s); pointer redirection
-TXT-0910,007c38,80017438,15,7,story,inplace,1,800cb3b8,16,7,15,P1,translated,ゾイドなのか？,Is that a Zoid?,1 pointer(s); pointer redirection
-TXT-0911,007c48,80017448,27,13,story,inplace,1,800cb3b4,28,13,27,P1,translated,あれが新システムを搭載した,That's the one equipped with the new system,1 pointer(s); pointer redirection
+TXT-0910,007c38,80017438,15,7,story,inplace,1,800cb3b8,16,7,15,P1,translated,ゾイドなのか？,with the new system?,1 pointer(s); pointer redirection
+TXT-0911,007c48,80017448,27,13,story,inplace,1,800cb3b4,28,13,27,P1,translated,あれが新システムを搭載した,Is that the Zoid equipped,1 pointer(s); pointer redirection
 TXT-0912,007c64,80017464,21,10,story,inplace,1,800cb388,24,11,23,P1,translated,思われる機体を確認。,Confirmed the suspected unit.,1 pointer(s); pointer redirection
 TXT-0913,007c7c,8001747c,23,11,story,inplace,1,800cb384,24,11,23,P1,translated,施設中央にゴジュラスと,"In the center of the facility, a Gojulas and",1 pointer(s); pointer redirection
 TXT-0914,007c94,80017494,25,12,story,inplace,1,800cb370,28,13,27,P1,translated,共和国の研究施設に接近。,Approaching the Republic research facility.,1 pointer(s); pointer redirection
@@ -943,7 +943,7 @@ TXT-0941,007f1c,8001771c,15,7,story,inplace,1,800cb71c,16,7,15,P1,translated,と
 TXT-0942,007f2c,8001772c,29,14,story,inplace,1,800cb718,32,15,31,P1,translated,うまく、使えば良い戦力になる,It could be a powerful weapon,1 pointer(s); pointer redirection
 TXT-0943,007f4c,8001774c,11,5,story,inplace,1,800cb704,12,5,11,P1,translated,だったな。,destructive power!,1 pointer(s); pointer redirection
 TXT-0944,007f58,80017758,25,12,story,inplace,1,800cb700,28,13,27,P1,translated,しかし、すさまじい破壊力,What,1 pointer(s); pointer redirection
-TXT-0945,007f74,80017774,21,10,story,inplace,1,800cb6ec,24,11,23,P1,translated,おさまったようだ…。,It seems to have settled down...,1 pointer(s); pointer redirection
+TXT-0945,007f74,80017774,21,10,story,inplace,1,800cb6ec,24,11,23,P1,translated,おさまったようだ…。,Things seem to have calmed down...,1 pointer(s); pointer redirection
 TXT-0946,007f8c,8001778c,17,8,story,inplace,1,800cb6c0,20,9,19,P1,translated,正常動作を確認。,Systems OK.,1 pointer(s); pointer redirection
 TXT-0947,007fa0,800177a0,23,11,story,inplace,1,800cb6bc,24,11,23,P1,translated,デススティンガー停止。,Death Stinger halted.,1 pointer(s); pointer redirection
 TXT-0948,007fb8,800177b8,15,7,story,inplace,1,800cb858,16,7,15,P1,translated,全員戦闘配備！,"All hands, battle stations!",1 pointer(s); pointer redirection
@@ -1024,8 +1024,8 @@ TXT-1022,008680,80017e80,27,13,story,inplace,1,800cc10c,28,13,27,P1,translated,�
 TXT-1023,00869c,80017e9c,17,8,story,inplace,1,800cc108,20,9,19,P1,translated,逃げ出すだろう。,They'll run away.,1 pointer(s); pointer redirection
 TXT-1024,0086b0,80017eb0,25,12,story,inplace,1,800cc104,28,13,27,P1,translated,群れのリーダーを倒せば、,"If we defeat the pack leader,",1 pointer(s); pointer redirection
 TXT-1025,0086cc,80017ecc,25,12,story,inplace,1,800cc0ac,28,13,27,P1,translated,作戦のじゃまでしかない。,They're only a hindrance to the operation.,1 pointer(s); pointer redirection
-TXT-1026,0086e8,80017ee8,11,5,story,inplace,1,800cc0a8,12,5,11,P1,translated,ゾイドだ。,They're Zoids.,1 pointer(s); pointer redirection
-TXT-1027,0086f4,80017ef4,25,12,story,inplace,1,800cc0a4,28,13,27,P1,translated,しょせんは、ゴミとなった,"In the end, they're just garbage",1 pointer(s); pointer redirection
+TXT-1026,0086e8,80017ee8,11,5,story,inplace,1,800cc0a8,12,5,11,P1,translated,ゾイドだ。,discarded scrap Zoids.,1 pointer(s); pointer redirection
+TXT-1027,0086f4,80017ef4,25,12,story,inplace,1,800cc0a4,28,13,27,P1,translated,しょせんは、ゴミとなった,"In the end, they're just",1 pointer(s); pointer redirection
 TXT-1028,008710,80017f10,25,12,story,inplace,1,800cc078,28,13,27,P1,translated,何か原因があるのでは…？,Could there be some cause...?,1 pointer(s); pointer redirection
 TXT-1029,00872c,80017f2c,29,14,story,inplace,1,800cc070,32,15,31,P1,translated,こんなところで、群れをつくる,Forming a pack in a place like this,1 pointer(s); pointer redirection
 TXT-1030,00874c,80017f4c,21,10,story,inplace,1,800cc044,24,11,23,P1,translated,野良ゾイドのようだ。,They seem to be wild Zoids.,1 pointer(s); pointer redirection
@@ -1039,12 +1039,12 @@ TXT-1037,0087fc,80017ffc,27,13,story,inplace,1,800cc2cc,28,13,27,P1,translated,�
 TXT-1038,008818,80018018,29,14,story,inplace,1,800cc2c4,32,15,31,P1,translated,まだ、作戦開始までには時間が,There's still time before the operation.,1 pointer(s); pointer redirection
 TXT-1039,008838,80018038,17,8,story,inplace,1,800cc298,20,9,19,P1,translated,多いというが…。,"I hear there are many, but...",1 pointer(s); pointer redirection
 TXT-1040,00884c,8001804c,27,13,story,inplace,1,800cc294,28,13,27,P1,translated,エウロペには、まだ見ぬ謎が,Europa still holds unseen mysteries.,1 pointer(s); pointer redirection
-TXT-1041,008868,80018068,11,5,story,inplace,1,800cc280,12,5,11,P1,translated,やはり…。,As expected...,1 pointer(s); pointer redirection
-TXT-1042,008874,80018074,25,12,story,inplace,1,800cc254,28,13,27,P1,translated,遺跡のためと思われます。,It is thought to be because of the ruins.,1 pointer(s); pointer redirection
-TXT-1043,008890,80018090,25,12,story,inplace,1,800cc250,28,13,27,P1,translated,ゾイドが群れていたのは、,The reason the Zoids gathered was,1 pointer(s); pointer redirection
+TXT-1041,008868,80018068,11,5,story,inplace,1,800cc280,12,5,11,P1,translated,やはり…。,Just as I thought...,1 pointer(s); pointer redirection
+TXT-1042,008874,80018074,25,12,story,inplace,1,800cc254,28,13,27,P1,translated,遺跡のためと思われます。,because of the ruins.,1 pointer(s); pointer redirection
+TXT-1043,008890,80018090,25,12,story,inplace,1,800cc250,28,13,27,P1,translated,ゾイドが群れていたのは、,The Zoids likely gathered,1 pointer(s); pointer redirection
 TXT-1044,0088ac,800180ac,23,11,story,inplace,1,800cc23c,24,11,23,P1,translated,前方に古代遺跡を確認。,Ancient ruins confirmed ahead.,1 pointer(s); pointer redirection
-TXT-1045,0088c4,800180c4,13,6,story,inplace,1,800cc358,16,7,15,P1,translated,いうわけか。,So that's why.,1 pointer(s); pointer redirection
-TXT-1046,0088d4,800180d4,25,12,story,inplace,1,800cc354,28,13,27,P1,translated,海路での移動は難しい…と,Moving by sea is difficult... so,1 pointer(s); pointer redirection
+TXT-1045,0088c4,800180c4,13,6,story,inplace,1,800cc358,16,7,15,P1,translated,いうわけか。,out of the question...,1 pointer(s); pointer redirection
+TXT-1046,0088d4,800180d4,25,12,story,inplace,1,800cc354,28,13,27,P1,translated,海路での移動は難しい…と,So moving by sea is,1 pointer(s); pointer redirection
 TXT-1047,0088f0,800180f0,27,13,story,inplace,1,800cc350,28,13,27,P1,translated,あの基地を壊さないかぎり、,"Unless we destroy that base,",1 pointer(s); pointer redirection
 TXT-1048,00890c,8001810c,27,13,story,inplace,1,800cc324,28,13,27,P1,translated,前方に共和国の基地を確認。,Republic base confirmed ahead.,1 pointer(s); pointer redirection
 TXT-1049,008928,80018128,11,5,story,inplace,4,800cc310,12,5,11,P1,translated,しました。,of the Ubas Mountains.,4 pointer(s); pointer redirection
@@ -1063,12 +1063,12 @@ TXT-1061,008a44,80018244,29,14,story,inplace,1,800cc4b0,32,15,31,P1,translated,�
 TXT-1062,008a64,80018264,29,14,story,inplace,1,800cc484,32,15,31,P1,translated,遺跡周辺に野良ゾイドを確認。,Wild Zoids confirmed around the ruins.,1 pointer(s); pointer redirection
 TXT-1063,008a84,80018284,13,6,story,inplace,1,800cc558,16,7,15,P1,translated,うつります。,We will move on.,1 pointer(s); pointer redirection
 TXT-1064,008a94,80018294,25,12,story,inplace,1,800cc554,28,13,27,P1,translated,引き続き、遺跡内の調査に,Continue investigating the ruins.,1 pointer(s); pointer redirection
-TXT-1065,008ab0,800182b0,29,14,story,inplace,1,800cc528,32,15,31,P1,translated,どうやら、かたづいたようだね,It seems it's been settled.,1 pointer(s); pointer redirection
+TXT-1065,008ab0,800182b0,29,14,story,inplace,1,800cc528,32,15,31,P1,translated,どうやら、かたづいたようだね,Looks like that's settled.,1 pointer(s); pointer redirection
 TXT-1066,008ad0,800182d0,19,9,story,inplace,1,800cc6c4,20,9,19,P1,translated,てはいかんのか…。,Can't we...?,1 pointer(s); pointer redirection
 TXT-1067,008ae4,800182e4,29,14,story,inplace,1,800cc6c0,32,15,31,P1,translated,量に加えて、時間とも戦わなく,"In addition to numbers, we must fight time.",1 pointer(s); pointer redirection
 TXT-1068,008b04,80018304,27,13,story,inplace,1,800cc690,28,13,27,P1,translated,作戦開始まで、時間があまり,the operation begins,1 pointer(s); pointer redirection
-TXT-1069,008b20,80018320,21,10,story,inplace,1,800cc660,24,11,23,P1,translated,作戦が水の泡と化す。,The operation will be ruined.,1 pointer(s); pointer redirection
-TXT-1070,008b38,80018338,25,12,story,inplace,2,800cc65c,28,13,27,P1,translated,ニューヘリックシティでの,At New Helic City,2 pointer(s); pointer redirection
+TXT-1069,008b20,80018320,21,10,story,inplace,1,800cc660,24,11,23,P1,translated,作戦が水の泡と化す。,will be completely ruined.,1 pointer(s); pointer redirection
+TXT-1070,008b38,80018338,25,12,story,inplace,2,800cc65c,28,13,27,P1,translated,ニューヘリックシティでの,Our operation at New Helic City,2 pointer(s); pointer redirection
 TXT-1071,008b54,80018354,21,10,story,inplace,1,800cc658,24,11,23,P1,translated,ここでおさえないと、,"If we don't hold here,",1 pointer(s); pointer redirection
 TXT-1072,008b6c,8001836c,9,4,story,inplace,1,800cc644,12,5,11,P1,translated,むぅ…。,Hm...,1 pointer(s); pointer redirection
 TXT-1073,008b78,80018378,25,12,story,inplace,1,800cc618,28,13,27,P1,translated,デルポイからの増援です。,Reinforcements from Delphi.,1 pointer(s); pointer redirection
@@ -1274,11 +1274,11 @@ TXT-1272,009e7c,8001967c,25,12,story,inplace,1,800cdb5c,28,13,27,P1,translated,�
 TXT-1273,009e98,80019698,13,6,story,inplace,1,800cdb58,16,7,15,P1,translated,目的を変更。,Change of objective.,1 pointer(s); pointer redirection
 TXT-1274,009ea8,800196a8,23,11,story,inplace,1,800cdb44,24,11,23,P1,translated,追撃は無理のようだな。,Pursuit seems impossible.,1 pointer(s); pointer redirection
 TXT-1275,009ec0,800196c0,21,10,story,inplace,1,800cdb14,24,11,23,P1,translated,敵部隊、展開します！,"Enemy unit, deploying!",1 pointer(s); pointer redirection
-TXT-1276,009ed8,800196d8,19,9,story,inplace,1,800cdae8,20,9,19,P1,translated,かせがせてもらう。,We'll make them buy time.,1 pointer(s); pointer redirection
-TXT-1277,009eec,800196ec,27,13,story,inplace,1,800cdae4,28,13,27,P1,translated,部隊が退却するまでの時間を,The time until the unit retreats,1 pointer(s); pointer redirection
-TXT-1278,009f08,80019708,11,5,story,inplace,1,800cdad0,12,5,11,P1,translated,いかない。,We won't go.,1 pointer(s); pointer redirection
-TXT-1279,009f14,80019714,21,10,story,inplace,1,800cdacc,24,11,23,P1,translated,追撃をゆるすわけには,We can't allow pursuit.,1 pointer(s); pointer redirection
-TXT-1280,009f2c,8001972c,23,11,story,inplace,1,800cdac8,24,11,23,P1,translated,すまないが、これ以上の,"Sorry, but any more than this",1 pointer(s); pointer redirection
+TXT-1276,009ed8,800196d8,19,9,story,inplace,1,800cdae8,20,9,19,P1,translated,かせがせてもらう。,for our unit to retreat.,1 pointer(s); pointer redirection
+TXT-1277,009eec,800196ec,27,13,story,inplace,1,800cdae4,28,13,27,P1,translated,部隊が退却するまでの時間を,I'll buy enough time,1 pointer(s); pointer redirection
+TXT-1278,009f08,80019708,11,5,story,inplace,1,800cdad0,12,5,11,P1,translated,いかない。,any further.,1 pointer(s); pointer redirection
+TXT-1279,009f14,80019714,21,10,story,inplace,1,800cdacc,24,11,23,P1,translated,追撃をゆるすわけには,pursue our forces,1 pointer(s); pointer redirection
+TXT-1280,009f2c,8001972c,23,11,story,inplace,1,800cdac8,24,11,23,P1,translated,すまないが、これ以上の,"Sorry, but I can't let you",1 pointer(s); pointer redirection
 TXT-1281,009f44,80019744,29,14,story,inplace,1,800cdab4,32,15,31,P1,translated,私は帝国軍シュバルツ中佐だ。,I am Lt. Col. Schwarz of the Imperial Army.,1 pointer(s); pointer redirection
 TXT-1282,009f64,80019764,19,9,story,inplace,1,800cda7c,20,9,19,P1,translated,あ、通信開きます。,"Ah, a transmission is opening.",1 pointer(s); pointer redirection
 TXT-1283,009f78,80019778,29,14,story,inplace,1,800cda44,32,15,31,P1,translated,敵の本隊は、まだ先のはずだ。,The enemy main force should still be ahead.,1 pointer(s); pointer redirection
@@ -1291,9 +1291,9 @@ TXT-1289,00a008,80019808,15,7,story,inplace,1,800cdce8,16,7,15,P1,translated,お
 TXT-1290,00a018,80019818,27,13,story,inplace,1,800cdce4,28,13,27,P1,translated,２人には建設中の基地防衛を,You two will defend the new base.,1 pointer(s); pointer redirection
 TXT-1291,00a034,80019834,21,10,story,inplace,1,800cdcd0,24,11,23,P1,translated,わけではないだろう。,It's not that.,1 pointer(s); pointer redirection
 TXT-1292,00a04c,8001984c,27,13,story,inplace,1,800cdccc,28,13,27,P1,translated,帝国も指をくわえてみている,The Empire won't just stand by either.,1 pointer(s); pointer redirection
-TXT-1293,00a068,80019868,11,5,story,inplace,1,800cdcb8,12,5,11,P1,translated,建設する。,We will build it.,1 pointer(s); pointer redirection
-TXT-1294,00a074,80019874,29,14,story,inplace,1,800cdcb4,32,15,31,P1,translated,南エウロペの最北に防衛拠点を,A base at South Europa's northern tip.,1 pointer(s); pointer redirection
-TXT-1295,00a094,80019894,21,10,story,inplace,1,800cdcb0,24,11,23,P1,translated,これから、われわれは,"From now on, we",1 pointer(s); pointer redirection
+TXT-1293,00a068,80019868,11,5,story,inplace,1,800cdcb8,12,5,11,P1,translated,建設する。,north tip of South Europa.,1 pointer(s); pointer redirection
+TXT-1294,00a074,80019874,29,14,story,inplace,1,800cdcb4,32,15,31,P1,translated,南エウロペの最北に防衛拠点を,a defensive base at the,1 pointer(s); pointer redirection
+TXT-1295,00a094,80019894,21,10,story,inplace,1,800cdcb0,24,11,23,P1,translated,これから、われわれは,"From now on, we will build",1 pointer(s); pointer redirection
 TXT-1296,00a0ac,800198ac,25,12,story,inplace,1,800cdc84,28,13,27,P1,translated,よろしくおねがいします。,Pleased to meet you.,1 pointer(s); pointer redirection
 TXT-1297,00a0c8,800198c8,27,13,story,inplace,1,800cdc80,28,13,27,P1,translated,マミ・ブリジット少尉です。,Second Lieutenant Mami Bridget.,1 pointer(s); pointer redirection
 TXT-1298,00a0e4,800198e4,23,11,story,inplace,1,800cdc50,24,11,23,P1,translated,レイ・グレック中尉だ。,Lieutenant Ray Greck.,1 pointer(s); pointer redirection
@@ -1301,12 +1301,12 @@ TXT-1299,00a0fc,800198fc,17,8,story,inplace,1,800cdc24,20,9,19,P1,translated,ゾ
 TXT-1300,00a110,80019910,17,8,story,inplace,1,800cdc20,20,9,19,P1,translated,パイロット２名と,Two pilots and,1 pointer(s); pointer redirection
 TXT-1301,00a124,80019924,23,11,story,inplace,2,800cdc0c,24,11,23,P1,translated,増援が到着しています。,Reinforcements have arrived.,2 pointer(s); pointer redirection
 TXT-1302,00a13c,8001993c,27,13,story,inplace,1,800cdc08,28,13,27,P1,translated,ニューヘリックシティから、,"From New Helic City,",1 pointer(s); pointer redirection
-TXT-1303,00a158,80019958,29,14,story,inplace,1,800cdbdc,32,15,31,P1,translated,うまく逃げられてしまったな。,They got away well.,1 pointer(s); pointer redirection
-TXT-1304,00a178,80019978,17,8,story,inplace,1,800cdbb0,20,9,19,P1,translated,したもようです。,It seems they did.,1 pointer(s); pointer redirection
-TXT-1305,00a18c,8001998c,25,12,story,inplace,1,800cdbac,28,13,27,P1,translated,敵本隊、西エウロペに退却,Enemy main force retreating to West Europa.,1 pointer(s); pointer redirection
+TXT-1303,00a158,80019958,29,14,story,inplace,1,800cdbdc,32,15,31,P1,translated,うまく逃げられてしまったな。,They slipped right past us.,1 pointer(s); pointer redirection
+TXT-1304,00a178,80019978,17,8,story,inplace,1,800cdbb0,20,9,19,P1,translated,したもようです。,to have fled to West Europa.,1 pointer(s); pointer redirection
+TXT-1305,00a18c,8001998c,25,12,story,inplace,1,800cdbac,28,13,27,P1,translated,敵本隊、西エウロペに退却,The enemy main force seems,1 pointer(s); pointer redirection
 TXT-1306,00a1a8,800199a8,23,11,story,inplace,1,800cdb98,24,11,23,P1,translated,敵ゾイド、高速で離脱。,"Enemy Zoid, leaving at high speed.",1 pointer(s); pointer redirection
 TXT-1307,00a1c0,800199c0,29,14,story,inplace,1,800cdeb0,32,15,31,P1,translated,建設中の基地には近づけるな！,Keep them away from the new base!,1 pointer(s); pointer redirection
-TXT-1308,00a1e0,800199e0,17,8,story,inplace,1,800cde9c,20,9,19,P1,translated,やはり、きたか。,"As expected, they came.",1 pointer(s); pointer redirection
+TXT-1308,00a1e0,800199e0,17,8,story,inplace,1,800cde9c,20,9,19,P1,translated,やはり、きたか。,Just as I thought. They came.,1 pointer(s); pointer redirection
 TXT-1309,00a1f4,800199f4,11,5,story,inplace,1,800cde64,12,5,11,P1,translated,敵機接近。,Enemy approaching.,1 pointer(s); pointer redirection
 TXT-1310,00a200,80019a00,25,12,story,inplace,1,800ce280,28,13,27,P1,translated,後でお店の方によってね！,Drop by later!,1 pointer(s); pointer redirection
 TXT-1311,00a21c,80019a1c,13,6,story,inplace,1,800ce268,16,7,15,P1,translated,調子はどう？,How's it going?,1 pointer(s); pointer redirection
@@ -1321,8 +1321,8 @@ TXT-1319,00a2d4,80019ad4,23,11,story,inplace,1,800ce0d8,24,11,23,P1,translated,�
 TXT-1320,00a2ec,80019aec,27,13,story,inplace,1,800ce0d4,28,13,27,P1,translated,しかし、帝国が西エウロペに,"However, if the Empire is in West Europa",1 pointer(s); pointer redirection
 TXT-1321,00a308,80019b08,23,11,story,inplace,1,800ce0c0,24,11,23,P1,translated,北エウロペに進行する。,They will advance to North Europa.,1 pointer(s); pointer redirection
 TXT-1322,00a320,80019b20,21,10,story,inplace,1,800ce0bc,24,11,23,P1,translated,そこで、予定どおり、,"So, as planned,",1 pointer(s); pointer redirection
-TXT-1323,00a338,80019b38,25,12,story,inplace,1,800ce0a8,28,13,27,P1,translated,起こすことはないだろう。,They won't cause it.,1 pointer(s); pointer redirection
-TXT-1324,00a354,80019b54,27,13,story,inplace,1,800ce0a4,28,13,27,P1,translated,しばらくの間、帝国が行動を,"For a while, the Empire's actions",1 pointer(s); pointer redirection
+TXT-1323,00a338,80019b38,25,12,story,inplace,1,800ce0a8,28,13,27,P1,translated,起こすことはないだろう。,any moves for a while.,1 pointer(s); pointer redirection
+TXT-1324,00a354,80019b54,27,13,story,inplace,1,800ce0a4,28,13,27,P1,translated,しばらくの間、帝国が行動を,The Empire won't be making,1 pointer(s); pointer redirection
 TXT-1325,00a370,80019b70,23,11,story,inplace,1,800ce090,24,11,23,P1,translated,今後の作戦のことだが…,About future operations...,1 pointer(s); pointer redirection
 TXT-1326,00a388,80019b88,23,11,story,inplace,1,800ce064,24,11,23,P1,translated,外でやってもらおうか。,Let's do it outside.,1 pointer(s); pointer redirection
 TXT-1327,00a3a0,80019ba0,27,13,story,inplace,1,800ce060,28,13,27,P1,translated,すまないが、そういうことは,"Sorry, but that sort of thing",1 pointer(s); pointer redirection
@@ -1336,8 +1336,8 @@ TXT-1334,00a444,80019c44,21,10,story,inplace,1,800cdf90,24,11,23,P1,translated,�
 TXT-1335,00a45c,80019c5c,19,9,story,inplace,1,800cdf8c,20,9,19,P1,translated,よぉ、オレ様の名は,"Yo, my name is",1 pointer(s); pointer redirection
 TXT-1336,00a470,80019c70,27,13,story,inplace,1,800cdf5c,28,13,27,P1,translated,パイロット２名とゾイド１台,Two pilots and one Zoid,1 pointer(s); pointer redirection
 TXT-1337,00a48c,80019c8c,29,14,story,inplace,1,800cdf48,32,15,31,P1,translated,新たに増援が到着しています。,New reinforcements have arrived.,1 pointer(s); pointer redirection
-TXT-1338,00a4ac,80019cac,25,12,story,inplace,1,800cdf1c,28,13,27,P1,translated,よし、基地の完成を急げ！,"Good, hurry the base's completion!",1 pointer(s); pointer redirection
-TXT-1339,00a4c8,80019cc8,25,12,story,inplace,1,800cdef0,28,13,27,P1,translated,基地の被害もありません。,There is no damage to the base.,1 pointer(s); pointer redirection
+TXT-1338,00a4ac,80019cac,25,12,story,inplace,1,800cdf1c,28,13,27,P1,translated,よし、基地の完成を急げ！,Good. Hurry and finish the base!,1 pointer(s); pointer redirection
+TXT-1339,00a4c8,80019cc8,25,12,story,inplace,1,800cdef0,28,13,27,P1,translated,基地の被害もありません。,The base took no damage.,1 pointer(s); pointer redirection
 TXT-1340,00a4e4,80019ce4,29,14,story,inplace,1,800cdeec,32,15,31,P1,translated,敵ゾイドすべて破壊しました。,All enemy Zoids destroyed.,1 pointer(s); pointer redirection
 TXT-1341,00a504,80019d04,11,5,story,inplace,2,800ce2ec,12,5,11,P1,translated,攻略する。,on the Rob Plain.,2 pointer(s); pointer redirection
 TXT-1342,00a510,80019d10,29,14,story,inplace,1,800ce2e8,32,15,31,P1,translated,よし、まずはロブ平野の基地を,"First, we'll take the base",1 pointer(s); pointer redirection
@@ -1356,9 +1356,9 @@ TXT-1354,00a630,80019e30,29,14,story,inplace,1,800ce530,32,15,31,P1,translated,�
 TXT-1355,00a650,80019e50,19,9,story,inplace,1,800ce500,20,9,19,P1,translated,どうしましょうか？,What shall we do?,1 pointer(s); pointer redirection
 TXT-1356,00a664,80019e64,21,10,story,inplace,1,800ce4c0,24,11,23,P1,translated,共和国に協力したい。,I want to cooperate with the Republic.,1 pointer(s); pointer redirection
 TXT-1357,00a67c,80019e7c,19,9,story,inplace,1,800ce4bc,20,9,19,P1,translated,ということで、だ。,"So, then.",1 pointer(s); pointer redirection
-TXT-1358,00a690,80019e90,15,7,story,inplace,1,800ce4a8,16,7,15,P1,translated,気にいらねぇ。,I don't like it.,1 pointer(s); pointer redirection
-TXT-1359,00a6a0,80019ea0,23,11,story,inplace,1,800ce4a4,24,11,23,P1,translated,好き放題やっているのが,They're doing as they please.,1 pointer(s); pointer redirection
-TXT-1360,00a6b8,80019eb8,29,14,story,inplace,1,800ce4a0,32,15,31,P1,translated,北エウロペで帝国のやつらが、,"In North Europa, the Imperial bastards",1 pointer(s); pointer redirection
+TXT-1358,00a690,80019e90,15,7,story,inplace,1,800ce4a8,16,7,15,P1,translated,気にいらねぇ。,all over North Europa.,1 pointer(s); pointer redirection
+TXT-1359,00a6a0,80019ea0,23,11,story,inplace,1,800ce4a4,24,11,23,P1,translated,好き放題やっているのが,Imperial bastards run wild,1 pointer(s); pointer redirection
+TXT-1360,00a6b8,80019eb8,29,14,story,inplace,1,800ce4a0,32,15,31,P1,translated,北エウロペで帝国のやつらが、,I can't stand watching those,1 pointer(s); pointer redirection
 TXT-1361,00a6d8,80019ed8,25,12,story,inplace,1,800ce48c,28,13,27,P1,translated,オレの名はアーバインだ。,My name is Irvine.,1 pointer(s); pointer redirection
 TXT-1362,00a6f4,80019ef4,17,8,story,inplace,1,800ce454,20,9,19,P1,translated,通信まわします。,I'll put you through.,1 pointer(s); pointer redirection
 TXT-1363,00a708,80019f08,25,12,story,inplace,1,800ce440,28,13,27,P1,translated,帝国軍でもないようです。,They don't seem to be Imperial either.,1 pointer(s); pointer redirection
@@ -1513,38 +1513,38 @@ TXT-1511,00b52c,8001ad2c,17,8,story,inplace,1,800cf620,20,9,19,P1,translated,全
 TXT-1512,00b540,8001ad40,21,10,story,inplace,1,800cf61c,24,11,23,P1,translated,敵の本隊が来る前に、,Wipe them out before,1 pointer(s); pointer redirection
 TXT-1513,00b558,8001ad58,19,9,story,inplace,1,800cf5ec,20,9,19,P1,translated,敵の偵察部隊です。,It's an enemy scout unit.,1 pointer(s); pointer redirection
 TXT-1514,00b56c,8001ad6c,19,9,story,inplace,1,800cf57c,20,9,19,P1,translated,現在、調整中です。,It's currently under adjustment.,1 pointer(s); pointer redirection
-TXT-1515,00b580,8001ad80,21,10,story,inplace,1,800cf550,24,11,23,P1,translated,順調に進んでいるか？,Is it going smoothly?,1 pointer(s); pointer redirection
-TXT-1516,00b598,8001ad98,29,14,story,inplace,1,800cf54c,32,15,31,P1,translated,ウルトラザウルスの受け取りは,The receipt of the Ultrasaurus,1 pointer(s); pointer redirection
-TXT-1517,00b5b8,8001adb8,11,5,story,inplace,1,800cf694,12,5,11,P1,translated,北上する！,We'll head north!,1 pointer(s); pointer redirection
-TXT-1518,00b5c4,8001adc4,27,13,story,inplace,1,800cf690,28,13,27,P1,translated,よし、海側のルートを通って,"Good, take the sea-side route",1 pointer(s); pointer redirection
+TXT-1515,00b580,8001ad80,21,10,story,inplace,1,800cf550,24,11,23,P1,translated,順調に進んでいるか？,going smoothly?,1 pointer(s); pointer redirection
+TXT-1516,00b598,8001ad98,29,14,story,inplace,1,800cf54c,32,15,31,P1,translated,ウルトラザウルスの受け取りは,Is the Ultrasaurus handover,1 pointer(s); pointer redirection
+TXT-1517,00b5b8,8001adb8,11,5,story,inplace,1,800cf694,12,5,11,P1,translated,北上する！,and head north!,1 pointer(s); pointer redirection
+TXT-1518,00b5c4,8001adc4,27,13,story,inplace,1,800cf690,28,13,27,P1,translated,よし、海側のルートを通って,Good. Take the coastal route,1 pointer(s); pointer redirection
 TXT-1519,00b5e0,8001ade0,25,12,story,inplace,1,800cf660,28,13,27,P1,translated,敵本隊が到着する前に終了,the Ultrasaurus before,1 pointer(s); pointer redirection
 TXT-1520,00b5fc,8001adfc,29,14,story,inplace,1,800cf65c,32,15,31,P1,translated,ウルトラザウルスの積みこみ、,We finished loading,1 pointer(s); pointer redirection
 TXT-1521,00b61c,8001ae1c,21,10,story,inplace,1,800cf89c,24,11,23,P1,translated,時間がない。頼むぞ！,There's no time. Please!,1 pointer(s); pointer redirection
 TXT-1522,00b634,8001ae34,19,9,story,inplace,1,800cf898,20,9,19,P1,translated,聞いてのとおりだ。,As you heard.,1 pointer(s); pointer redirection
-TXT-1523,00b648,8001ae48,29,14,story,inplace,1,800cf868,32,15,31,P1,translated,ゾイドが行動不能になります。,The Zoids will become immobile.,1 pointer(s); pointer redirection
-TXT-1524,00b668,8001ae68,29,14,story,inplace,1,800cf864,32,15,31,P1,translated,この調子でゆくと、２０分後に,"At this rate, in 20 minutes",1 pointer(s); pointer redirection
-TXT-1525,00b688,8001ae88,27,13,story,inplace,1,800cf838,28,13,27,P1,translated,使い物にならなくする気だ！,They intend to make them useless!,1 pointer(s); pointer redirection
+TXT-1523,00b648,8001ae48,29,14,story,inplace,1,800cf868,32,15,31,P1,translated,ゾイドが行動不能になります。,shut down in 20 minutes.,1 pointer(s); pointer redirection
+TXT-1524,00b668,8001ae68,29,14,story,inplace,1,800cf864,32,15,31,P1,translated,この調子でゆくと、２０分後に,"At this rate, our Zoids will",1 pointer(s); pointer redirection
+TXT-1525,00b688,8001ae88,27,13,story,inplace,1,800cf838,28,13,27,P1,translated,使い物にならなくする気だ！,disable all of our Zoids!,1 pointer(s); pointer redirection
 TXT-1526,00b6a4,8001aea4,25,12,story,inplace,1,800cf834,28,13,27,P1,translated,帝国は、こっちのゾイドを,The Empire is trying to,1 pointer(s); pointer redirection
 TXT-1527,00b6c0,8001aec0,25,12,story,inplace,1,800cf820,28,13,27,P1,translated,ゾイドを狂わす電磁波か！,Electromagnetic waves to disrupt Zoids!,1 pointer(s); pointer redirection
 TXT-1528,00b6dc,8001aedc,13,6,story,inplace,1,800cf81c,16,7,15,P1,translated,レアヘルツ？,Rare Hertz?,1 pointer(s); pointer redirection
-TXT-1529,00b6ec,8001aeec,15,7,story,inplace,1,800cf7f0,16,7,15,P1,translated,いるようです。,It seems there is.,1 pointer(s); pointer redirection
-TXT-1530,00b6fc,8001aefc,23,11,story,inplace,1,800cf7ec,24,11,23,P1,translated,発生装置が組み込まれて,A generator is built in.,1 pointer(s); pointer redirection
-TXT-1531,00b714,8001af14,23,11,story,inplace,1,800cf7e8,24,11,23,P1,translated,敵ゾイドにレアヘルツの,The enemy Zoid has a Rare Hertz,1 pointer(s); pointer redirection
+TXT-1529,00b6ec,8001aeec,15,7,story,inplace,1,800cf7f0,16,7,15,P1,translated,いるようです。,built right into it.,1 pointer(s); pointer redirection
+TXT-1530,00b6fc,8001aefc,23,11,story,inplace,1,800cf7ec,24,11,23,P1,translated,発生装置が組み込まれて,have a Rare Hertz generator,1 pointer(s); pointer redirection
+TXT-1531,00b714,8001af14,23,11,story,inplace,1,800cf7e8,24,11,23,P1,translated,敵ゾイドにレアヘルツの,That enemy Zoid seems to,1 pointer(s); pointer redirection
 TXT-1532,00b72c,8001af2c,25,12,story,inplace,1,800cf7d4,28,13,27,P1,translated,レアヘルツの上昇を確認。,Rare Hertz increase confirmed.,1 pointer(s); pointer redirection
 TXT-1533,00b748,8001af48,21,10,story,inplace,1,800cf7c0,24,11,23,P1,translated,あ、待ってください。,"Ah, please wait.",1 pointer(s); pointer redirection
 TXT-1534,00b760,8001af60,15,7,story,inplace,1,800cf75c,16,7,15,P1,translated,停止しました。,It stopped.,1 pointer(s); pointer redirection
 TXT-1535,00b770,8001af70,19,9,story,inplace,1,800cf758,20,9,19,P1,translated,本隊と距離をおいて,Keep your distance from the main force.,1 pointer(s); pointer redirection
 TXT-1536,00b784,8001af84,29,14,story,inplace,1,800cf730,32,15,31,P1,translated,四方向より、帝国ゾイド接近。,Imperial Zoids closing from four sides.,1 pointer(s); pointer redirection
-TXT-1537,00b7a4,8001afa4,19,9,story,inplace,1,800cf908,20,9,19,P1,translated,がんばってほしい。,I want you to do your best.,1 pointer(s); pointer redirection
+TXT-1537,00b7a4,8001afa4,19,9,story,inplace,1,800cf908,20,9,19,P1,translated,がんばってほしい。,I'm counting on you.,1 pointer(s); pointer redirection
 TXT-1538,00b7b8,8001afb8,25,12,story,inplace,1,800cf904,28,13,27,P1,translated,これからも厳しくなるが、,"It will be tough from now on, but",1 pointer(s); pointer redirection
-TXT-1539,00b7d4,8001afd4,15,7,story,inplace,1,800cf8f0,16,7,15,P1,translated,くるようだな。,It seems they're coming.,1 pointer(s); pointer redirection
-TXT-1540,00b7e4,8001afe4,25,12,story,inplace,1,800cf8ec,28,13,27,P1,translated,敵もさまざまな手で攻めて,The enemy attacks with various methods.,1 pointer(s); pointer redirection
+TXT-1539,00b7d4,8001afd4,15,7,story,inplace,1,800cf8f0,16,7,15,P1,translated,くるようだな。,tactic they have.,1 pointer(s); pointer redirection
+TXT-1540,00b7e4,8001afe4,25,12,story,inplace,1,800cf8ec,28,13,27,P1,translated,敵もさまざまな手で攻めて,The enemy is trying every,1 pointer(s); pointer redirection
 TXT-1541,00b800,8001b000,21,10,story,inplace,1,800cf9e0,24,11,23,P1,translated,ブラキオスをねらえ！,Aim for the Brachios!,1 pointer(s); pointer redirection
 TXT-1542,00b818,8001b018,17,8,story,inplace,1,800cf9dc,20,9,19,P1,translated,総員！戦闘配備！,All hands! Battle stations!,1 pointer(s); pointer redirection
-TXT-1543,00b82c,8001b02c,25,12,story,inplace,1,800cf9a4,28,13,27,P1,translated,遅れたものと思われます。,It seems we were late.,1 pointer(s); pointer redirection
-TXT-1544,00b848,8001b048,25,12,story,inplace,1,800cf9a0,28,13,27,P1,translated,水中からの接近で、発見が,"Approaching underwater, detection was",1 pointer(s); pointer redirection
-TXT-1545,00b864,8001b064,15,7,story,inplace,1,800cf98c,16,7,15,P1,translated,水中部隊です。,It's an underwater unit.,1 pointer(s); pointer redirection
-TXT-1546,00b874,8001b074,23,11,story,inplace,1,800cf988,24,11,23,P1,translated,ブラキオスを中心とした,With the Brachios at its center,1 pointer(s); pointer redirection
+TXT-1543,00b82c,8001b02c,25,12,story,inplace,1,800cf9a4,28,13,27,P1,translated,遅れたものと思われます。,so we spotted them late.,1 pointer(s); pointer redirection
+TXT-1544,00b848,8001b048,25,12,story,inplace,1,800cf9a0,28,13,27,P1,translated,水中からの接近で、発見が,"They approached underwater,",1 pointer(s); pointer redirection
+TXT-1545,00b864,8001b064,15,7,story,inplace,1,800cf98c,16,7,15,P1,translated,水中部隊です。,led by Brachios.,1 pointer(s); pointer redirection
+TXT-1546,00b874,8001b074,23,11,story,inplace,1,800cf988,24,11,23,P1,translated,ブラキオスを中心とした,It's an underwater unit,1 pointer(s); pointer redirection
 TXT-1547,00b88c,8001b08c,27,13,story,inplace,1,800cf984,28,13,27,P1,translated,敵ゾイドが接近してきます。,Enemy Zoids are approaching.,1 pointer(s); pointer redirection
 TXT-1548,00b8a8,8001b0a8,27,13,story,inplace,1,800cf948,28,13,27,P1,translated,海路で、グレイラストに上陸,Land at Grey Last by sea route.,1 pointer(s); pointer redirection
 TXT-1549,00b8c4,8001b0c4,29,14,story,inplace,1,800cf944,32,15,31,P1,translated,ここダイノ島で、装備を整え、,"Here on Dino Island, prepare equipment,",1 pointer(s); pointer redirection
@@ -1587,7 +1587,7 @@ TXT-1585,00bc40,8001b440,25,12,story,inplace,1,800cfe1c,28,13,27,P1,translated,�
 TXT-1586,00bc5c,8001b45c,17,8,story,inplace,1,800cfe08,20,9,19,P1,translated,退却したようだ。,seems to have withdrawn.,1 pointer(s); pointer redirection
 TXT-1587,00bc70,8001b470,25,12,story,inplace,1,800cfe04,28,13,27,P1,translated,しかし、帝国の主力部隊は,But the Empire's main force,1 pointer(s); pointer redirection
 TXT-1588,00bc8c,8001b48c,19,9,story,inplace,1,800cfdf0,20,9,19,P1,translated,良くやってくれた。,Well done.,1 pointer(s); pointer redirection
-TXT-1589,00bca0,8001b4a0,21,10,story,inplace,1,800cffe0,24,11,23,P1,translated,がんばってください。,do your best.,1 pointer(s); pointer redirection
+TXT-1589,00bca0,8001b4a0,21,10,story,inplace,1,800cffe0,24,11,23,P1,translated,がんばってください。,give it your all.,1 pointer(s); pointer redirection
 TXT-1590,00bcb8,8001b4b8,27,13,story,inplace,1,800cffdc,28,13,27,P1,translated,戦力的に難しい状況ですが、,"This will be tough, but",1 pointer(s); pointer redirection
 TXT-1591,00bcd4,8001b4d4,17,8,story,inplace,1,800cffc8,20,9,19,P1,translated,出撃できません。,L-types and larger can't deploy.,1 pointer(s); pointer redirection
 TXT-1592,00bce8,8001b4e8,27,13,story,inplace,1,800cffc4,28,13,27,P1,translated,基地内ですので、Ｌ型以上は,We're inside the base.,1 pointer(s); pointer redirection
@@ -1727,7 +1727,7 @@ TXT-1725,00c9a4,8001c1a4,25,12,ui,inplace,1,800d187c,28,13,27,P0,translated,『�
 TXT-1726,00c9c0,8001c1c0,15,7,ui,inplace,1,800d18c0,16,7,15,P0,translated,発動しました。,took effect.,1 pointer(s); pointer redirection
 TXT-1727,00c9d0,8001c1d0,23,11,ui,inplace,1,800d18bc,24,11,23,P0,translated,『二重スパイ』の効果が,Double Agent,1 pointer(s); pointer redirection
 TXT-1728,00c9e8,8001c1e8,21,10,ui,inplace,1,800d19ac,24,11,23,P0,translated,ミサイルの着弾地点を,Choose the,1 pointer(s); pointer redirection
-TXT-1729,00ca00,8001c200,21,10,ui,inplace,1,800d19ec,24,11,23,P0,translated,ミサイルの着弾地点は,Fire a missile,1 pointer(s); pointer redirection
+TXT-1729,00ca00,8001c200,21,10,ui,inplace,1,800d19ec,24,11,23,P0,translated,ミサイルの着弾地点は,Missile impact point:,1 pointer(s); pointer redirection
 TXT-1730,00ca18,8001c218,19,9,ui,inplace,1,800d1a80,20,9,19,P0,translated,ＨＰが回復します。,per pip rolled.,1 pointer(s); pointer redirection
 TXT-1731,00ca2c,8001c22c,27,13,ui,inplace,1,800d1a7c,28,13,27,P0,translated,ダイス目×１００ポイントの,Heal 100 HP,1 pointer(s); pointer redirection
 TXT-1732,00ca48,8001c248,25,12,ui,inplace,1,800d1aec,28,13,27,P0,translated,攻撃や反撃が行えません。,until next turn.,1 pointer(s); pointer redirection

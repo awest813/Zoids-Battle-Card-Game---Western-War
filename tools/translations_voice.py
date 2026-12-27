@@ -2,7 +2,7 @@
 
 VOICE = {
     "TXT-0068": "Whoa!",
-    "TXT-0069": "Do your best...",
+    "TXT-0069": "Give it your all...",
     "TXT-0070": "Almost there.",
     "TXT-0071": "We can still go!",
     "TXT-0072": "How's this!",
@@ -173,7 +173,7 @@ VOICE = {
     "TXT-0237": "Aim carefully.",
     "TXT-0238": "Here I go!",
     "TXT-0239": "All right, there!",
-    "TXT-0240": "Can't be helped.",
+    "TXT-0240": "No choice, huh?",
     "TXT-0241": "If I've been beaten,",
     "TXT-0242": "Whoa, this might be bad...",
     "TXT-0243": "Don't just target me!",
